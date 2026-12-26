@@ -89,3 +89,13 @@ test('Paired benchmark results preserve negative transfer and reject missing arm
   writeFileSync(file, JSON.stringify(JSON.parse(readFileSync(sample,'utf8')).slice(1)))
   assert.throws(()=>run('abs','report',file))
 })
+
+test('AEXP reads the August 2026 revision and rejects its mismatched digest', t => {
+  const {run} = workspace(t)
+  const folder = 'test/fixtures/aexp-20260820/'
+  const good = run('check',folder+'experience_revision.json')
+  assert.equal(good.ok,true)
+  assert.equal(good.value.digest,'sha256:f3e64b35f3b625cbcb4fbfa6f519e186e19449b5258dd80b6585594fef9a21d3')
+  assert.throws(() => run('check',folder+'experience_revision-digest-mismatch.json'), error =>
+    error.status === 1 && JSON.parse(error.stdout).issues.some(x => x.code === 'digest.mismatch'))
+})
