@@ -36,6 +36,9 @@ jobs:
       - run: node scripts/studies/linked.mjs
       - run: node --test scripts/studies/replication/check.mjs
       - run: python3 -B scripts/studies/replication/check.py
+      - run: node scripts/studies/replication/budget.mjs
+      - run: node scripts/studies/lineage/replay.mjs
+      - run: node scripts/studies/lineage/availability.mjs
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

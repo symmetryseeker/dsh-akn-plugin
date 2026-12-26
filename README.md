@@ -63,7 +63,20 @@
 
 [第十二轮结果与传播矩阵](./docs/intent-study-12.md) · [预先提交的方案](./docs/study-12-plan.md) · [逐题记录](./scripts/studies/intent/evidence/scores.csv) · [复算](./scripts/studies/intent/README.md)
 
-**下一轮如何检验网络的独立贡献？** [第十三轮预注册设计](./docs/study-13-plan.md)将 CLINC150 划成 28 个不共用历史的池。七组分别控制共享范围、结果核对与选邻策略，用 4,200 条已知意图和 896 条超范围请求同时检查收益与误接收。已冻结[题目分配和路由](./scripts/studies/replication/README.md)，尚未运行模型。
+**如何检验网络的独立贡献？** [第十三轮预注册设计](./docs/study-13-plan.md)将 CLINC150 划成 28 个不共用历史的池。七组分别控制共享范围、结果核对与选邻策略，用 4,200 条已知意图和 896 条超范围请求同时检查收益与误接收。已冻结[题目分配和路由](./scripts/studies/replication/README.md)。[第一池 448 条历史首答](./docs/study-13-budget.md)已封存，未运行正式测试。
+
+### 多跳转发怎样避免重复证据
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/lineage-14-dark.svg">
+  <img src="./assets/lineage-14.svg" width="1000" alt="BANKING77 离线重放，约 15% 历史错标下，逐副本计权准确率为 49.24%，来源去重后为 54.67%，再加撤回为 55.97%。两路分取不同记录可追平直连。">
+</picture>
+
+**同一条经验沿两条路抵达，只计一次。** 第十四轮离线重放用第十二轮的历史首答恢复 116 条真实误判，比较 40 种错标排列。按原始修订去重后，每 3,080 题平均多答对 167.2 题。再加撤回，仍比同样撤回的直连少答对 23.6 题。后续探索让两条路径分别取第一、第二名，在无故障条件下逐题追平直连。链路故障的分界来自模型推导，尚未测量真实网络。
+
+[第十四轮理论与验证](./docs/lineage-study-14.md) · [事先提交的方案](./docs/study-14-plan.md) · [离线复算](./scripts/studies/lineage/README.md) · [接收端实现](./packages/client/src/relay.ts)
+
+### 跨题库的历史经验迁移
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/chronicle-11-dark.svg">

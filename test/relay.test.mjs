@@ -1,9 +1,31 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import {relayRounds} from '../packages/client/src/relay.ts'
+import {relayRounds,distinctRevisions,compareRelayPaths} from '../packages/client/src/relay.ts'
 import {archive,entry,checkPacket,query,route,select,valid} from '../scripts/studies/flow/design.mjs'
 
 const digest=i=>'sha256:'+String(i).repeat(64)
+test('path choice requires a gain throughout the direct loss interval',()=>{
+  const estimate={directUp:10,directDown:0,via:7,extraCost:0,lossLow:0.2,lossHigh:0.4}
+  const pick=delta=>compareRelayPaths({...estimate,...delta}).recommendation
+  assert.equal(pick({}),'shadow')
+  assert.equal(pick({lossLow:0.4}),'relay')
+  assert.equal(pick({lossLow:0.4,extraCost:2}),'direct')
+  assert.equal(pick({directDown:10,via:10}),'shadow')
+  assert.equal(pick({directDown:20,via:13}),'shadow')
+  for(const v of [{lossLow:-1},{lossLow:0.5},{lossHigh:1.01},{extraCost:-1},{via:NaN}])
+    assert.throws(()=>pick(v))
+})
+test('forwarded copies count once, withdrawals and equivocation suppress every route',()=>{
+  const a={revisionKey:'p/21/r1',contentId:digest(1),via:'a'}
+  const b={...a,via:'b'}
+  const independent={...a,revisionKey:'p/22/r1'}
+  const next={...a,revisionKey:'p/21/r2'}
+  assert.deepEqual(distinctRevisions([a,b,independent],new Set()),[a,independent])
+  assert.deepEqual(distinctRevisions([a,next,b],new Set([a.revisionKey])),[next])
+  for(const rows of [[a,{...b,contentId:digest(2)},b],[{...a,contentId:digest(2)},b,a]])
+    assert.deepEqual(distinctRevisions(rows,new Set()),[])
+  assert.throws(()=>distinctRevisions([{...a,revisionKey:''}],new Set()))
+})
 const seeds=[0,1,2,3].map(owner=>({digest:digest(owner),owner}))
 const packets=seeds.map(s=>({...s,tasks:[0,1,2,3].map(i=>s.owner+'-'+i),
   tip:Array.from({length:4},(_,i)=>'axis ticks plot '+(i===0?'?':'B')+' to A').join(' | ')}))
