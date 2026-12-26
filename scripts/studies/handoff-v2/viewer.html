@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>AEN · 公开题集交接实验</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f5f1;color:#192d35;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;margin:0}main{max-width:1100px;margin:auto;padding:32px 24px}header{border-top:4px solid #145049;padding:20px 0}small,footer,.sub{color:#50696b;font-size:13px}header small{font-weight:700;letter-spacing:.1em}
+h1{font-size:clamp(25px,4vw,38px);line-height:1.35;margin:8px 0}h2{font-size:20px;margin:0 0 12px}p{margin:.4em 0 1em}section{padding:22px 26px;border:1px solid #dce0db;background:white;border-radius:13px;margin-bottom:16px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}select,button{border:1px solid #b7c9c5;color:inherit;background:#fff;font:inherit;border-radius:7px;padding:7px 14px;max-width:100%;cursor:pointer}button[aria-pressed=true]{color:white;background:#184f49;border-color:#184f49}
+.cards,.evidence{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cards article{padding:14px 18px;background:#f1f5f2;border-radius:9px}.value{font-weight:680;letter-spacing:-.02em;font-size:32px;display:block;font-variant-numeric:tabular-nums}
+.bar{margin:8px 0;border-radius:10px;background:#d9e3df;height:8px;overflow:hidden}.bar i{display:block;height:100%;background:#0e7168}.S i{background:#b57140}.P i{background:#486593}
+#finding{padding:14px 16px;border-left:3px solid #12685f;background:#f6f9f7;margin:18px 0 6px}label{display:inline-block;margin:0 12px 12px 0}.evidence{grid-template-columns:1.3fr 1fr;margin:15px 0}.evidence article{padding:16px;background:#f5f6f4;border-radius:8px;overflow-wrap:anywhere}
+h3{font-size:16px;margin:0 0 8px}#question{font-weight:600;font-size:17px}.scroll{overflow-x:auto}table{width:100%;text-align:left;border-collapse:collapse}th,td{padding:8px 10px;white-space:nowrap;border-bottom:1px solid #e4e8e7;font-size:14px;font-variant-numeric:tabular-nums}th{font-weight:550;color:#486361}td:last-child{min-width:220px;white-space:normal;overflow-wrap:anywhere}.pass{color:#00665c}.fail{color:#99431c}.notes{color:#15595a}footer{margin:12px 0}
+@media(max-width:740px){main{padding:18px 10px}section{padding:17px 13px}.cards,.evidence{grid-template-columns:1fr}.value{font-size:25px}.cards article{padding:10px 15px}.bar{height:6px}}
+</style></head>
+<body><main><header><small>AEN　/　研究 02　·　2026.12.26</small>
+<h1>原文和摘要，怎样交给下一个模型？</h1>
+<div>134 道公开题　·　198 份交接　·　2,550 次作答　·　每个接收条件 3 轮</div></header>
+<nav id="nav" aria-label="选择试验批次"></nav>
+<section><h2 id="heading"></h2><div id="cards" class="cards"></div><div id="finding"></div><div class="sub" id="scope"></div></section>
+<section><h2>逐题检查</h2><label>题目　<select id="task"></select></label><label>接收模型　<select id="receiver"></select></label>
+<div class="sub" id="uid"></div><p id="question"></p><div id="gold" class="notes"></div>
+<div class="evidence"><article><h3>原始材料</h3><div id="source"></div></article><article id="note"></article></div>
+<div class="scroll"><table><thead><tr><th>条件</th><th>写入模型</th><th>轮次</th><th>精确匹配</th><th>F1</th><th>接收模型答案</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="sub">原文组不经过写入模型。数学只取首个合规数字，F1 不适用。明确拒答显示为 NO_ANSWER，截断单列为无效。所有内容均仅用于检查。</p></section>
+<footer>OpenAI GSM8K test · Stanford SQuAD 2.0 dev（Rajpurkar、Jia、Liang，CC BY-SA 4.0） · 本地离线查看。复核使用不同段落，部分文章来源相同。模型摘要可能包含错误。</footer>
+</main><script>
+const study=__STUDY__
+const by=id=>document.getElementById(id)
+const put=(id,value)=>by(id).textContent=value
+const make=(tag,text,cls='')=>{const e=document.createElement(tag);e.textContent=text;e.className=cls;return e}
+const pct=x=>(100*x).toFixed(1)+'%'
+const point=x=>(x>0?'+':'')+(100*x).toFixed(1)
+const names={V:'仅原文',S:'仅摘要',P:'原文加摘要'}
+let active,entry
+function choose(i){
+  active=study[i]
+  Array.from(by('nav').children).forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)))
+  const data=active.data,k=active.contrast,z=data.contrasts[k],math=i===2
+  put('heading',active.name+'　·　'+active.cases.length+' 题')
+  by('cards').replaceChildren()
+  for(const a of 'VSP'){
+    const v=data.arms[a],card=make('article','',a),bar=make('div','','bar'),fill=make('i','')
+    fill.style.width=pct(v.exact);bar.append(fill)
+    card.append(make('div',names[a]),make('div',pct(v.exact),'value'),bar,make('div',v.correct+' / '+v.n+' 次正确'+(math?'':'　F1 '+pct(v.f1))),make('small','平均输入 '+v.input.toFixed(0)+' token　无效 '+v.invalid))
+    by('cards').append(card)
+  }
+  put('finding','主比较 · '+names[k[0]]+' 相对'+names[k[2]]+'的精确匹配率变化 '+point(z.delta)+' 个百分点。95% 区间为 '+point(z.interval[0])+' 至 '+point(z.interval[1])+'。'+(i?'Holm 校正后 ':'')+'p = '+(z.holm??z.p).toFixed(4)+'。')
+  put('scope',i===0?'按 35 篇文章聚合后重采样。只测跨模型交接，每个写入方向各占一半。':'按 32 道题聚合后重采样。两个写入模型共用同一组原文对照。')
+  by('task').replaceChildren()
+  active.cases.forEach((c,j)=>by('task').add(new Option((j+1)+' · '+(c.g.article||'数学 '+c.t.id)+(c.g.stratum==='without'?' · 无答案':''),String(j))))
+  by('task').value='0';loadTask()
+}
+function loadTask(){
+  entry=active.cases[Number(by('task').value)]
+  const r=by('receiver'),models=[...new Set(entry.runs.map(x=>x.m))].sort(),former=r.value
+  r.replaceChildren();for(const m of models)r.add(new Option(m,m))
+  r.value=models.includes(former)?former:models[0]
+  put('uid','ID　'+entry.t.id);put('question',entry.t.query);put('source',entry.t.source)
+  put('gold','参考答案　'+([...new Set(entry.g.answers)].join(' / ')||'原文不支持作答'))
+  by('note').replaceChildren()
+  for(const [m,n] of Object.entries(entry.notes).sort())by('note').append(make('h3',m+' · 摘要'),make('p',n))
+  render()
+}
+function render(){
+  by('rows').replaceChildren()
+  const runs=entry.runs.filter(x=>x.m===by('receiver').value).sort((x,y)=>'VSP'.indexOf(x.a)-'VSP'.indexOf(y.a)||String(x.w).localeCompare(String(y.w))||x.r-y.r)
+  for(const x of runs){
+    const tr=make('tr','')
+    const values=[names[x.a],x.w||'—',x.r,x.val?'正确':'失败',entry.t.suite==='gsm8k'?'—':pct(x.f1),x.bad?'无效 · '+x.bad:x.ans||'NO_ANSWER']
+    values.forEach((v,i)=>tr.append(make('td',v,i===3?(x.val?'pass':'fail'):'')))
+    by('rows').append(tr)
+  }
+}
+by('task').onchange=loadTask;by('receiver').onchange=render
+study.forEach((s,i)=>{const b=make('button',s.name);b.onclick=()=>choose(i);by('nav').append(b)})
+choose(0)
+</script></body></html>

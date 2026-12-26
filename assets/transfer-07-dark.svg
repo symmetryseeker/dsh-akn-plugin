@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="490" viewBox="0 0 1150 490" role="img" aria-labelledby="title desc">
+<title id="title">四节点网络的组件识别与正确分派</title>
+<desc id="desc">同一批模型与任务，分别计组件识别正确和组件与队列都正确的比例。队列编号是模拟的，颜色不同的两项不能相加。</desc>
+<rect width="1150" height="490" rx="18" fill="#111c29"/>
+<g font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="34" y="42" text-anchor="start" font-size="17" font-weight="700" fill="#62d9bd">AEN    /    07</text>
+<text x="34" y="84" text-anchor="start" font-size="29" font-weight="700" fill="#f3f8fc">经验交换改善了哪一步？</text>
+<text x="1114" y="82" text-anchor="end" font-size="18" font-weight="400" fill="#bbccda">真实组件  ×  模拟队列   ·   四个平权节点</text>
+<rect x="34" y="106" width="1080.00" height="1" rx="0.5" fill="#3a4d61"/>
+<text x="34" y="145" text-anchor="start" font-size="17" font-weight="600" fill="#bbccda">记录可见范围</text>
+<text x="295" y="145" text-anchor="start" font-size="18" font-weight="600" fill="#8ec3ff">组件判断正确</text>
+<text x="735" y="145" text-anchor="start" font-size="18" font-weight="600" fill="#62d9bd">组件与队列同时正确</text>
+<text x="34" y="192" text-anchor="start" font-size="19" font-weight="400" fill="#f3f8fc">仅本地</text>
+<rect x="295" y="177" width="267.00" height="14" rx="7.0" fill="#27394b"/>
+<rect x="295" y="177" width="99.73" height="14" rx="7.0" fill="#8ec3ff"/>
+<text x="670" y="192" text-anchor="end" font-size="22" font-weight="650" fill="#8ec3ff">37.35%</text>
+<rect x="735" y="177" width="267.00" height="14" rx="7.0" fill="#27394b"/>
+<rect x="735" y="177" width="55.62" height="14" rx="7.0" fill="#62d9bd"/>
+<text x="1110" y="192" text-anchor="end" font-size="22" font-weight="650" fill="#62d9bd">20.83%</text>
+<text x="34" y="249" text-anchor="start" font-size="19" font-weight="400" fill="#f3f8fc">一跳共享</text>
+<rect x="295" y="234" width="267.00" height="14" rx="7.0" fill="#27394b"/>
+<rect x="295" y="234" width="83.04" height="14" rx="7.0" fill="#8ec3ff"/>
+<text x="670" y="249" text-anchor="end" font-size="22" font-weight="650" fill="#8ec3ff">31.10%</text>
+<rect x="735" y="234" width="267.00" height="14" rx="7.0" fill="#27394b"/>
+<rect x="735" y="234" width="79.86" height="14" rx="7.0" fill="#62d9bd"/>
+<text x="1110" y="249" text-anchor="end" font-size="22" font-weight="650" fill="#62d9bd">29.91%</text>
+<text x="34" y="306" text-anchor="start" font-size="19" font-weight="400" fill="#f3f8fc">全网 · 接受错误更新</text>
+<rect x="295" y="291" width="267.00" height="14" rx="7.0" fill="#27394b"/>
+<rect x="295" y="291" width="114.43" height="14" rx="7.0" fill="#8ec3ff"/>
+<text x="670" y="306" text-anchor="end" font-size="22" font-weight="650" fill="#8ec3ff">42.86%</text>
+<rect x="735" y="291" width="267.00" height="14" rx="7.0" fill="#27394b"/>
+<rect x="735" y="291" width="82.25" height="14" rx="7.0" fill="#62d9bd"/>
+<text x="1110" y="306" text-anchor="end" font-size="22" font-weight="650" fill="#62d9bd">30.80%</text>
+<text x="34" y="363" text-anchor="start" font-size="19" font-weight="600" fill="#f3f8fc">全网 · 独立来源核验</text>
+<rect x="295" y="348" width="267.00" height="14" rx="7.0" fill="#27394b"/>
+<rect x="295" y="348" width="113.24" height="14" rx="7.0" fill="#8ec3ff"/>
+<text x="670" y="363" text-anchor="end" font-size="22" font-weight="650" fill="#8ec3ff">42.41%</text>
+<rect x="735" y="348" width="267.00" height="14" rx="7.0" fill="#27394b"/>
+<rect x="735" y="348" width="107.28" height="14" rx="7.0" fill="#62d9bd"/>
+<text x="1110" y="363" text-anchor="end" font-size="22" font-weight="650" fill="#62d9bd">40.18%</text>
+<rect x="34" y="393" width="1080.00" height="1" rx="0.5" fill="#3a4d61"/>
+<text x="34" y="432" text-anchor="start" font-size="19" font-weight="600" fill="#f3f8fc">核验全网相对本地   +19.35 个百分点    ·    95% 区间 [+13.54, +23.96]    ·    双侧 p = 0.03125</text>
+<text x="34" y="466" text-anchor="start" font-size="16" font-weight="400" fill="#bbccda">168 道未见问题 × 4 个模型   ·   按 6 个仓库整组检验   ·   无效批次计错   ·   任务不涉及实际补丁执行</text>
+</g></svg>

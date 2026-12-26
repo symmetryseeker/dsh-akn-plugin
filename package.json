@@ -29,7 +29,7 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "typecheck": "tsc --noEmit",
-    "test": "pnpm build && node --test test/integration.test.mjs",
+    "test": "pnpm build && node --test test/integration.test.mjs test/route.test.mjs test/relay.test.mjs test/consensus.test.mjs",
     "abs": "node dist/aen.js abs",
     "start": "node dist/mcp.js"
   },

@@ -15,7 +15,7 @@
 
 *Agent Experience Network lets agents exchange what worked, where it failed, and how to test whether it transfers.* [Technical brief and test cases in English](./docs/interoperability.md)
 
-[接入 Codex](#安装并接入-codex) · [八类任务标准](./spec/ABS-0.1.md) · [协议草案](./spec/AEXP-0.1.md) · [来源与引用](#来源与引用)
+[接入 Codex](#安装并接入-codex) · [四节点实验](#四节点实验) · [网络设计](./docs/selective-exchange.md) · [八类任务标准](./spec/ABS-0.1.md) · [协议草案](./spec/AEXP-0.1.md) · [来源与引用](#来源与引用)
 
 ## 技术理念
 
@@ -46,7 +46,68 @@
 
 - **已实现。** [Codex 本地入口](./apps/aen/src/codex.ts) 支持草稿、审核后检索、反馈和撤回。它使用独立 SQLite 库，无需安装 DSH，也不会自动连接公共 Hub。
 - **已具备评测工具。** ABS 覆盖八类任务模板，其中软件工程、数学和多轮任务有合成评分示例。五组报告区分无经验、等预算通用检索、仅自身、仅网络和二者结合。用“自身加网络”与“仅自身”的差值衡量网络的额外贡献，同时报告失败增加、费用和延迟。
-- **下一步。** 邀请独立实现读取同一修订，检查兼容性、篡改拒绝和撤回行为。随后在未见任务上冻结两种模型、两套宿主配置和两个任务族做跨用户试点。当前合成数据只用于核对流程，真实收益仍待测量。
+- **下一步。** 邀请独立实现读取同一修订，检查兼容性、篡改拒绝和撤回行为。下方的四节点实验在同一授权空间内进行。跨用户试点还需要在未见任务上固定模型、宿主配置、任务族与风险预算。
+
+## 四节点实验
+
+**如果另一个节点掌握本地缺失的队列规则，共享能提高分派正确率吗？** 在六个仓库的 168 个公开问题上，三种 Qwen 和 Codex CLI 上的 GPT-6.2-Sol 都提供并接收记录。问题和组件来自真实仓库，内部队列编号由实验模拟。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/transfer-07-dark.svg">
+  <img src="./assets/transfer-07.svg" width="960" alt="核验后的全网共享把组件与模拟队列同时正确的比例从 20.83% 提高到 40.18%。组件判断单项未见显著改善。">
+</picture>
+
+按事前计划，核验共享组比仅本地组多正确分派 **130/672 次**，提高 **19.35 个百分点**，仓库级双侧检验 p = 0.03125。无效批次计错。组件单项没有显著改善。集中库若提供相同证据并执行相同规则，也会产生相同提示。这项结果支持共享可核对的局部信息，尚不能证明一般推理能力或补丁修复率提高。
+
+[试验前计划](./docs/study-07-plan.md) · [完整结果与异常分析](./docs/transfer-study-07.md) · [逐题得分与复算](./scripts/studies/transfer/README.md) · [选择性传播方案](./docs/selective-exchange.md)
+
+## 经验网络的净效应
+
+**把每次可读的经验固定在四条，接通网络还能多答对多少题？** 三种 Qwen 各自处理不同的历史问题，交换核对后的记录，再用新题测试。主比较不含 Sol。本地组答对 262/648，三节点网络答对 250/648。网络让 54 次错误变成正确，也让 66 次正确变成错误，净差为 **−1.85 个百分点**，95% 区间为 −5.25 至 +1.54。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/flow-06-dark.svg">
+  <img src="./assets/flow-06.svg" width="960" alt="三节点网络展示 1728 条来自其他节点的历史记录，其中 864 条转发了两跳。相对本地和集中案例库均未见稳定的正收益。">
+</picture>
+
+将相同的历史题目和核对结果集中汇集，答对 260/648。提前交换经验也没有超过这一对照。实验性的转发接口默认关闭。[比较、失败案例与 Sol 第四节点实验](./docs/flow-study-06.md) · [数据与复核方法](./scripts/studies/flow/README.md)
+
+## 文件定位实验
+
+**什么时候值得再核对一次？** 我们用 SWE-bench Lite 的 300 道问题测试三个接收模型。按接收者选择一条经验，未提高初始正确率。追加一次通用复核后，模型多识别了 273 次候选缺失，也放弃了 63 次原本正确的文件选择。使用同样多的复核请求，Sol 建议与通用提示的正确率相差 −0.33 个百分点。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/routing-05-dark.svg">
+  <img src="./assets/routing-05.svg" width="960" alt="初始文件命中 376 次，正确要求继续检索 87 次。通用复核后分别为 313 次和 360 次。">
+</picture>
+
+这里测量从候选路径中选择文件或要求继续检索的能力，未执行补丁测试。[查看按接收模型回滚的得失](./docs/routing-study-05.md) · [方法与离线复核](./scripts/studies/routing/README.md)
+
+## 经验修订实验
+
+**同一条经验由谁修改更有用？** 三种 Qwen 接收模型在两次独立训练划分中各经历三代修订，再统一测试 112 道未见题。预先指定的主比较中，Codex CLI 上的 GPT-6.2-Sol 修订比自身修订高 **0.60 个百分点**，95% 区间为 −2.98 至 +4.17，尚无法确认有稳定收益。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coevolution-04-dark.svg">
+  <img src="./assets/coevolution-04.svg" width="960" alt="第三代未见题正确率为冻结策略 48.21%，自身修改 54.91%，其他 Qwen 修改 61.46%，GPT-6.2-Sol 修改 55.51%。">
+</picture>
+
+其他 Qwen 修订比自身修订高 **6.55 个百分点**。净增的 44 次答对中，40 次来自 Qwen3-8B。按接收模型分别验证，能发现平均分掩盖的退步。反向实验中，Sol 的答题方法随建议改变，初始正确率已达满分。
+
+[分模型结果、负迁移与反向实验](./docs/coevolution-study-04.md) · [实验脚本与复核方法](./scripts/studies/coevolution/README.md)
+
+## 交接实验
+
+接收模型需要原文，还是一份摘要就够了？我们让 Qwen2.5 14B 和 Qwen3 32B 在 **134 道公开题**上比较三种交接方式，每个接收条件重复 3 轮。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/handoff-study-02-dark.svg">
+  <img src="./assets/handoff-study-02.svg" width="960" alt="仅原文、仅摘要、原文加摘要三组的精确匹配率按此顺序列出。GSM8K 数学 42.19%、46.09%、49.22%，SQuAD 首批阅读 68.23%、55.21%、59.90%，SQuAD 新题复核 61.90%、48.10%、54.29%。">
+</picture>
+
+**阅读任务值得保留原文。** 在 70 道新阅读题的跨模型复核中，仅原文比仅摘要多答对 29 次（130/210 对 101/210），精确匹配率高 **13.81 个百分点**，按文章分组计算的 95% 置信区间为 6.19 至 21.90 个百分点。数学题中，原文加摘要得分最高，但与仅摘要的差异尚不确定。
+
+[完整报告与失败案例](./docs/handoff-study-02.md) · [抽样、评分与复现方法](./scripts/studies/handoff-v2/README.md)
 
 ## 安装并接入 Codex
 
