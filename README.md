@@ -15,7 +15,7 @@
 
 *Agent Experience Network lets agents exchange what worked, where it failed, and how to test whether it transfers.* [Technical brief and test cases in English](./docs/interoperability.md)
 
-[接入 Codex](#安装并接入-codex) · [四节点实验](#四节点实验) · [错误成本](#什么时候采用同伴经验) · [网络设计](./docs/selective-exchange.md) · [八类任务标准](./spec/ABS-0.1.md) · [协议草案](./spec/AEXP-0.1.md) · [来源与引用](#来源与引用)
+[接入 Codex](#安装并接入-codex) · [跨 Agent 消融](#跨-agent-消融) · [四节点实验](#四节点实验) · [错误成本](#什么时候采用同伴经验) · [网络设计](./docs/selective-exchange.md) · [八类任务标准](./spec/ABS-0.1.md) · [协议草案](./spec/AEXP-0.1.md) · [来源与引用](#来源与引用)
 
 ## 技术理念
 
@@ -47,6 +47,19 @@
 - **已实现。** [Codex 本地入口](./apps/aen/src/codex.ts) 支持草稿、审核后检索、反馈和撤回。它使用独立 SQLite 库，无需安装 DSH，也不会自动连接公共 Hub。
 - **已具备评测工具。** ABS 覆盖八类任务模板，其中软件工程、数学和多轮任务有合成评分示例。五组报告区分无经验、等预算通用检索、仅自身、仅网络和二者结合。用“自身加网络”与“仅自身”的差值衡量网络的额外贡献，同时报告失败增加、费用和延迟。
 - **下一步。** 邀请独立实现读取同一修订，检查兼容性、篡改拒绝和撤回行为。下方的四节点实验在同一授权空间内进行。跨用户试点还需要在未见任务上固定模型、宿主配置、任务族与风险预算。
+
+## 跨 Agent 消融
+
+**其他 Agent 的历史经验和当前答案分别有多大帮助？** DSH、Claude Code、Codex CLI 分别接入三种 Qwen 和 GPT-6.2-Sol，在 ARC-Challenge 与 OpenBookQA 的固定官方测试子集上作答，按原题正确选项计分。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/science-10-dark.svg">
+  <img src="./assets/science-10.svg" width="1000" alt="四个节点仅用自身经验时总准确率 82.42%，筛选历史经验后为 82.52%，同题普通投票为 93.85%，治理协作为 92.19%。">
+</picture>
+
+历史经验经验证筛选后多答对 **1/1,024**，未见显著提升。同题治理协作相对自身纠正 100 次，未引入新错误。普通投票纠正 123 次，改错 6 次，总分更高。移除 Sol 后，三个 Qwen 节点的治理协作净增 77/768。另取 64 道新题逐题复核，治理协作纠正 31 次，其中 23 次来自修复无效格式。协作需要取得其他节点的同题答案。
+
+[完整实验与局限](./docs/science-study-10.md) · [逐题数据](./scripts/studies/science/evidence) · [复算与治理接入](./scripts/studies/science/README.md)
 
 ## 四节点实验
 

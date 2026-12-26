@@ -25,6 +25,10 @@ jobs:
       - run: node scripts/studies/demand/run.mjs
       - run: node scripts/studies/demand/run.mjs --check
       - run: node scripts/studies/demand/challenge.mjs
+      - run: node scripts/studies/science/replay.mjs
+      - run: node scripts/studies/science/ablate.mjs
+      - run: node scripts/studies/science/check-single.mjs
+      - run: python3 -B scripts/studies/science/analyse.py
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

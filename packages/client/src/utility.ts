@@ -28,7 +28,7 @@ export function assessTransferUtility(
   const net = nets.reduce((a,b)=>a+b,0)
   if (!Number.isFinite(net)) throw new Error('Utility overflow')
   const worstLeaveOneOut = nets.length < 2 ? null : net - nets.reduce((a,b)=>Math.max(a,b))
-  const decision = blocks.some(b => b.hardFailure) || net < 0
+  const decision: 'rollback' | 'eligible' | 'shadow' = blocks.some(b => b.hardFailure) || net < 0
     ? 'rollback' : net > 0 && worstLeaveOneOut !== null && worstLeaveOneOut > 0 ? 'eligible' : 'shadow'
   return {decision, net, worstLeaveOneOut}
 }

@@ -5,7 +5,59 @@ import {
   type ContextInjectionObservation,
   type JsonRecord,
 } from '@aen/protocol'
-import type { InjectionInput } from './types.js'
+import type { ExperienceRevisionRef, InjectionInput } from './types.js'
+import { checkRevision, type GovernanceReceipt, type RevisionBudget } from './governance.js'
+import { assessTransferUtility, type TransferBlock } from './utility.js'
+
+export function governanceKey(scope: string, ref: ExperienceRevisionRef): string {
+  if (!scope || !ref.experienceId || !ref.digest || !Number.isSafeInteger(ref.revision) || ref.revision < 1)
+    throw new Error('Invalid revision key')
+  return canonicalJson([scope, ref.experienceId, ref.revision, ref.digest])
+}
+
+export interface InjectionPolicy {
+  scope: string
+  ledger: RevisionBudget
+  exposureId: string
+  maximumLoss: number
+  /** Resolve the latest authenticated status after fetching the resource. */
+  lookup(key: string): Promise<{
+    receipts: readonly GovernanceReceipt[]
+    blocks: readonly TransferBlock[]
+  }>
+  values: { correction: number; regression: number }
+}
+
+/** Opt-in single-revision entry point. Pre-register its dependency chain.
+ * After an injection attempt settle the exposure using the observed outcome.
+ * Uncertain delivery keeps the reservation until the caller reconciles it. */
+export async function injectGovernedRevision(input: InjectionInput, policy: InjectionPolicy) {
+  if (input.plan.selections.length !== 1) throw new Error('Expected exactly one governed revision')
+  const selection = input.plan.selections[0]!
+  const ref = selection.experienceRef
+  const key = governanceKey(policy.scope, ref)
+  return injectContextPlan({
+    ...input,
+    async inject(payload) {
+      const item = structuredClone(payload[0]!)
+      payload[0] = item
+      if (payload.length !== 1 || governanceKey(policy.scope, item.experienceRef) !== key ||
+          Object.keys(item.sections).some(k => !selection.sections.includes(k as never)))
+        throw new Error('Unplanned governed payload')
+      const { receipts, blocks } = await policy.lookup(key)
+      if (governanceKey(policy.scope, item.experienceRef) !== key) throw new Error('Revision changed')
+      const verdict = checkRevision({
+        scope: policy.scope, subject: item.experienceRef.experienceId, revision: item.experienceRef.revision,
+        digest: item.experienceRef.digest, content: canonicalJson(item.sections),
+      }, receipts, Date.now())
+      const outcome = assessTransferUtility(blocks, policy.values)
+      policy.ledger.review(key, verdict, outcome.decision)
+      if (verdict !== 'matched' || !policy.ledger.reserve(policy.exposureId, key, policy.maximumLoss))
+        throw new Error('Governed injection refused: ' + verdict + ' / ' + outcome.decision)
+      return input.inject(structuredClone(payload))
+    },
+  })
+}
 
 export class ContextBudgetExceededError extends Error {
   readonly code = 'AEXP_CONTEXT_BUDGET_EXCEEDED'
