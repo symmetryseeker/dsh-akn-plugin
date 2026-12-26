@@ -1,5 +1,18 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
+import {chooseHistoryPeer} from '../packages/client/src/window.ts'
+test('peer choice uses only the requested completed periods and can abstain',()=>{
+  const rows=[[0,4,-2,-1],[0,-1,1,-1],[0,-1,0,-1]]
+  assert.equal(chooseHistoryPeer(0,4,rows,2),2)
+  assert.equal(chooseHistoryPeer(0,4,rows,3),1)
+  assert.equal(chooseHistoryPeer(3,4,[],2),0)
+  assert.equal(chooseHistoryPeer(0,4,[],2,true),null)
+  assert.equal(chooseHistoryPeer(0,4,rows,1,true),null)
+  assert.equal(chooseHistoryPeer(1,4,[[1,0,1,0]],1),0)
+  assert.throws(()=>chooseHistoryPeer(0,4,[[1,2,3,4]],2))
+  assert.throws(()=>chooseHistoryPeer(0,4,[[0,1]],1))
+  assert.throws(()=>chooseHistoryPeer(0,4,rows,0))
+})
 import {relayRounds,distinctRevisions,compareRelayPaths} from '../packages/client/src/relay.ts'
 import {archive,entry,checkPacket,query,route,select,valid} from '../scripts/studies/flow/design.mjs'
 
