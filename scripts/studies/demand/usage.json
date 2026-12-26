@@ -1,0 +1,26 @@
+{
+  "qwen2.5-14B": {
+    "calls": 33,
+    "invalid": 0,
+    "inputs": 14555,
+    "outputs": 105
+  },
+  "qwen3-32b": {
+    "calls": 33,
+    "invalid": 1,
+    "inputs": 13961,
+    "outputs": 327
+  },
+  "qwen3-8b": {
+    "calls": 33,
+    "invalid": 0,
+    "inputs": 13961,
+    "outputs": 347
+  },
+  "gpt-6.2-sol": {
+    "calls": 33,
+    "invalid": 0,
+    "inputs": 376772,
+    "outputs": 203
+  }
+}

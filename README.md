@@ -15,7 +15,7 @@
 
 *Agent Experience Network lets agents exchange what worked, where it failed, and how to test whether it transfers.* [Technical brief and test cases in English](./docs/interoperability.md)
 
-[接入 Codex](#安装并接入-codex) · [四节点实验](#四节点实验) · [网络设计](./docs/selective-exchange.md) · [八类任务标准](./spec/ABS-0.1.md) · [协议草案](./spec/AEXP-0.1.md) · [来源与引用](#来源与引用)
+[接入 Codex](#安装并接入-codex) · [四节点实验](#四节点实验) · [错误成本](#什么时候采用同伴经验) · [网络设计](./docs/selective-exchange.md) · [八类任务标准](./spec/ABS-0.1.md) · [协议草案](./spec/AEXP-0.1.md) · [来源与引用](#来源与引用)
 
 ## 技术理念
 
@@ -60,6 +60,19 @@
 按事前计划，核验共享组比仅本地组多正确分派 **130/672 次**，提高 **19.35 个百分点**，仓库级双侧检验 p = 0.03125。无效批次计错。组件单项没有显著改善。集中库若提供相同证据并执行相同规则，也会产生相同提示。这项结果支持共享可核对的局部信息，尚不能证明一般推理能力或补丁修复率提高。
 
 [试验前计划](./docs/study-07-plan.md) · [完整结果与异常分析](./docs/transfer-study-07.md) · [逐题得分与复算](./scripts/studies/transfer/README.md) · [选择性传播方案](./docs/selective-exchange.md)
+
+## 什么时候采用同伴经验
+
+**正确的规则也可能用错。** 在 132 道工程题的追加检查中，四个模型先独立判断组件，再对同一批判断回放不同的分派策略。缺少本地规则时，只核对来源就采用，新增 154 次正确分派，也新增 105 次误派。要求接收者和至少两个同伴对组件的判断一致后再取证，新增 93 次正确分派和 9 次误派。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/demand-08-dark.svg">
+  <img src="./assets/demand-08.svg" width="960" alt="按三倍误派损失计算，只核对来源的净值为负 161，加三票条件后为正 66。两个编号互换后，两种方法都可能亏损。">
+</picture>
+
+按一次误派损失相当于三次派对收益估算，三票方案相对本地的增量为 **+66**，尚未扣除通信、推理和等待费用。这里使用模拟队列。两个错误编号互换时，简单的重号检查仍会失效。该检查用于评估架构取舍，没有增加独立的显著性证据。
+
+[架构试验与失败边界](./docs/demand-study-08.md) · [公开输入与复算](./scripts/studies/demand/README.md) · [客户端原型](./packages/client/src/demand.ts)
 
 ## 经验网络的净效应
 

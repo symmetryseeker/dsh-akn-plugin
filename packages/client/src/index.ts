@@ -1,5 +1,6 @@
 export * from './capsule.js'
 export * from './consensus.js'
+export * from './demand.js'
 export * from './feedback.js'
 export * from './http.js'
 export * from './injection.js'
