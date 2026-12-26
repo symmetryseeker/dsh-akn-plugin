@@ -32,3 +32,58 @@ export function assessTransferUtility(
     ? 'rollback' : net > 0 && worstLeaveOneOut !== null && worstLeaveOneOut > 0 ? 'eligible' : 'shadow'
   return {decision, net, worstLeaveOneOut}
 }
+
+/** Supply every shared exposure in either arm (for example, scope-qualified
+ * history or upstream IDs). An empty list explicitly declares an isolated
+ * block. Residual dependence across components must still be reviewed. */
+export interface LinkedTransferBlock extends TransferBlock {
+  exposures: readonly string[]
+}
+
+/** Re-use the receiver's loss rule after merging transitive overlaps.
+ * Each observation contributes once, even if it used several related cards.
+ * This is a sensitivity check, not a test or permission to publish. */
+export function assessLinkedTransferUtility(
+  blocks: readonly LinkedTransferBlock[],
+  values: Parameters<typeof assessTransferUtility>[1],
+) {
+  const ungrouped = assessTransferUtility(blocks, values)
+  const parents = blocks.map((_, i) => i)
+  function root(i: number): number {
+    while (parents[i] !== i) {
+      parents[i] = parents[parents[i]!]!
+      i = parents[i]!
+    }
+    return i
+  }
+  const origin = new Map<string,number>()
+  for (const [i, block] of blocks.entries()) {
+    if (!Array.isArray(block.exposures)) throw new Error('Missing exposures')
+    for (const key of block.exposures) {
+      if (typeof key !== 'string' || !key || key.trim() !== key) throw new Error('Invalid exposure ID')
+      const prior = origin.get(key)
+      if (prior === undefined) origin.set(key, i)
+      else parents[root(i)] = root(prior)
+    }
+  }
+  const groups = new Map<number, TransferBlock & { members: string[] }>()
+  for (const [i, b] of blocks.entries()) {
+    const k = root(i)
+    const group = groups.get(k) ?? {
+      blockId: b.blockId, members: [] as string[], corrected: 0, regressed: 0, extraCost: 0, hardFailure: false,
+    }
+    group.members.push(b.blockId)
+    group.corrected += b.corrected
+    group.regressed += b.regressed
+    group.extraCost += b.extraCost
+    group.hardFailure ||= b.hardFailure
+    groups.set(k, group)
+  }
+  const components = [...groups.values()]
+  const grouped = assessTransferUtility(components, values)
+  // Losing a single block and losing a connected group are separate risks.
+  const decision: 'rollback' | 'eligible' | 'shadow' =
+    grouped.decision === 'rollback' || ungrouped.decision === 'rollback' ? 'rollback' :
+    grouped.decision === 'eligible' && ungrouped.decision === 'eligible' ? 'eligible' : 'shadow'
+  return {decision, ungrouped, grouped, components}
+}

@@ -50,6 +50,30 @@
 
 ## 跨 Agent 消融
 
+### 只传历史经验，能帮助独立解题吗
+
+先让四个节点各自处理历史请求，核对真实结果，再冻结经验。新请求只交给一个接收者。用**全网核对减自身核对**衡量多看其他节点历史的价值。两边每题最多给一条先例。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/intent-12-dark.svg">
+  <img src="./assets/intent-12.svg" width="1000" alt="BANKING77 的 308 条请求中，无历史答对 167 条，全网原始预测 166 条，自身核对 192 条，全网核对 205 条。主比较净增 13 条，区间跨零。">
+</picture>
+
+**先核对，再共享。** BANKING77 同一批历史从原猜换成核对标签，多答对 39 题。进一步把自己的核对历史扩展到全网，DSH、Claude Code、Codex × Qwen、Codex × Sol 分别净增 9、0、2、2 题。总增益为 4.22 个百分点，尚未达到预设显著性阈值。共享记录将 44 个批次连成了一组，[接收端的关联检查](./packages/client/src/utility.ts)建议先观察。完整 3,080 题另做确定性检索，仅 308 题运行四组 Agent。
+
+[第十二轮结果与传播矩阵](./docs/intent-study-12.md) · [预先提交的方案](./docs/study-12-plan.md) · [逐题记录](./scripts/studies/intent/evidence/scores.csv) · [复算](./scripts/studies/intent/README.md)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/chronicle-11-dark.svg">
+  <img src="./assets/chronicle-11.svg" width="1000" alt="跨科学题库迁移中，AEN 联合检索和仅用自身经验均答对 249/320。两个方向分别多对和少对 4 题。">
+</picture>
+
+**跨题库迁移未见净增。** ARC-Challenge 与 OpenBookQA 各抽 160 道新题，只检索另一题库的历史。256 道题命中其他节点，联合检索相对自身纠正 14 题，同时引入 14 次新错误。两轮中，分片查询与同内容集中检索的首条命中完全一致。
+
+[第十一轮结果与限制](./docs/chronicle-study-11.md) · [预先提交的方案](./docs/study-11-plan.md) · [逐题记录](./scripts/studies/chronicle/evidence/scores.csv) · [复算](./scripts/studies/chronicle/README.md)
+
+### 允许同题协作时会怎样
+
 **其他 Agent 的历史经验和当前答案分别有多大帮助？** DSH、Claude Code、Codex CLI 分别接入三种 Qwen 和 GPT-6.2-Sol，在 ARC-Challenge 与 OpenBookQA 的固定官方测试子集上作答，按原题正确选项计分。
 
 <picture>

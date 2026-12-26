@@ -1,9 +1,8 @@
 """Reconstruct an earlier wave from the published responses, then draw fresh tasks.
 Use --targets only after the historical archive has been sealed.
 """
-import argparse,hashlib,itertools,json,re,sys
+import argparse,json,re,sys
 from pathlib import Path
-from collections import Counter
 sys.path.insert(0,str(Path(__file__).resolve().parent.parent/'science'))
 from extra import panel,extra,root as previous,pq,clean,digest
 
@@ -40,8 +39,14 @@ def history():
             i=j%4
             archive.append(dict(ds=ds,owner=i,guess=r['self'][i],**q))
     return archive
-def heldout():
-    assert (root/'seal.json').exists(),'Seal the archive first'
+def heldout(rebuild=False):
+    if rebuild:
+        seal=json.loads((folder/'evidence/receipts.json').read_text(encoding='utf8'))
+        plan=json.loads((folder/'evidence/plan.json').read_text(encoding='utf8'))
+        assert digest(json.dumps(seal,separators=(',',':')).encode())==plan['prior']
+        assert digest((root/'history.json').read_bytes())==seal['history']
+    else:
+        assert (root/'seal.json').exists(),'Seal the archive first'
     prior=[x for ds in panel for x in sum(panel[ds].values(),[])+extra[ds]]
     ids={p['id'] for p in prior}
     seen={normalized(p['q']) for p in prior}
@@ -68,9 +73,10 @@ def heldout():
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('--targets',action='store_true')
+    p.add_argument('--rebuild',action='store_true',help='replay the published seal without changing a local seal')
     args=p.parse_args()
     source=history()
     frozen(root/'history.json',source)
     print('Prior cases',len(source),'mistakes',sum(x['guess'] not in [x['gold'],'-'] for x in source),
           'invalid',sum(x['guess']=='-' for x in source))
-    if args.targets:frozen(root/'targets.json',heldout())
+    if args.targets or args.rebuild:frozen(root/'targets.json',heldout(args.rebuild))

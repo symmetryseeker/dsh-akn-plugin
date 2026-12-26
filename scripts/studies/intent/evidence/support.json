@@ -1,0 +1,4622 @@
+[
+  {
+    "id": 5577,
+    "node": 0,
+    "gold": 27,
+    "guess": 7
+  },
+  {
+    "id": 3869,
+    "node": 0,
+    "gold": 74,
+    "guess": 49
+  },
+  {
+    "id": 6220,
+    "node": 0,
+    "gold": 55,
+    "guess": 53
+  },
+  {
+    "id": 5903,
+    "node": 0,
+    "gold": 25,
+    "guess": 14
+  },
+  {
+    "id": 968,
+    "node": 0,
+    "gold": 36,
+    "guess": 37
+  },
+  {
+    "id": 1020,
+    "node": 0,
+    "gold": 12,
+    "guess": 12
+  },
+  {
+    "id": 3956,
+    "node": 0,
+    "gold": 68,
+    "guess": 69
+  },
+  {
+    "id": 3969,
+    "node": 0,
+    "gold": 68,
+    "guess": 69
+  },
+  {
+    "id": 9367,
+    "node": 0,
+    "gold": 19,
+    "guess": 19
+  },
+  {
+    "id": 7216,
+    "node": 0,
+    "gold": 64,
+    "guess": 46
+  },
+  {
+    "id": 4857,
+    "node": 0,
+    "gold": 44,
+    "guess": 44
+  },
+  {
+    "id": 382,
+    "node": 0,
+    "gold": 32,
+    "guess": 33
+  },
+  {
+    "id": 4574,
+    "node": 0,
+    "gold": 3,
+    "guess": 3
+  },
+  {
+    "id": 6181,
+    "node": 0,
+    "gold": 55,
+    "guess": 56
+  },
+  {
+    "id": 4310,
+    "node": 0,
+    "gold": 62,
+    "guess": 8
+  },
+  {
+    "id": 2154,
+    "node": 0,
+    "gold": 8,
+    "guess": 51
+  },
+  {
+    "id": 9542,
+    "node": 0,
+    "gold": 9,
+    "guess": 39
+  },
+  {
+    "id": 11,
+    "node": 0,
+    "gold": 11,
+    "guess": 12
+  },
+  {
+    "id": 5682,
+    "node": 0,
+    "gold": 51,
+    "guess": 52
+  },
+  {
+    "id": 6178,
+    "node": 0,
+    "gold": 55,
+    "guess": 56
+  },
+  {
+    "id": 3547,
+    "node": 0,
+    "gold": 16,
+    "guess": 35
+  },
+  {
+    "id": 354,
+    "node": 0,
+    "gold": 32,
+    "guess": 32
+  },
+  {
+    "id": 3573,
+    "node": 0,
+    "gold": 16,
+    "guess": 54
+  },
+  {
+    "id": 2550,
+    "node": 0,
+    "gold": 15,
+    "guess": 56
+  },
+  {
+    "id": 3000,
+    "node": 0,
+    "gold": 40,
+    "guess": 40
+  },
+  {
+    "id": 4431,
+    "node": 0,
+    "gold": 29,
+    "guess": 29
+  },
+  {
+    "id": 9329,
+    "node": 0,
+    "gold": 0,
+    "guess": 0
+  },
+  {
+    "id": 3282,
+    "node": 0,
+    "gold": 61,
+    "guess": 71
+  },
+  {
+    "id": 1978,
+    "node": 0,
+    "gold": 47,
+    "guess": 6
+  },
+  {
+    "id": 8532,
+    "node": 0,
+    "gold": 59,
+    "guess": 59
+  },
+  {
+    "id": 1632,
+    "node": 0,
+    "gold": 1,
+    "guess": 1
+  },
+  {
+    "id": 8294,
+    "node": 0,
+    "gold": 76,
+    "guess": 32
+  },
+  {
+    "id": 7584,
+    "node": 0,
+    "gold": 65,
+    "guess": 55
+  },
+  {
+    "id": 3997,
+    "node": 0,
+    "gold": 38,
+    "guess": 44
+  },
+  {
+    "id": 81,
+    "node": 0,
+    "gold": 11,
+    "guess": 12
+  },
+  {
+    "id": 9148,
+    "node": 0,
+    "gold": 57,
+    "guess": 58
+  },
+  {
+    "id": 2134,
+    "node": 0,
+    "gold": 8,
+    "guess": 8
+  },
+  {
+    "id": 6057,
+    "node": 0,
+    "gold": 48,
+    "guess": 66
+  },
+  {
+    "id": 1964,
+    "node": 0,
+    "gold": 47,
+    "guess": 49
+  },
+  {
+    "id": 6093,
+    "node": 0,
+    "gold": 48,
+    "guess": 47
+  },
+  {
+    "id": 6436,
+    "node": 0,
+    "gold": 63,
+    "guess": 63
+  },
+  {
+    "id": 7063,
+    "node": 0,
+    "gold": 7,
+    "guess": 7
+  },
+  {
+    "id": 4126,
+    "node": 0,
+    "gold": 73,
+    "guess": 74
+  },
+  {
+    "id": 642,
+    "node": 0,
+    "gold": 34,
+    "guess": 35
+  },
+  {
+    "id": 2929,
+    "node": 0,
+    "gold": 54,
+    "guess": 60
+  },
+  {
+    "id": 67,
+    "node": 0,
+    "gold": 11,
+    "guess": 12
+  },
+  {
+    "id": 5386,
+    "node": 0,
+    "gold": 52,
+    "guess": 55
+  },
+  {
+    "id": 8200,
+    "node": 0,
+    "gold": 72,
+    "guess": 62
+  },
+  {
+    "id": 5300,
+    "node": 0,
+    "gold": 42,
+    "guess": 42
+  },
+  {
+    "id": 4580,
+    "node": 0,
+    "gold": 3,
+    "guess": 3
+  },
+  {
+    "id": 6831,
+    "node": 0,
+    "gold": 53,
+    "guess": 54
+  },
+  {
+    "id": 8470,
+    "node": 0,
+    "gold": 59,
+    "guess": 49
+  },
+  {
+    "id": 6603,
+    "node": 0,
+    "gold": 67,
+    "guess": 47
+  },
+  {
+    "id": 5709,
+    "node": 0,
+    "gold": 51,
+    "guess": 51
+  },
+  {
+    "id": 6469,
+    "node": 0,
+    "gold": 63,
+    "guess": 63
+  },
+  {
+    "id": 1081,
+    "node": 0,
+    "gold": 12,
+    "guess": 12
+  },
+  {
+    "id": 6279,
+    "node": 0,
+    "gold": 18,
+    "guess": 18
+  },
+  {
+    "id": 1388,
+    "node": 0,
+    "gold": 33,
+    "guess": 33
+  },
+  {
+    "id": 7679,
+    "node": 0,
+    "gold": 71,
+    "guess": 71
+  },
+  {
+    "id": 3196,
+    "node": 0,
+    "gold": 61,
+    "guess": 61
+  },
+  {
+    "id": 5668,
+    "node": 0,
+    "gold": 27,
+    "guess": 27
+  },
+  {
+    "id": 1909,
+    "node": 0,
+    "gold": 56,
+    "guess": 65
+  },
+  {
+    "id": 4607,
+    "node": 0,
+    "gold": 3,
+    "guess": 37
+  },
+  {
+    "id": 9765,
+    "node": 0,
+    "gold": 2,
+    "guess": 2
+  },
+  {
+    "id": 6799,
+    "node": 0,
+    "gold": 53,
+    "guess": 53
+  },
+  {
+    "id": 6448,
+    "node": 0,
+    "gold": 63,
+    "guess": 63
+  },
+  {
+    "id": 3513,
+    "node": 0,
+    "gold": 16,
+    "guess": 67
+  },
+  {
+    "id": 5786,
+    "node": 0,
+    "gold": 51,
+    "guess": 51
+  },
+  {
+    "id": 8433,
+    "node": 0,
+    "gold": 37,
+    "guess": 37
+  },
+  {
+    "id": 1125,
+    "node": 0,
+    "gold": 4,
+    "guess": 40
+  },
+  {
+    "id": 1534,
+    "node": 0,
+    "gold": 41,
+    "guess": 41
+  },
+  {
+    "id": 9300,
+    "node": 0,
+    "gold": 0,
+    "guess": 12
+  },
+  {
+    "id": 5877,
+    "node": 0,
+    "gold": 25,
+    "guess": 16
+  },
+  {
+    "id": 9974,
+    "node": 0,
+    "gold": 24,
+    "guess": 24
+  },
+  {
+    "id": 1802,
+    "node": 0,
+    "gold": 23,
+    "guess": 23
+  },
+  {
+    "id": 8390,
+    "node": 0,
+    "gold": 37,
+    "guess": 60
+  },
+  {
+    "id": 2559,
+    "node": 0,
+    "gold": 15,
+    "guess": 32
+  },
+  {
+    "id": 6579,
+    "node": 0,
+    "gold": 70,
+    "guess": 70
+  },
+  {
+    "id": 1624,
+    "node": 0,
+    "gold": 1,
+    "guess": 1
+  },
+  {
+    "id": 4510,
+    "node": 0,
+    "gold": 22,
+    "guess": 23
+  },
+  {
+    "id": 7701,
+    "node": 0,
+    "gold": 71,
+    "guess": 71
+  },
+  {
+    "id": 3754,
+    "node": 0,
+    "gold": 30,
+    "guess": 30
+  },
+  {
+    "id": 1800,
+    "node": 0,
+    "gold": 23,
+    "guess": 24
+  },
+  {
+    "id": 9231,
+    "node": 0,
+    "gold": 0,
+    "guess": 0
+  },
+  {
+    "id": 712,
+    "node": 0,
+    "gold": 34,
+    "guess": 35
+  },
+  {
+    "id": 8762,
+    "node": 0,
+    "gold": 5,
+    "guess": 48
+  },
+  {
+    "id": 6924,
+    "node": 0,
+    "gold": 21,
+    "guess": 21
+  },
+  {
+    "id": 2530,
+    "node": 0,
+    "gold": 15,
+    "guess": 31
+  },
+  {
+    "id": 2342,
+    "node": 0,
+    "gold": 75,
+    "guess": 76
+  },
+  {
+    "id": 7113,
+    "node": 0,
+    "gold": 7,
+    "guess": 7
+  },
+  {
+    "id": 8038,
+    "node": 0,
+    "gold": 58,
+    "guess": 58
+  },
+  {
+    "id": 3146,
+    "node": 0,
+    "gold": 10,
+    "guess": 1
+  },
+  {
+    "id": 937,
+    "node": 0,
+    "gold": 36,
+    "guess": 37
+  },
+  {
+    "id": 3107,
+    "node": 0,
+    "gold": 10,
+    "guess": 0
+  },
+  {
+    "id": 179,
+    "node": 0,
+    "gold": 13,
+    "guess": 13
+  },
+  {
+    "id": 8046,
+    "node": 0,
+    "gold": 58,
+    "guess": 58
+  },
+  {
+    "id": 3398,
+    "node": 0,
+    "gold": 6,
+    "guess": 6
+  },
+  {
+    "id": 1425,
+    "node": 0,
+    "gold": 33,
+    "guess": 73
+  },
+  {
+    "id": 7406,
+    "node": 0,
+    "gold": 50,
+    "guess": 65
+  },
+  {
+    "id": 5310,
+    "node": 0,
+    "gold": 42,
+    "guess": 41
+  },
+  {
+    "id": 5020,
+    "node": 0,
+    "gold": 26,
+    "guess": 26
+  },
+  {
+    "id": 5487,
+    "node": 0,
+    "gold": 52,
+    "guess": 56
+  },
+  {
+    "id": 1026,
+    "node": 0,
+    "gold": 12,
+    "guess": 12
+  },
+  {
+    "id": 5191,
+    "node": 0,
+    "gold": 45,
+    "guess": 66
+  },
+  {
+    "id": 3022,
+    "node": 0,
+    "gold": 40,
+    "guess": 70
+  },
+  {
+    "id": 1342,
+    "node": 0,
+    "gold": 14,
+    "guess": 14
+  },
+  {
+    "id": 9088,
+    "node": 0,
+    "gold": 57,
+    "guess": 57
+  },
+  {
+    "id": 1836,
+    "node": 0,
+    "gold": 56,
+    "guess": 56
+  },
+  {
+    "id": 2409,
+    "node": 0,
+    "gold": 75,
+    "guess": 76
+  },
+  {
+    "id": 5025,
+    "node": 0,
+    "gold": 26,
+    "guess": 26
+  },
+  {
+    "id": 3650,
+    "node": 0,
+    "gold": 30,
+    "guess": 30
+  },
+  {
+    "id": 6286,
+    "node": 0,
+    "gold": 18,
+    "guess": 18
+  },
+  {
+    "id": 865,
+    "node": 0,
+    "gold": 46,
+    "guess": 46
+  },
+  {
+    "id": 7806,
+    "node": 0,
+    "gold": 39,
+    "guess": 39
+  },
+  {
+    "id": 8696,
+    "node": 0,
+    "gold": 5,
+    "guess": 48
+  },
+  {
+    "id": 8528,
+    "node": 0,
+    "gold": 59,
+    "guess": 71
+  },
+  {
+    "id": 7905,
+    "node": 0,
+    "gold": 39,
+    "guess": 39
+  },
+  {
+    "id": 8295,
+    "node": 0,
+    "gold": 76,
+    "guess": 69
+  },
+  {
+    "id": 7449,
+    "node": 0,
+    "gold": 35,
+    "guess": 47
+  },
+  {
+    "id": 9851,
+    "node": 0,
+    "gold": 69,
+    "guess": 69
+  },
+  {
+    "id": 8897,
+    "node": 0,
+    "gold": 20,
+    "guess": 22
+  },
+  {
+    "id": 8140,
+    "node": 0,
+    "gold": 43,
+    "guess": 39
+  },
+  {
+    "id": 8185,
+    "node": 0,
+    "gold": 72,
+    "guess": 41
+  },
+  {
+    "id": 9797,
+    "node": 0,
+    "gold": 69,
+    "guess": 69
+  },
+  {
+    "id": 1260,
+    "node": 0,
+    "gold": 14,
+    "guess": 14
+  },
+  {
+    "id": 505,
+    "node": 0,
+    "gold": 17,
+    "guess": 17
+  },
+  {
+    "id": 8225,
+    "node": 0,
+    "gold": 76,
+    "guess": 76
+  },
+  {
+    "id": 9349,
+    "node": 0,
+    "gold": 19,
+    "guess": 19
+  },
+  {
+    "id": 6049,
+    "node": 0,
+    "gold": 48,
+    "guess": 47
+  },
+  {
+    "id": 9761,
+    "node": 0,
+    "gold": 2,
+    "guess": 5
+  },
+  {
+    "id": 240,
+    "node": 0,
+    "gold": 13,
+    "guess": 13
+  },
+  {
+    "id": 9000,
+    "node": 0,
+    "gold": 31,
+    "guess": 32
+  },
+  {
+    "id": 2238,
+    "node": 0,
+    "gold": 60,
+    "guess": 60
+  },
+  {
+    "id": 9541,
+    "node": 0,
+    "gold": 9,
+    "guess": 9
+  },
+  {
+    "id": 5534,
+    "node": 0,
+    "gold": 52,
+    "guess": 52
+  },
+  {
+    "id": 4819,
+    "node": 0,
+    "gold": 44,
+    "guess": 44
+  },
+  {
+    "id": 3008,
+    "node": 0,
+    "gold": 40,
+    "guess": 40
+  },
+  {
+    "id": 9344,
+    "node": 0,
+    "gold": 19,
+    "guess": 19
+  },
+  {
+    "id": 3903,
+    "node": 0,
+    "gold": 68,
+    "guess": 66
+  },
+  {
+    "id": 1669,
+    "node": 0,
+    "gold": 49,
+    "guess": 49
+  },
+  {
+    "id": 7689,
+    "node": 0,
+    "gold": 71,
+    "guess": 71
+  },
+  {
+    "id": 2870,
+    "node": 0,
+    "gold": 54,
+    "guess": 6
+  },
+  {
+    "id": 953,
+    "node": 0,
+    "gold": 36,
+    "guess": 37
+  },
+  {
+    "id": 4892,
+    "node": 0,
+    "gold": 44,
+    "guess": 44
+  },
+  {
+    "id": 6542,
+    "node": 0,
+    "gold": 70,
+    "guess": 70
+  },
+  {
+    "id": 7182,
+    "node": 0,
+    "gold": 64,
+    "guess": 64
+  },
+  {
+    "id": 1789,
+    "node": 0,
+    "gold": 23,
+    "guess": 23
+  },
+  {
+    "id": 9969,
+    "node": 0,
+    "gold": 24,
+    "guess": 24
+  },
+  {
+    "id": 307,
+    "node": 0,
+    "gold": 32,
+    "guess": 32
+  },
+  {
+    "id": 4536,
+    "node": 0,
+    "gold": 22,
+    "guess": 23
+  },
+  {
+    "id": 1708,
+    "node": 0,
+    "gold": 49,
+    "guess": 49
+  },
+  {
+    "id": 2051,
+    "node": 0,
+    "gold": 47,
+    "guess": 47
+  },
+  {
+    "id": 8950,
+    "node": 0,
+    "gold": 31,
+    "guess": 33
+  },
+  {
+    "id": 2823,
+    "node": 0,
+    "gold": 66,
+    "guess": 66
+  },
+  {
+    "id": 3889,
+    "node": 0,
+    "gold": 74,
+    "guess": 69
+  },
+  {
+    "id": 6614,
+    "node": 0,
+    "gold": 67,
+    "guess": 67
+  },
+  {
+    "id": 5245,
+    "node": 0,
+    "gold": 45,
+    "guess": 47
+  },
+  {
+    "id": 4151,
+    "node": 0,
+    "gold": 73,
+    "guess": 44
+  },
+  {
+    "id": 4671,
+    "node": 0,
+    "gold": 28,
+    "guess": 28
+  },
+  {
+    "id": 8826,
+    "node": 0,
+    "gold": 20,
+    "guess": 51
+  },
+  {
+    "id": 8898,
+    "node": 0,
+    "gold": 20,
+    "guess": 42
+  },
+  {
+    "id": 2287,
+    "node": 0,
+    "gold": 60,
+    "guess": 60
+  },
+  {
+    "id": 1129,
+    "node": 0,
+    "gold": 4,
+    "guess": 28
+  },
+  {
+    "id": 7539,
+    "node": 0,
+    "gold": 35,
+    "guess": 48
+  },
+  {
+    "id": 5543,
+    "node": 0,
+    "gold": 27,
+    "guess": 27
+  },
+  {
+    "id": 3393,
+    "node": 0,
+    "gold": 6,
+    "guess": 6
+  },
+  {
+    "id": 798,
+    "node": 0,
+    "gold": 46,
+    "guess": 20
+  },
+  {
+    "id": 1841,
+    "node": 0,
+    "gold": 56,
+    "guess": 64
+  },
+  {
+    "id": 4802,
+    "node": 0,
+    "gold": 28,
+    "guess": 28
+  },
+  {
+    "id": 2114,
+    "node": 0,
+    "gold": 8,
+    "guess": 8
+  },
+  {
+    "id": 4264,
+    "node": 0,
+    "gold": 62,
+    "guess": 37
+  },
+  {
+    "id": 7000,
+    "node": 0,
+    "gold": 21,
+    "guess": 21
+  },
+  {
+    "id": 7079,
+    "node": 0,
+    "gold": 7,
+    "guess": 47
+  },
+  {
+    "id": 7201,
+    "node": 0,
+    "gold": 64,
+    "guess": 64
+  },
+  {
+    "id": 1242,
+    "node": 0,
+    "gold": 4,
+    "guess": 4
+  },
+  {
+    "id": 9006,
+    "node": 0,
+    "gold": 31,
+    "guess": 32
+  },
+  {
+    "id": 2254,
+    "node": 0,
+    "gold": 60,
+    "guess": 60
+  },
+  {
+    "id": 4716,
+    "node": 0,
+    "gold": 28,
+    "guess": 54
+  },
+  {
+    "id": 472,
+    "node": 0,
+    "gold": 17,
+    "guess": 32
+  },
+  {
+    "id": 2726,
+    "node": 0,
+    "gold": 66,
+    "guess": 67
+  },
+  {
+    "id": 6617,
+    "node": 0,
+    "gold": 67,
+    "guess": 66
+  },
+  {
+    "id": 4434,
+    "node": 0,
+    "gold": 29,
+    "guess": 72
+  },
+  {
+    "id": 8047,
+    "node": 0,
+    "gold": 43,
+    "guess": 40
+  },
+  {
+    "id": 8125,
+    "node": 0,
+    "gold": 43,
+    "guess": 39
+  },
+  {
+    "id": 1505,
+    "node": 0,
+    "gold": 41,
+    "guess": 41
+  },
+  {
+    "id": 7352,
+    "node": 0,
+    "gold": 50,
+    "guess": 50
+  },
+  {
+    "id": 8173,
+    "node": 0,
+    "gold": 72,
+    "guess": 35
+  },
+  {
+    "id": 9970,
+    "node": 0,
+    "gold": 24,
+    "guess": 69
+  },
+  {
+    "id": 7883,
+    "node": 0,
+    "gold": 39,
+    "guess": 40
+  },
+  {
+    "id": 7496,
+    "node": 0,
+    "gold": 35,
+    "guess": 54
+  },
+  {
+    "id": 7586,
+    "node": 0,
+    "gold": 65,
+    "guess": 65
+  },
+  {
+    "id": 4003,
+    "node": 0,
+    "gold": 38,
+    "guess": 49
+  },
+  {
+    "id": 2373,
+    "node": 0,
+    "gold": 75,
+    "guess": 20
+  },
+  {
+    "id": 4905,
+    "node": 1,
+    "gold": 44,
+    "guess": 44
+  },
+  {
+    "id": 857,
+    "node": 1,
+    "gold": 46,
+    "guess": 39
+  },
+  {
+    "id": 8555,
+    "node": 1,
+    "gold": 59,
+    "guess": 53
+  },
+  {
+    "id": 2079,
+    "node": 1,
+    "gold": 8,
+    "guess": 34
+  },
+  {
+    "id": 4350,
+    "node": 1,
+    "gold": 29,
+    "guess": 35
+  },
+  {
+    "id": 346,
+    "node": 1,
+    "gold": 32,
+    "guess": 69
+  },
+  {
+    "id": 5923,
+    "node": 1,
+    "gold": 25,
+    "guess": 64
+  },
+  {
+    "id": 1808,
+    "node": 1,
+    "gold": 23,
+    "guess": 23
+  },
+  {
+    "id": 3113,
+    "node": 1,
+    "gold": 10,
+    "guess": 10
+  },
+  {
+    "id": 1002,
+    "node": 1,
+    "gold": 36,
+    "guess": 37
+  },
+  {
+    "id": 4452,
+    "node": 1,
+    "gold": 29,
+    "guess": 29
+  },
+  {
+    "id": 9499,
+    "node": 1,
+    "gold": 19,
+    "guess": 14
+  },
+  {
+    "id": 168,
+    "node": 1,
+    "gold": 13,
+    "guess": 3
+  },
+  {
+    "id": 1367,
+    "node": 1,
+    "gold": 33,
+    "guess": 69
+  },
+  {
+    "id": 6527,
+    "node": 1,
+    "gold": 70,
+    "guess": 70
+  },
+  {
+    "id": 7213,
+    "node": 1,
+    "gold": 64,
+    "guess": 65
+  },
+  {
+    "id": 4515,
+    "node": 1,
+    "gold": 22,
+    "guess": 42
+  },
+  {
+    "id": 7524,
+    "node": 1,
+    "gold": 35,
+    "guess": 35
+  },
+  {
+    "id": 1065,
+    "node": 1,
+    "gold": 12,
+    "guess": 12
+  },
+  {
+    "id": 5542,
+    "node": 1,
+    "gold": 27,
+    "guess": 27
+  },
+  {
+    "id": 3275,
+    "node": 1,
+    "gold": 61,
+    "guess": 6
+  },
+  {
+    "id": 2659,
+    "node": 1,
+    "gold": 15,
+    "guess": 2
+  },
+  {
+    "id": 9230,
+    "node": 1,
+    "gold": 0,
+    "guess": 0
+  },
+  {
+    "id": 9261,
+    "node": 1,
+    "gold": 0,
+    "guess": 0
+  },
+  {
+    "id": 8260,
+    "node": 1,
+    "gold": 76,
+    "guess": 32
+  },
+  {
+    "id": 4731,
+    "node": 1,
+    "gold": 28,
+    "guess": 64
+  },
+  {
+    "id": 2148,
+    "node": 1,
+    "gold": 8,
+    "guess": 69
+  },
+  {
+    "id": 9790,
+    "node": 1,
+    "gold": 69,
+    "guess": 69
+  },
+  {
+    "id": 6189,
+    "node": 1,
+    "gold": 55,
+    "guess": 55
+  },
+  {
+    "id": 6104,
+    "node": 1,
+    "gold": 48,
+    "guess": 65
+  },
+  {
+    "id": 4410,
+    "node": 1,
+    "gold": 29,
+    "guess": 60
+  },
+  {
+    "id": 3207,
+    "node": 1,
+    "gold": 61,
+    "guess": 54
+  },
+  {
+    "id": 995,
+    "node": 1,
+    "gold": 36,
+    "guess": 33
+  },
+  {
+    "id": 466,
+    "node": 1,
+    "gold": 17,
+    "guess": 14
+  },
+  {
+    "id": 1338,
+    "node": 1,
+    "gold": 14,
+    "guess": 17
+  },
+  {
+    "id": 3812,
+    "node": 1,
+    "gold": 74,
+    "guess": 43
+  },
+  {
+    "id": 9529,
+    "node": 1,
+    "gold": 9,
+    "guess": 9
+  },
+  {
+    "id": 9130,
+    "node": 1,
+    "gold": 57,
+    "guess": 54
+  },
+  {
+    "id": 6302,
+    "node": 1,
+    "gold": 18,
+    "guess": 18
+  },
+  {
+    "id": 9930,
+    "node": 1,
+    "gold": 24,
+    "guess": 5
+  },
+  {
+    "id": 5248,
+    "node": 1,
+    "gold": 45,
+    "guess": 69
+  },
+  {
+    "id": 5437,
+    "node": 1,
+    "gold": 52,
+    "guess": 53
+  },
+  {
+    "id": 8813,
+    "node": 1,
+    "gold": 20,
+    "guess": 41
+  },
+  {
+    "id": 389,
+    "node": 1,
+    "gold": 32,
+    "guess": 33
+  },
+  {
+    "id": 4824,
+    "node": 1,
+    "gold": 44,
+    "guess": 45
+  },
+  {
+    "id": 9096,
+    "node": 1,
+    "gold": 57,
+    "guess": 58
+  },
+  {
+    "id": 1461,
+    "node": 1,
+    "gold": 33,
+    "guess": 64
+  },
+  {
+    "id": 6419,
+    "node": 1,
+    "gold": 63,
+    "guess": 57
+  },
+  {
+    "id": 944,
+    "node": 1,
+    "gold": 36,
+    "guess": 72
+  },
+  {
+    "id": 8451,
+    "node": 1,
+    "gold": 37,
+    "guess": 37
+  },
+  {
+    "id": 9001,
+    "node": 1,
+    "gold": 31,
+    "guess": 32
+  },
+  {
+    "id": 4631,
+    "node": 1,
+    "gold": 3,
+    "guess": 10
+  },
+  {
+    "id": 1186,
+    "node": 1,
+    "gold": 4,
+    "guess": 40
+  },
+  {
+    "id": 1604,
+    "node": 1,
+    "gold": 1,
+    "guess": 1
+  },
+  {
+    "id": 8206,
+    "node": 1,
+    "gold": 72,
+    "guess": 73
+  },
+  {
+    "id": 4506,
+    "node": 1,
+    "gold": 22,
+    "guess": 41
+  },
+  {
+    "id": 9409,
+    "node": 1,
+    "gold": 19,
+    "guess": 19
+  },
+  {
+    "id": 1932,
+    "node": 1,
+    "gold": 47,
+    "guess": 48
+  },
+  {
+    "id": 2313,
+    "node": 1,
+    "gold": 60,
+    "guess": 60
+  },
+  {
+    "id": 3890,
+    "node": 1,
+    "gold": 74,
+    "guess": 69
+  },
+  {
+    "id": 6205,
+    "node": 1,
+    "gold": 55,
+    "guess": 55
+  },
+  {
+    "id": 2769,
+    "node": 1,
+    "gold": 66,
+    "guess": 67
+  },
+  {
+    "id": 530,
+    "node": 1,
+    "gold": 17,
+    "guess": 32
+  },
+  {
+    "id": 3064,
+    "node": 1,
+    "gold": 40,
+    "guess": 44
+  },
+  {
+    "id": 3222,
+    "node": 1,
+    "gold": 61,
+    "guess": 61
+  },
+  {
+    "id": 294,
+    "node": 1,
+    "gold": 32,
+    "guess": 33
+  },
+  {
+    "id": 3979,
+    "node": 1,
+    "gold": 68,
+    "guess": 69
+  },
+  {
+    "id": 2048,
+    "node": 1,
+    "gold": 47,
+    "guess": 48
+  },
+  {
+    "id": 8685,
+    "node": 1,
+    "gold": 5,
+    "guess": 6
+  },
+  {
+    "id": 7426,
+    "node": 1,
+    "gold": 50,
+    "guess": 66
+  },
+  {
+    "id": 1264,
+    "node": 1,
+    "gold": 14,
+    "guess": 14
+  },
+  {
+    "id": 4262,
+    "node": 1,
+    "gold": 62,
+    "guess": 58
+  },
+  {
+    "id": 2989,
+    "node": 1,
+    "gold": 54,
+    "guess": 30
+  },
+  {
+    "id": 2290,
+    "node": 1,
+    "gold": 60,
+    "guess": 60
+  },
+  {
+    "id": 7300,
+    "node": 1,
+    "gold": 64,
+    "guess": 64
+  },
+  {
+    "id": 6271,
+    "node": 1,
+    "gold": 18,
+    "guess": 18
+  },
+  {
+    "id": 5839,
+    "node": 1,
+    "gold": 25,
+    "guess": 7
+  },
+  {
+    "id": 2690,
+    "node": 1,
+    "gold": 15,
+    "guess": 54
+  },
+  {
+    "id": 4800,
+    "node": 1,
+    "gold": 28,
+    "guess": 52
+  },
+  {
+    "id": 577,
+    "node": 1,
+    "gold": 34,
+    "guess": 54
+  },
+  {
+    "id": 5832,
+    "node": 1,
+    "gold": 51,
+    "guess": 65
+  },
+  {
+    "id": 4317,
+    "node": 1,
+    "gold": 62,
+    "guess": 32
+  },
+  {
+    "id": 7694,
+    "node": 1,
+    "gold": 71,
+    "guess": 59
+  },
+  {
+    "id": 9520,
+    "node": 1,
+    "gold": 9,
+    "guess": 9
+  },
+  {
+    "id": 5387,
+    "node": 1,
+    "gold": 52,
+    "guess": 43
+  },
+  {
+    "id": 8353,
+    "node": 1,
+    "gold": 76,
+    "guess": 76
+  },
+  {
+    "id": 1482,
+    "node": 1,
+    "gold": 41,
+    "guess": 41
+  },
+  {
+    "id": 3692,
+    "node": 1,
+    "gold": 30,
+    "guess": 30
+  },
+  {
+    "id": 9810,
+    "node": 1,
+    "gold": 69,
+    "guess": 69
+  },
+  {
+    "id": 3473,
+    "node": 1,
+    "gold": 6,
+    "guess": 6
+  },
+  {
+    "id": 1525,
+    "node": 1,
+    "gold": 41,
+    "guess": 49
+  },
+  {
+    "id": 8154,
+    "node": 1,
+    "gold": 43,
+    "guess": 38
+  },
+  {
+    "id": 7838,
+    "node": 1,
+    "gold": 39,
+    "guess": 49
+  },
+  {
+    "id": 5184,
+    "node": 1,
+    "gold": 45,
+    "guess": 45
+  },
+  {
+    "id": 1803,
+    "node": 1,
+    "gold": 23,
+    "guess": 24
+  },
+  {
+    "id": 3494,
+    "node": 1,
+    "gold": 16,
+    "guess": 35
+  },
+  {
+    "id": 1091,
+    "node": 1,
+    "gold": 12,
+    "guess": 12
+  },
+  {
+    "id": 5314,
+    "node": 1,
+    "gold": 42,
+    "guess": 43
+  },
+  {
+    "id": 5342,
+    "node": 1,
+    "gold": 42,
+    "guess": 41
+  },
+  {
+    "id": 6829,
+    "node": 1,
+    "gold": 53,
+    "guess": 52
+  },
+  {
+    "id": 4564,
+    "node": 1,
+    "gold": 3,
+    "guess": 32
+  },
+  {
+    "id": 1768,
+    "node": 1,
+    "gold": 49,
+    "guess": 45
+  },
+  {
+    "id": 3453,
+    "node": 1,
+    "gold": 6,
+    "guess": 6
+  },
+  {
+    "id": 7933,
+    "node": 1,
+    "gold": 58,
+    "guess": 62
+  },
+  {
+    "id": 9768,
+    "node": 1,
+    "gold": 2,
+    "guess": 2
+  },
+  {
+    "id": 3668,
+    "node": 1,
+    "gold": 30,
+    "guess": 30
+  },
+  {
+    "id": 7935,
+    "node": 1,
+    "gold": 58,
+    "guess": 58
+  },
+  {
+    "id": 3500,
+    "node": 1,
+    "gold": 16,
+    "guess": 43
+  },
+  {
+    "id": 1913,
+    "node": 1,
+    "gold": 56,
+    "guess": 14
+  },
+  {
+    "id": 3058,
+    "node": 1,
+    "gold": 40,
+    "guess": 72
+  },
+  {
+    "id": 235,
+    "node": 1,
+    "gold": 13,
+    "guess": 8
+  },
+  {
+    "id": 8180,
+    "node": 1,
+    "gold": 72,
+    "guess": 38
+  },
+  {
+    "id": 6730,
+    "node": 1,
+    "gold": 53,
+    "guess": 35
+  },
+  {
+    "id": 8187,
+    "node": 1,
+    "gold": 72,
+    "guess": 72
+  },
+  {
+    "id": 8909,
+    "node": 1,
+    "gold": 20,
+    "guess": 22
+  },
+  {
+    "id": 1642,
+    "node": 1,
+    "gold": 1,
+    "guess": 1
+  },
+  {
+    "id": 8404,
+    "node": 1,
+    "gold": 37,
+    "guess": 37
+  },
+  {
+    "id": 2439,
+    "node": 1,
+    "gold": 75,
+    "guess": 76
+  },
+  {
+    "id": 5774,
+    "node": 1,
+    "gold": 51,
+    "guess": 57
+  },
+  {
+    "id": 9799,
+    "node": 1,
+    "gold": 69,
+    "guess": 49
+  },
+  {
+    "id": 2476,
+    "node": 1,
+    "gold": 75,
+    "guess": 28
+  },
+  {
+    "id": 2738,
+    "node": 1,
+    "gold": 66,
+    "guess": 67
+  },
+  {
+    "id": 4646,
+    "node": 1,
+    "gold": 28,
+    "guess": 69
+  },
+  {
+    "id": 7834,
+    "node": 1,
+    "gold": 39,
+    "guess": 60
+  },
+  {
+    "id": 4162,
+    "node": 1,
+    "gold": 73,
+    "guess": 73
+  },
+  {
+    "id": 5621,
+    "node": 1,
+    "gold": 27,
+    "guess": 70
+  },
+  {
+    "id": 6904,
+    "node": 1,
+    "gold": 21,
+    "guess": 21
+  },
+  {
+    "id": 6985,
+    "node": 1,
+    "gold": 21,
+    "guess": 21
+  },
+  {
+    "id": 2127,
+    "node": 1,
+    "gold": 8,
+    "guess": 8
+  },
+  {
+    "id": 8890,
+    "node": 1,
+    "gold": 20,
+    "guess": 49
+  },
+  {
+    "id": 9043,
+    "node": 1,
+    "gold": 31,
+    "guess": 33
+  },
+  {
+    "id": 7417,
+    "node": 1,
+    "gold": 50,
+    "guess": 59
+  },
+  {
+    "id": 9113,
+    "node": 1,
+    "gold": 57,
+    "guess": 57
+  },
+  {
+    "id": 8134,
+    "node": 1,
+    "gold": 43,
+    "guess": 38
+  },
+  {
+    "id": 9210,
+    "node": 1,
+    "gold": 0,
+    "guess": 0
+  },
+  {
+    "id": 264,
+    "node": 1,
+    "gold": 13,
+    "guess": 11
+  },
+  {
+    "id": 7200,
+    "node": 1,
+    "gold": 64,
+    "guess": 65
+  },
+  {
+    "id": 5421,
+    "node": 1,
+    "gold": 52,
+    "guess": 53
+  },
+  {
+    "id": 6943,
+    "node": 1,
+    "gold": 21,
+    "guess": 21
+  },
+  {
+    "id": 5127,
+    "node": 1,
+    "gold": 45,
+    "guess": 47
+  },
+  {
+    "id": 7589,
+    "node": 1,
+    "gold": 65,
+    "guess": 48
+  },
+  {
+    "id": 7558,
+    "node": 1,
+    "gold": 35,
+    "guess": 27
+  },
+  {
+    "id": 1236,
+    "node": 1,
+    "gold": 4,
+    "guess": 4
+  },
+  {
+    "id": 4953,
+    "node": 1,
+    "gold": 26,
+    "guess": 14
+  },
+  {
+    "id": 7794,
+    "node": 1,
+    "gold": 71,
+    "guess": 72
+  },
+  {
+    "id": 3628,
+    "node": 1,
+    "gold": 16,
+    "guess": 67
+  },
+  {
+    "id": 7647,
+    "node": 1,
+    "gold": 65,
+    "guess": 59
+  },
+  {
+    "id": 9559,
+    "node": 1,
+    "gold": 9,
+    "guess": 38
+  },
+  {
+    "id": 1153,
+    "node": 1,
+    "gold": 4,
+    "guess": 4
+  },
+  {
+    "id": 8381,
+    "node": 1,
+    "gold": 37,
+    "guess": 44
+  },
+  {
+    "id": 837,
+    "node": 1,
+    "gold": 46,
+    "guess": 47
+  },
+  {
+    "id": 9702,
+    "node": 1,
+    "gold": 2,
+    "guess": 19
+  },
+  {
+    "id": 9931,
+    "node": 1,
+    "gold": 24,
+    "guess": 31
+  },
+  {
+    "id": 6576,
+    "node": 1,
+    "gold": 70,
+    "guess": 70
+  },
+  {
+    "id": 8728,
+    "node": 1,
+    "gold": 5,
+    "guess": 67
+  },
+  {
+    "id": 5961,
+    "node": 1,
+    "gold": 25,
+    "guess": 27
+  },
+  {
+    "id": 7023,
+    "node": 1,
+    "gold": 7,
+    "guess": 7
+  },
+  {
+    "id": 6656,
+    "node": 1,
+    "gold": 67,
+    "guess": 66
+  },
+  {
+    "id": 1494,
+    "node": 1,
+    "gold": 41,
+    "guess": 41
+  },
+  {
+    "id": 9900,
+    "node": 1,
+    "gold": 24,
+    "guess": 39
+  },
+  {
+    "id": 6123,
+    "node": 1,
+    "gold": 48,
+    "guess": 44
+  },
+  {
+    "id": 1641,
+    "node": 1,
+    "gold": 1,
+    "guess": 44
+  },
+  {
+    "id": 4178,
+    "node": 1,
+    "gold": 73,
+    "guess": 73
+  },
+  {
+    "id": 6598,
+    "node": 1,
+    "gold": 67,
+    "guess": 30
+  },
+  {
+    "id": 14,
+    "node": 1,
+    "gold": 11,
+    "guess": 39
+  },
+  {
+    "id": 8490,
+    "node": 1,
+    "gold": 59,
+    "guess": 25
+  },
+  {
+    "id": 2305,
+    "node": 1,
+    "gold": 60,
+    "guess": 60
+  },
+  {
+    "id": 3138,
+    "node": 1,
+    "gold": 10,
+    "guess": 10
+  },
+  {
+    "id": 8769,
+    "node": 1,
+    "gold": 5,
+    "guess": 67
+  },
+  {
+    "id": 3943,
+    "node": 1,
+    "gold": 68,
+    "guess": 69
+  },
+  {
+    "id": 3035,
+    "node": 1,
+    "gold": 40,
+    "guess": 44
+  },
+  {
+    "id": 600,
+    "node": 1,
+    "gold": 34,
+    "guess": 64
+  },
+  {
+    "id": 1886,
+    "node": 1,
+    "gold": 56,
+    "guess": 57
+  },
+  {
+    "id": 4026,
+    "node": 1,
+    "gold": 38,
+    "guess": 45
+  },
+  {
+    "id": 1745,
+    "node": 1,
+    "gold": 49,
+    "guess": 49
+  },
+  {
+    "id": 1756,
+    "node": 1,
+    "gold": 49,
+    "guess": 45
+  },
+  {
+    "id": 477,
+    "node": 1,
+    "gold": 17,
+    "guess": 32
+  },
+  {
+    "id": 4863,
+    "node": 1,
+    "gold": 44,
+    "guess": 44
+  },
+  {
+    "id": 2965,
+    "node": 1,
+    "gold": 54,
+    "guess": 10
+  },
+  {
+    "id": 55,
+    "node": 1,
+    "gold": 11,
+    "guess": 39
+  },
+  {
+    "id": 4192,
+    "node": 1,
+    "gold": 73,
+    "guess": 73
+  },
+  {
+    "id": 6330,
+    "node": 1,
+    "gold": 63,
+    "guess": 64
+  },
+  {
+    "id": 7008,
+    "node": 1,
+    "gold": 7,
+    "guess": 27
+  },
+  {
+    "id": 6089,
+    "node": 1,
+    "gold": 48,
+    "guess": 48
+  },
+  {
+    "id": 4051,
+    "node": 1,
+    "gold": 38,
+    "guess": 45
+  },
+  {
+    "id": 4981,
+    "node": 1,
+    "gold": 26,
+    "guess": 4
+  },
+  {
+    "id": 1041,
+    "node": 1,
+    "gold": 12,
+    "guess": 39
+  },
+  {
+    "id": 6748,
+    "node": 1,
+    "gold": 53,
+    "guess": 61
+  },
+  {
+    "id": 7670,
+    "node": 1,
+    "gold": 65,
+    "guess": 44
+  },
+  {
+    "id": 1820,
+    "node": 1,
+    "gold": 56,
+    "guess": 33
+  },
+  {
+    "id": 1409,
+    "node": 1,
+    "gold": 33,
+    "guess": 32
+  },
+  {
+    "id": 8314,
+    "node": 1,
+    "gold": 76,
+    "guess": 76
+  },
+  {
+    "id": 3892,
+    "node": 1,
+    "gold": 68,
+    "guess": 69
+  },
+  {
+    "id": 9720,
+    "node": 2,
+    "gold": 2,
+    "guess": 2
+  },
+  {
+    "id": 8175,
+    "node": 2,
+    "gold": 72,
+    "guess": 72
+  },
+  {
+    "id": 4363,
+    "node": 2,
+    "gold": 29,
+    "guess": 29
+  },
+  {
+    "id": 5934,
+    "node": 2,
+    "gold": 25,
+    "guess": 14
+  },
+  {
+    "id": 322,
+    "node": 2,
+    "gold": 32,
+    "guess": 57
+  },
+  {
+    "id": 6272,
+    "node": 2,
+    "gold": 18,
+    "guess": 18
+  },
+  {
+    "id": 9870,
+    "node": 2,
+    "gold": 69,
+    "guess": 68
+  },
+  {
+    "id": 6193,
+    "node": 2,
+    "gold": 55,
+    "guess": 55
+  },
+  {
+    "id": 3139,
+    "node": 2,
+    "gold": 10,
+    "guess": 10
+  },
+  {
+    "id": 8547,
+    "node": 2,
+    "gold": 59,
+    "guess": 48
+  },
+  {
+    "id": 4038,
+    "node": 2,
+    "gold": 38,
+    "guess": 21
+  },
+  {
+    "id": 3655,
+    "node": 2,
+    "gold": 30,
+    "guess": 30
+  },
+  {
+    "id": 3787,
+    "node": 2,
+    "gold": 74,
+    "guess": 68
+  },
+  {
+    "id": 8398,
+    "node": 2,
+    "gold": 37,
+    "guess": 29
+  },
+  {
+    "id": 4826,
+    "node": 2,
+    "gold": 44,
+    "guess": 44
+  },
+  {
+    "id": 1326,
+    "node": 2,
+    "gold": 14,
+    "guess": 14
+  },
+  {
+    "id": 9574,
+    "node": 2,
+    "gold": 9,
+    "guess": 9
+  },
+  {
+    "id": 191,
+    "node": 2,
+    "gold": 13,
+    "guess": 0
+  },
+  {
+    "id": 6441,
+    "node": 2,
+    "gold": 63,
+    "guess": 63
+  },
+  {
+    "id": 1485,
+    "node": 2,
+    "gold": 41,
+    "guess": 41
+  },
+  {
+    "id": 786,
+    "node": 2,
+    "gold": 46,
+    "guess": 46
+  },
+  {
+    "id": 6257,
+    "node": 2,
+    "gold": 18,
+    "guess": 18
+  },
+  {
+    "id": 9033,
+    "node": 2,
+    "gold": 31,
+    "guess": 31
+  },
+  {
+    "id": 1220,
+    "node": 2,
+    "gold": 4,
+    "guess": 4
+  },
+  {
+    "id": 223,
+    "node": 2,
+    "gold": 13,
+    "guess": 11
+  },
+  {
+    "id": 8204,
+    "node": 2,
+    "gold": 72,
+    "guess": 32
+  },
+  {
+    "id": 791,
+    "node": 2,
+    "gold": 46,
+    "guess": 46
+  },
+  {
+    "id": 1247,
+    "node": 2,
+    "gold": 14,
+    "guess": 14
+  },
+  {
+    "id": 5246,
+    "node": 2,
+    "gold": 45,
+    "guess": 45
+  },
+  {
+    "id": 5657,
+    "node": 2,
+    "gold": 27,
+    "guess": 27
+  },
+  {
+    "id": 298,
+    "node": 2,
+    "gold": 32,
+    "guess": 32
+  },
+  {
+    "id": 3329,
+    "node": 2,
+    "gold": 6,
+    "guess": 6
+  },
+  {
+    "id": 3949,
+    "node": 2,
+    "gold": 68,
+    "guess": 68
+  },
+  {
+    "id": 1717,
+    "node": 2,
+    "gold": 49,
+    "guess": 21
+  },
+  {
+    "id": 2234,
+    "node": 2,
+    "gold": 60,
+    "guess": 60
+  },
+  {
+    "id": 236,
+    "node": 2,
+    "gold": 13,
+    "guess": 0
+  },
+  {
+    "id": 6709,
+    "node": 2,
+    "gold": 67,
+    "guess": 67
+  },
+  {
+    "id": 4923,
+    "node": 2,
+    "gold": 26,
+    "guess": 26
+  },
+  {
+    "id": 9169,
+    "node": 2,
+    "gold": 57,
+    "guess": 57
+  },
+  {
+    "id": 6312,
+    "node": 2,
+    "gold": 63,
+    "guess": 63
+  },
+  {
+    "id": 4206,
+    "node": 2,
+    "gold": 73,
+    "guess": 73
+  },
+  {
+    "id": 8143,
+    "node": 2,
+    "gold": 43,
+    "guess": 38
+  },
+  {
+    "id": 44,
+    "node": 2,
+    "gold": 11,
+    "guess": 11
+  },
+  {
+    "id": 4467,
+    "node": 2,
+    "gold": 22,
+    "guess": 22
+  },
+  {
+    "id": 6820,
+    "node": 2,
+    "gold": 53,
+    "guess": 53
+  },
+  {
+    "id": 8703,
+    "node": 2,
+    "gold": 5,
+    "guess": 5
+  },
+  {
+    "id": 6249,
+    "node": 2,
+    "gold": 18,
+    "guess": 18
+  },
+  {
+    "id": 5815,
+    "node": 2,
+    "gold": 51,
+    "guess": 51
+  },
+  {
+    "id": 9568,
+    "node": 2,
+    "gold": 9,
+    "guess": 30
+  },
+  {
+    "id": 8076,
+    "node": 2,
+    "gold": 43,
+    "guess": 38
+  },
+  {
+    "id": 7494,
+    "node": 2,
+    "gold": 35,
+    "guess": 67
+  },
+  {
+    "id": 9800,
+    "node": 2,
+    "gold": 69,
+    "guess": 68
+  },
+  {
+    "id": 4593,
+    "node": 2,
+    "gold": 3,
+    "guess": 69
+  },
+  {
+    "id": 8036,
+    "node": 2,
+    "gold": 58,
+    "guess": 6
+  },
+  {
+    "id": 8587,
+    "node": 2,
+    "gold": 59,
+    "guess": 47
+  },
+  {
+    "id": 9616,
+    "node": 2,
+    "gold": 9,
+    "guess": 11
+  },
+  {
+    "id": 3651,
+    "node": 2,
+    "gold": 30,
+    "guess": 30
+  },
+  {
+    "id": 2457,
+    "node": 2,
+    "gold": 75,
+    "guess": 75
+  },
+  {
+    "id": 6526,
+    "node": 2,
+    "gold": 70,
+    "guess": 70
+  },
+  {
+    "id": 2188,
+    "node": 2,
+    "gold": 8,
+    "guess": 52
+  },
+  {
+    "id": 3105,
+    "node": 2,
+    "gold": 10,
+    "guess": 10
+  },
+  {
+    "id": 3762,
+    "node": 2,
+    "gold": 30,
+    "guess": 30
+  },
+  {
+    "id": 2732,
+    "node": 2,
+    "gold": 66,
+    "guess": 48
+  },
+  {
+    "id": 640,
+    "node": 2,
+    "gold": 34,
+    "guess": 5
+  },
+  {
+    "id": 5952,
+    "node": 2,
+    "gold": 25,
+    "guess": 25
+  },
+  {
+    "id": 10000,
+    "node": 2,
+    "gold": 24,
+    "guess": 24
+  },
+  {
+    "id": 8392,
+    "node": 2,
+    "gold": 37,
+    "guess": 34
+  },
+  {
+    "id": 9147,
+    "node": 2,
+    "gold": 57,
+    "guess": 57
+  },
+  {
+    "id": 845,
+    "node": 2,
+    "gold": 46,
+    "guess": 20
+  },
+  {
+    "id": 2515,
+    "node": 2,
+    "gold": 15,
+    "guess": 15
+  },
+  {
+    "id": 3862,
+    "node": 2,
+    "gold": 74,
+    "guess": 69
+  },
+  {
+    "id": 9887,
+    "node": 2,
+    "gold": 24,
+    "guess": 24
+  },
+  {
+    "id": 3005,
+    "node": 2,
+    "gold": 40,
+    "guess": 40
+  },
+  {
+    "id": 5963,
+    "node": 2,
+    "gold": 25,
+    "guess": 14
+  },
+  {
+    "id": 7112,
+    "node": 2,
+    "gold": 7,
+    "guess": 33
+  },
+  {
+    "id": 3073,
+    "node": 2,
+    "gold": 40,
+    "guess": 44
+  },
+  {
+    "id": 8014,
+    "node": 2,
+    "gold": 58,
+    "guess": 58
+  },
+  {
+    "id": 1554,
+    "node": 2,
+    "gold": 41,
+    "guess": 41
+  },
+  {
+    "id": 4690,
+    "node": 2,
+    "gold": 28,
+    "guess": 52
+  },
+  {
+    "id": 7992,
+    "node": 2,
+    "gold": 58,
+    "guess": 5
+  },
+  {
+    "id": 8456,
+    "node": 2,
+    "gold": 37,
+    "guess": 37
+  },
+  {
+    "id": 1532,
+    "node": 2,
+    "gold": 41,
+    "guess": 41
+  },
+  {
+    "id": 6172,
+    "node": 2,
+    "gold": 55,
+    "guess": 55
+  },
+  {
+    "id": 620,
+    "node": 2,
+    "gold": 34,
+    "guess": 34
+  },
+  {
+    "id": 2417,
+    "node": 2,
+    "gold": 75,
+    "guess": 75
+  },
+  {
+    "id": 7570,
+    "node": 2,
+    "gold": 65,
+    "guess": 65
+  },
+  {
+    "id": 3807,
+    "node": 2,
+    "gold": 74,
+    "guess": 68
+  },
+  {
+    "id": 5745,
+    "node": 2,
+    "gold": 51,
+    "guess": 51
+  },
+  {
+    "id": 7474,
+    "node": 2,
+    "gold": 35,
+    "guess": 35
+  },
+  {
+    "id": 9131,
+    "node": 2,
+    "gold": 57,
+    "guess": 57
+  },
+  {
+    "id": 9206,
+    "node": 2,
+    "gold": 0,
+    "guess": 0
+  },
+  {
+    "id": 462,
+    "node": 2,
+    "gold": 17,
+    "guess": 32
+  },
+  {
+    "id": 559,
+    "node": 2,
+    "gold": 17,
+    "guess": 17
+  },
+  {
+    "id": 999,
+    "node": 2,
+    "gold": 36,
+    "guess": 30
+  },
+  {
+    "id": 1865,
+    "node": 2,
+    "gold": 56,
+    "guess": 57
+  },
+  {
+    "id": 7397,
+    "node": 2,
+    "gold": 50,
+    "guess": 50
+  },
+  {
+    "id": 7026,
+    "node": 2,
+    "gold": 7,
+    "guess": 16
+  },
+  {
+    "id": 4185,
+    "node": 2,
+    "gold": 73,
+    "guess": 73
+  },
+  {
+    "id": 1404,
+    "node": 2,
+    "gold": 33,
+    "guess": 33
+  },
+  {
+    "id": 8224,
+    "node": 2,
+    "gold": 76,
+    "guess": 17
+  },
+  {
+    "id": 2780,
+    "node": 2,
+    "gold": 66,
+    "guess": 66
+  },
+  {
+    "id": 3351,
+    "node": 2,
+    "gold": 6,
+    "guess": 6
+  },
+  {
+    "id": 7193,
+    "node": 2,
+    "gold": 64,
+    "guess": 64
+  },
+  {
+    "id": 1623,
+    "node": 2,
+    "gold": 1,
+    "guess": 1
+  },
+  {
+    "id": 7378,
+    "node": 2,
+    "gold": 50,
+    "guess": 50
+  },
+  {
+    "id": 563,
+    "node": 2,
+    "gold": 17,
+    "guess": 32
+  },
+  {
+    "id": 4844,
+    "node": 2,
+    "gold": 44,
+    "guess": 44
+  },
+  {
+    "id": 4072,
+    "node": 2,
+    "gold": 38,
+    "guess": 21
+  },
+  {
+    "id": 2911,
+    "node": 2,
+    "gold": 54,
+    "guess": 13
+  },
+  {
+    "id": 5994,
+    "node": 2,
+    "gold": 48,
+    "guess": 48
+  },
+  {
+    "id": 9756,
+    "node": 2,
+    "gold": 2,
+    "guess": 62
+  },
+  {
+    "id": 2833,
+    "node": 2,
+    "gold": 66,
+    "guess": 66
+  },
+  {
+    "id": 8807,
+    "node": 2,
+    "gold": 20,
+    "guess": 50
+  },
+  {
+    "id": 5561,
+    "node": 2,
+    "gold": 27,
+    "guess": 27
+  },
+  {
+    "id": 7568,
+    "node": 2,
+    "gold": 65,
+    "guess": 65
+  },
+  {
+    "id": 1569,
+    "node": 2,
+    "gold": 1,
+    "guess": 30
+  },
+  {
+    "id": 1777,
+    "node": 2,
+    "gold": 49,
+    "guess": 21
+  },
+  {
+    "id": 6676,
+    "node": 2,
+    "gold": 67,
+    "guess": 67
+  },
+  {
+    "id": 6483,
+    "node": 2,
+    "gold": 70,
+    "guess": 70
+  },
+  {
+    "id": 7910,
+    "node": 2,
+    "gold": 39,
+    "guess": 74
+  },
+  {
+    "id": 7409,
+    "node": 2,
+    "gold": 50,
+    "guess": 50
+  },
+  {
+    "id": 2110,
+    "node": 2,
+    "gold": 8,
+    "guess": 76
+  },
+  {
+    "id": 7720,
+    "node": 2,
+    "gold": 71,
+    "guess": 71
+  },
+  {
+    "id": 1970,
+    "node": 2,
+    "gold": 47,
+    "guess": 5
+  },
+  {
+    "id": 3154,
+    "node": 2,
+    "gold": 10,
+    "guess": 10
+  },
+  {
+    "id": 4584,
+    "node": 2,
+    "gold": 3,
+    "guess": 3
+  },
+  {
+    "id": 3156,
+    "node": 2,
+    "gold": 61,
+    "guess": 1
+  },
+  {
+    "id": 8854,
+    "node": 2,
+    "gold": 20,
+    "guess": 20
+  },
+  {
+    "id": 2031,
+    "node": 2,
+    "gold": 47,
+    "guess": 59
+  },
+  {
+    "id": 9234,
+    "node": 2,
+    "gold": 0,
+    "guess": 0
+  },
+  {
+    "id": 9657,
+    "node": 2,
+    "gold": 2,
+    "guess": 52
+  },
+  {
+    "id": 5349,
+    "node": 2,
+    "gold": 42,
+    "guess": 49
+  },
+  {
+    "id": 2975,
+    "node": 2,
+    "gold": 54,
+    "guess": 75
+  },
+  {
+    "id": 9351,
+    "node": 2,
+    "gold": 19,
+    "guess": 19
+  },
+  {
+    "id": 5057,
+    "node": 2,
+    "gold": 26,
+    "guess": 26
+  },
+  {
+    "id": 8760,
+    "node": 2,
+    "gold": 5,
+    "guess": 67
+  },
+  {
+    "id": 1782,
+    "node": 2,
+    "gold": 23,
+    "guess": 74
+  },
+  {
+    "id": 6930,
+    "node": 2,
+    "gold": 21,
+    "guess": 21
+  },
+  {
+    "id": 3550,
+    "node": 2,
+    "gold": 16,
+    "guess": 46
+  },
+  {
+    "id": 5205,
+    "node": 2,
+    "gold": 45,
+    "guess": 5
+  },
+  {
+    "id": 1439,
+    "node": 2,
+    "gold": 33,
+    "guess": 3
+  },
+  {
+    "id": 3247,
+    "node": 2,
+    "gold": 61,
+    "guess": 48
+  },
+  {
+    "id": 4408,
+    "node": 2,
+    "gold": 29,
+    "guess": 29
+  },
+  {
+    "id": 1234,
+    "node": 2,
+    "gold": 4,
+    "guess": 62
+  },
+  {
+    "id": 699,
+    "node": 2,
+    "gold": 34,
+    "guess": 34
+  },
+  {
+    "id": 4293,
+    "node": 2,
+    "gold": 62,
+    "guess": 7
+  },
+  {
+    "id": 2986,
+    "node": 2,
+    "gold": 54,
+    "guess": 54
+  },
+  {
+    "id": 4496,
+    "node": 2,
+    "gold": 22,
+    "guess": 22
+  },
+  {
+    "id": 6824,
+    "node": 2,
+    "gold": 53,
+    "guess": 53
+  },
+  {
+    "id": 6559,
+    "node": 2,
+    "gold": 70,
+    "guess": 70
+  },
+  {
+    "id": 6837,
+    "node": 2,
+    "gold": 53,
+    "guess": 16
+  },
+  {
+    "id": 8736,
+    "node": 2,
+    "gold": 5,
+    "guess": 48
+  },
+  {
+    "id": 5332,
+    "node": 2,
+    "gold": 42,
+    "guess": 42
+  },
+  {
+    "id": 3499,
+    "node": 2,
+    "gold": 16,
+    "guess": 22
+  },
+  {
+    "id": 2592,
+    "node": 2,
+    "gold": 15,
+    "guess": 5
+  },
+  {
+    "id": 3909,
+    "node": 2,
+    "gold": 68,
+    "guess": 68
+  },
+  {
+    "id": 3311,
+    "node": 2,
+    "gold": 6,
+    "guess": 6
+  },
+  {
+    "id": 103,
+    "node": 2,
+    "gold": 11,
+    "guess": 11
+  },
+  {
+    "id": 1013,
+    "node": 2,
+    "gold": 12,
+    "guess": 12
+  },
+  {
+    "id": 1420,
+    "node": 2,
+    "gold": 33,
+    "guess": 33
+  },
+  {
+    "id": 2253,
+    "node": 2,
+    "gold": 60,
+    "guess": 60
+  },
+  {
+    "id": 1116,
+    "node": 2,
+    "gold": 12,
+    "guess": 58
+  },
+  {
+    "id": 6070,
+    "node": 2,
+    "gold": 48,
+    "guess": 48
+  },
+  {
+    "id": 4265,
+    "node": 2,
+    "gold": 62,
+    "guess": 55
+  },
+  {
+    "id": 4524,
+    "node": 2,
+    "gold": 22,
+    "guess": 71
+  },
+  {
+    "id": 9023,
+    "node": 2,
+    "gold": 31,
+    "guess": 31
+  },
+  {
+    "id": 7257,
+    "node": 2,
+    "gold": 64,
+    "guess": 64
+  },
+  {
+    "id": 4335,
+    "node": 2,
+    "gold": 62,
+    "guess": 62
+  },
+  {
+    "id": 1611,
+    "node": 2,
+    "gold": 1,
+    "guess": 30
+  },
+  {
+    "id": 3241,
+    "node": 2,
+    "gold": 61,
+    "guess": 61
+  },
+  {
+    "id": 9427,
+    "node": 2,
+    "gold": 19,
+    "guess": 19
+  },
+  {
+    "id": 5373,
+    "node": 2,
+    "gold": 52,
+    "guess": 52
+  },
+  {
+    "id": 1317,
+    "node": 2,
+    "gold": 14,
+    "guess": 0
+  },
+  {
+    "id": 1798,
+    "node": 2,
+    "gold": 23,
+    "guess": 23
+  },
+  {
+    "id": 4129,
+    "node": 2,
+    "gold": 73,
+    "guess": 73
+  },
+  {
+    "id": 8305,
+    "node": 2,
+    "gold": 76,
+    "guess": 76
+  },
+  {
+    "id": 9843,
+    "node": 2,
+    "gold": 69,
+    "guess": 69
+  },
+  {
+    "id": 4083,
+    "node": 2,
+    "gold": 38,
+    "guess": 21
+  },
+  {
+    "id": 5216,
+    "node": 2,
+    "gold": 45,
+    "guess": 45
+  },
+  {
+    "id": 5324,
+    "node": 2,
+    "gold": 42,
+    "guess": 42
+  },
+  {
+    "id": 4933,
+    "node": 2,
+    "gold": 26,
+    "guess": 26
+  },
+  {
+    "id": 7582,
+    "node": 2,
+    "gold": 65,
+    "guess": 65
+  },
+  {
+    "id": 935,
+    "node": 2,
+    "gold": 36,
+    "guess": 36
+  },
+  {
+    "id": 4697,
+    "node": 2,
+    "gold": 28,
+    "guess": 52
+  },
+  {
+    "id": 6935,
+    "node": 2,
+    "gold": 21,
+    "guess": 21
+  },
+  {
+    "id": 7702,
+    "node": 2,
+    "gold": 71,
+    "guess": 71
+  },
+  {
+    "id": 1853,
+    "node": 2,
+    "gold": 56,
+    "guess": 64
+  },
+  {
+    "id": 4342,
+    "node": 2,
+    "gold": 29,
+    "guess": 72
+  },
+  {
+    "id": 6956,
+    "node": 2,
+    "gold": 21,
+    "guess": 21
+  },
+  {
+    "id": 1739,
+    "node": 2,
+    "gold": 49,
+    "guess": 44
+  },
+  {
+    "id": 5515,
+    "node": 2,
+    "gold": 52,
+    "guess": 52
+  },
+  {
+    "id": 7832,
+    "node": 2,
+    "gold": 39,
+    "guess": 41
+  },
+  {
+    "id": 3025,
+    "node": 3,
+    "gold": 40,
+    "guess": 40
+  },
+  {
+    "id": 2931,
+    "node": 3,
+    "gold": 54,
+    "guess": 54
+  },
+  {
+    "id": 3104,
+    "node": 3,
+    "gold": 10,
+    "guess": 10
+  },
+  {
+    "id": 2635,
+    "node": 3,
+    "gold": 15,
+    "guess": 15
+  },
+  {
+    "id": 8040,
+    "node": 3,
+    "gold": 58,
+    "guess": 58
+  },
+  {
+    "id": 1127,
+    "node": 3,
+    "gold": 4,
+    "guess": 4
+  },
+  {
+    "id": 374,
+    "node": 3,
+    "gold": 32,
+    "guess": 32
+  },
+  {
+    "id": 482,
+    "node": 3,
+    "gold": 17,
+    "guess": 17
+  },
+  {
+    "id": 2058,
+    "node": 3,
+    "gold": 47,
+    "guess": 47
+  },
+  {
+    "id": 3631,
+    "node": 3,
+    "gold": 16,
+    "guess": 16
+  },
+  {
+    "id": 2862,
+    "node": 3,
+    "gold": 66,
+    "guess": 66
+  },
+  {
+    "id": 7800,
+    "node": 3,
+    "gold": 71,
+    "guess": 71
+  },
+  {
+    "id": 3127,
+    "node": 3,
+    "gold": 10,
+    "guess": 10
+  },
+  {
+    "id": 7629,
+    "node": 3,
+    "gold": 65,
+    "guess": 65
+  },
+  {
+    "id": 5385,
+    "node": 3,
+    "gold": 52,
+    "guess": 52
+  },
+  {
+    "id": 8186,
+    "node": 3,
+    "gold": 72,
+    "guess": 72
+  },
+  {
+    "id": 4347,
+    "node": 3,
+    "gold": 29,
+    "guess": 29
+  },
+  {
+    "id": 4535,
+    "node": 3,
+    "gold": 22,
+    "guess": 22
+  },
+  {
+    "id": 8066,
+    "node": 3,
+    "gold": 43,
+    "guess": 38
+  },
+  {
+    "id": 1522,
+    "node": 3,
+    "gold": 41,
+    "guess": 41
+  },
+  {
+    "id": 8583,
+    "node": 3,
+    "gold": 59,
+    "guess": 59
+  },
+  {
+    "id": 3863,
+    "node": 3,
+    "gold": 74,
+    "guess": 74
+  },
+  {
+    "id": 238,
+    "node": 3,
+    "gold": 13,
+    "guess": 13
+  },
+  {
+    "id": 4135,
+    "node": 3,
+    "gold": 73,
+    "guess": 73
+  },
+  {
+    "id": 8879,
+    "node": 3,
+    "gold": 20,
+    "guess": 20
+  },
+  {
+    "id": 9034,
+    "node": 3,
+    "gold": 31,
+    "guess": 32
+  },
+  {
+    "id": 3849,
+    "node": 3,
+    "gold": 74,
+    "guess": 74
+  },
+  {
+    "id": 1926,
+    "node": 3,
+    "gold": 56,
+    "guess": 65
+  },
+  {
+    "id": 391,
+    "node": 3,
+    "gold": 32,
+    "guess": 32
+  },
+  {
+    "id": 6779,
+    "node": 3,
+    "gold": 53,
+    "guess": 53
+  },
+  {
+    "id": 7549,
+    "node": 3,
+    "gold": 35,
+    "guess": 35
+  },
+  {
+    "id": 4583,
+    "node": 3,
+    "gold": 3,
+    "guess": 3
+  },
+  {
+    "id": 5072,
+    "node": 3,
+    "gold": 26,
+    "guess": 26
+  },
+  {
+    "id": 752,
+    "node": 3,
+    "gold": 46,
+    "guess": 46
+  },
+  {
+    "id": 3283,
+    "node": 3,
+    "gold": 61,
+    "guess": 59
+  },
+  {
+    "id": 9440,
+    "node": 3,
+    "gold": 19,
+    "guess": 19
+  },
+  {
+    "id": 1484,
+    "node": 3,
+    "gold": 41,
+    "guess": 41
+  },
+  {
+    "id": 9353,
+    "node": 3,
+    "gold": 19,
+    "guess": 19
+  },
+  {
+    "id": 766,
+    "node": 3,
+    "gold": 46,
+    "guess": 46
+  },
+  {
+    "id": 5645,
+    "node": 3,
+    "gold": 27,
+    "guess": 27
+  },
+  {
+    "id": 3136,
+    "node": 3,
+    "gold": 10,
+    "guess": 10
+  },
+  {
+    "id": 4597,
+    "node": 3,
+    "gold": 3,
+    "guess": 3
+  },
+  {
+    "id": 7968,
+    "node": 3,
+    "gold": 58,
+    "guess": 54
+  },
+  {
+    "id": 2261,
+    "node": 3,
+    "gold": 60,
+    "guess": 60
+  },
+  {
+    "id": 7360,
+    "node": 3,
+    "gold": 50,
+    "guess": 50
+  },
+  {
+    "id": 3820,
+    "node": 3,
+    "gold": 74,
+    "guess": 74
+  },
+  {
+    "id": 7577,
+    "node": 3,
+    "gold": 65,
+    "guess": 65
+  },
+  {
+    "id": 5744,
+    "node": 3,
+    "gold": 51,
+    "guess": 51
+  },
+  {
+    "id": 8977,
+    "node": 3,
+    "gold": 31,
+    "guess": 31
+  },
+  {
+    "id": 1053,
+    "node": 3,
+    "gold": 12,
+    "guess": 12
+  },
+  {
+    "id": 5860,
+    "node": 3,
+    "gold": 25,
+    "guess": 25
+  },
+  {
+    "id": 5651,
+    "node": 3,
+    "gold": 27,
+    "guess": 27
+  },
+  {
+    "id": 1335,
+    "node": 3,
+    "gold": 14,
+    "guess": 14
+  },
+  {
+    "id": 1033,
+    "node": 3,
+    "gold": 12,
+    "guess": 12
+  },
+  {
+    "id": 7898,
+    "node": 3,
+    "gold": 39,
+    "guess": 39
+  },
+  {
+    "id": 6174,
+    "node": 3,
+    "gold": 55,
+    "guess": 55
+  },
+  {
+    "id": 9268,
+    "node": 3,
+    "gold": 0,
+    "guess": 0
+  },
+  {
+    "id": 9521,
+    "node": 3,
+    "gold": 9,
+    "guess": 9
+  },
+  {
+    "id": 6140,
+    "node": 3,
+    "gold": 55,
+    "guess": 55
+  },
+  {
+    "id": 5299,
+    "node": 3,
+    "gold": 42,
+    "guess": 42
+  },
+  {
+    "id": 9724,
+    "node": 3,
+    "gold": 2,
+    "guess": 59
+  },
+  {
+    "id": 5129,
+    "node": 3,
+    "gold": 45,
+    "guess": 45
+  },
+  {
+    "id": 6910,
+    "node": 3,
+    "gold": 21,
+    "guess": 21
+  },
+  {
+    "id": 7165,
+    "node": 3,
+    "gold": 64,
+    "guess": 64
+  },
+  {
+    "id": 9536,
+    "node": 3,
+    "gold": 9,
+    "guess": 9
+  },
+  {
+    "id": 8998,
+    "node": 3,
+    "gold": 31,
+    "guess": 32
+  },
+  {
+    "id": 1799,
+    "node": 3,
+    "gold": 23,
+    "guess": 23
+  },
+  {
+    "id": 4820,
+    "node": 3,
+    "gold": 44,
+    "guess": 44
+  },
+  {
+    "id": 133,
+    "node": 3,
+    "gold": 11,
+    "guess": 11
+  },
+  {
+    "id": 1797,
+    "node": 3,
+    "gold": 23,
+    "guess": 23
+  },
+  {
+    "id": 9779,
+    "node": 3,
+    "gold": 69,
+    "guess": 69
+  },
+  {
+    "id": 986,
+    "node": 3,
+    "gold": 36,
+    "guess": 36
+  },
+  {
+    "id": 7845,
+    "node": 3,
+    "gold": 39,
+    "guess": 39
+  },
+  {
+    "id": 6000,
+    "node": 3,
+    "gold": 48,
+    "guess": 48
+  },
+  {
+    "id": 8238,
+    "node": 3,
+    "gold": 76,
+    "guess": 76
+  },
+  {
+    "id": 4484,
+    "node": 3,
+    "gold": 22,
+    "guess": 22
+  },
+  {
+    "id": 3457,
+    "node": 3,
+    "gold": 6,
+    "guess": 6
+  },
+  {
+    "id": 1881,
+    "node": 3,
+    "gold": 56,
+    "guess": 56
+  },
+  {
+    "id": 4487,
+    "node": 3,
+    "gold": 22,
+    "guess": 22
+  },
+  {
+    "id": 4201,
+    "node": 3,
+    "gold": 73,
+    "guess": 73
+  },
+  {
+    "id": 2484,
+    "node": 3,
+    "gold": 75,
+    "guess": 75
+  },
+  {
+    "id": 3619,
+    "node": 3,
+    "gold": 16,
+    "guess": 16
+  },
+  {
+    "id": 636,
+    "node": 3,
+    "gold": 34,
+    "guess": 34
+  },
+  {
+    "id": 7725,
+    "node": 3,
+    "gold": 71,
+    "guess": 71
+  },
+  {
+    "id": 2125,
+    "node": 3,
+    "gold": 8,
+    "guess": 8
+  },
+  {
+    "id": 3166,
+    "node": 3,
+    "gold": 61,
+    "guess": 59
+  },
+  {
+    "id": 3893,
+    "node": 3,
+    "gold": 68,
+    "guess": 69
+  },
+  {
+    "id": 1615,
+    "node": 3,
+    "gold": 1,
+    "guess": 1
+  },
+  {
+    "id": 3674,
+    "node": 3,
+    "gold": 30,
+    "guess": 30
+  },
+  {
+    "id": 3715,
+    "node": 3,
+    "gold": 30,
+    "guess": 30
+  },
+  {
+    "id": 6410,
+    "node": 3,
+    "gold": 63,
+    "guess": 63
+  },
+  {
+    "id": 4336,
+    "node": 3,
+    "gold": 62,
+    "guess": 47
+  },
+  {
+    "id": 5123,
+    "node": 3,
+    "gold": 45,
+    "guess": 45
+  },
+  {
+    "id": 2500,
+    "node": 3,
+    "gold": 75,
+    "guess": 75
+  },
+  {
+    "id": 1578,
+    "node": 3,
+    "gold": 1,
+    "guess": 1
+  },
+  {
+    "id": 4075,
+    "node": 3,
+    "gold": 38,
+    "guess": 21
+  },
+  {
+    "id": 8802,
+    "node": 3,
+    "gold": 20,
+    "guess": 20
+  },
+  {
+    "id": 1697,
+    "node": 3,
+    "gold": 49,
+    "guess": 49
+  },
+  {
+    "id": 2791,
+    "node": 3,
+    "gold": 66,
+    "guess": 66
+  },
+  {
+    "id": 8377,
+    "node": 3,
+    "gold": 37,
+    "guess": 37
+  },
+  {
+    "id": 1766,
+    "node": 3,
+    "gold": 49,
+    "guess": 49
+  },
+  {
+    "id": 6669,
+    "node": 3,
+    "gold": 67,
+    "guess": 67
+  },
+  {
+    "id": 6716,
+    "node": 3,
+    "gold": 67,
+    "guess": 67
+  },
+  {
+    "id": 8697,
+    "node": 3,
+    "gold": 5,
+    "guess": 67
+  },
+  {
+    "id": 2145,
+    "node": 3,
+    "gold": 8,
+    "guess": 8
+  },
+  {
+    "id": 7014,
+    "node": 3,
+    "gold": 7,
+    "guess": 7
+  },
+  {
+    "id": 6285,
+    "node": 3,
+    "gold": 18,
+    "guess": 18
+  },
+  {
+    "id": 6804,
+    "node": 3,
+    "gold": 53,
+    "guess": 53
+  },
+  {
+    "id": 921,
+    "node": 3,
+    "gold": 36,
+    "guess": 36
+  },
+  {
+    "id": 5438,
+    "node": 3,
+    "gold": 52,
+    "guess": 52
+  },
+  {
+    "id": 2041,
+    "node": 3,
+    "gold": 47,
+    "guess": 59
+  },
+  {
+    "id": 8527,
+    "node": 3,
+    "gold": 59,
+    "guess": 59
+  },
+  {
+    "id": 8625,
+    "node": 3,
+    "gold": 5,
+    "guess": 5
+  },
+  {
+    "id": 6540,
+    "node": 3,
+    "gold": 70,
+    "guess": 70
+  },
+  {
+    "id": 4073,
+    "node": 3,
+    "gold": 38,
+    "guess": 21
+  },
+  {
+    "id": 9831,
+    "node": 3,
+    "gold": 69,
+    "guess": 69
+  },
+  {
+    "id": 7749,
+    "node": 3,
+    "gold": 71,
+    "guess": 71
+  },
+  {
+    "id": 3697,
+    "node": 3,
+    "gold": 30,
+    "guess": 30
+  },
+  {
+    "id": 4235,
+    "node": 3,
+    "gold": 62,
+    "guess": 45
+  },
+  {
+    "id": 7432,
+    "node": 3,
+    "gold": 35,
+    "guess": 35
+  },
+  {
+    "id": 425,
+    "node": 3,
+    "gold": 17,
+    "guess": 17
+  },
+  {
+    "id": 5364,
+    "node": 3,
+    "gold": 42,
+    "guess": 42
+  },
+  {
+    "id": 6188,
+    "node": 3,
+    "gold": 55,
+    "guess": 55
+  },
+  {
+    "id": 1124,
+    "node": 3,
+    "gold": 4,
+    "guess": 50
+  },
+  {
+    "id": 3917,
+    "node": 3,
+    "gold": 68,
+    "guess": 68
+  },
+  {
+    "id": 260,
+    "node": 3,
+    "gold": 13,
+    "guess": 13
+  },
+  {
+    "id": 115,
+    "node": 3,
+    "gold": 11,
+    "guess": 11
+  },
+  {
+    "id": 7354,
+    "node": 3,
+    "gold": 50,
+    "guess": 36
+  },
+  {
+    "id": 8207,
+    "node": 3,
+    "gold": 72,
+    "guess": 72
+  },
+  {
+    "id": 5834,
+    "node": 3,
+    "gold": 51,
+    "guess": 51
+  },
+  {
+    "id": 5319,
+    "node": 3,
+    "gold": 42,
+    "guess": 42
+  },
+  {
+    "id": 4549,
+    "node": 3,
+    "gold": 3,
+    "guess": 3
+  },
+  {
+    "id": 6430,
+    "node": 3,
+    "gold": 63,
+    "guess": 63
+  },
+  {
+    "id": 2759,
+    "node": 3,
+    "gold": 66,
+    "guess": 66
+  },
+  {
+    "id": 2933,
+    "node": 3,
+    "gold": 54,
+    "guess": 54
+  },
+  {
+    "id": 7098,
+    "node": 3,
+    "gold": 7,
+    "guess": 35
+  },
+  {
+    "id": 7102,
+    "node": 3,
+    "gold": 7,
+    "guess": 35
+  },
+  {
+    "id": 4956,
+    "node": 3,
+    "gold": 26,
+    "guess": 26
+  },
+  {
+    "id": 1365,
+    "node": 3,
+    "gold": 33,
+    "guess": 33
+  },
+  {
+    "id": 9896,
+    "node": 3,
+    "gold": 24,
+    "guess": 38
+  },
+  {
+    "id": 9170,
+    "node": 3,
+    "gold": 57,
+    "guess": 57
+  },
+  {
+    "id": 4433,
+    "node": 3,
+    "gold": 29,
+    "guess": 29
+  },
+  {
+    "id": 9730,
+    "node": 3,
+    "gold": 2,
+    "guess": 59
+  },
+  {
+    "id": 5646,
+    "node": 3,
+    "gold": 27,
+    "guess": 27
+  },
+  {
+    "id": 9719,
+    "node": 3,
+    "gold": 2,
+    "guess": 2
+  },
+  {
+    "id": 1362,
+    "node": 3,
+    "gold": 33,
+    "guess": 33
+  },
+  {
+    "id": 6386,
+    "node": 3,
+    "gold": 63,
+    "guess": 63
+  },
+  {
+    "id": 8059,
+    "node": 3,
+    "gold": 43,
+    "guess": 43
+  },
+  {
+    "id": 9183,
+    "node": 3,
+    "gold": 0,
+    "guess": 0
+  },
+  {
+    "id": 6894,
+    "node": 3,
+    "gold": 21,
+    "guess": 21
+  },
+  {
+    "id": 9971,
+    "node": 3,
+    "gold": 24,
+    "guess": 24
+  },
+  {
+    "id": 5727,
+    "node": 3,
+    "gold": 51,
+    "guess": 51
+  },
+  {
+    "id": 2971,
+    "node": 3,
+    "gold": 54,
+    "guess": 62
+  },
+  {
+    "id": 7511,
+    "node": 3,
+    "gold": 35,
+    "guess": 27
+  },
+  {
+    "id": 2054,
+    "node": 3,
+    "gold": 47,
+    "guess": 47
+  },
+  {
+    "id": 7239,
+    "node": 3,
+    "gold": 64,
+    "guess": 64
+  },
+  {
+    "id": 7909,
+    "node": 3,
+    "gold": 39,
+    "guess": 39
+  },
+  {
+    "id": 6060,
+    "node": 3,
+    "gold": 48,
+    "guess": 48
+  },
+  {
+    "id": 2555,
+    "node": 3,
+    "gold": 15,
+    "guess": 34
+  },
+  {
+    "id": 7988,
+    "node": 3,
+    "gold": 58,
+    "guess": 58
+  },
+  {
+    "id": 6264,
+    "node": 3,
+    "gold": 18,
+    "guess": 18
+  },
+  {
+    "id": 5065,
+    "node": 3,
+    "gold": 26,
+    "guess": 26
+  },
+  {
+    "id": 4899,
+    "node": 3,
+    "gold": 44,
+    "guess": 44
+  },
+  {
+    "id": 619,
+    "node": 3,
+    "gold": 34,
+    "guess": 34
+  },
+  {
+    "id": 3059,
+    "node": 3,
+    "gold": 40,
+    "guess": 40
+  },
+  {
+    "id": 4010,
+    "node": 3,
+    "gold": 38,
+    "guess": 21
+  },
+  {
+    "id": 7344,
+    "node": 3,
+    "gold": 50,
+    "guess": 50
+  },
+  {
+    "id": 4663,
+    "node": 3,
+    "gold": 28,
+    "guess": 28
+  },
+  {
+    "id": 1262,
+    "node": 3,
+    "gold": 14,
+    "guess": 14
+  },
+  {
+    "id": 595,
+    "node": 3,
+    "gold": 34,
+    "guess": 34
+  },
+  {
+    "id": 9395,
+    "node": 3,
+    "gold": 19,
+    "guess": 19
+  },
+  {
+    "id": 7,
+    "node": 3,
+    "gold": 11,
+    "guess": 11
+  },
+  {
+    "id": 5985,
+    "node": 3,
+    "gold": 25,
+    "guess": 25
+  },
+  {
+    "id": 4634,
+    "node": 3,
+    "gold": 28,
+    "guess": 28
+  },
+  {
+    "id": 3374,
+    "node": 3,
+    "gold": 6,
+    "guess": 6
+  },
+  {
+    "id": 8371,
+    "node": 3,
+    "gold": 37,
+    "guess": 29
+  },
+  {
+    "id": 6493,
+    "node": 3,
+    "gold": 70,
+    "guess": 70
+  },
+  {
+    "id": 2356,
+    "node": 3,
+    "gold": 75,
+    "guess": 75
+  },
+  {
+    "id": 1787,
+    "node": 3,
+    "gold": 23,
+    "guess": 23
+  },
+  {
+    "id": 1282,
+    "node": 3,
+    "gold": 14,
+    "guess": 14
+  },
+  {
+    "id": 8086,
+    "node": 3,
+    "gold": 43,
+    "guess": 43
+  },
+  {
+    "id": 4254,
+    "node": 3,
+    "gold": 62,
+    "guess": 62
+  },
+  {
+    "id": 8562,
+    "node": 3,
+    "gold": 59,
+    "guess": 47
+  },
+  {
+    "id": 3367,
+    "node": 3,
+    "gold": 6,
+    "guess": 6
+  },
+  {
+    "id": 872,
+    "node": 3,
+    "gold": 46,
+    "guess": 46
+  },
+  {
+    "id": 6547,
+    "node": 3,
+    "gold": 70,
+    "guess": 70
+  },
+  {
+    "id": 6703,
+    "node": 3,
+    "gold": 67,
+    "guess": 67
+  },
+  {
+    "id": 2255,
+    "node": 3,
+    "gold": 60,
+    "guess": 60
+  },
+  {
+    "id": 2697,
+    "node": 3,
+    "gold": 15,
+    "guess": 15
+  },
+  {
+    "id": 6283,
+    "node": 3,
+    "gold": 18,
+    "guess": 18
+  },
+  {
+    "id": 9066,
+    "node": 3,
+    "gold": 57,
+    "guess": 57
+  },
+  {
+    "id": 8312,
+    "node": 3,
+    "gold": 76,
+    "guess": 76
+  }
+]

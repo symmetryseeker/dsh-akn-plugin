@@ -1,0 +1,3992 @@
+[
+  {
+    "id": "ai2_arc/0/0/case",
+    "key": "47f2e8e328f2649df464f15885bdb83038a35af02bf01d316e32b2f66db6fedd",
+    "route": "completions",
+    "answer": "CABA",
+    "input": 522,
+    "output": 3,
+    "ms": 3500,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/0/local",
+    "key": "840021eb445982ac36ecb189907fe20e27b7339f6fe868060aa3653200e8842f",
+    "route": "completions",
+    "answer": "CABA",
+    "input": 485,
+    "output": 3,
+    "ms": 3429,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/0/network",
+    "key": "5df5caa10d35619ad04636e8044afbd7eeb99fd7bca74bb108c336d509cd7de3",
+    "route": "completions",
+    "answer": "CABA",
+    "input": 480,
+    "output": 3,
+    "ms": 3908,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/0/none",
+    "key": "59b3f04b0534090e0d909345aad9bbde927cc46529702c61d858bfce632c7459",
+    "route": "completions",
+    "answer": "CABA",
+    "input": 415,
+    "output": 3,
+    "ms": 2994,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/0/0/sham",
+    "key": "e5e0c636000382e41c509b5600192051f6c56c9e5d6183b02c9605b46d2955d8",
+    "route": "completions",
+    "answer": "CABA",
+    "input": 483,
+    "output": 3,
+    "ms": 3325,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/1/case",
+    "key": "070e0bbaed574920fdaa813a455f53cf5c22d305693d9bf87d98ba402bd3c600",
+    "route": "completions",
+    "answer": "CDBD",
+    "input": 396,
+    "output": 4,
+    "ms": 3467,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/1/local",
+    "key": "9e02bf2ac0b09963b1f4fcbae1acfac047a1eca116fdad70882556c9811dc489",
+    "route": "completions",
+    "answer": "CDBD",
+    "input": 343,
+    "output": 4,
+    "ms": 6082,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/1/network",
+    "key": "eecee50643538bfac1766acdb75a131a057fab6612bdac6ebbf372e8ee1f31e4",
+    "route": "completions",
+    "answer": "CDAD",
+    "input": 348,
+    "output": 3,
+    "ms": 8262,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/1/none",
+    "key": "ca104e27a172f022f7c010bb6a33b016014e580c64d580168e3c8e75023fbbb9",
+    "route": "completions",
+    "answer": "CDBD",
+    "input": 272,
+    "output": 4,
+    "ms": 3392,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/0/1/sham",
+    "key": "45c5c73fb25c7482634964263cf3913225d98624621bb100ddb5fdbb91e63b7a",
+    "route": "completions",
+    "answer": "CDBD",
+    "input": 348,
+    "output": 4,
+    "ms": 7580,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/2/case",
+    "key": "43bb063615455c9077793231112d319450b8105fd278656d7bcfbaa497d465c9",
+    "route": "completions",
+    "answer": "DBBA",
+    "input": 449,
+    "output": 3,
+    "ms": 3274,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/2/local",
+    "key": "85098f9ad2eeead18d9bbd4773d7355983f31bd922e5eb931f071e32e8b584f7",
+    "route": "completions",
+    "answer": "DBBA",
+    "input": 392,
+    "output": 3,
+    "ms": 3481,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/2/network",
+    "key": "d56589bcb48863f361fb8b9d528e38a68535ffa2f711c9e52cdd88e2ac5e2064",
+    "route": "completions",
+    "answer": "DBBA",
+    "input": 393,
+    "output": 3,
+    "ms": 7527,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/2/none",
+    "key": "c8a7fc888499435b99f9885d072a702dcef244e4ea2146a9d1268fe7e7037739",
+    "route": "completions",
+    "answer": "DBBA",
+    "input": 325,
+    "output": 3,
+    "ms": 3900,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/0/2/sham",
+    "key": "c885833ff1d51f9b1033017e705c7937a66a43d5fda50287da6bd7fa78e9507d",
+    "route": "completions",
+    "answer": "DADB",
+    "input": 389,
+    "output": 3,
+    "ms": 6795,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/3/case",
+    "key": "965883ecf39d415df8d1525b8f75134c67a28d61f46827d9fd9d530ea5dc4bca",
+    "route": "completions",
+    "answer": "BCAA",
+    "input": 392,
+    "output": 3,
+    "ms": 3838,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/3/local",
+    "key": "cd2976e31b4243c99b22c83aaa4b22e8262cee96906bf07c02a14133214c5e33",
+    "route": "completions",
+    "answer": "BCAA",
+    "input": 354,
+    "output": 3,
+    "ms": 3830,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/3/network",
+    "key": "de1e30f61324cb98cdd7080f77066ece8988bb4e7fa6f9a299e0d6d388d32f66",
+    "route": "completions",
+    "answer": "BCAA",
+    "input": 354,
+    "output": 3,
+    "ms": 4095,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/3/none",
+    "key": "f2e2e8d60166b708d7dc6f88abddd3a85b4d17300dd439d1397ed8694c462cfc",
+    "route": "completions",
+    "answer": "BCAA",
+    "input": 282,
+    "output": 3,
+    "ms": 3517,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/0/3/sham",
+    "key": "51718afc5cc389cdbb4b2f74731cd57c8dbaadfaf93a30df65460bb6770260ea",
+    "route": "completions",
+    "answer": "BCAA",
+    "input": 364,
+    "output": 3,
+    "ms": 4220,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/4/case",
+    "key": "476ebc48854215bd9115a0f347b08e4cb42fe6c8b92cf77f6e80c3ad02f1fdf2",
+    "route": "completions",
+    "answer": "BACC",
+    "input": 506,
+    "output": 3,
+    "ms": 2955,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/4/local",
+    "key": "cbd5d2ba2c95fb84b7700f8941498efb6b5709dd0326e11a3b9e934c4a611c24",
+    "route": "completions",
+    "answer": "BACA",
+    "input": 479,
+    "output": 3,
+    "ms": 3926,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/4/network",
+    "key": "34268ebd31f046a2692f99b39143084452a40d0d9aaff789e8b108ecc2a47a41",
+    "route": "completions",
+    "answer": "BACA",
+    "input": 479,
+    "output": 3,
+    "ms": 3124,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/4/none",
+    "key": "eb5c914dd5b30be8b1d88039a4d2adc2861a297ea396794aff01b5062bf4dae4",
+    "route": "completions",
+    "answer": "BACA",
+    "input": 409,
+    "output": 3,
+    "ms": 7338,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/0/4/sham",
+    "key": "9e102324dba7994a37dc60ece8f4f1daeb5e07244aef6e19f21edd680303ef66",
+    "route": "completions",
+    "answer": "BACA",
+    "input": 484,
+    "output": 3,
+    "ms": 3411,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/5/case",
+    "key": "eb2ddfb1da0aa7441566ef9e6dad3130c764d62b5eaef7a77f43f9735bcc5386",
+    "route": "completions",
+    "answer": "DABB",
+    "input": 441,
+    "output": 3,
+    "ms": 3447,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/5/local",
+    "key": "0ff69a1ea6ca719b391a4e391fb281f1d6ee946d64ba982bb6a0011c92ceb587",
+    "route": "completions",
+    "answer": "DABB",
+    "input": 407,
+    "output": 4,
+    "ms": 7127,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/5/network",
+    "key": "e642be2f9e5b312abd7d264439a484452eb0cb90c104c1b9be6764aeda939cd8",
+    "route": "completions",
+    "answer": "DABB",
+    "input": 411,
+    "output": 4,
+    "ms": 3259,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/5/none",
+    "key": "ff5f142d88743fe6ee1bac591aad0655d7cc95c9d65a046c4ea3cba669e283fa",
+    "route": "completions",
+    "answer": "DABB",
+    "input": 332,
+    "output": 4,
+    "ms": 7394,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/0/5/sham",
+    "key": "1abe3df868705375a4633bae82b2f5b51b2ddd32ba39486a019be3571404532f",
+    "route": "completions",
+    "answer": "DBCB",
+    "input": 399,
+    "output": 5,
+    "ms": 3292,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/6/case",
+    "key": "03e60390e7a49844d983fd9e058c4248ccc456d85afb360160fd844573f3978b",
+    "route": "completions",
+    "answer": "BDCA",
+    "input": 399,
+    "output": 3,
+    "ms": 3067,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/6/local",
+    "key": "0f088119e0e9002a2fb945e73425969a80d6c7e7dd43ef31a07a71af1a1efd69",
+    "route": "completions",
+    "answer": "BCCA",
+    "input": 339,
+    "output": 3,
+    "ms": 3535,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/6/network",
+    "key": "0ff96ffbc0c706acceb9ee7268d3a10839f0ff5875694002330b620a52e165ad",
+    "route": "completions",
+    "answer": "BCCA",
+    "input": 340,
+    "output": 3,
+    "ms": 3500,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/6/none",
+    "key": "b49c2cc831557aaea418861d59d1aaec6c9b73b03f022dac95ea1df91f77547b",
+    "route": "completions",
+    "answer": "BCCA",
+    "input": 268,
+    "output": 3,
+    "ms": 3539,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/0/6/sham",
+    "key": "2de07a6d85a1a0a499576bea961b550080bdc8956973b36f7accd8de7923eebf",
+    "route": "completions",
+    "answer": "BCCB",
+    "input": 334,
+    "output": 4,
+    "ms": 3516,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/7/case",
+    "key": "ffff4c57320a83b1824c63f7a0f2ec42a195fed17d2da1149f541a26e0b3404a",
+    "route": "completions",
+    "answer": "BDDC",
+    "input": 431,
+    "output": 3,
+    "ms": 6009,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/7/local",
+    "key": "c10b8836de4fe28f2b1372499e8e3ff8cd75893600add6c993cba46679d42026",
+    "route": "completions",
+    "answer": "BDDC",
+    "input": 396,
+    "output": 3,
+    "ms": 3245,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/7/network",
+    "key": "f133fe9119894c03d59ae087f3ee6b868c094b095e07154af69eab8b64756a83",
+    "route": "completions",
+    "answer": "BDDC",
+    "input": 405,
+    "output": 3,
+    "ms": 3546,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/7/none",
+    "key": "b27721867eac3307d987933aa200d3cc8f56caeb4db1333cb590bc58c798ee70",
+    "route": "completions",
+    "answer": "BADC",
+    "input": 323,
+    "output": 3,
+    "ms": 3066,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/0/7/sham",
+    "key": "e6604f847a9c6800fac0080ed7e4af5fa000171307e7c2d987b56f133a0a417a",
+    "route": "completions",
+    "answer": "BDDC",
+    "input": 392,
+    "output": 3,
+    "ms": 3105,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/8/case",
+    "key": "ff3ebbaa818c2c5b96c3f539baf81d93131ff09fa7a9e052a0ff3a72061a0bd2",
+    "route": "completions",
+    "answer": "DDBB",
+    "input": 344,
+    "output": 4,
+    "ms": 3703,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/8/local",
+    "key": "94b215e1d2ecf880fe4fc28500cd69ac689b2f5fc7cd40adaa1e04165bad329f",
+    "route": "completions",
+    "answer": "DDBB",
+    "input": 310,
+    "output": 4,
+    "ms": 3620,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/8/network",
+    "key": "4f475fd10e9b5ac15bc1e36fef0e298395d6fb0b037d8901aac51f02298ba2f4",
+    "route": "completions",
+    "answer": "DDBB",
+    "input": 310,
+    "output": 4,
+    "ms": 2959,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/8/none",
+    "key": "80c802392b8289af5999462aea0f51546e0d145dd21ff642d775e8f99f4ce7b5",
+    "route": "completions",
+    "answer": "DDBB",
+    "input": 238,
+    "output": 4,
+    "ms": 3149,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/0/8/sham",
+    "key": "97c2406bea01454245aea8716259add268b29be622a413791e83989afef92993",
+    "route": "completions",
+    "answer": "DDAB",
+    "input": 318,
+    "output": 3,
+    "ms": 3012,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/9/case",
+    "key": "74b084dba297867d34ba12a8fb1befca27f33924e2a468f8ecf8b8c603dd1f4e",
+    "route": "completions",
+    "answer": "AADB",
+    "input": 397,
+    "output": 3,
+    "ms": 3678,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/9/local",
+    "key": "87e195c867182bdce2c77f18fdecded916f9bd7257a1d54be77dad26e5950f8a",
+    "route": "completions",
+    "answer": "AADC",
+    "input": 378,
+    "output": 3,
+    "ms": 3697,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/9/network",
+    "key": "b1ea0cf2405bad8850d62e88558863e66afa79454e26a8e7e4e57d0c82d11fa5",
+    "route": "completions",
+    "answer": "AADA",
+    "input": 376,
+    "output": 3,
+    "ms": 7637,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/0/9/none",
+    "key": "9ef753395ff29a0d87a74c3678cb734b1ec20857c241258f6b40c804eeb2e3c6",
+    "route": "completions",
+    "answer": "AACC",
+    "input": 304,
+    "output": 3,
+    "ms": 6495,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/0/9/sham",
+    "key": "07d33d777cdb7706ff0fed03f3f30391c6a387fcf376007f97ffa5cb75f2e063",
+    "route": "completions",
+    "answer": "AADB",
+    "input": 380,
+    "output": 3,
+    "ms": 3214,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/0/case",
+    "key": "b2a88940f42191459e3ea28fe0ce1722d70cf0b2a02e020bd17d218e24343cba",
+    "route": "messages",
+    "answer": "DCCD",
+    "input": 389,
+    "output": 8,
+    "ms": 2027,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/0/local",
+    "key": "95b11286d7dcf4975e1eacc2f3b7010e7d2aa115c6ec000c964c9da9b1b3179a",
+    "route": "messages",
+    "answer": "BDCD",
+    "input": 352,
+    "output": 8,
+    "ms": 1773,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/0/network",
+    "key": "787dd8e20cd214a117703673ea4211d02263d5c0e3769996ed56e62642307e0b",
+    "route": "messages",
+    "answer": "BDCD",
+    "input": 364,
+    "output": 8,
+    "ms": 2622,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/0/none",
+    "key": "93ec14e01cbd689b752f9e4ce239b5867a8a39515824085a40ef7dae84ef386c",
+    "route": "messages",
+    "answer": "BCCA",
+    "input": 292,
+    "output": 7,
+    "ms": 1294,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/1/0/sham",
+    "key": "ee6ce8997ffbeb23a7b67ade7a3bd748d248cba01b1de0f6718f4a669dced34b",
+    "route": "messages",
+    "answer": "BCDD",
+    "input": 360,
+    "output": 12,
+    "ms": 2650,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/1/case",
+    "key": "8819e03bc05b2ed6d7dae269e0212966c50e96c202a80d0a5261ccb500c11d8b",
+    "route": "messages",
+    "answer": "ACAD",
+    "input": 397,
+    "output": 9,
+    "ms": 2005,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/1/local",
+    "key": "0ad8f0d7a57ce5a729401f670a9d1c5ba241595e225ca7c36f67bd985e0260b0",
+    "route": "messages",
+    "answer": "AADC",
+    "input": 349,
+    "output": 7,
+    "ms": 2332,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/1/network",
+    "key": "4b0cd553f18e6b8b565f4af7e0bd7743f51cac39224b51cef44a6b508475d47b",
+    "route": "messages",
+    "answer": "ACAD",
+    "input": 361,
+    "output": 12,
+    "ms": 2140,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/1/none",
+    "key": "b49a95a1d3a4ca849cc6321d758faf0548069cbbfdb32a5de1fb6d25746b467d",
+    "route": "messages",
+    "answer": "AADC",
+    "input": 284,
+    "output": 7,
+    "ms": 1436,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/1/1/sham",
+    "key": "bfbec041e930bac32cd52f80db797ae70a19ec82ed887fc3a4346250e3a45189",
+    "route": "messages",
+    "answer": "ACAD",
+    "input": 360,
+    "output": 12,
+    "ms": 1923,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/2/case",
+    "key": "285777bb776f1006baeab757944a17fb2927117dcd29d9c27cbdd763aeef5553",
+    "route": "messages",
+    "answer": "BDDC",
+    "input": 463,
+    "output": 8,
+    "ms": 1719,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/2/local",
+    "key": "1c743505b216449903b00de99a90e52a38bbcb2c5d61948484726f390e3d5438",
+    "route": "messages",
+    "answer": "CDDC",
+    "input": 399,
+    "output": 8,
+    "ms": 2106,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/2/network",
+    "key": "590e744fad6c4c82ed57ba4e71009279a0e2eaf9cdde842a0ee976da57e0208a",
+    "route": "messages",
+    "answer": "CDDC",
+    "input": 411,
+    "output": 8,
+    "ms": 2372,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/2/none",
+    "key": "c22c3b8c6077b9a6c3196782bebf5fdfc01a37064e00c34389cc0bd6c3b35eaa",
+    "route": "messages",
+    "answer": "BDDB",
+    "input": 333,
+    "output": 9,
+    "ms": 1407,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/1/2/sham",
+    "key": "7f48cde94285798775b73e0cc37b71b058266813f81bb59bdf5c39a0f872e98e",
+    "route": "messages",
+    "answer": "CDDC",
+    "input": 411,
+    "output": 8,
+    "ms": 2243,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/3/case",
+    "key": "954b786cfe97ed30e8e24b2763a24dddb54f862705f92f9703fa394c55a47971",
+    "route": "messages",
+    "answer": "DCCD",
+    "input": 449,
+    "output": 8,
+    "ms": 1730,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/3/local",
+    "key": "28fc030c4531d96480298f0aa14e4e4b06c58086c1ff2961308652d645daf486",
+    "route": "messages",
+    "answer": "DCCD",
+    "input": 385,
+    "output": 8,
+    "ms": 2210,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/3/network",
+    "key": "ca06fbe363a06cee4d7419c140e30741fc56dad186eca4e348ba0f11072746b9",
+    "route": "messages",
+    "answer": "DCCD",
+    "input": 393,
+    "output": 8,
+    "ms": 2843,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/3/none",
+    "key": "bb23a57614a46018dca630225f70d0bef2fd120556ddee0716cec3aeb4a359f4",
+    "route": "messages",
+    "answer": "DCCD",
+    "input": 323,
+    "output": 8,
+    "ms": 1914,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/1/3/sham",
+    "key": "d601a06865203aeb4b9d099cd69f59db7caa56ab8df7062c238a12c00b52e54c",
+    "route": "messages",
+    "answer": "DCCD",
+    "input": 400,
+    "output": 8,
+    "ms": 1659,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/4/case",
+    "key": "a5dd68805048699aa279e885f7be2c2eb39efb617f22da681af3f8e1643f461a",
+    "route": "messages",
+    "answer": "DCCD",
+    "input": 381,
+    "output": 8,
+    "ms": 2263,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/4/local",
+    "key": "5e61b1ef168f75337a7d4e8be5357818c3e33e4f9cb192081bdd6f1e1fd454d3",
+    "route": "messages",
+    "answer": "DDCA",
+    "input": 332,
+    "output": 12,
+    "ms": 1711,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/4/network",
+    "key": "47cfeebc6a9b306c83c6549d9d51793696016952ffd75dd3a77ffafed80a88c7",
+    "route": "messages",
+    "answer": "DCCA",
+    "input": 338,
+    "output": 12,
+    "ms": 2319,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/4/none",
+    "key": "52dd20d49ecf51fc695533fcbd00ef62d87f12714f686bf581b922c09ca315b1",
+    "route": "messages",
+    "answer": "DCCA",
+    "input": 261,
+    "output": 9,
+    "ms": 1709,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/1/4/sham",
+    "key": "14277ca375bfa2cdd5d7bb3dbb24b81fcaadb43a4401b075667c211f50e8c5f4",
+    "route": "messages",
+    "answer": "DCCA",
+    "input": 337,
+    "output": 12,
+    "ms": 1632,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/5/case",
+    "key": "63883284ce14e307c4eebb6a7cdff1f83209a4c057a40520e8a09f3dc1b76bc2",
+    "route": "messages",
+    "answer": "AABD",
+    "input": 408,
+    "output": 8,
+    "ms": 3235,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/5/local",
+    "key": "b948c54d3a45246633aa65653ffc204f7c31c5a766f6d59120fdb2bd9e25026d",
+    "route": "messages",
+    "answer": "AABD",
+    "input": 362,
+    "output": 8,
+    "ms": 1956,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/5/network",
+    "key": "0410d75b8b773665ef95eb4900ac575243670b91bb073ef96a245bcfd88c005d",
+    "route": "messages",
+    "answer": "AABD",
+    "input": 372,
+    "output": 8,
+    "ms": 2018,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/5/none",
+    "key": "d7cbc735b97c68243df0f598dfede8e0af700ddba37d96e71fd44dc94147c0a1",
+    "route": "messages",
+    "answer": "AABD",
+    "input": 297,
+    "output": 8,
+    "ms": 1580,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/1/5/sham",
+    "key": "bcb7bddad93dbf81d3cd3529b79ed75a0be1a43c758b0b62b324acc788a7ab50",
+    "route": "messages",
+    "answer": "AABD",
+    "input": 365,
+    "output": 8,
+    "ms": 5691,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/6/case",
+    "key": "9423bce9436dda7041c28f6efb1c3961dc2fc2ff889149d0cc500f5acafa83e8",
+    "route": "messages",
+    "answer": "CBCA",
+    "input": 563,
+    "output": 12,
+    "ms": 1978,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/6/local",
+    "key": "3655f63848b6df8e9da260fde003dfe11324800e2af16638b3185cfc06914083",
+    "route": "messages",
+    "answer": "CBCA",
+    "input": 507,
+    "output": 12,
+    "ms": 2466,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/6/network",
+    "key": "a05af060238c4da133a5e5a0140b6f5c06b6191563b7cecf190133ece8c829d0",
+    "route": "messages",
+    "answer": "CBCA",
+    "input": 519,
+    "output": 12,
+    "ms": 1812,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/6/none",
+    "key": "088c5017ecf064d38bb9f4dd0ec6c49585254a57d7df27f39ed49b0fb5f9a53d",
+    "route": "messages",
+    "answer": "CBCA",
+    "input": 447,
+    "output": 12,
+    "ms": 2997,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/1/6/sham",
+    "key": "8f6a091b3c8a4f4a91d732ea0101bb303a22ab40bb607d989e1b709ca54e2cd0",
+    "route": "messages",
+    "answer": "CBCA",
+    "input": 526,
+    "output": 9,
+    "ms": 1954,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/7/case",
+    "key": "fc7d73c88d72e26688a22e786b99b3acf3dcc4631835c5a3b84c5602ea39e931",
+    "route": "messages",
+    "answer": "DDBA",
+    "input": 344,
+    "output": 8,
+    "ms": 2042,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/7/local",
+    "key": "7bb9c8daf69235bc935e90cf0909df1ccd21e8c24fd1e7986b0b20a597bf4c83",
+    "route": "messages",
+    "answer": "DDBA",
+    "input": 302,
+    "output": 8,
+    "ms": 2556,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/7/network",
+    "key": "952d892388f7410c63ec9a09a93ccf9d5b6b702d4e658db681942b0ab098c8f7",
+    "route": "messages",
+    "answer": "DBAA",
+    "input": 328,
+    "output": 9,
+    "ms": 1980,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/7/none",
+    "key": "d8270204974903e63bc5abbdade4c4b72ecbc57e64fd3fd8f4c737dfea90601f",
+    "route": "messages",
+    "answer": "DBBA",
+    "input": 240,
+    "output": 9,
+    "ms": 1493,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/1/7/sham",
+    "key": "c734135f73dc1130445260ac75faaa6b3b044428316763615ff873d7487aca6a",
+    "route": "messages",
+    "answer": "DBBA",
+    "input": 310,
+    "output": 12,
+    "ms": 1699,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/8/case",
+    "key": "79a9fccd73400eb6958dba4145cfd272dd2a5232da1064efdd3569e3ad454308",
+    "route": "messages",
+    "answer": "CDDC",
+    "input": 531,
+    "output": 8,
+    "ms": 1897,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/8/local",
+    "key": "d3cb20685aaafc8f8a71a8be60bb101124ce99ed3c8e2e59ec0d5749f3e9edc8",
+    "route": "messages",
+    "answer": "CDDC",
+    "input": 435,
+    "output": 8,
+    "ms": 2245,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/8/network",
+    "key": "c35c6494b6320d3a5ee6eeab2d0717e343bc63d483e5038decf3a3f02854aa9a",
+    "route": "messages",
+    "answer": "CDDC",
+    "input": 447,
+    "output": 8,
+    "ms": 2305,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/8/none",
+    "key": "050718486fad8f0cd0f63029ab75cdc26d67496c46f2373061d791f23fb4b00d",
+    "route": "messages",
+    "answer": "CDDC",
+    "input": 373,
+    "output": 8,
+    "ms": 1604,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/1/8/sham",
+    "key": "d5755002a9940ccd6c602ca44f579a6d0057021b02957859c04746e9c366d2c0",
+    "route": "messages",
+    "answer": "CDDC",
+    "input": 453,
+    "output": 8,
+    "ms": 2152,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/9/case",
+    "key": "e1296ec79f6a0ff9b28bea1759daaef8281d7619c47ea10bf4aa92c21dad551d",
+    "route": "messages",
+    "answer": "CCDA",
+    "input": 433,
+    "output": 12,
+    "ms": 1571,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/9/local",
+    "key": "e377876f2fbf72746faa7b0464b60bf99dc53d93a558575737a61f84847975ee",
+    "route": "messages",
+    "answer": "CCDA",
+    "input": 392,
+    "output": 12,
+    "ms": 1941,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/9/network",
+    "key": "33d2dadabd40a5bf4b8feef2df21c41a35898a404fba5b7e141b0bd1981abaae",
+    "route": "messages",
+    "answer": "CCDA",
+    "input": 403,
+    "output": 12,
+    "ms": 2083,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/1/9/none",
+    "key": "dd7c2448212e66ab79e3ae3320c7fdfa2cf489a83f7ad4bd068ba014df6e5bf7",
+    "route": "messages",
+    "answer": "CCDA",
+    "input": 328,
+    "output": 12,
+    "ms": 2146,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/1/9/sham",
+    "key": "41226fa02cafda5420edeff9567ff0a77f62cc763c4a8636843dfbf3327c214e",
+    "route": "messages",
+    "answer": "CCDA",
+    "input": 395,
+    "output": 12,
+    "ms": 1704,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/0/case",
+    "key": "2097f586720a5dbf542b948949b59e1eb423c5152d8929aab42d78f5ee474cdf",
+    "route": "responses",
+    "answer": "DAAD",
+    "input": 376,
+    "output": 9,
+    "ms": 1386,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/0/local",
+    "key": "925a52a139af25bc4f89e51117781e43b034c134c64e75a3fd1bc69adb51b678",
+    "route": "responses",
+    "answer": "DBAD",
+    "input": 364,
+    "output": 9,
+    "ms": 1082,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/0/network",
+    "key": "9764b1a512472284cb308294f8f9c6aca11b4e329b495b1d4c61f8477056ed86",
+    "route": "responses",
+    "answer": "DCAD",
+    "input": 346,
+    "output": 9,
+    "ms": 2061,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/0/none",
+    "key": "295039648dfd28a0d778e4da2ef98d48bf03defbd429a1ce870d696462d711df",
+    "route": "responses",
+    "answer": "DCAD",
+    "input": 277,
+    "output": 9,
+    "ms": 962,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/2/0/sham",
+    "key": "893718a6a5f423b02f0c32fe4acfec228b09fe2f460bfb7835168bfa405451cc",
+    "route": "responses",
+    "answer": "DBAD",
+    "input": 354,
+    "output": 9,
+    "ms": 1078,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/1/case",
+    "key": "517f4b67c361ad92b6223fc7cfe1d76696d1ee5716c1ed1415b688022d12e597",
+    "route": "responses",
+    "answer": "DAAC",
+    "input": 491,
+    "output": 12,
+    "ms": 1310,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/1/local",
+    "key": "19182f79fe1be15e390a54456725af85ac3bd4cb3b6463a020cb38968e4a489f",
+    "route": "responses",
+    "answer": "DADC",
+    "input": 467,
+    "output": 9,
+    "ms": 1394,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/1/network",
+    "key": "ccb4f4a850441da284a389eac5282dfa034c3d66fcf6dfd260bfcc854d20f574",
+    "route": "responses",
+    "answer": "DAAC",
+    "input": 452,
+    "output": 9,
+    "ms": 1617,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/1/none",
+    "key": "9291c8bd428a50188dc759a48be6fccd590e228506eb935fde4c6129e570e858",
+    "route": "responses",
+    "answer": "DAAB",
+    "input": 383,
+    "output": 9,
+    "ms": 952,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/2/1/sham",
+    "key": "a762399a04c5b9644a8c5ad98db16d3d1827975f696ce80123f4644a9b88ba14",
+    "route": "responses",
+    "answer": "DAAC",
+    "input": 450,
+    "output": 9,
+    "ms": 1085,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/2/case",
+    "key": "a17244f503500b37b45f176d9ec1dff6bbe652ed95e6b313663ad78edc37c271",
+    "route": "responses",
+    "answer": "BDBB",
+    "input": 448,
+    "output": 9,
+    "ms": 1701,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/2/local",
+    "key": "4534e514df2e671fb6f3bff57e59e1d621bafadb4f0ee3ced416266ddfb9bcea",
+    "route": "responses",
+    "answer": "BDBB",
+    "input": 392,
+    "output": 12,
+    "ms": 1135,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/2/network",
+    "key": "9689ec87c2ff4f363b7955512de31c01d49cb1190ee591dcc222b91b869d8e42",
+    "route": "responses",
+    "answer": "BDBB",
+    "input": 393,
+    "output": 12,
+    "ms": 1085,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/2/none",
+    "key": "4b69c1f2b9d4ff26d809d731b9dd461599b36def7ec2f5b6c877154d8f64cfa8",
+    "route": "responses",
+    "answer": "BDBB",
+    "input": 314,
+    "output": 9,
+    "ms": 1210,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/2/2/sham",
+    "key": "d7a35a3e7d0081f30235015ff60e65570882884a8671314580708ea7bfcd1761",
+    "route": "responses",
+    "answer": "BDBB",
+    "input": 387,
+    "output": 9,
+    "ms": 1542,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/3/case",
+    "key": "cea6c71851bdd34c2a674badcef38a25145055710424fd0ebb2d3d70f1dbd217",
+    "route": "responses",
+    "answer": "BCDB",
+    "input": 463,
+    "output": 9,
+    "ms": 1070,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/3/local",
+    "key": "2cb94cd53b0ebac64c0aca861a362ab7b93c9fc87a6898e16f766866d7d6c8c9",
+    "route": "responses",
+    "answer": "BCDB",
+    "input": 398,
+    "output": 12,
+    "ms": 1123,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/3/network",
+    "key": "cb1d83423b11671e249cf4a867648904839ff07eada07f58cc6e613887dbde29",
+    "route": "responses",
+    "answer": "BCDB",
+    "input": 395,
+    "output": 12,
+    "ms": 1882,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/3/none",
+    "key": "26d3772eec199cb53d46abe11bf0338a71ecf7017410fa6655f7746d2220794d",
+    "route": "responses",
+    "answer": "BCDB",
+    "input": 314,
+    "output": 12,
+    "ms": 2303,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/2/3/sham",
+    "key": "dfae63f408be20bf72a617d72f7e17e3d94d26c1cacaada2d3cbaef21ecf9ae6",
+    "route": "responses",
+    "answer": "BCDB",
+    "input": 390,
+    "output": 12,
+    "ms": 1299,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/4/case",
+    "key": "2b50cd339a541974e8415f20425565bf682a31bf088eb658de8d75f6e17dbe15",
+    "route": "responses",
+    "answer": "CABA",
+    "input": 404,
+    "output": 12,
+    "ms": 1319,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/4/local",
+    "key": "27f6256053edf2c99eb866d137013809590028b6620b253f6495c9b7132026ca",
+    "route": "responses",
+    "answer": "CADA",
+    "input": 368,
+    "output": 12,
+    "ms": 2062,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/4/network",
+    "key": "798d594de29de0cef9683df6fd4c9b7aa8c916d7383ba57c4d30ade7707e9dd0",
+    "route": "responses",
+    "answer": "CABA",
+    "input": 366,
+    "output": 12,
+    "ms": 1078,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/4/none",
+    "key": "e289c7893b3e8e09729bb98ae33723104ff713833624ebbe161a616417071481",
+    "route": "responses",
+    "answer": "CADA",
+    "input": 293,
+    "output": 9,
+    "ms": 1134,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/2/4/sham",
+    "key": "adbf0aa2c88f22c2fc3eaa9d760e130c1f77f9243f27a24b9f43c80fd1554eff",
+    "route": "responses",
+    "answer": "CADA",
+    "input": 363,
+    "output": 12,
+    "ms": 1166,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/5/case",
+    "key": "03ea21c6ca6407859f1ae5460116d5f99143e24f0c701f09ddb9a951b22727b2",
+    "route": "responses",
+    "answer": "CBDA",
+    "input": 446,
+    "output": 9,
+    "ms": 1753,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/5/local",
+    "key": "df10f5d9a9e7b6efc1c858e38575cedb9b14fe0e5fdaa87c282810c990645515",
+    "route": "responses",
+    "answer": "CBCA",
+    "input": 393,
+    "output": 9,
+    "ms": 1544,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/5/network",
+    "key": "fd236ef4498db9a046145c92c55ad8bfe3d0e61044662d1df4f44d45a6309439",
+    "route": "responses",
+    "answer": "CBCA",
+    "input": 382,
+    "output": 9,
+    "ms": 1491,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/5/none",
+    "key": "9c96caf821fc5b9b7cd93aad42643d6cc9da994101fc69da372494be39e0a7e1",
+    "route": "responses",
+    "answer": "CBDA",
+    "input": 315,
+    "output": 9,
+    "ms": 1783,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/2/5/sham",
+    "key": "7ee73e6c932f240c3a5bef8decd483374b8b9eded1f9650acfb9b4901b45d322",
+    "route": "responses",
+    "answer": "CBDA",
+    "input": 389,
+    "output": 9,
+    "ms": 2160,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/6/case",
+    "key": "048d0c1075951877ec1b1bb7add6302e839da77f4b7cfca75e40d673b3de5b12",
+    "route": "responses",
+    "answer": "CCDA",
+    "input": 408,
+    "output": 12,
+    "ms": 1670,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/6/local",
+    "key": "6c11b6d94f8b52261f1263b287a495d029e18ca70394d1377745903467568221",
+    "route": "responses",
+    "answer": "CCDA",
+    "input": 385,
+    "output": 12,
+    "ms": 1597,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/6/network",
+    "key": "66dfb814e4391d67985f52768256f7794900d1bcd9c9acb92ee210afabc0b23d",
+    "route": "responses",
+    "answer": "CCDA",
+    "input": 377,
+    "output": 12,
+    "ms": 1086,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/6/none",
+    "key": "fffab169a9baf1715623a9a4171e8c0a862d209b4c657dda1ea9ecd2b4e88356",
+    "route": "responses",
+    "answer": "CCDA",
+    "input": 304,
+    "output": 12,
+    "ms": 1955,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/2/6/sham",
+    "key": "ca0fb6276497d9da641058757fef93372cb173611122493f81f5afb1c171ea12",
+    "route": "responses",
+    "answer": "CCDA",
+    "input": 371,
+    "output": 12,
+    "ms": 1034,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/7/case",
+    "key": "1cfe099d95670603e348947ad5c27d31a522d3f35b149b8eb80c168d010c8bea",
+    "route": "responses",
+    "answer": "BDDB",
+    "input": 552,
+    "output": 12,
+    "ms": 1894,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/7/local",
+    "key": "a31ad4d3c6c67329964af119083efd94b4b48d3a07114f091549c31658862ba6",
+    "route": "responses",
+    "answer": "BDBD",
+    "input": 481,
+    "output": 9,
+    "ms": 1833,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/7/network",
+    "key": "e7ce11745948dcfebc2a3f78ba1ed2a1413e3b80c4b97fcb0b85db602b844829",
+    "route": "responses",
+    "answer": "BDDB",
+    "input": 482,
+    "output": 9,
+    "ms": 2004,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/7/none",
+    "key": "bf6eadc4f1a97801a387e02f5fac4b53002678841a302d9db9a9762b1da539c9",
+    "route": "responses",
+    "answer": "BDDB",
+    "input": 406,
+    "output": 12,
+    "ms": 1472,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/2/7/sham",
+    "key": "52c7c0e90d23c3aca5c0d63605f98a2fd3820edc7f0e3c184dd71d9b2c6d256e",
+    "route": "responses",
+    "answer": "BDDB",
+    "input": 480,
+    "output": 12,
+    "ms": 2131,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/8/case",
+    "key": "af94d851827ba33d3ff7976549c703b6d1396730c6a4bdeb3f5b733856fc055d",
+    "route": "responses",
+    "answer": "AADA",
+    "input": 355,
+    "output": 9,
+    "ms": 2091,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/8/local",
+    "key": "2db3974cf1ae7b35db056ef13ee73ab2939b913ef7095eac569a6cbafb41c38c",
+    "route": "responses",
+    "answer": "AADA",
+    "input": 345,
+    "output": 9,
+    "ms": 1876,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/8/network",
+    "key": "e0d4a8add6ca2a08e049899ff357c5ca3c34b93a921a575df29535ec0ca4ad5b",
+    "route": "responses",
+    "answer": "AADA",
+    "input": 330,
+    "output": 12,
+    "ms": 1225,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/8/none",
+    "key": "c97de97029a99778d52e1107bcc228360e7e69979e6e5e41b894741d30175251",
+    "route": "responses",
+    "answer": "AADA",
+    "input": 257,
+    "output": 9,
+    "ms": 1044,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/2/8/sham",
+    "key": "439237752b27dc6723cd687281c72b9a1feedb43e3018c32dabe30bb6253e43d",
+    "route": "responses",
+    "answer": "AADA",
+    "input": 331,
+    "output": 9,
+    "ms": 1592,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/9/case",
+    "key": "85d3e25ec26cc6b8e903f887562698197665df5d8d094ad69c434feb77a3011d",
+    "route": "responses",
+    "answer": "BCBD",
+    "input": 583,
+    "output": 12,
+    "ms": 1736,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/9/local",
+    "key": "889afc0e6c6c26e15e620f33a7424a971100998f76d996c98892c5257447fe28",
+    "route": "responses",
+    "answer": "BCBD",
+    "input": 567,
+    "output": 12,
+    "ms": 2161,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/9/network",
+    "key": "cfffe2284b165dc941ff20d1e27cfad3a809c438347b39ebdf57956c3149c4cf",
+    "route": "responses",
+    "answer": "BBBD",
+    "input": 559,
+    "output": 12,
+    "ms": 1193,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/2/9/none",
+    "key": "c6feaeaef6f09e1a35b992c30cc425040726d0c8c9a71eca5d6fd86fdef756b2",
+    "route": "responses",
+    "answer": "BCBD",
+    "input": 490,
+    "output": 12,
+    "ms": 1507,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/2/9/sham",
+    "key": "cc9eadec0c778b17d3920723276c2788cef3754f32bde221eb90721c26290496",
+    "route": "responses",
+    "answer": "BCBD",
+    "input": 560,
+    "output": 12,
+    "ms": 1071,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/0/case",
+    "key": "a0c6361c7e76a6110c8510a49ffaa99592b86ea908c6f5a1826a2894edcbbee9",
+    "route": "native",
+    "answer": "BBAB",
+    "input": 11390,
+    "output": 6,
+    "ms": 10197,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/0/local",
+    "key": "8590ab772ec23128197dd55ce954ad4225a7a740c02cabd61fc59cec07447cd3",
+    "route": "native",
+    "answer": "BBAB",
+    "input": 11352,
+    "output": 6,
+    "ms": 10766,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/0/network",
+    "key": "c1f7b275e17a3265b90a9f2a43c7b7bf40b6844308c948e0326a722da7e0d133",
+    "route": "native",
+    "answer": "BBAB",
+    "input": 11349,
+    "output": 6,
+    "ms": 11464,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/0/none",
+    "key": "e7addfd16ac248c18929e3f1ae91286fc896661a7313a9c847a11c22fca41ef8",
+    "route": "native",
+    "answer": "BBAB",
+    "input": 11275,
+    "output": 6,
+    "ms": 10179,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/3/0/sham",
+    "key": "86266d657085477ea3816fe98010ddbfe3ea1b92a7aa0f25fb7b97b0c18c901b",
+    "route": "native",
+    "answer": "BBAB",
+    "input": 11352,
+    "output": 6,
+    "ms": 9815,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/1/case",
+    "key": "d8ca576e289ca462eac08bbf3f43adece47d5ba67ce68563455802d37897c939",
+    "route": "native",
+    "answer": "DBCA",
+    "input": 11472,
+    "output": 6,
+    "ms": 9655,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/1/local",
+    "key": "2ee341f90e4c49f6d1f67fbf71318fbfbb92af7cd0413f6041dac9c9c85a8742",
+    "route": "native",
+    "answer": "DBCA",
+    "input": 11432,
+    "output": 6,
+    "ms": 17395,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/1/network",
+    "key": "b4007be1eb1e6d4fe0623d6d639fca729377485e33d30617dc4e5168c9181245",
+    "route": "native",
+    "answer": "DBCA",
+    "input": 11428,
+    "output": 6,
+    "ms": 12399,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/1/none",
+    "key": "7a5482cd658b44f6a4a71d97ff3cedb7edab097830ebec51d1014a2c71931c18",
+    "route": "native",
+    "answer": "DBCA",
+    "input": 11358,
+    "output": 6,
+    "ms": 12700,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/3/1/sham",
+    "key": "c97f07972af2ba6d25441a31fe59fe546e2cfd46c741bbe009aa85e4b8c90f5a",
+    "route": "native",
+    "answer": "DBCA",
+    "input": 11429,
+    "output": 6,
+    "ms": 9984,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/2/case",
+    "key": "c2508db83ff15792b6cc9c8971e8d24da0a79cc408f978f69c4b256b8bc16cc1",
+    "route": "native",
+    "answer": "DCBA",
+    "input": 11305,
+    "output": 6,
+    "ms": 10376,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/2/local",
+    "key": "5733eb055f3711889c09fee9dc874c92c0957750b462ab1b2e6b9eb982177d30",
+    "route": "native",
+    "answer": "DCBA",
+    "input": 11284,
+    "output": 6,
+    "ms": 16820,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/2/network",
+    "key": "84639396041c35d8df356f50406be094c7bfbf3362b0df78ecaa0788c545160a",
+    "route": "native",
+    "answer": "DCBA",
+    "input": 11288,
+    "output": 6,
+    "ms": 10416,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/2/none",
+    "key": "ac864f59fcd4f7bd76c8cd4842ce1a7394f834830131bd1c39b261c61a762caf",
+    "route": "native",
+    "answer": "DCBA",
+    "input": 11214,
+    "output": 6,
+    "ms": 10741,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/3/2/sham",
+    "key": "3c015f0edfc0be4067e86fb8e8a2334fca5f160b03b4cea49694f0822753f4b3",
+    "route": "native",
+    "answer": "DCBA",
+    "input": 11284,
+    "output": 6,
+    "ms": 9716,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/3/case",
+    "key": "cdb08772fb91fb14cd8c2240ea2c1559161ff890f801337592b2c75e8a0c2d91",
+    "route": "native",
+    "answer": "CBCB",
+    "input": 11434,
+    "output": 6,
+    "ms": 13497,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/3/local",
+    "key": "5db0027759e7361141ea7432a0b1a350aaed64834b1ffdf924e6791a4323469d",
+    "route": "native",
+    "answer": "CBCB",
+    "input": 11381,
+    "output": 6,
+    "ms": 14279,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/3/network",
+    "key": "89e3c8c1061c4c0244c9efbaf1e774630c67794d72b124d283e7752e13c1ed1d",
+    "route": "native",
+    "answer": "CBCB",
+    "input": 11379,
+    "output": 6,
+    "ms": 12446,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/3/none",
+    "key": "f8fa020a1811993eb6a9671918a27436d8dc3f5432c5df9441c0eee884141492",
+    "route": "native",
+    "answer": "CBCB",
+    "input": 11309,
+    "output": 6,
+    "ms": 9250,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/3/3/sham",
+    "key": "20a9ae0fedef76f7c4581a768902797280f9f8a5ddc1bf04d91648adfa0f5d22",
+    "route": "native",
+    "answer": "CBCB",
+    "input": 11379,
+    "output": 6,
+    "ms": 10029,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/4/case",
+    "key": "9756b23d81902c1d82d19aabdd5d84e6daf16a2a4f112c13985d6feb7cc38af1",
+    "route": "native",
+    "answer": "BCDB",
+    "input": 11471,
+    "output": 6,
+    "ms": 12182,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/4/local",
+    "key": "215d57b2b3d28ff1f5ca8076d4b80634ec7803911c93b4f427ca5a3b082f207c",
+    "route": "native",
+    "answer": "BCDB",
+    "input": 11430,
+    "output": 6,
+    "ms": 9389,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/4/network",
+    "key": "b5570d2e11dbecd31e8de70ecd49fa34c91723076f654f4667693576f7f55b4a",
+    "route": "native",
+    "answer": "BCDB",
+    "input": 11419,
+    "output": 6,
+    "ms": 14288,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/4/none",
+    "key": "fa83d207d4828cd9005bc33ae5e62b99338c4f0a3e553bc429bf12dcd7694fe2",
+    "route": "native",
+    "answer": "BCDB",
+    "input": 11354,
+    "output": 6,
+    "ms": 8575,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/3/4/sham",
+    "key": "34dfb3713a3fd1fb492dcd29cf51997a2f10c30a224e54421e9baa6195722549",
+    "route": "native",
+    "answer": "BCDB",
+    "input": 11430,
+    "output": 6,
+    "ms": 11637,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/5/case",
+    "key": "c5a53f81f1dd9627121cff26039703cb2b6eeaf73fb39586a91e5cd13bdb7821",
+    "route": "native",
+    "answer": "DCBD",
+    "input": 11512,
+    "output": 6,
+    "ms": 10776,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/5/local",
+    "key": "6b51a38fc00e9bf6c49b6ee2611475d278429cb451442327dd2124e3b731c151",
+    "route": "native",
+    "answer": "DCBD",
+    "input": 11415,
+    "output": 6,
+    "ms": 9410,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/5/network",
+    "key": "cfdeffa9aaae741333d1bcb791afb99051a74df4a45bd64c22402c72e8a60f05",
+    "route": "native",
+    "answer": "DCBD",
+    "input": 11414,
+    "output": 6,
+    "ms": 8209,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/5/none",
+    "key": "91bc6bcc948f297e90fc6ea5e95b88363f50da10eb67041a50e3ae45634b8679",
+    "route": "native",
+    "answer": "DCBD",
+    "input": 11338,
+    "output": 6,
+    "ms": 8327,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/3/5/sham",
+    "key": "23a309d57f52928c9be2f60fc3ca6a049eb61f91705d4b57afbea69c29e8e83d",
+    "route": "native",
+    "answer": "DCBD",
+    "input": 11407,
+    "output": 6,
+    "ms": 8571,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/6/case",
+    "key": "17e24da2a3d8aff9a0a518faeed81e5c8f72282a1ebeb4ba5712302247ea0fa5",
+    "route": "native",
+    "answer": "CCAD",
+    "input": 11499,
+    "output": 6,
+    "ms": 14352,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/6/local",
+    "key": "dd1cd99c919b22920472430a16912fe00da49be90646b36471951212b2ede3cb",
+    "route": "native",
+    "answer": "CCAD",
+    "input": 11453,
+    "output": 6,
+    "ms": 9189,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/6/network",
+    "key": "8c6cd23a08890a29b2c25f77a97711b05880d5570f28b4e9445dc26f67729d20",
+    "route": "native",
+    "answer": "CCAD",
+    "input": 11451,
+    "output": 6,
+    "ms": 9072,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/6/none",
+    "key": "b33f4c573929a926aab47b7dd709c2d63b7411d2fc14d2d7d23aa4d91d3f6338",
+    "route": "native",
+    "answer": "CCAD",
+    "input": 11381,
+    "output": 6,
+    "ms": 10450,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/3/6/sham",
+    "key": "ad5461a3a45e0087577dcdfea65e429fc4c5f2f4e4577904b818f19b00313c2e",
+    "route": "native",
+    "answer": "CCAD",
+    "input": 11454,
+    "output": 6,
+    "ms": 8474,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/7/case",
+    "key": "6ecb134a75703255830571b55f8344dfe882cd49dd3698d645aae90c30bea392",
+    "route": "native",
+    "answer": "DCBB",
+    "input": 11488,
+    "output": 6,
+    "ms": 10526,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/7/local",
+    "key": "fb4426a386383ec0fd7a5681fd30cf4c1be377671910ee601439842c409dd35c",
+    "route": "native",
+    "answer": "DCBB",
+    "input": 11451,
+    "output": 6,
+    "ms": 8998,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/7/network",
+    "key": "f3a4c210efe87d331c505a083aa3d693111b9998c45980f7640992a5c5a63a15",
+    "route": "native",
+    "answer": "DCBB",
+    "input": 11449,
+    "output": 6,
+    "ms": 12905,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/7/none",
+    "key": "03fe516e4c4120a2cd04b731343806b300df9c7cda99a736133809a577c8dfa3",
+    "route": "native",
+    "answer": "DCBB",
+    "input": 11376,
+    "output": 6,
+    "ms": 11900,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/3/7/sham",
+    "key": "218ee026baeb606e752181f7b45b2c5b5dc47e41e2f2efc56aa70514d46d7dc4",
+    "route": "native",
+    "answer": "DCBB",
+    "input": 11448,
+    "output": 6,
+    "ms": 11007,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/8/case",
+    "key": "d346bb70be3261350a7eb20fc70db8a2944154ac6c239174e05901a0213dde38",
+    "route": "native",
+    "answer": "BCAB",
+    "input": 11385,
+    "output": 6,
+    "ms": 9965,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/8/local",
+    "key": "dd0f004d83467f73cdaa4eb99e56dba31ead05ad279dd95c459e7ffbabfb0bb6",
+    "route": "native",
+    "answer": "BCAB",
+    "input": 11356,
+    "output": 6,
+    "ms": 10851,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/8/network",
+    "key": "89f87b8102cd862daa9d85c972d2b331f829997e1313a29e85bc6ccbfb40d350",
+    "route": "native",
+    "answer": "BCAB",
+    "input": 11347,
+    "output": 6,
+    "ms": 9691,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/8/none",
+    "key": "c88944d0649e8d3d5906652d6c9b5f8f266bb1a9a35f3c2c0ae795a573cd965f",
+    "route": "native",
+    "answer": "BCAB",
+    "input": 11280,
+    "output": 6,
+    "ms": 10988,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/3/8/sham",
+    "key": "d0afc605266b825c57b70cef3bd0fd8ca96fe895753a2cb97238397ec1c17d36",
+    "route": "native",
+    "answer": "BCAB",
+    "input": 11353,
+    "output": 6,
+    "ms": 10329,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/9/case",
+    "key": "e269fd44853e463579179c954297f6ea8c64421297836fcdaff1584170bec37e",
+    "route": "native",
+    "answer": "DADA",
+    "input": 11448,
+    "output": 6,
+    "ms": 21506,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/9/local",
+    "key": "10028290e4c8ea43fc8dc9c4c19e8c29f07792181ea15539fc2aeab2c8787e0d",
+    "route": "native",
+    "answer": "DADA",
+    "input": 11383,
+    "output": 6,
+    "ms": 9077,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/9/network",
+    "key": "45727572cc53a7a789fb2ab1f6bfe8af5a16c0f9229a91ca8e77d8e125360e6f",
+    "route": "native",
+    "answer": "DADA",
+    "input": 11392,
+    "output": 6,
+    "ms": 7979,
+    "received": true
+  },
+  {
+    "id": "ai2_arc/3/9/none",
+    "key": "03b6aeec34921ff81fbb223eec23f78165ec720dfb5291f99585ed9f691ac0be",
+    "route": "native",
+    "answer": "DADA",
+    "input": 11308,
+    "output": 6,
+    "ms": 11034,
+    "received": false
+  },
+  {
+    "id": "ai2_arc/3/9/sham",
+    "key": "3a810b11e42be82046095cb30c5bc204dd6913725a21567287014f5e070ed0d6",
+    "route": "native",
+    "answer": "DADA",
+    "input": 11384,
+    "output": 6,
+    "ms": 9538,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/0/case",
+    "key": "b60c16d7e0fa509cc33b6b5566e3eb07db2c8863d045189ebc89b4a26e88ebbb",
+    "route": "completions",
+    "answer": "ABCD",
+    "input": 537,
+    "output": 3,
+    "ms": 7758,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/0/local",
+    "key": "d8524f8d655067a6f384bdac1643107ea17b05404524bc435f43616c31840294",
+    "route": "completions",
+    "answer": "----",
+    "input": 354,
+    "output": 4,
+    "ms": 3249,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/0/network",
+    "key": "30193f322cc8293b65849de418860541f20bc987776ee149f9fdb0d14e8718e3",
+    "route": "completions",
+    "answer": "----",
+    "input": 351,
+    "output": 4,
+    "ms": 7927,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/0/none",
+    "key": "aaeb0674b03ad7840e0820a0fa0745610a93474f4a226b9fc7f4c324c81f35f4",
+    "route": "completions",
+    "answer": "BBDB",
+    "input": 282,
+    "output": 4,
+    "ms": 3500,
+    "received": false
+  },
+  {
+    "id": "openbookqa/0/0/sham",
+    "key": "70dfb6f2c75aa482f51854b0241c4502b00d0636f13971eb71bfc42572d88d34",
+    "route": "completions",
+    "answer": "----",
+    "input": 373,
+    "output": 4,
+    "ms": 3464,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/1/case",
+    "key": "91432a95d219295d4474827d64e50901b5bf2c03483513ed548e90618a99d55e",
+    "route": "completions",
+    "answer": "ACCA",
+    "input": 392,
+    "output": 3,
+    "ms": 3118,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/1/local",
+    "key": "88612fbd236454beb5dbb1d8d4f499a31bb85aa5589224162793e1216e5fe796",
+    "route": "completions",
+    "answer": "ACCA",
+    "input": 290,
+    "output": 3,
+    "ms": 3246,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/1/network",
+    "key": "33fa36ec83b054b8a9128c10f4cd6c179d6bd0518e5fa3ca3f81d62f681b793a",
+    "route": "completions",
+    "answer": "ACCA",
+    "input": 308,
+    "output": 3,
+    "ms": 3721,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/1/none",
+    "key": "6357dc6a4a8d6329b5a30143847a71639d6ca77cd832d400290ae2c691d23f35",
+    "route": "completions",
+    "answer": "ACCA",
+    "input": 226,
+    "output": 3,
+    "ms": 7942,
+    "received": false
+  },
+  {
+    "id": "openbookqa/0/1/sham",
+    "key": "9f86285def21376333665e374b50c6ccbd8d35f91e329de7b7088f7f78f89cf6",
+    "route": "completions",
+    "answer": "ACCA",
+    "input": 300,
+    "output": 3,
+    "ms": 3036,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/2/case",
+    "key": "f8215082bbce267ce3228f387e0d0c680b6e2044e9501c382bc51d6933812a63",
+    "route": "completions",
+    "answer": "BDCC",
+    "input": 526,
+    "output": 3,
+    "ms": 7646,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/2/local",
+    "key": "2a8b58eb741f76ba02c308cb325133dcadd8e65538dc959442227279fb7e1491",
+    "route": "completions",
+    "answer": "BCCD",
+    "input": 331,
+    "output": 4,
+    "ms": 3970,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/2/network",
+    "key": "86793d2395471ac1de7aff682417417d4194b50200c196807a923db02a092213",
+    "route": "completions",
+    "answer": "BCCD",
+    "input": 329,
+    "output": 4,
+    "ms": 10170,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/2/none",
+    "key": "108fb9274cbbdc7e7b42fdf2b5fbf7478131be7d97e0980e6d3bb3d7da05159e",
+    "route": "completions",
+    "answer": "BDCD",
+    "input": 259,
+    "output": 4,
+    "ms": 3594,
+    "received": false
+  },
+  {
+    "id": "openbookqa/0/2/sham",
+    "key": "aefd5fc6cc586109ed208f676fcd93960345eeaa3ac771bb9c84caf1207a5b5e",
+    "route": "completions",
+    "answer": "----",
+    "input": 336,
+    "output": 4,
+    "ms": 3494,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/3/case",
+    "key": "7fff3a18bc8d3bd1729278d0474151c502fdc3f2853dc92ba4a06c025674807a",
+    "route": "completions",
+    "answer": "AADB",
+    "input": 406,
+    "output": 3,
+    "ms": 3162,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/3/local",
+    "key": "41831cb2e50cfc3c9792b7b639cb12311fee21a61019c274a17ae282b14bd03a",
+    "route": "completions",
+    "answer": "AADB",
+    "input": 298,
+    "output": 3,
+    "ms": 3783,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/3/network",
+    "key": "e07b6c5feb593d498513e8c9d257f0649dc1a215a06316a48acdcbb5582492ab",
+    "route": "completions",
+    "answer": "AADB",
+    "input": 295,
+    "output": 3,
+    "ms": 3442,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/3/none",
+    "key": "d69535ce3253286f6419ece9ba64c11e9a73f6f569cc9241b6477cc21127ef75",
+    "route": "completions",
+    "answer": "AADB",
+    "input": 225,
+    "output": 3,
+    "ms": 6867,
+    "received": false
+  },
+  {
+    "id": "openbookqa/0/3/sham",
+    "key": "c114e033b9192c0f6d1d2fa433ae98c7192950e9dadb44357bedb134b7615459",
+    "route": "completions",
+    "answer": "ADBD",
+    "input": 316,
+    "output": 3,
+    "ms": 3562,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/4/case",
+    "key": "84cc571a69badd5bbaef1313083e1c45a565c27818a8ba4f435b688fb91b22bc",
+    "route": "completions",
+    "answer": "CDCA",
+    "input": 473,
+    "output": 3,
+    "ms": 7132,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/4/local",
+    "key": "0f0b82ac6ef4d4789b563b3c6d8bd4e93f8de92d7be735e4e242fcc49f8fa07e",
+    "route": "completions",
+    "answer": "CDBC",
+    "input": 321,
+    "output": 3,
+    "ms": 3123,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/4/network",
+    "key": "461fbbccfa8634da7625118903c85f7627ae85e151e2002de532a29a6e4b701f",
+    "route": "completions",
+    "answer": "CDBC",
+    "input": 324,
+    "output": 3,
+    "ms": 3146,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/4/none",
+    "key": "2c25ce70cf2e45780af20d0ab9e1ebf5f01bab80f50f6cc9ab5c40093040f5c4",
+    "route": "completions",
+    "answer": "----",
+    "input": 249,
+    "output": 4,
+    "ms": 3111,
+    "received": false
+  },
+  {
+    "id": "openbookqa/0/4/sham",
+    "key": "c057fffe3d8509523b197239f75ac64ceed4177029343b443d6b3f4644267ee2",
+    "route": "completions",
+    "answer": "----",
+    "input": 336,
+    "output": 5,
+    "ms": 3528,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/5/case",
+    "key": "bd32e27ea1605e713dc07cf7799bf538ba6775d4b653044e52244d9be0bc2b85",
+    "route": "completions",
+    "answer": "BDAD",
+    "input": 395,
+    "output": 3,
+    "ms": 3818,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/5/local",
+    "key": "5e354e5b9ddc4e69ac690b891cf01414bf2509e70d436c8d0c49384573f2dfd8",
+    "route": "completions",
+    "answer": "BDAD",
+    "input": 298,
+    "output": 3,
+    "ms": 4069,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/5/network",
+    "key": "ef08140f2915ebb95879ce1a5de9ac3b424ce47750b5c555e2330a73c48b322f",
+    "route": "completions",
+    "answer": "BDAD",
+    "input": 296,
+    "output": 3,
+    "ms": 7002,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/5/none",
+    "key": "f40b779b84f0d824904a6c433e16c7cf51f1005a0d1500b0055fcb25097ac948",
+    "route": "completions",
+    "answer": "BDAD",
+    "input": 224,
+    "output": 3,
+    "ms": 3516,
+    "received": false
+  },
+  {
+    "id": "openbookqa/0/5/sham",
+    "key": "dfea8011b45c0dfbf033d9084a3fd4a5ff8e125568edb5e938160ac278cf60fb",
+    "route": "completions",
+    "answer": "BDAD",
+    "input": 294,
+    "output": 3,
+    "ms": 3744,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/6/case",
+    "key": "923e4f230a4adaf13e11f0d17b1136897a581822a6c02554c686926ef8555932",
+    "route": "completions",
+    "answer": "BCCB",
+    "input": 482,
+    "output": 3,
+    "ms": 7793,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/6/local",
+    "key": "ed0d6ed90d4a649157d7a2872cea3a25177dc8dc22d301fb5d915fb657036218",
+    "route": "completions",
+    "answer": "BCCB",
+    "input": 335,
+    "output": 3,
+    "ms": 3462,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/6/network",
+    "key": "bd4e5d9afa46091fc346f67ea57b4b226386f291b6e78973ea5ebd581a608b6e",
+    "route": "completions",
+    "answer": "BCCB",
+    "input": 334,
+    "output": 3,
+    "ms": 7865,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/6/none",
+    "key": "a374cf72477037a436087cc6df262460fd60818530e33f6c53a131cad8764c58",
+    "route": "completions",
+    "answer": "BCCB",
+    "input": 257,
+    "output": 3,
+    "ms": 3390,
+    "received": false
+  },
+  {
+    "id": "openbookqa/0/6/sham",
+    "key": "0d5df037cf1a96a382fc2dc14657c34b57bc00b188e73b43eac87e151c5865a8",
+    "route": "completions",
+    "answer": "BCCB",
+    "input": 333,
+    "output": 3,
+    "ms": 6182,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/7/case",
+    "key": "914e1f8f1339571cf4e1f8116602fcb6938d057620a0c153afd33f753bb16ad5",
+    "route": "completions",
+    "answer": "BCCA",
+    "input": 421,
+    "output": 4,
+    "ms": 3458,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/7/local",
+    "key": "0133309e07a3ca17171a91858b26bc6e410579a9f03bc6813bf701fb523a5b50",
+    "route": "completions",
+    "answer": "CCBA",
+    "input": 279,
+    "output": 5,
+    "ms": 9729,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/7/network",
+    "key": "ed563f865fdfb8ab7e9df0afff6c2a37f919f2f8e33db9bca791d2661e02f5b4",
+    "route": "completions",
+    "answer": "BCBA",
+    "input": 278,
+    "output": 3,
+    "ms": 3602,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/7/none",
+    "key": "167b79dd224619956de434bade59b0da226b35cdde18c8326bd4e080e2cc96ea",
+    "route": "completions",
+    "answer": "BCCA",
+    "input": 207,
+    "output": 4,
+    "ms": 6041,
+    "received": false
+  },
+  {
+    "id": "openbookqa/0/7/sham",
+    "key": "727f02bcb33d36f04fa2290a62ab6c49ba5c5ea7afb667d57059f06cdece9186",
+    "route": "completions",
+    "answer": "BCCA",
+    "input": 278,
+    "output": 4,
+    "ms": 8460,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/8/case",
+    "key": "5cb5c1e77ac5657c74de6de9c910484aadebed974acbc6389e21152f80af0501",
+    "route": "completions",
+    "answer": "DCBD",
+    "input": 399,
+    "output": 3,
+    "ms": 3584,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/8/local",
+    "key": "99fba904027c52c8826d09975156f485df00d19d6bcee62213e8dcaf41d91da0",
+    "route": "completions",
+    "answer": "DCBD",
+    "input": 293,
+    "output": 3,
+    "ms": 7859,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/8/network",
+    "key": "b42a0f3266c49363120df18dbebce3a0e4e71fd01dccaabf77fc994c29fc8b42",
+    "route": "completions",
+    "answer": "DCBD",
+    "input": 295,
+    "output": 3,
+    "ms": 3214,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/8/none",
+    "key": "a583da4febd90df75ebd0e1dff6881907f8f4c4aecef52fc386bf3ba61ea80a4",
+    "route": "completions",
+    "answer": "DCBD",
+    "input": 222,
+    "output": 3,
+    "ms": 6884,
+    "received": false
+  },
+  {
+    "id": "openbookqa/0/8/sham",
+    "key": "f6aa5a0d363792ec00cd77818d254b68a7c80503e572c6b15b8bd77e5ad53173",
+    "route": "completions",
+    "answer": "DCBD",
+    "input": 290,
+    "output": 3,
+    "ms": 4209,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/9/case",
+    "key": "f63dd3e837632a7fa4971362dca58a14fde149eb476b504849f7d4bb8cfd60a4",
+    "route": "completions",
+    "answer": "BDAB",
+    "input": 462,
+    "output": 3,
+    "ms": 7307,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/9/local",
+    "key": "9ec148fdb47cb0c6039156d01f00d4568873f840fec708b91179b35a36e23693",
+    "route": "completions",
+    "answer": "BDBA",
+    "input": 297,
+    "output": 3,
+    "ms": 4291,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/9/network",
+    "key": "619833cce73b0aed831d5272034e7e90263f638245ee519bf379d0aa0dfb01aa",
+    "route": "completions",
+    "answer": "BADC",
+    "input": 308,
+    "output": 3,
+    "ms": 3846,
+    "received": true
+  },
+  {
+    "id": "openbookqa/0/9/none",
+    "key": "ac0e7c46a522dcd71c3c3df14afdbc107249df664ee1c37870ac63daff707f78",
+    "route": "completions",
+    "answer": "BADC",
+    "input": 227,
+    "output": 3,
+    "ms": 2871,
+    "received": false
+  },
+  {
+    "id": "openbookqa/0/9/sham",
+    "key": "270b14790dc1a4762ee495b48ccc525d34c9220b6e0fa30a42b8ca0db3f7ad21",
+    "route": "completions",
+    "answer": "BDBA",
+    "input": 297,
+    "output": 3,
+    "ms": 3448,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/0/case",
+    "key": "379074b7077bdc1291fdf7d1a1499fae8a94802562d44aba8e1b244c1c06e49b",
+    "route": "messages",
+    "answer": "----",
+    "input": 424,
+    "output": 8,
+    "ms": 1478,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/0/local",
+    "key": "f3fd6ef75acd02131c8160f5f3b13b96827ebb58f2393e215ecc80810f19c8d9",
+    "route": "messages",
+    "answer": "DADB",
+    "input": 302,
+    "output": 8,
+    "ms": 2184,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/0/network",
+    "key": "0c073c8773541a62c000d81df587c661661210b0003a4118d240ad067156966b",
+    "route": "messages",
+    "answer": "DADA",
+    "input": 320,
+    "output": 9,
+    "ms": 1610,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/0/none",
+    "key": "68557a2d01d0ff486245c15841c907b190dd98320739802bf21b9e60f20de611",
+    "route": "messages",
+    "answer": "DDDA",
+    "input": 231,
+    "output": 9,
+    "ms": 1718,
+    "received": false
+  },
+  {
+    "id": "openbookqa/1/0/sham",
+    "key": "058e9ea60e2709935fea85eb802778af17fa4a72fe69f9c4484c0ab5efa75535",
+    "route": "messages",
+    "answer": "DADA",
+    "input": 306,
+    "output": 9,
+    "ms": 1597,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/1/case",
+    "key": "d410fdb0873c02085958f67d62037fdb52b4fe770c9109f35cbbde0b0366f4a3",
+    "route": "messages",
+    "answer": "CCCB",
+    "input": 320,
+    "output": 12,
+    "ms": 2363,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/1/local",
+    "key": "f98fb98949e4d89eebca2a5880ca7d6f0d3467ebd400f7c38c8392d87bb0cc8a",
+    "route": "messages",
+    "answer": "CCCB",
+    "input": 253,
+    "output": 12,
+    "ms": 1910,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/1/network",
+    "key": "d3475700af23218677151cf90525f1a79a402a61477377710c5a3c6d9cf5b436",
+    "route": "messages",
+    "answer": "CCCB",
+    "input": 268,
+    "output": 12,
+    "ms": 2217,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/1/none",
+    "key": "5f45b2a13626d0fb2a33fb14d7f322d4a096c7ccaa995ffa49ec3518d38e890b",
+    "route": "messages",
+    "answer": "CCCB",
+    "input": 188,
+    "output": 9,
+    "ms": 1650,
+    "received": false
+  },
+  {
+    "id": "openbookqa/1/1/sham",
+    "key": "d2088b95ac44648af43f76673ae29abc671b4edd208f70de0a393ff682892406",
+    "route": "messages",
+    "answer": "CCBD",
+    "input": 264,
+    "output": 7,
+    "ms": 1898,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/2/case",
+    "key": "cbb5c08d1c5db6b0b18df9b26339db7b45544b427e9dcaf7a8f2bb0be0d64bf5",
+    "route": "messages",
+    "answer": "BADC",
+    "input": 437,
+    "output": 7,
+    "ms": 1724,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/2/local",
+    "key": "fb02dcaa5de95c80e00d1ca3b55d44c37c8f754e97a78bcb424533aaf73c80b7",
+    "route": "messages",
+    "answer": "BADC",
+    "input": 332,
+    "output": 7,
+    "ms": 2225,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/2/network",
+    "key": "37249857f4aef4d2f1f34279f4c209eed1db6f44890b32e9ca9fb11a0276ff62",
+    "route": "messages",
+    "answer": "BADC",
+    "input": 326,
+    "output": 7,
+    "ms": 2166,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/2/none",
+    "key": "364794f70cc8da9a8b8db0be335e895f173ef1b7a214f310c6c2612f1d56998d",
+    "route": "messages",
+    "answer": "BADC",
+    "input": 253,
+    "output": 7,
+    "ms": 1641,
+    "received": false
+  },
+  {
+    "id": "openbookqa/1/2/sham",
+    "key": "7756845f0fc35db1efed58b52b260345eb26a670b71d12404577307d5d533ca2",
+    "route": "messages",
+    "answer": "BABB",
+    "input": 324,
+    "output": 12,
+    "ms": 2053,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/3/case",
+    "key": "5ffb647913e6f2cfd1af74868beb81bb9c1072a5d847f7d35941aebdbcbfd18e",
+    "route": "messages",
+    "answer": "CDCC",
+    "input": 428,
+    "output": 12,
+    "ms": 2025,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/3/local",
+    "key": "62642ce8da53c1703a0b5a740f57e4069cc1e0889bd520fdbe3682cdef639eff",
+    "route": "messages",
+    "answer": "CDAC",
+    "input": 340,
+    "output": 12,
+    "ms": 2288,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/3/network",
+    "key": "63c4f41d6e1b0737d48895ce35abf7692573259257a9eea105616d7c40176f15",
+    "route": "messages",
+    "answer": "CDAC",
+    "input": 344,
+    "output": 12,
+    "ms": 1955,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/3/none",
+    "key": "16df5077209f04670db8bc0a20e604176f500550c8037f7ecfa24c2a8e468569",
+    "route": "messages",
+    "answer": "CDCC",
+    "input": 270,
+    "output": 9,
+    "ms": 2116,
+    "received": false
+  },
+  {
+    "id": "openbookqa/1/3/sham",
+    "key": "ae9bf78e07ebf8aef7a3cfa528f07ed36e204ceadd2f397515f3385aa1f94b56",
+    "route": "messages",
+    "answer": "CDDC",
+    "input": 354,
+    "output": 8,
+    "ms": 2627,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/4/case",
+    "key": "daa397918e08cd6ee1f2195e9d296c9650142c9388f68238d8de86afb8210151",
+    "route": "messages",
+    "answer": "BABC",
+    "input": 379,
+    "output": 12,
+    "ms": 2915,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/4/local",
+    "key": "054f3b6ab7550cc769dc43ca1e19895c945dc0c7fc710665d264cd2af55d8828",
+    "route": "messages",
+    "answer": "BABC",
+    "input": 297,
+    "output": 12,
+    "ms": 2391,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/4/network",
+    "key": "078f21096e4aa728b69772aa26130cd3200a542ed29b87ccd25eec5127bf4bf7",
+    "route": "messages",
+    "answer": "BABC",
+    "input": 299,
+    "output": 12,
+    "ms": 2070,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/4/none",
+    "key": "8d687879028241e70cbd7fc7012d786fc4fa9178899a8b84debcda2e492a0908",
+    "route": "messages",
+    "answer": "AABD",
+    "input": 226,
+    "output": 8,
+    "ms": 1982,
+    "received": false
+  },
+  {
+    "id": "openbookqa/1/4/sham",
+    "key": "b5780028e0fe978e5d97b772a03b9cdb8a80c7c276ed7d547bf81c8662f34b81",
+    "route": "messages",
+    "answer": "BABC",
+    "input": 294,
+    "output": 12,
+    "ms": 2074,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/5/case",
+    "key": "0dabb71d1610a11a1227910a9d6439f377ae17bef1028b0f3c5340cf7b5b559b",
+    "route": "messages",
+    "answer": "BDAC",
+    "input": 422,
+    "output": 12,
+    "ms": 1550,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/5/local",
+    "key": "1f890e8dc55e5e18ff5b5267da33d7ebbe1d9c7e059badfe2e4d96582e2f814a",
+    "route": "messages",
+    "answer": "BDAC",
+    "input": 341,
+    "output": 12,
+    "ms": 2740,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/5/network",
+    "key": "e019003af2ea5ae2fbea48600756caa82615a4a0b3c034b9ea874905081a058d",
+    "route": "messages",
+    "answer": "BDAC",
+    "input": 344,
+    "output": 12,
+    "ms": 2335,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/5/none",
+    "key": "3c4f71867262a26ed7a6041e9d48dd87ff62ca76848488ba8a26ab9e48dfdfde",
+    "route": "messages",
+    "answer": "BDAC",
+    "input": 269,
+    "output": 9,
+    "ms": 2358,
+    "received": false
+  },
+  {
+    "id": "openbookqa/1/5/sham",
+    "key": "f2e34f35a3962e9b3b70bd24d2bce381b893c7fbf6eeb8a5285efcd8c133fe09",
+    "route": "messages",
+    "answer": "BDAC",
+    "input": 338,
+    "output": 12,
+    "ms": 2499,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/6/case",
+    "key": "f18dc67c610bc742ef8acd2d9b6a16e82dc8991cd103d6e7e0321a3450ccbba1",
+    "route": "messages",
+    "answer": "DABD",
+    "input": 375,
+    "output": 8,
+    "ms": 1834,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/6/local",
+    "key": "b0647cfc6124115539783e38b9328d14555d29faea2d81180c4d6538aa8bc76a",
+    "route": "messages",
+    "answer": "DCAA",
+    "input": 269,
+    "output": 12,
+    "ms": 2118,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/6/network",
+    "key": "c56386a7d2cd50c08e7f73aef6ad3c40f42c93f496e8897ba605fb5bf9b41cb1",
+    "route": "messages",
+    "answer": "DCCC",
+    "input": 288,
+    "output": 7,
+    "ms": 1714,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/6/none",
+    "key": "707a08913446e7622147d0252125ee8d32431e61a763d0452111ae7de8c3fb81",
+    "route": "messages",
+    "answer": "DCAA",
+    "input": 203,
+    "output": 9,
+    "ms": 1998,
+    "received": false
+  },
+  {
+    "id": "openbookqa/1/6/sham",
+    "key": "5e5867dc18208c02c76542bdffac5acc2ea296074408577dee7b2b8fedb018f9",
+    "route": "messages",
+    "answer": "DCAA",
+    "input": 281,
+    "output": 12,
+    "ms": 1812,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/7/case",
+    "key": "9e29069d05559a888b5448a41ae11eaec220e30e89853bf0c306a05d02b45359",
+    "route": "messages",
+    "answer": "DDCC",
+    "input": 449,
+    "output": 9,
+    "ms": 5688,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/7/local",
+    "key": "dc0aa6814d1d905d1841346bbdb5eba3524d098696b6affc1fe90b130eed6573",
+    "route": "messages",
+    "answer": "DBCC",
+    "input": 293,
+    "output": 9,
+    "ms": 2023,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/7/network",
+    "key": "09747f0006b117716c605eedd012feff8542bb0748c09308a88ece26e3d0c495",
+    "route": "messages",
+    "answer": "DDBC",
+    "input": 291,
+    "output": 9,
+    "ms": 2523,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/7/none",
+    "key": "3a625169655559d8f6399643e2278cbf0ee9668f60102febe8e0b1978ce6af7d",
+    "route": "messages",
+    "answer": "DDBC",
+    "input": 216,
+    "output": 9,
+    "ms": 1560,
+    "received": false
+  },
+  {
+    "id": "openbookqa/1/7/sham",
+    "key": "f3331e2c4f838514c73ad64dede8ef3b72566f5fc2bc23a99d56dbc9d7830fa3",
+    "route": "messages",
+    "answer": "DDBD",
+    "input": 293,
+    "output": 8,
+    "ms": 2217,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/8/case",
+    "key": "1599824469effa09511946edd880941faef671d5fb329c515187051420f8d8b3",
+    "route": "messages",
+    "answer": "CABD",
+    "input": 474,
+    "output": 8,
+    "ms": 2071,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/8/local",
+    "key": "b16f4129dd783ca54724c02075d923ead93445f5f82a79f350a5976fe1203a93",
+    "route": "messages",
+    "answer": "CABD",
+    "input": 281,
+    "output": 8,
+    "ms": 2602,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/8/network",
+    "key": "4d25f8bee75e7316888de1d389698cf1ce4200c6499d69c77c18fcb4085cd3b6",
+    "route": "messages",
+    "answer": "CABD",
+    "input": 280,
+    "output": 8,
+    "ms": 2125,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/8/none",
+    "key": "ac3a6647b31bef4821686ac26a071748a2a031714433f972c709917b93487c6c",
+    "route": "messages",
+    "answer": "CABD",
+    "input": 205,
+    "output": 8,
+    "ms": 1850,
+    "received": false
+  },
+  {
+    "id": "openbookqa/1/8/sham",
+    "key": "2c549fc7580c3d249042e078d78ec9206b335ca7dda1ea5a06b3b74503c10229",
+    "route": "messages",
+    "answer": "CABD",
+    "input": 289,
+    "output": 8,
+    "ms": 1820,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/9/case",
+    "key": "4ba86d79dd449041515e4c20fd647e349fbbd0154683b363bc58198482390a3c",
+    "route": "messages",
+    "answer": "DDDC",
+    "input": 452,
+    "output": 9,
+    "ms": 2474,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/9/local",
+    "key": "a4181779f69c43222f3475778f8bd5a04f69e6559991879bdcd0c7b5886bf44d",
+    "route": "messages",
+    "answer": "DDDC",
+    "input": 354,
+    "output": 9,
+    "ms": 1775,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/9/network",
+    "key": "a1b6fa2e1f237c74c79ffa7bd442ba78fd1aeca4407c2b83c771ac1e4d7e4547",
+    "route": "messages",
+    "answer": "DDBC",
+    "input": 362,
+    "output": 7,
+    "ms": 1533,
+    "received": true
+  },
+  {
+    "id": "openbookqa/1/9/none",
+    "key": "68a3f03c20102c6e1fd0ba5e897a0f498659fe72bc2dc0ed7811a8a06f07305d",
+    "route": "messages",
+    "answer": "DDAC",
+    "input": 283,
+    "output": 9,
+    "ms": 1594,
+    "received": false
+  },
+  {
+    "id": "openbookqa/1/9/sham",
+    "key": "fce4f926522530505aeea2c11cb59e8241384823ec6822b200faed0efcfb00c3",
+    "route": "messages",
+    "answer": "DDDC",
+    "input": 358,
+    "output": 9,
+    "ms": 1996,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/0/case",
+    "key": "0dc274e9e59882618a8feb3f0b78c5c3bff64effed4c9e76c3da88de4f5d22ec",
+    "route": "responses",
+    "answer": "DACC",
+    "input": 482,
+    "output": 9,
+    "ms": 1721,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/0/local",
+    "key": "9f5cf50ffa2ef8a9c5a1bdf68f09d3098214be8d88330a55de8703acbc0e33cb",
+    "route": "responses",
+    "answer": "DBDC",
+    "input": 370,
+    "output": 9,
+    "ms": 1027,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/0/network",
+    "key": "93aaf41a326c092b580c4ff8ea94f69f4f07e7484ae6d3b70687d411ce6e0ada",
+    "route": "responses",
+    "answer": "DBCA",
+    "input": 356,
+    "output": 9,
+    "ms": 984,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/0/none",
+    "key": "a4c078c847c044c7f18327fb5060bb6c24f7abdf2818ca8887492c45d68fc9d2",
+    "route": "responses",
+    "answer": "DACC",
+    "input": 276,
+    "output": 12,
+    "ms": 1158,
+    "received": false
+  },
+  {
+    "id": "openbookqa/2/0/sham",
+    "key": "94b0ed33837aef0ca4a51e18803e224a1ef3587ba6306c4047b5f268ccf016c5",
+    "route": "responses",
+    "answer": "DCBA",
+    "input": 351,
+    "output": 12,
+    "ms": 1942,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/1/case",
+    "key": "1f1a0bb9848fa909881bbe7981ee4db7c319f17f8020b36ca36e248b743e6fc2",
+    "route": "responses",
+    "answer": "DDAD",
+    "input": 369,
+    "output": 9,
+    "ms": 1038,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/1/local",
+    "key": "b3117902368231b557f04d143f8b1ea08dd9cb70b627b0dfa07af09767842f5b",
+    "route": "responses",
+    "answer": "DDAD",
+    "input": 285,
+    "output": 9,
+    "ms": 1023,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/1/network",
+    "key": "02e0f048eac970d841434c3bf1f88fa5198625c25d7181ac27dab2f8e287c634",
+    "route": "responses",
+    "answer": "DDAD",
+    "input": 286,
+    "output": 9,
+    "ms": 1231,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/1/none",
+    "key": "79216555d3cd1b0e73e8177121aa6d6ad21a246bc4bd59e1d70e53a9e9266a47",
+    "route": "responses",
+    "answer": "DDAD",
+    "input": 208,
+    "output": 12,
+    "ms": 1315,
+    "received": false
+  },
+  {
+    "id": "openbookqa/2/1/sham",
+    "key": "0c844b76c4935ab14288718ced45c9771ded29ef8b058b9e533b5ee7e46c6517",
+    "route": "responses",
+    "answer": "DDAD",
+    "input": 291,
+    "output": 9,
+    "ms": 1940,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/2/case",
+    "key": "7ccdb897bb64a665ff731f3b0560674147f4fe796e1260e78d3dff1b36bea6c9",
+    "route": "responses",
+    "answer": "----",
+    "input": 399,
+    "output": 20,
+    "ms": 1300,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/2/network",
+    "key": "22679bc8851307c11bf8b258eab1bb17fe774698cd57ca4f53071ac79b7021aa",
+    "route": "responses",
+    "answer": "BABB",
+    "input": 301,
+    "output": 9,
+    "ms": 1059,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/2/none",
+    "key": "346d3aabab0b9a257ba4e6067a43e0ae4bef09c856303329798d62e4cc06b2fa",
+    "route": "responses",
+    "answer": "BABD",
+    "input": 217,
+    "output": 9,
+    "ms": 1060,
+    "received": false
+  },
+  {
+    "id": "openbookqa/2/2/sham",
+    "key": "b8c829ffab6e42e6e77fd9e5f92dfab0ecd5f3b2d50ecc6cab3a4f257389893e",
+    "route": "responses",
+    "answer": "BABD",
+    "input": 302,
+    "output": 9,
+    "ms": 1027,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/3/case",
+    "key": "ae1201c0ee54a55d4eea5a30cf996f5db9a4c7289c51432f0839eb931fb43fa6",
+    "route": "responses",
+    "answer": "CCDB",
+    "input": 406,
+    "output": 12,
+    "ms": 1186,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/3/local",
+    "key": "c2018b364e474515650a7f400c3e669d0d18fc7759b00acd570f8949fb707760",
+    "route": "responses",
+    "answer": "CCDB",
+    "input": 305,
+    "output": 12,
+    "ms": 1043,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/3/network",
+    "key": "03d0406fb71aff8ac6ab9103d54b8da9aabfc9f3ffff28dd16bacd44e9736ac0",
+    "route": "responses",
+    "answer": "CCDB",
+    "input": 300,
+    "output": 12,
+    "ms": 1141,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/3/none",
+    "key": "213eb9586964835e27eccb9d932665a18e0d58ba67b0e4fdde4f004ec8b194db",
+    "route": "responses",
+    "answer": "CCDB",
+    "input": 231,
+    "output": 12,
+    "ms": 1134,
+    "received": false
+  },
+  {
+    "id": "openbookqa/2/3/sham",
+    "key": "37ce09d265b1e867b20dd8816501695e0dd270d741e108c23a02cb921a7ef638",
+    "route": "responses",
+    "answer": "CCDB",
+    "input": 305,
+    "output": 12,
+    "ms": 1944,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/4/case",
+    "key": "926d7f0621f1b774b1e33f16d0954cf4e09a80000dfd3fe9beafdbe454d2f2a6",
+    "route": "responses",
+    "answer": "CDBA",
+    "input": 360,
+    "output": 9,
+    "ms": 1082,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/4/local",
+    "key": "4b99bb4080d6f95fd382cea16a4f54e442305692e5c2489fee76c4812cfda3a4",
+    "route": "responses",
+    "answer": "CDBA",
+    "input": 270,
+    "output": 9,
+    "ms": 1281,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/4/network",
+    "key": "798901d889ffbde555c9c95461f0ecea9924227a7887aa69949f50e756e43ecb",
+    "route": "responses",
+    "answer": "CDBA",
+    "input": 277,
+    "output": 9,
+    "ms": 1175,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/4/none",
+    "key": "4b36ec2dc4ed10925ecdbd45d5d4bcc5acff18e710d762e0f90f492733c817fa",
+    "route": "responses",
+    "answer": "CDBA",
+    "input": 202,
+    "output": 9,
+    "ms": 1007,
+    "received": false
+  },
+  {
+    "id": "openbookqa/2/4/sham",
+    "key": "e83bd0ea95aa330c60757358e3b06fb8cc6394c26576978c8f59be4234c64e81",
+    "route": "responses",
+    "answer": "CDBA",
+    "input": 278,
+    "output": 12,
+    "ms": 1018,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/5/case",
+    "key": "7af322505b2e28d5c626ffbf0a428c0b32e02d9def0477c0db2d31e8d40272ce",
+    "route": "responses",
+    "answer": "ABAA",
+    "input": 424,
+    "output": 9,
+    "ms": 1545,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/5/local",
+    "key": "d9aeaef8302c956bc759d74f0e25f1a562e634a773a458b7c871facc89a5c90c",
+    "route": "responses",
+    "answer": "ACBA",
+    "input": 306,
+    "output": 12,
+    "ms": 1201,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/5/network",
+    "key": "465a6c39f81de3e259e6f3fe3ae265fe941125a279926153f5baf5846a16d695",
+    "route": "responses",
+    "answer": "ADBA",
+    "input": 307,
+    "output": 9,
+    "ms": 1560,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/5/none",
+    "key": "40d69ec51a30236036d5d96795cef1b901325af0f0c75d900d87e276289981ff",
+    "route": "responses",
+    "answer": "ABAA",
+    "input": 231,
+    "output": 9,
+    "ms": 1850,
+    "received": false
+  },
+  {
+    "id": "openbookqa/2/5/sham",
+    "key": "d56ae2e6cf0c30c305cc4b9b1ff50f3a382a09eb12060c326e3dbbbccca7b0f8",
+    "route": "responses",
+    "answer": "ACBA",
+    "input": 306,
+    "output": 12,
+    "ms": 1989,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/6/case",
+    "key": "f117057b9fc9eb2dbfb163b652eec2118a9000dee4ca27ab1a7db40903a139ad",
+    "route": "responses",
+    "answer": "ACAA",
+    "input": 384,
+    "output": 12,
+    "ms": 1166,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/6/local",
+    "key": "dc4089a5dac68ac3fdebc0ccb75e3c81a2a3a5a077ca35102ac902066c68eaf8",
+    "route": "responses",
+    "answer": "ACAA",
+    "input": 294,
+    "output": 9,
+    "ms": 1012,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/6/network",
+    "key": "819a9464bf5aa6abf9d8f650821f3028728b3733ff96017b8e0a4f10ce1d66b3",
+    "route": "responses",
+    "answer": "ABAA",
+    "input": 298,
+    "output": 9,
+    "ms": 1090,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/6/none",
+    "key": "fdf1177e5cb86df914d2395df052a402504ee1f6518d228fd8b9f87dbeef4165",
+    "route": "responses",
+    "answer": "ACAA",
+    "input": 219,
+    "output": 12,
+    "ms": 1723,
+    "received": false
+  },
+  {
+    "id": "openbookqa/2/6/sham",
+    "key": "526303e7b37642015d4c0caa5245620809c8d80550eabf0022bfeacdf554bcb1",
+    "route": "responses",
+    "answer": "ACAD",
+    "input": 305,
+    "output": 12,
+    "ms": 1945,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/7/case",
+    "key": "c40ac485469c623b3af7d92c6812ae6212f5baf23b7eddf4e36502a7907c8785",
+    "route": "responses",
+    "answer": "BBDB",
+    "input": 360,
+    "output": 9,
+    "ms": 1100,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/7/local",
+    "key": "f38be827cfed313cdaf561e31490aa6da5ca4c00e86118410b6e428269eac961",
+    "route": "responses",
+    "answer": "ABDB",
+    "input": 263,
+    "output": 12,
+    "ms": 1788,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/7/network",
+    "key": "6951d7da33efdf4df07e5ebe36c4b43cdfdfbe2dc2e03f451b8cfdd7426be4f5",
+    "route": "responses",
+    "answer": "BBDB",
+    "input": 257,
+    "output": 9,
+    "ms": 1062,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/7/none",
+    "key": "69199be6938cf936d4fdbb391081bb42f71fcbd3b20e18f0d301caf29c91828c",
+    "route": "responses",
+    "answer": "BBDB",
+    "input": 181,
+    "output": 12,
+    "ms": 2459,
+    "received": false
+  },
+  {
+    "id": "openbookqa/2/7/sham",
+    "key": "b768c250cb22bcb88ce9034ca55030c60f26f915674462ec969923c98a8e7ae1",
+    "route": "responses",
+    "answer": "ABDB",
+    "input": 254,
+    "output": 9,
+    "ms": 1089,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/8/case",
+    "key": "d692250aefaba482cae502432c1013b8b9a089c76ade21c8e5cf9b49c2c0f612",
+    "route": "responses",
+    "answer": "ABAA",
+    "input": 400,
+    "output": 9,
+    "ms": 2115,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/8/local",
+    "key": "35385ed66cc2cc5040cc7340f0883f321f6e644089a251dbcb24e1e1aac542a4",
+    "route": "responses",
+    "answer": "ABAA",
+    "input": 289,
+    "output": 9,
+    "ms": 1098,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/8/network",
+    "key": "1ac638c58794d80d54fbbf891d2db87e96d2acf96deb6df2c6c1eeae765614d2",
+    "route": "responses",
+    "answer": "ABAA",
+    "input": 278,
+    "output": 9,
+    "ms": 1057,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/8/none",
+    "key": "8b54ce789280704d44f01d58744796f3865d1ec834e3863f4f8e407d01e3b8ca",
+    "route": "responses",
+    "answer": "ABAA",
+    "input": 203,
+    "output": 9,
+    "ms": 1024,
+    "received": false
+  },
+  {
+    "id": "openbookqa/2/8/sham",
+    "key": "05ccfcbacc5e014903501532f92b03a207e1c9d3fce61e49a6d8e48c30d7b2aa",
+    "route": "responses",
+    "answer": "ABAA",
+    "input": 280,
+    "output": 9,
+    "ms": 2005,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/9/case",
+    "key": "e3a9f1fadbdf9310a1dfec6f3db24123679c7114ed3104b61845d53401f46005",
+    "route": "responses",
+    "answer": "DBDC",
+    "input": 340,
+    "output": 9,
+    "ms": 2074,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/9/local",
+    "key": "0371013c4f9425291e5c9269232a51b08c679a4b0b30b40e5823b49ad3867b99",
+    "route": "responses",
+    "answer": "ADBC",
+    "input": 272,
+    "output": 9,
+    "ms": 1270,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/9/network",
+    "key": "4f97e3e68481d4b4b2f5710af0c1edc770340bba70ea96861884d8e56e8f0f99",
+    "route": "responses",
+    "answer": "DBDC",
+    "input": 270,
+    "output": 9,
+    "ms": 987,
+    "received": true
+  },
+  {
+    "id": "openbookqa/2/9/none",
+    "key": "6974b0637e610d170cd84daf719a4bbe844672cc13a8bee6c0feba9231722d07",
+    "route": "responses",
+    "answer": "DBDC",
+    "input": 195,
+    "output": 9,
+    "ms": 1990,
+    "received": false
+  },
+  {
+    "id": "openbookqa/2/9/sham",
+    "key": "9dc9d6f24e443807c6323ad077af6beb1c915d2286effc2662678a21fb363134",
+    "route": "responses",
+    "answer": "DBDC",
+    "input": 268,
+    "output": 9,
+    "ms": 1039,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/0/case",
+    "key": "64fa6a2ce284ca3d17944a3d2e7f86c121bbf88a7b45a7aecec5f272e9b171ff",
+    "route": "native",
+    "answer": "DAAA",
+    "input": 11344,
+    "output": 6,
+    "ms": 7705,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/0/local",
+    "key": "d96a26a5bdecefb446a58676455694dec7f6e5c519af8327fc0c360a73292330",
+    "route": "native",
+    "answer": "DAAA",
+    "input": 11277,
+    "output": 6,
+    "ms": 11236,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/0/network",
+    "key": "ba2d152d759e26f864139c002c56d926cdefad80aceddad07ed43a6f9e5ebf90",
+    "route": "native",
+    "answer": "DAAA",
+    "input": 11277,
+    "output": 6,
+    "ms": 7780,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/0/none",
+    "key": "514fb996cf7603f2e5539f26f1366ddbfa5456f5bda6d498bf85308714ad5935",
+    "route": "native",
+    "answer": "DAAA",
+    "input": 11205,
+    "output": 6,
+    "ms": 15644,
+    "received": false
+  },
+  {
+    "id": "openbookqa/3/0/sham",
+    "key": "7d2a35a52189b00e0135dd0dc1132b860f481053f0af57e87ec9d0e87658a1e3",
+    "route": "native",
+    "answer": "DAAA",
+    "input": 11275,
+    "output": 6,
+    "ms": 10015,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/1/case",
+    "key": "8ebeb6a2bba1da5ee608915b34382f225f60349a0ce21e2222f4ec2aa54ca5a3",
+    "route": "native",
+    "answer": "AACB",
+    "input": 11377,
+    "output": 6,
+    "ms": 10003,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/1/local",
+    "key": "f3902b5e780522fad05dca924fa5c2fb9741fe43a5fab7c19662a9e13ed10eb8",
+    "route": "native",
+    "answer": "AACB",
+    "input": 11294,
+    "output": 6,
+    "ms": 10737,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/1/network",
+    "key": "b27ccfb2e676d1371bad0d85c6a3ecaa2cd61f3feac7c4b2cf38c11c1a5151d3",
+    "route": "native",
+    "answer": "AACB",
+    "input": 11288,
+    "output": 6,
+    "ms": 11933,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/1/none",
+    "key": "33fc5bff010e7983d0e2dbf5e159edc7f0b493b29c580e9cfee53956e32b33b3",
+    "route": "native",
+    "answer": "AACB",
+    "input": 11213,
+    "output": 6,
+    "ms": 13033,
+    "received": false
+  },
+  {
+    "id": "openbookqa/3/1/sham",
+    "key": "fb4ec4f88247571b756aeed1f3aad671a0bdf8c6e5a0196dbf2996b334a1bc35",
+    "route": "native",
+    "answer": "AACB",
+    "input": 11299,
+    "output": 6,
+    "ms": 12232,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/2/case",
+    "key": "58f97ec29925dc66d5cf2bd5c34a6253bd51b1ec05309ab3dd6fb84c01788823",
+    "route": "native",
+    "answer": "ADBB",
+    "input": 11377,
+    "output": 6,
+    "ms": 10824,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/2/local",
+    "key": "64374ccb647b9ce2fff907bc6de637e3810f759e8f5be9de150b408e0b732f56",
+    "route": "native",
+    "answer": "ADBB",
+    "input": 11282,
+    "output": 6,
+    "ms": 9834,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/2/network",
+    "key": "a21900b7fe45be2ce2fc5b53fd481fcaefdbbe04c6d44623b4bbe9609ce1269a",
+    "route": "native",
+    "answer": "ADBB",
+    "input": 11281,
+    "output": 6,
+    "ms": 8243,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/2/none",
+    "key": "fce9768cf89e83ea3e3707988f9112cea43f7b0e92a41f9caaea3c8459c1a168",
+    "route": "native",
+    "answer": "ADBB",
+    "input": 11208,
+    "output": 6,
+    "ms": 9254,
+    "received": false
+  },
+  {
+    "id": "openbookqa/3/2/sham",
+    "key": "8f7814e98e13937ab6246e5089cdecfc1c2f4f653848dce751fd7c0f640322b8",
+    "route": "native",
+    "answer": "ADBB",
+    "input": 11276,
+    "output": 6,
+    "ms": 10532,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/3/case",
+    "key": "18331aae143b191afa44e69e2bee234ffb1c9d4a2021a6ece95f6b0d8ae94b4f",
+    "route": "native",
+    "answer": "BACB",
+    "input": 11356,
+    "output": 6,
+    "ms": 11142,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/3/local",
+    "key": "c53dfdc47ed0dea74b6acde016d1691c21311d05192c7a8bd74acf0386dc7868",
+    "route": "native",
+    "answer": "BACB",
+    "input": 11284,
+    "output": 6,
+    "ms": 9733,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/3/network",
+    "key": "f10caf17f0f017087033dc98c20b18a2b2d67468561a4fa0459a498a8e3cfc0e",
+    "route": "native",
+    "answer": "BACB",
+    "input": 11288,
+    "output": 6,
+    "ms": 10648,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/3/none",
+    "key": "5c5829db750e6434bc60267fe2544f23e590a67e9b341de10b0662c30393fd57",
+    "route": "native",
+    "answer": "BACB",
+    "input": 11211,
+    "output": 6,
+    "ms": 11676,
+    "received": false
+  },
+  {
+    "id": "openbookqa/3/3/sham",
+    "key": "9f927120b543c5b69137798b784d64b95a82cdd1ced264ee82164eb786b61b26",
+    "route": "native",
+    "answer": "BACB",
+    "input": 11285,
+    "output": 6,
+    "ms": 13580,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/4/case",
+    "key": "29d1062bbc5bf5b4d02bf258b2b8074ec35d985418321e307affcd4cdf28cb21",
+    "route": "native",
+    "answer": "DACA",
+    "input": 11361,
+    "output": 6,
+    "ms": 15519,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/4/local",
+    "key": "e273e5f1c3cff07d19387f6398d58ea3ca46d6963bf761c222b85688cac2efed",
+    "route": "native",
+    "answer": "DACA",
+    "input": 11280,
+    "output": 6,
+    "ms": 13342,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/4/network",
+    "key": "c0df5728915c5dfbe04e5fb50d606fb67b733bc5c065cc43a4270fbf0ef6f556",
+    "route": "native",
+    "answer": "DACA",
+    "input": 11276,
+    "output": 6,
+    "ms": 9791,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/4/none",
+    "key": "04d66bf2e821adedf06e7d816c3c218c396473041771b8ff2c39337972d1a1a7",
+    "route": "native",
+    "answer": "DACA",
+    "input": 11201,
+    "output": 6,
+    "ms": 15680,
+    "received": false
+  },
+  {
+    "id": "openbookqa/3/4/sham",
+    "key": "4c9ff2301f84a27cc1fb2bf41ef664cd00929926df028e56636b1083acfaa08f",
+    "route": "native",
+    "answer": "DACA",
+    "input": 11281,
+    "output": 6,
+    "ms": 10296,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/5/case",
+    "key": "4066d217c823a1fce8f91423f90eba359107b50e2cf008ebdb62354b11ee567a",
+    "route": "native",
+    "answer": "BAAB",
+    "input": 11376,
+    "output": 6,
+    "ms": 10120,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/5/local",
+    "key": "174b984a95bcd48620e11c4b729aa37ca81172ca73b7f2dafe42335bee4067d1",
+    "route": "native",
+    "answer": "BAAB",
+    "input": 11274,
+    "output": 6,
+    "ms": 7830,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/5/network",
+    "key": "c50764944427391419c9d91d16d2b6ef49d09463be4e2651edfa71b233fcdfce",
+    "route": "native",
+    "answer": "BAAB",
+    "input": 11271,
+    "output": 6,
+    "ms": 16519,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/5/none",
+    "key": "73a6882c39aef4e4d5fe9f5bacf28503618685947d4313efafab128f1cc3a424",
+    "route": "native",
+    "answer": "BAAB",
+    "input": 11198,
+    "output": 6,
+    "ms": 9648,
+    "received": false
+  },
+  {
+    "id": "openbookqa/3/5/sham",
+    "key": "b05c669bcae19442b2482deb9d3a2b54e041d080ed04ef334c03b0ddb5f6c984",
+    "route": "native",
+    "answer": "BAAB",
+    "input": 11270,
+    "output": 6,
+    "ms": 11032,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/6/case",
+    "key": "27829cb6e864012088a32daf3277e27fd3a166b4d3e3018a20abfa97124df9df",
+    "route": "native",
+    "answer": "ACBC",
+    "input": 11332,
+    "output": 6,
+    "ms": 9615,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/6/local",
+    "key": "18fe8de14b3aa18a98adbffb133331c5892fd0e9cec08020f66abfb454f9a7b8",
+    "route": "native",
+    "answer": "ACBC",
+    "input": 11243,
+    "output": 6,
+    "ms": 11862,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/6/network",
+    "key": "e7f164c46255f86be92cd49a7646df08cb01b1ac5f2e799281efc68094802ac5",
+    "route": "native",
+    "answer": "ACBC",
+    "input": 11249,
+    "output": 6,
+    "ms": 12587,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/6/none",
+    "key": "541426109702b0fa996079ecee47013e871cb9ec5794636ad4f680a767372a0e",
+    "route": "native",
+    "answer": "ACBC",
+    "input": 11173,
+    "output": 6,
+    "ms": 12425,
+    "received": false
+  },
+  {
+    "id": "openbookqa/3/6/sham",
+    "key": "23cfff84b1ec1346fb94154e0489c32473ba24587a560ae4e6f1877c9f4e1da0",
+    "route": "native",
+    "answer": "ACBC",
+    "input": 11246,
+    "output": 6,
+    "ms": 10116,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/7/case",
+    "key": "5428824922e90d873bae5dff86dfe8c7620cd07a7cea8ab5905099242eed9de8",
+    "route": "native",
+    "answer": "CACA",
+    "input": 11380,
+    "output": 6,
+    "ms": 9822,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/7/local",
+    "key": "ee73669c79ba7be857bf78fa1b2f27f08b96b533302041910ad349cff915cf16",
+    "route": "native",
+    "answer": "CACA",
+    "input": 11293,
+    "output": 6,
+    "ms": 15933,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/7/network",
+    "key": "15af8c49f7e2091b253860ed3e549f9e1136ef4306a51986fc7713610500991d",
+    "route": "native",
+    "answer": "CACA",
+    "input": 11293,
+    "output": 6,
+    "ms": 13492,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/7/none",
+    "key": "65708477b9f4d4cf7f40027dd83d749686cac9407f4ca7043a82d1b2eed6265a",
+    "route": "native",
+    "answer": "CACA",
+    "input": 11221,
+    "output": 6,
+    "ms": 9848,
+    "received": false
+  },
+  {
+    "id": "openbookqa/3/7/sham",
+    "key": "6bfdf85874904464080c5134aef88db2f1a9de0a7458b62a397d1911760ced88",
+    "route": "native",
+    "answer": "CACA",
+    "input": 11314,
+    "output": 6,
+    "ms": 10193,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/8/case",
+    "key": "865821f9c98f8cd8d9218ab807531c04917ffadd473c139d0294275c159d35f7",
+    "route": "native",
+    "answer": "DCDD",
+    "input": 11380,
+    "output": 6,
+    "ms": 9383,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/8/local",
+    "key": "58a7ae0fc8eab70c4aeaab593a7792dd101179e01485aa5b07c912b5d3272fa9",
+    "route": "native",
+    "answer": "DCDD",
+    "input": 11295,
+    "output": 6,
+    "ms": 9782,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/8/network",
+    "key": "413f3d885ef97aca142111f66df28b9f4728288e462e87fa85b3aba549dd577b",
+    "route": "native",
+    "answer": "DCDD",
+    "input": 11293,
+    "output": 6,
+    "ms": 8850,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/8/none",
+    "key": "f22c0067fe29d1e1452e1c86f12ac59448472dab1f53f2cf1a4326890b7aadb4",
+    "route": "native",
+    "answer": "DCDD",
+    "input": 11219,
+    "output": 6,
+    "ms": 9412,
+    "received": false
+  },
+  {
+    "id": "openbookqa/3/8/sham",
+    "key": "56d90c13501f3dfc6f0a5512974b769c0c27c95051ea5efacd3a17f63cbdd522",
+    "route": "native",
+    "answer": "DCDD",
+    "input": 11288,
+    "output": 6,
+    "ms": 10409,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/9/case",
+    "key": "3983d0d93d72960613a7a05b7903ae0bf8a91582edf0da2bd8692ef5fa2da423",
+    "route": "native",
+    "answer": "DDCD",
+    "input": 11363,
+    "output": 6,
+    "ms": 11068,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/9/local",
+    "key": "597b588e9e6b461d25767b8b54b9000a948516a19638e8f3fbb2f7bebf551d52",
+    "route": "native",
+    "answer": "DDCD",
+    "input": 11273,
+    "output": 6,
+    "ms": 14527,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/9/network",
+    "key": "49f25de3d4709eb2a64b30ae848e36910c5e7f737aaab2034f3d1620262ef6f2",
+    "route": "native",
+    "answer": "DDCD",
+    "input": 11277,
+    "output": 6,
+    "ms": 10489,
+    "received": true
+  },
+  {
+    "id": "openbookqa/3/9/none",
+    "key": "5fb43205b11ac0bb86cf42615752783c16c3b44132d2c71bf6e468eae95b7fdc",
+    "route": "native",
+    "answer": "DDCD",
+    "input": 11198,
+    "output": 6,
+    "ms": 9922,
+    "received": false
+  },
+  {
+    "id": "openbookqa/3/9/sham",
+    "key": "af8f70c0d98cca482f074b050723a0a8a038516332daf1463a65c1e86fc1c9b0",
+    "route": "native",
+    "answer": "DDCD",
+    "input": 11273,
+    "output": 6,
+    "ms": 9202,
+    "received": true
+  }
+]

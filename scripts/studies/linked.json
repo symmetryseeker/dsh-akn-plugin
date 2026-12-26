@@ -1,0 +1,249 @@
+{
+  "chronicle": {
+    "components": [
+      {
+        "blockId": "chronicle/ai2_arc/0/0",
+        "members": [
+          "chronicle/ai2_arc/0/0",
+          "chronicle/ai2_arc/0/1",
+          "chronicle/ai2_arc/0/2",
+          "chronicle/ai2_arc/0/3",
+          "chronicle/ai2_arc/0/4",
+          "chronicle/ai2_arc/0/5",
+          "chronicle/ai2_arc/0/6",
+          "chronicle/ai2_arc/0/7",
+          "chronicle/ai2_arc/0/8",
+          "chronicle/ai2_arc/0/9",
+          "chronicle/ai2_arc/1/0",
+          "chronicle/ai2_arc/1/1",
+          "chronicle/ai2_arc/1/2",
+          "chronicle/ai2_arc/1/3",
+          "chronicle/ai2_arc/1/4",
+          "chronicle/ai2_arc/1/5",
+          "chronicle/ai2_arc/1/6",
+          "chronicle/ai2_arc/1/7",
+          "chronicle/ai2_arc/1/8",
+          "chronicle/ai2_arc/1/9",
+          "chronicle/ai2_arc/2/0",
+          "chronicle/ai2_arc/2/1",
+          "chronicle/ai2_arc/2/2",
+          "chronicle/ai2_arc/2/3",
+          "chronicle/ai2_arc/2/4",
+          "chronicle/ai2_arc/2/5",
+          "chronicle/ai2_arc/2/6",
+          "chronicle/ai2_arc/2/7",
+          "chronicle/ai2_arc/2/8",
+          "chronicle/ai2_arc/2/9",
+          "chronicle/ai2_arc/3/0",
+          "chronicle/ai2_arc/3/1",
+          "chronicle/ai2_arc/3/2",
+          "chronicle/ai2_arc/3/3",
+          "chronicle/ai2_arc/3/4",
+          "chronicle/ai2_arc/3/5",
+          "chronicle/ai2_arc/3/6",
+          "chronicle/ai2_arc/3/7",
+          "chronicle/ai2_arc/3/8",
+          "chronicle/ai2_arc/3/9"
+        ],
+        "corrected": 8,
+        "regressed": 4,
+        "extraCost": 0,
+        "hardFailure": false
+      },
+      {
+        "blockId": "chronicle/openbookqa/0/0",
+        "members": [
+          "chronicle/openbookqa/0/0",
+          "chronicle/openbookqa/0/1",
+          "chronicle/openbookqa/0/2",
+          "chronicle/openbookqa/0/3",
+          "chronicle/openbookqa/0/4",
+          "chronicle/openbookqa/0/5",
+          "chronicle/openbookqa/0/6",
+          "chronicle/openbookqa/0/7",
+          "chronicle/openbookqa/0/8",
+          "chronicle/openbookqa/0/9",
+          "chronicle/openbookqa/1/0",
+          "chronicle/openbookqa/1/1",
+          "chronicle/openbookqa/1/2",
+          "chronicle/openbookqa/1/3",
+          "chronicle/openbookqa/1/4",
+          "chronicle/openbookqa/1/5",
+          "chronicle/openbookqa/1/6",
+          "chronicle/openbookqa/1/7",
+          "chronicle/openbookqa/1/8",
+          "chronicle/openbookqa/1/9",
+          "chronicle/openbookqa/2/0",
+          "chronicle/openbookqa/2/1",
+          "chronicle/openbookqa/2/2",
+          "chronicle/openbookqa/2/3",
+          "chronicle/openbookqa/2/4",
+          "chronicle/openbookqa/2/5",
+          "chronicle/openbookqa/2/6",
+          "chronicle/openbookqa/2/7",
+          "chronicle/openbookqa/2/8",
+          "chronicle/openbookqa/2/9",
+          "chronicle/openbookqa/3/0",
+          "chronicle/openbookqa/3/1",
+          "chronicle/openbookqa/3/2",
+          "chronicle/openbookqa/3/3",
+          "chronicle/openbookqa/3/4",
+          "chronicle/openbookqa/3/5",
+          "chronicle/openbookqa/3/6",
+          "chronicle/openbookqa/3/7",
+          "chronicle/openbookqa/3/8",
+          "chronicle/openbookqa/3/9"
+        ],
+        "corrected": 6,
+        "regressed": 10,
+        "extraCost": 0,
+        "hardFailure": false
+      }
+    ],
+    "sensitivity": [
+      {
+        "regression": 1,
+        "decision": "shadow",
+        "ungrouped": {
+          "decision": "shadow",
+          "net": 0,
+          "worstLeaveOneOut": -3
+        },
+        "grouped": {
+          "decision": "shadow",
+          "net": 0,
+          "worstLeaveOneOut": -4
+        }
+      },
+      {
+        "regression": 1.5,
+        "decision": "rollback",
+        "ungrouped": {
+          "decision": "rollback",
+          "net": -7,
+          "worstLeaveOneOut": -10
+        },
+        "grouped": {
+          "decision": "rollback",
+          "net": -7,
+          "worstLeaveOneOut": -9
+        }
+      },
+      {
+        "regression": 2,
+        "decision": "rollback",
+        "ungrouped": {
+          "decision": "rollback",
+          "net": -14,
+          "worstLeaveOneOut": -17
+        },
+        "grouped": {
+          "decision": "rollback",
+          "net": -14,
+          "worstLeaveOneOut": -14
+        }
+      }
+    ]
+  },
+  "intent": {
+    "components": [
+      {
+        "blockId": "intent/banking77/0/0",
+        "members": [
+          "intent/banking77/0/0",
+          "intent/banking77/0/1",
+          "intent/banking77/0/2",
+          "intent/banking77/0/3",
+          "intent/banking77/0/4",
+          "intent/banking77/0/5",
+          "intent/banking77/0/6",
+          "intent/banking77/0/7",
+          "intent/banking77/0/8",
+          "intent/banking77/0/9",
+          "intent/banking77/0/10",
+          "intent/banking77/1/0",
+          "intent/banking77/1/1",
+          "intent/banking77/1/2",
+          "intent/banking77/1/3",
+          "intent/banking77/1/4",
+          "intent/banking77/1/5",
+          "intent/banking77/1/6",
+          "intent/banking77/1/7",
+          "intent/banking77/1/8",
+          "intent/banking77/1/9",
+          "intent/banking77/1/10",
+          "intent/banking77/2/0",
+          "intent/banking77/2/1",
+          "intent/banking77/2/2",
+          "intent/banking77/2/3",
+          "intent/banking77/2/4",
+          "intent/banking77/2/5",
+          "intent/banking77/2/6",
+          "intent/banking77/2/7",
+          "intent/banking77/2/8",
+          "intent/banking77/2/9",
+          "intent/banking77/2/10",
+          "intent/banking77/3/0",
+          "intent/banking77/3/1",
+          "intent/banking77/3/2",
+          "intent/banking77/3/3",
+          "intent/banking77/3/4",
+          "intent/banking77/3/5",
+          "intent/banking77/3/6",
+          "intent/banking77/3/7",
+          "intent/banking77/3/8",
+          "intent/banking77/3/9",
+          "intent/banking77/3/10"
+        ],
+        "corrected": 39,
+        "regressed": 26,
+        "extraCost": 0,
+        "hardFailure": false
+      }
+    ],
+    "sensitivity": [
+      {
+        "regression": 1,
+        "decision": "shadow",
+        "ungrouped": {
+          "decision": "eligible",
+          "net": 13,
+          "worstLeaveOneOut": 9
+        },
+        "grouped": {
+          "decision": "shadow",
+          "net": 13,
+          "worstLeaveOneOut": null
+        }
+      },
+      {
+        "regression": 1.5,
+        "decision": "shadow",
+        "ungrouped": {
+          "decision": "shadow",
+          "net": 0,
+          "worstLeaveOneOut": -4
+        },
+        "grouped": {
+          "decision": "shadow",
+          "net": 0,
+          "worstLeaveOneOut": null
+        }
+      },
+      {
+        "regression": 2,
+        "decision": "rollback",
+        "ungrouped": {
+          "decision": "rollback",
+          "net": -13,
+          "worstLeaveOneOut": -17
+        },
+        "grouped": {
+          "decision": "rollback",
+          "net": -13,
+          "worstLeaveOneOut": null
+        }
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 import {appendFileSync} from 'node:fs'
 import assert from 'node:assert/strict'
-import {models,hosts,hash,supportJobs,parseCodes,root,lines,path,input,data} from './design.mjs'
+import {models,hosts,hash,supportJobs,parseCodes,root,lines,path,input} from './design.mjs'
 import * as tr from '../coevolution/transport.mjs'
 import * as bridge from '../science/hosts.mjs'
 
