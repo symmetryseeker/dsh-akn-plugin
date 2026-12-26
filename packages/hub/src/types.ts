@@ -21,6 +21,7 @@ export interface IngestedContribution {
 export type HubGenerality = 'universal' | 'domain' | 'scene_specific'
 
 export interface HubSearchQuery {
+  context?: NonNullable<import('@aen/protocol').SearchRequest['context']>
   query?: string
   taskFamilies?: string[]
   modelProvider?: string
@@ -33,7 +34,7 @@ export interface HubSearchQuery {
   maxRiskClass?: 'read_only' | 'reversible_write' | 'external_write' | 'destructive'
   maxMeanCostUsd?: number
   maxP95LatencyMs?: number
-  /** 通用性轴过滤（universal 优先）：仅返回 generality ≥ 该值 的经验。 */
+  /** Filter by verified transfer evidence only. */
   minGenerality?: HubGenerality
   limit?: number
 }

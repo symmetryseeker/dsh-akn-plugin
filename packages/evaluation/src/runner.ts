@@ -1,5 +1,6 @@
 import {
   canonicalJson,
+  assertBenchmarkCriteria,
   finalizeProtocolObject,
   sha256,
   toObjectRef,
@@ -10,6 +11,7 @@ import {
   type RunObservation,
 } from '@aen/protocol'
 import { LocalEvidenceStore } from '@aen/local-store'
+import { assertAbsIfDeclared } from './abs.js'
 import { aggregateExperiment } from './aggregate.js'
 import { factorialCoverage } from './coverage.js'
 import {
@@ -81,6 +83,10 @@ export async function runEvaluationMatrix(
   const benchmarks = plan.benchmarkSelectors.map((selector) => ({ selector, task: benchmark(store, selector) }))
   if (new Set(benchmarks.map(({ task }) => task.digest)).size !== benchmarks.length) {
     throw new Error('benchmarkSelectors resolve to duplicate BenchmarkTask revisions')
+  }
+  for (const { task } of benchmarks) {
+    assertBenchmarkCriteria(task)
+    assertAbsIfDeclared(task, digest => store.getByDigest(digest), driver.executionMode !== 'synthetic_test')
   }
   for (const cell of plan.cells) {
     const manifest = store.getByDigest(cell.harnessManifestDigest)

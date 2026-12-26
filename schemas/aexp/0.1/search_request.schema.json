@@ -471,6 +471,22 @@
             }
           ]
         },
+        "minGenerality": {
+          "anyOf": [
+            {
+              "const": "universal",
+              "type": "string"
+            },
+            {
+              "const": "domain",
+              "type": "string"
+            },
+            {
+              "const": "scene_specific",
+              "type": "string"
+            }
+          ]
+        },
         "maxMeanCostUsd": {
           "minimum": 0,
           "type": "number"

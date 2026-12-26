@@ -1,8 +1,8 @@
 /**
- * run-smoke.mjs — SWE-bench 2×2×2 端到端冒烟
+ * run-smoke.mjs — SWE-bench 1×1×1 端到端冒烟
  * ============================================
  * 建立 SWE-bench 风格 BenchmarkTask + HarnessManifest + 通用验证经验，
- * 跑 baseline vs experience_applied 的 2×2×2，打印 uplift aggregate。
+ * 跑 baseline vs experience_applied 的 1×1×1，打印 uplift aggregate。
  *
  * 用法:
  *   node benchmarks/swebench/run-smoke.mjs [storePath]
@@ -164,7 +164,7 @@ function buildMatrix(benchmark, manifest, experience) {
     mutability: 'versioned',
   }
   return {
-    experimentId: 'swebench-2x2x2-smoke',
+    experimentId: 'swebench-single-cell-smoke',
     benchmarkSelectors: [benchmark.benchmarkId],
     cells: [
       {
@@ -213,7 +213,7 @@ const instance = {
   PASS_TO_PASS: [],
 }
 
-const { benchmark, grader } = buildBenchmark(instance)
+const { benchmark, grader } = buildBenchmark(instance, { sourceFamily: 'mathematics', distance: 'D3' })
 const manifest = buildHarnessManifest()
 const trace = buildTraceEvidence()
 const traceRef = { objectType: 'trace_evidence', refId: trace.evidenceId, digest: trace.digest }

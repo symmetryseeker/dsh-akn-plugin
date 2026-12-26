@@ -1,33 +1,19 @@
-# SWE-bench / METR → AEN 接入
+# SWE-bench 接入与边界
 
-把社区标准任务集（SWE-bench、METR 等）接入 AEN，作为**可复现的 H3 transfer 评测**基准：
+`adapter.mjs` 将输入实例转换成 [ABS T01](../../spec/ABS-0.1.md) 软件工程任务，数据集名保存在元数据中。默认生成 B0 回归草稿。仅在提供源任务族与迁移距离时生成迁移草稿。转换器不会代替人工审查。
 
-- **`adapter.mjs`** — SWE-bench 实例（JSONL）→ AEN `BenchmarkTask`（`suiteKind: 'transfer'`）写入本地证据库
-- **`driver.mjs`** — 参考 `EvaluationDriver`：baseline（无经验）vs treatment（注入 AEN 经验），产出 `RunObservation`
-- **`matrix.json`** — 预注册 2×2×2 矩阵（baseline cell + experience_applied cell）
-- **`run-smoke.mjs`** — 端到端冒烟：建任务 → `aen evaluate` → 打印 uplift aggregate
-
-## 为什么这是"价值证明"的关键路径
-
-SWE-bench 是社区公认、可复现的标准任务集。用它跑 **baseline vs experience-applied** 的真实 2×2×2，
-就能得到"**这个经验网络确实让 Agent 表现更好**"的可信数字——同时正好为 `generality: universal`
-提供 transfer 评测证据（跨任务族复用增益），完成阶段 5 的语义闭环。
-
-## 快速开始（冒烟）
+## 离线运行
 
 ```sh
-node benchmarks/swebench/run-smoke.mjs --store /tmp/swebench.sqlite
-# → 建立基准 → 跑 2×2×2 → 打印 baseline/treatment 对比
+pnpm build
+node benchmarks/swebench/run-smoke.mjs
 ```
 
-冒烟用 `synthetic_test` 模式（诚实标注，非真实模型），证明**机制**：注入经验 → 成功率提升。
+脚本自行使用隔离的临时库。它用一个合成模型、一个宿主配置、一个目标任务模拟基线与处理各五次。预设的 0/5 和 5/5 仅用于测试管道。预期结果为 `ineligible` 和 `inconclusive`。这里没有真实模型调用、仓库执行或跨任务收益结论。
 
-## 真实 SWE-bench 运行（需要完整环境）
+## 真实试点的前置工作
 
-1. 下载 SWE-bench 数据（`swe-bench.jsonl`），按 `adapter.mjs` 转换 → 建立基准。
-2. 配置模型 API（env `MATH_AGENT_API_KEY` / OpenAI 兼容端点）。
-3. 实现真正的 repo checkout + test runner 作为 driver 的 solve/grade 步骤（本仓库 driver 的 solve/grade 是可替换的函数）。
-4. 跑矩阵，把 `executionMode` 从 `synthetic_test` 改为 `recorded_run`/`live`。
-
-> 真实运行需要在沙箱里 checkout repo、应用 patch、跑测试。MVP 的 driver 提供了
-> solve/grade 接口与经验注入机制，真实执行器可平滑替换。
+1. 固定受许可的数据快照、仓库提交和容器，保留未见目标任务，排查同源题与答案泄漏。
+2. 实现隔离的补丁执行器并检查 fail-to-pass、pass-to-pass 和修改范围。校准正确、错误、近似错误三种样本，记录实现和材料摘要。
+3. 经人工审阅后生成新修订，补齐 B2 所需材料，冻结经验、预算、随机化、重复和停止规则。通过 `abs validate FILE --formal` 后再进入真实试点。
+4. 记录基线、检索、注入、拒绝和回退。按任务、模型、宿主与环境报告负迁移及费用。单一数据集的结果只能支持已测范围。

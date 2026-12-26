@@ -2,6 +2,7 @@ import { lstat, readFile, readdir, realpath, stat } from 'node:fs/promises'
 import { resolve, sep } from 'node:path'
 import {
   canonicalJson,
+  assertClaimSupport,
   toObjectRef,
   validateProtocolObject,
   verifyAttestation,
@@ -179,6 +180,7 @@ function enforceEvidencePolicy(experience: ExperienceRevision, objects: readonly
       if (!byDigest.has(ref.digest)) throw new Error(`claim evidence does not resolve: ${claim.claimId} ${ref.digest}`)
     }
   }
+  assertClaimSupport(experience, objects)
   if (highestEvidenceLevel(experience) < 3) return
 
   const aggregateRelations = experience.relations.filter((relation) =>

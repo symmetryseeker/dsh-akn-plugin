@@ -37,7 +37,7 @@ async function files(directory) {
 
 const findings = []
 for (const absolute of await files(root)) {
-  const path = relative(root, absolute)
+  const path = relative(root, absolute).replaceAll('\\', '/')
   if (allowedTestVectorFiles.has(path)) continue
   const content = await readFile(absolute, 'utf8')
   for (const rule of rules) {

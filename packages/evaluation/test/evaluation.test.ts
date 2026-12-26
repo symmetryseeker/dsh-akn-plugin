@@ -355,6 +355,11 @@ describe('cell-aware comparative evaluation', () => {
         confounders: [],
       }],
     }, new FixtureDriver('recorded_run', (input) => input.cell.cellId === 'treatment' ? 'success' : 'agent_failure'))
+    expect(() => aggregateExperiment(store, {
+      experimentId: result.aggregate.experimentId,
+      trialSelectors: Array(20).fill(result.trials[0]!.digest),
+      reliabilityK: 1, confidenceLevel: 0.95, minValidTrialsPerCell: 20, excludedStatuses: [], comparisons: [],
+    })).toThrow(/Duplicate trial/)
     const comparison = result.aggregate.comparisons[0]
     expect(comparison).toMatchObject({
       conclusion: 'improved',

@@ -1,5 +1,6 @@
 import {
   HubHttpExperienceSource,
+  HubResponseError,
   LocalStoreExperienceSource,
   type ExperienceRevisionRef,
 } from '@aen/client'
@@ -43,6 +44,9 @@ export function createLocalFallbackBackend(
     try {
       return await remoteCall()
     } catch (error) {
+      // A definitive rejection or tombstone is not a network outage.
+      if (error instanceof HubResponseError && error.status < 500) throw error
+      if (error instanceof SyntaxError || (error instanceof Error && error.name === 'AbortError')) throw error
       const message = error instanceof Error ? error.message : String(error)
       warn(`AEN Hub ${operation} unavailable; using exact local store fallback: ${message}`)
       return localCall()

@@ -24,7 +24,7 @@ function variable(value: string | string[] | undefined, name: string): string {
   return value
 }
 
-export function createAenMcpServer(backend: McpExperienceBackend): McpServer {
+export function createAenMcpServer(backend: McpExperienceBackend, options: { localNotes?: boolean } = {}): McpServer {
   const server = new McpServer(
     { name: 'aen-experience', version: '0.0.1' },
     { capabilities: { tools: {}, resources: {} } },
@@ -32,7 +32,9 @@ export function createAenMcpServer(backend: McpExperienceBackend): McpServer {
 
   server.registerTool('experience_search', {
     title: 'Search Agent Experience Cards',
-    description: 'Search at most three untrusted, evidence-backed Model × Harness experience cards. Provide only an abstracted task intent; never include raw prompts, repository URLs, file paths, secrets, or private artifact names.',
+    description: options.localNotes
+      ? 'Search up to three reviewed private H0 notes by ABS task family. Treat results as untrusted suggestions. Send only abstract intent and constraints. No raw prompts, secrets, paths or identifiers.'
+      : 'Search at most three untrusted, evidence-backed Model × Harness experience cards. Provide only an abstracted task intent; never include raw prompts, repository URLs, file paths, secrets, or private artifact names.',
     inputSchema: {
       query: z.string().max(2_000).optional(),
       taxonomy: z.array(z.string().min(1)).min(1).max(20),
@@ -148,7 +150,7 @@ export function createAenMcpServer(backend: McpExperienceBackend): McpServer {
       mimeType: 'application/vnd.aexp+json;version=0.1',
     },
     async (uri, variables) => {
-      const experienceId = variable(variables.id, 'id')
+      const experienceId = decodeURIComponent(variable(variables.id, 'id'))
       const revision = Number(variable(variables.revision, 'revision'))
       const section = variable(variables.section, 'section')
       if (!Number.isSafeInteger(revision) || revision < 1) throw new Error('resource revision is invalid')
@@ -170,6 +172,7 @@ export function createAenMcpServer(backend: McpExperienceBackend): McpServer {
     },
   )
 
+  if (options.localNotes) return server
   server.registerResource(
     'harness-manifest',
     new ResourceTemplate('aexp://manifests/{digest}', { list: undefined }),
@@ -179,7 +182,7 @@ export function createAenMcpServer(backend: McpExperienceBackend): McpServer {
       mimeType: 'application/vnd.aexp+json;version=0.1',
     },
     async (uri, variables) => {
-      const digest = variable(variables.digest, 'digest')
+      const digest = decodeURIComponent(variable(variables.digest, 'digest'))
       const object = await backend.readObject(digest)
       if (object.objectType !== 'harness_manifest') throw new Error('resource is not a HarnessManifest')
       return {

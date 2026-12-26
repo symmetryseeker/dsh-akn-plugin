@@ -1,5 +1,6 @@
 import {
-  selectMvpExperienceCandidates,
+  selectMvpExperienceCandidates, type MvpRankCandidate, type Contention, type Revocation,
+  assessment, cardSection, claimSupport, evaluateCandidate, expired, sectionTokens,
   type ExperienceCard,
   type ExperienceRevision,
   type JsonRecord,
@@ -37,71 +38,34 @@ function riskRank(value: string): number {
   return RISK[value as keyof typeof RISK] ?? Number.POSITIVE_INFINITY
 }
 
-function maxEvidence(experience: ExperienceRevision): EvidenceLevelName {
-  return (experience.claims
-    .map((claim) => claim.evidenceLevel as EvidenceLevelName)
-    .sort((left, right) => levelRank(right) - levelRank(left))[0] ?? 'H0')
+function localState(store: LocalEvidenceStore) {
+  const revoked = new Set(store.listObjects('revocation').flatMap(row =>
+    (store.getByDigest(row.digest) as Revocation).affectedDigests))
+  const disputes = store.listObjects('contention').map(row => store.getByDigest(row.digest) as Contention)
+    .filter(c => !c.resolvedAt && c.contradicting.length && !revoked.has(c.digest))
+  return { revoked, disputes }
 }
 
-function selectorValue(request: SearchRequest, path: string): string | undefined {
-  if (path === 'model.provider') return request.context?.model?.provider
-  if (path === 'model.modelId') return request.context?.model?.modelId
-  if (path === 'model.requestConfig.configDigest') return request.context?.model?.requestConfig?.configDigest
-  if (path === 'harness.configurationDigest') return request.context?.harnessConfigurationDigest
-  if (path === 'harness.manifestDigest') return request.context?.harnessManifestDigest
-  if (path === 'environment.os.family') return request.context?.environment?.os?.family
-  return undefined
+function eligible(store: LocalEvidenceStore, state: ReturnType<typeof localState>, experience: ExperienceRevision,
+  request: SearchRequest, now: Date) {
+  if (state.revoked.has(experience.digest) || experience.evidenceRefs.some(ref => state.revoked.has(ref.digest))) return undefined
+  const evidence = claimSupport(experience, digest => state.revoked.has(digest as Revocation['digest'])
+    ? undefined : store.getByDigest(digest as Revocation['digest']))
+  return evaluateCandidate(experience, {
+    ...(request.context && { context: request.context }),
+    ...(request.task?.taxonomy && { taskFamilies: request.task.taxonomy }),
+  }, now, assessment(evidence), state.disputes.filter(c => c.claimRef.experienceRef.digest === experience.digest)
+    .map(c => c.claimRef.claimId), request.policy?.minGenerality)
 }
 
-function compatibility(experience: ExperienceRevision, request: SearchRequest): ExperienceCard['compatibility'] {
-  const selectors = [
-    ...(experience.applicability.modelSelectors ?? []),
-    ...(experience.applicability.harnessSelectors ?? []),
-    ...(experience.applicability.environmentSelectors ?? []),
-  ]
-  if (selectors.length === 0) return 'compatible'
-  let unknown = false
-  for (const selector of selectors) {
-    const actual = selectorValue(request, selector.path)
-    if (actual === undefined) {
-      unknown = true
-      continue
-    }
-    const expected = selector.value
-    const matches = selector.operator === 'exists'
-      ? true
-      : Array.isArray(expected)
-        ? expected.includes(actual)
-        : expected === actual
-    if (!matches) return 'incompatible'
-  }
-  if (request.context?.model?.mutability === 'provider_mutable' && !unknown) return 'compatible'
-  return unknown ? 'unknown' : 'exact'
-}
-
-function estimatedTokens(value: unknown): number {
-  return Math.ceil(JSON.stringify(value).length / 4)
-}
-
-function card(
-  experience: ExperienceRevision,
-  compatibilityValue: ExperienceCard['compatibility'],
-  rankingExplanation: string[] = [],
-): ExperienceCard {
-  const sections = ['claims', 'applicability', 'task', 'governance']
+function card(store: LocalEvidenceStore, candidate: MvpRankCandidate, rankingExplanation: string[] = []): ExperienceCard {
+  const { experience, compatibility: compatibilityValue, evidence, verifiedGenerality, contestedClaimIds } = candidate
+  const sections = ['card', 'claims', 'applicability', 'task', 'governance']
   if (experience.recipe !== undefined) sections.push('recipe')
   if (experience.cases !== undefined) sections.push('cases')
   if (experience.evidenceRefs.length > 0) sections.push('evidence')
   if (experience.artifactRefs.length > 0) sections.push('artifacts')
-  const cardSection = {
-    title: experience.title,
-    summary: experience.summary,
-    intendedUses: experience.intendedUses,
-    outOfScopeUses: experience.outOfScopeUses,
-    knownFailureModes: experience.knownFailureModes,
-    taskFamilies: experience.applicability.taskFamilies,
-    safetyLabels: experience.governance.safetyLabels,
-  }
+  const values = projectSections(store, experience, sections)
   return {
     experienceId: experience.experienceId,
     revision: experience.revision,
@@ -113,7 +77,9 @@ function card(
     knownFailureSummary: experience.knownFailureModes,
     taskFamilies: experience.applicability.taskFamilies,
     compatibility: compatibilityValue,
-    maxEvidenceLevel: maxEvidence(experience),
+    maxEvidenceLevel: evidence!,
+    ...(verifiedGenerality && { verifiedGenerality }),
+    ...(contestedClaimIds && { contestedClaimIds }),
     ...(experience.metricSummary === undefined ? {} : { metricSummary: experience.metricSummary }),
     ...(experience.cases?.[0] === undefined ? {} : {
       positiveCaseSummary: experience.cases[0].positive.outcomeSummary,
@@ -124,22 +90,15 @@ function card(
     availableSections: sections,
     estimatedSectionTokens: Object.fromEntries(sections.map((section) => [
       section,
-      estimatedTokens(section === 'card'
-        ? cardSection
-        : (experience as unknown as JsonRecord)[section] ?? experience.evidenceRefs),
+      sectionTokens(section, values[section]),
     ])),
     scoreExplanation: [
       'Local SQLite FTS match over title, summary, task, recipe, and cases.',
       `Model × Harness compatibility: ${compatibilityValue}.`,
-      `Maximum claim evidence: ${maxEvidence(experience)}.`,
+      `Applicable claim evidence: ${evidence}.`,
       ...rankingExplanation,
     ],
   }
-}
-
-function isExpired(experience: ExperienceRevision, now: Date): boolean {
-  const expiresAt = experience.governance.retention?.expiresAt
-  return expiresAt !== undefined && new Date(expiresAt) <= now
 }
 
 /** Resolve one preregistered immutable Experience without relying on FTS recall order. */
@@ -154,72 +113,65 @@ export function localExperienceCard(
     throw new Error(`experience revision not found: ${selector}`)
   }
   const experience = asExperience(inspected.object)
-  if (isExpired(experience, now)) throw new Error(`experience revision is expired: ${selector}`)
-  if (
-    request.task?.taxonomy !== undefined &&
-    !request.task.taxonomy.some((family) => experience.applicability.taskFamilies.includes(family))
-  ) throw new Error(`experience revision does not apply to the scheduled Benchmark task family: ${selector}`)
-  const match = compatibility(experience, request)
-  if (match === 'incompatible') {
-    throw new Error(`experience revision is incompatible with the scheduled Model × Harness cell: ${selector}`)
+  if (store.getExperienceReview(experience.digest)?.state === 'rejected') throw new Error('experience revision was rejected')
+  if (expired(experience, now)) throw new Error('experience revision is expired')
+  const match = eligible(store, localState(store), experience, request, now)
+  if (!match || match.compatibility === 'unknown' || match.contestedClaimIds?.length) {
+    throw new Error('experience revision is incompatible with the scheduled task or configuration, unresolved, or disputed')
   }
-  return card(experience, match, ['Selected by immutable preregistered Experience ref.'])
+  return card(store, { experience, ...match, recallRank: 0 }, ['Selected by immutable preregistered Experience ref.'])
 }
 
 export function searchLocalExperiences(
   store: LocalEvidenceStore,
   request: SearchRequest,
   now = new Date(),
+  allow?: (experience: ExperienceRevision) => boolean,
 ): LocalSearchResult {
   const limit = Math.min(3, request.responseBudget?.maxCards ?? request.limit ?? 3)
-  const candidates = store.searchExperiences(request.query ?? '', Math.min(100, Math.max(limit * 20, 20)))
-  const accepted: Array<{
-    experience: ExperienceRevision
-    compatibility: ExperienceCard['compatibility']
-    recallRank: number
-  }> = []
-  for (const [recallRank, candidate] of candidates.entries()) {
-    const object = store.getByDigest(candidate.digest)
-    if (object === undefined) continue
-    const experience = asExperience(object)
-    if (isExpired(experience, now)) continue
-    if (
-      request.policy?.visibility !== undefined &&
-      !request.policy.visibility.includes(experience.governance.visibility)
-    ) continue
-    if (
-      request.task?.taxonomy !== undefined &&
-      !request.task.taxonomy.some((family) => experience.applicability.taskFamilies.includes(family))
-    ) continue
-    const match = compatibility(experience, request)
-    if (match === 'incompatible') continue
-    if (
-      request.policy?.maxRiskClass !== undefined &&
-      riskRank(experience.task.riskClass) > riskRank(request.policy.maxRiskClass)
-    ) continue
-    const evidence = maxEvidence(experience)
-    if (request.policy?.minEvidenceLevel !== undefined && levelRank(evidence) < levelRank(request.policy.minEvidenceLevel)) {
-      continue
+  const accepted: MvpRankCandidate[] = []
+  const state = localState(store)
+  const budget = Math.max(limit * 20, 20)
+  for (let offset = 0; accepted.length < budget; offset += 100) {
+    const page = store.searchExperiences(request.query ?? '', 100, offset)
+    for (const candidate of page) {
+      const object = store.getByDigest(candidate.digest)
+      if (object === undefined) continue
+      const experience = asExperience(object)
+      if (allow && !allow(experience)) continue
+      if (request.policy?.visibility && !request.policy.visibility.includes(experience.governance.visibility)) continue
+      const match = eligible(store, state, experience, request, now)
+      if (!match) continue
+      if (
+        request.policy?.maxRiskClass !== undefined &&
+        riskRank(experience.task.riskClass) > riskRank(request.policy.maxRiskClass)
+      ) continue
+      const evidence = match.evidence
+      if (request.policy?.minEvidenceLevel !== undefined && levelRank(evidence) < levelRank(request.policy.minEvidenceLevel)) {
+        continue
+      }
+      if (
+        request.policy?.allowedLicenses !== undefined &&
+        (experience.governance.license === undefined || !request.policy.allowedLicenses.includes(experience.governance.license))
+      ) continue
+      if (
+        request.policy?.maxMeanCostUsd !== undefined &&
+        (experience.metricSummary?.costUsd?.mean === undefined ||
+          experience.metricSummary.costUsd.mean > request.policy.maxMeanCostUsd)
+      ) continue
+      if (
+        request.policy?.maxP95LatencyMs !== undefined &&
+        (experience.metricSummary?.latencyMs?.p95 === undefined ||
+          experience.metricSummary.latencyMs.p95 > request.policy.maxP95LatencyMs)
+      ) continue
+      accepted.push({ experience, ...match, recallRank: accepted.length })
+      if (accepted.length >= budget) break
     }
-    if (
-      request.policy?.allowedLicenses !== undefined &&
-      (experience.governance.license === undefined || !request.policy.allowedLicenses.includes(experience.governance.license))
-    ) continue
-    if (
-      request.policy?.maxMeanCostUsd !== undefined &&
-      (experience.metricSummary?.costUsd?.mean === undefined ||
-        experience.metricSummary.costUsd.mean > request.policy.maxMeanCostUsd)
-    ) continue
-    if (
-      request.policy?.maxP95LatencyMs !== undefined &&
-      (experience.metricSummary?.latencyMs?.p95 === undefined ||
-        experience.metricSummary.latencyMs.p95 > request.policy.maxP95LatencyMs)
-    ) continue
-    accepted.push({ experience, compatibility: match, recallRank })
+    if (page.length < 100) break
   }
   return {
     cards: selectMvpExperienceCandidates(accepted, limit, now)
-      .map((ranked) => card(ranked.experience, ranked.compatibility, ranked.scoreExplanation)),
+      .map((ranked) => card(store, ranked, ranked.scoreExplanation)),
   }
 }
 
@@ -245,19 +197,20 @@ export function fetchExperienceSections(
     throw new Error(`experience revision not found: ${selector}`)
   }
   const experience = asExperience(inspected.object)
+  if (store.getExperienceReview(experience.digest)?.state === 'rejected' || expired(experience, new Date()) ||
+    localState(store).revoked.has(experience.digest)) throw new Error('Experience is rejected, revoked or expired')
+  return {
+    experienceRef: { experienceId: experience.experienceId, revision: experience.revision, digest: experience.digest },
+    sections: projectSections(store, experience, include),
+  }
+}
+
+function projectSections(store: LocalEvidenceStore, experience: ExperienceRevision, include: string[]) {
   const sections: JsonRecord = {}
   for (const name of include) {
     if (!SECTION_NAMES.has(name)) throw new Error(`unsupported Experience section: ${name}`)
     if (name === 'card') {
-      sections.card = {
-        title: experience.title,
-        summary: experience.summary,
-        intendedUses: experience.intendedUses,
-        outOfScopeUses: experience.outOfScopeUses,
-        knownFailureModes: experience.knownFailureModes,
-        taskFamilies: experience.applicability.taskFamilies,
-        safetyLabels: experience.governance.safetyLabels,
-      }
+      sections.card = cardSection(experience)
     } else if (name === 'evidence') {
       sections.evidence = experience.evidenceRefs.map((ref) => ({
         ref,
@@ -273,12 +226,5 @@ export function fetchExperienceSections(
       if (value !== undefined) sections[name] = value
     }
   }
-  return {
-    experienceRef: {
-      experienceId: experience.experienceId,
-      revision: experience.revision,
-      digest: experience.digest,
-    },
-    sections,
-  }
+  return sections
 }

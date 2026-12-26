@@ -1,13 +1,13 @@
 /**
  * driver.mjs — 参考 EvaluationDriver（SWE-bench 风格）
  * =====================================================
- * baseline（无经验）vs experience_applied（注入 AEN 经验）的 2×2×2 驱动。
+ * baseline（无经验）vs experience_applied（注入 AEN 经验）的 1×1×1 驱动。
  *
  * 本参考实现用 `synthetic_test` 模式（诚实标注）证明机制：
  *   - 求解器在合成任务（palindrome 边界）上，baseline 漏掉边界 bug，treatment
  *     注入"边界验证"经验后正确 → 成功率提升。
  *   - 真实 SWE-bench 运行 = 替换 solve/grade 为 repo checkout + 真实 test runner，
- *     并把 executionMode 改为 recorded_run/live。
+ *     必须使用独立可信的真实执行器和评分器，不得重标合成证据。
  *
  * 注入的经验内容（recipe）代表 AEN 种子中的通用验证技巧
  * （如 seeds/ 的 monte-carlo-foc-bar / 边界检查类经验）。
@@ -109,6 +109,7 @@ export const driver = {
       treatment: input.cell.treatment,
       outcome: success ? 'success' : 'failure',
       acceptanceResults: [
+        { criterionId: 'scope', passed: true, evidenceRefs: [] },
         { criterionId: 'fail-to-pass', passed: success, evidenceRefs: [] },
         { criterionId: 'pass-to-pass', passed: success, evidenceRefs: [] },
       ],

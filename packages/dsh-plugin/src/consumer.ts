@@ -1,6 +1,7 @@
 import { defineTool } from '@deepseek-ai/dsh-tools'
 import {
   HubHttpExperienceSource,
+  HubResponseError,
   LocalStoreExperienceSource,
   createFeedbackEvent,
   createTaskCapsule,
@@ -89,6 +90,7 @@ export function registerDshAenConsumerTools(
           sourceMode = 'public_hub'
         } catch (error) {
           exec.signal.throwIfAborted()
+          if (error instanceof HubResponseError && error.status < 500) throw error
           const message = error instanceof Error ? error.message : String(error)
           ctx.logger.warn(`aen: public Hub search unavailable; using local Experience store: ${message}`)
           cards = await local.search({

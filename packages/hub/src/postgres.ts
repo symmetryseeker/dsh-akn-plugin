@@ -1,6 +1,7 @@
 import { Pool, type PoolClient, type PoolConfig, type QueryResult, type QueryResultRow } from 'pg'
 import {
-  canonicalJson,
+  canonicalJson, cardSection, sectionTokens, assessment, claimSupport, evaluateCandidate,
+  type ClaimAssessment, type MvpRankCandidate,
   selectMvpExperienceCandidates,
   validateProtocolObject,
   type ExperienceRevision,
@@ -55,6 +56,7 @@ CREATE TABLE IF NOT EXISTS hub_experiences (
 );
 
 -- 兼容既有部署：为已存在的表补充 generality 列（投影可重建，尽力而为）
+ALTER TABLE hub_experiences ADD COLUMN IF NOT EXISTS assessments jsonb;
 ALTER TABLE hub_experiences ADD COLUMN IF NOT EXISTS generality text;
 ALTER TABLE hub_experiences ADD COLUMN IF NOT EXISTS generality_rank integer NOT NULL DEFAULT 0;
 CREATE INDEX IF NOT EXISTS hub_experiences_generality_idx ON hub_experiences(generality_rank DESC, evidence_rank DESC);
@@ -118,6 +120,7 @@ interface LatestRow {
   canonical_json: ExperienceRevision
   blocked: boolean
   text_rank: number
+  assessments: { claims: ClaimAssessment[]; dependencies: string[] } | null
 }
 
 interface RevisionRow {
@@ -189,6 +192,7 @@ async function refreshLatest(client: PoolClient): Promise<void> {
 }
 
 async function insertObjects(client: PoolClient, contribution: IngestedContribution): Promise<void> {
+  const byDigest = new Map(contribution.objects.map(o => [String(o.digest), o]))
   for (const object of contribution.objects) {
     const ref = identity(object)
     await client.query(`
@@ -203,8 +207,8 @@ async function insertObjects(client: PoolClient, contribution: IngestedContribut
         INSERT INTO hub_experiences(
           digest, experience_id, revision, title, summary, task_families, search_text, evidence_level,
           evidence_rank, risk_class, risk_rank, license, expires_at,
-          publisher, model_providers, model_ids, harness_digests, generality, generality_rank
-        ) VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14::jsonb,$15,$16,$17,$18,$19)
+          publisher, model_providers, model_ids, harness_digests, generality, generality_rank, assessments
+        ) VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14::jsonb,$15,$16,$17,$18,$19,$20::jsonb)
         ON CONFLICT (digest) DO NOTHING
       `, [
         experience.digest,
@@ -225,7 +229,11 @@ async function insertObjects(client: PoolClient, contribution: IngestedContribut
         selectors(experience, 'modelSelectors', 'model.modelId'),
         harnessDigests(experience),
         generality ?? null,
-        generality === undefined ? 0 : GENERALITY_RANK[generality as keyof typeof GENERALITY_RANK] ?? 0,
+        0, // The old materialized rank is not evidence.
+        JSON.stringify({
+          claims: assessment(claimSupport(experience, d => byDigest.get(d))),
+          dependencies: [...byDigest.keys(), ...(experience.supersedes ? [experience.supersedes.digest] : [])],
+        }),
       ])
     } else if (object.objectType === 'revocation') {
       await insertRevocation(client, object as unknown as Revocation)
@@ -417,7 +425,7 @@ export class PostgresHubProjection {
     try {
       await client.query('BEGIN')
       await client.query('DELETE FROM hub_experience_latest')
-      await client.query('DELETE FROM hub_feedback')
+      await client.query("DELETE FROM hub_feedback WHERE source_path <> 'api:feedback'")
       await client.query('DELETE FROM hub_revocations')
       await client.query('DELETE FROM hub_experiences')
       await client.query('DELETE FROM hub_objects')
@@ -457,22 +465,7 @@ export class PostgresHubProjection {
       })
       conditions.push(`(${familyConditions.join(' OR ')})`)
     }
-    if (query.modelProvider !== undefined) {
-      values.push(query.modelProvider)
-      conditions.push(`$${values.length} = ANY(e.model_providers)`)
-    }
-    if (query.modelId !== undefined) {
-      values.push(query.modelId)
-      conditions.push(`$${values.length} = ANY(e.model_ids)`)
-    }
-    if (query.harnessManifestDigest !== undefined) {
-      values.push(query.harnessManifestDigest)
-      conditions.push(`$${values.length} = ANY(e.harness_digests)`)
-    }
-    if (query.harnessConfigurationDigest !== undefined) {
-      values.push(query.harnessConfigurationDigest)
-      conditions.push(`$${values.length} = ANY(e.harness_digests)`)
-    }
+    // Evaluate selectors per revision. A supplied snapshot must not narrow a configuration-only selector.
     if (query.allowedLicenses !== undefined) {
       if (query.allowedLicenses.length === 0) return []
       values.push(query.allowedLicenses)
@@ -486,11 +479,8 @@ export class PostgresHubProjection {
       values.push(RISK_RANK[query.maxRiskClass])
       conditions.push(`e.risk_rank <= $${values.length}`)
     }
-    if (query.minGenerality !== undefined) {
-      const rank = GENERALITY_RANK[query.minGenerality]
-      if (rank === undefined) throw new Error(`minGenerality must be universal|domain|scene_specific, got ${query.minGenerality}`)
-      values.push(rank)
-      conditions.push(`e.generality_rank >= $${values.length}`)
+    if (query.minGenerality !== undefined && !Object.hasOwn(GENERALITY_RANK, query.minGenerality)) {
+      throw new Error('invalid minGenerality')
     }
     if (query.maxMeanCostUsd !== undefined) {
       if (!Number.isFinite(query.maxMeanCostUsd) || query.maxMeanCostUsd < 0) throw new Error('maxMeanCostUsd must be non-negative')
@@ -506,49 +496,56 @@ export class PostgresHubProjection {
       conditions.push('(e.expires_at IS NULL OR e.expires_at > CURRENT_TIMESTAMP)')
     }
     const candidateLimit = Math.min(100, Math.max(limit * 20, 20))
-    values.push(candidateLimit)
-    const result = await this.pool.query<LatestRow>(`
-      SELECT e.digest, e.experience_id, e.revision, e.title, e.summary, e.task_families,
-             e.evidence_level, e.publisher, o.canonical_json, false AS blocked,
-             ${rankExpression} AS text_rank
-      FROM hub_experience_latest l
-      JOIN hub_experiences e ON e.digest = l.digest
-      JOIN hub_objects o ON o.digest = e.digest
-      ${conditions.length === 0 ? '' : `WHERE ${conditions.join(' AND ')}`}
-      ORDER BY text_rank DESC, e.generality_rank DESC, e.evidence_rank DESC, e.revision DESC, e.experience_id
-      LIMIT $${values.length}
-    `, values)
-    const rows = this.#textSearch === 'portable_test'
-      ? result.rows.filter((row) => {
-          const expiresAt = row.canonical_json.applicability.expiresAt
-          return expiresAt === undefined || Date.parse(expiresAt) > Date.now()
-        })
-      : result.rows
-    const harnessDigest = query.harnessConfigurationDigest ?? query.harnessManifestDigest
-    const hasCompatibilityContext = query.modelProvider !== undefined || query.modelId !== undefined || harnessDigest !== undefined
-    const compatibility = query.modelProvider !== undefined && query.modelId !== undefined &&
-        harnessDigest !== undefined && query.modelMutability !== 'provider_mutable'
-      ? 'exact' as const
-      : hasCompatibilityContext ? 'compatible' as const : 'unknown' as const
-    const ranked = selectMvpExperienceCandidates(rows.map((row, recallRank) => ({
-      experience: row.canonical_json,
-      compatibility,
-      recallRank,
-    })), limit)
+    const candidates: MvpRankCandidate[] = []
+    const rows: LatestRow[] = []
+    const now = new Date()
+    const disputes = await this.pool.query<{ canonical_json: Contention }>(
+      "SELECT canonical_json FROM hub_objects WHERE object_type = 'contention'")
+    const contested = new Map<string, string[]>()
+    for (const { canonical_json: c } of disputes.rows) {
+      if (c.resolvedAt || !c.contradicting.length) continue
+      const digest = c.claimRef.experienceRef.digest
+      contested.set(digest, [...contested.get(digest) ?? [], c.claimRef.claimId])
+    }
+    const withdrawn = new Set((await this.pool.query<{ digest: string }>('SELECT digest FROM hub_tombstones')).rows.map(r => r.digest))
+    for (let offset = 0; candidates.length < candidateLimit; offset += 100) {
+      const page = await this.pool.query<LatestRow>(`
+        SELECT e.digest, e.experience_id, e.revision, e.title, e.summary, e.task_families, e.assessments,
+               e.evidence_level, e.publisher, o.canonical_json, false AS blocked, ${rankExpression} AS text_rank
+        FROM hub_experience_latest l
+        JOIN hub_experiences e ON e.digest = l.digest
+        JOIN hub_objects o ON o.digest = e.digest
+        ${conditions.length === 0 ? '' : `WHERE ${conditions.join(' AND ')}`}
+        ORDER BY text_rank DESC, e.evidence_rank DESC, e.revision DESC, e.experience_id
+        LIMIT 100 OFFSET $${values.length + 1}
+      `, [...values, offset])
+      for (const row of page.rows) {
+        if (row.assessments?.dependencies.some(digest => withdrawn.has(digest))) continue
+        const matched = evaluateCandidate(row.canonical_json, query, now, row.assessments?.claims ?? [],
+          contested.get(row.digest) ?? [], query.minGenerality)
+        if (!matched || (query.minEvidenceLevel && matched.evidence < query.minEvidenceLevel)) continue
+        rows.push(row)
+        candidates.push({ experience: row.canonical_json, ...matched, recallRank: candidates.length })
+        if (candidates.length === candidateLimit) break
+      }
+      if (page.rows.length < 100) break
+    }
+    const ranked = selectMvpExperienceCandidates(candidates, limit, now)
     const rowsByDigest = new Map(rows.map((row) => [row.digest, row]))
     return ranked.map((selection) => {
       const row = rowsByDigest.get(selection.experience.digest)
       if (row === undefined) throw new Error(`ranked Hub row disappeared: ${selection.experience.digest}`)
       const experience = row.canonical_json
+      const { compatibility, verifiedGenerality, contestedClaimIds } = selection
       const availableSections = ['card', 'claims', 'applicability', 'task', 'governance']
       if (experience.recipe !== undefined) availableSections.push('recipe')
       if (experience.cases !== undefined) availableSections.push('cases')
       if (experience.evidenceRefs.length > 0) availableSections.push('evidence')
       const estimatedSectionTokens = Object.fromEntries(availableSections.map((section) => {
-        const value = section === 'card' ? { title: experience.title, summary: experience.summary }
+        const value = section === 'card' ? cardSection(experience)
           : section === 'evidence' ? experience.evidenceRefs
             : (experience as unknown as JsonRecord)[section]
-        return [section, Math.ceil(JSON.stringify(value ?? null).length / 4)]
+        return [section, sectionTokens(section, value ?? null)]
       }))
       return {
         experienceId: row.experience_id,
@@ -561,7 +558,9 @@ export class PostgresHubProjection {
         knownFailureSummary: experience.knownFailureModes,
         taskFamilies: row.task_families,
         compatibility,
-        maxEvidenceLevel: row.evidence_level as HubExperienceCard['maxEvidenceLevel'],
+        maxEvidenceLevel: selection.evidence!,
+        ...(verifiedGenerality && { verifiedGenerality }),
+        ...(contestedClaimIds && { contestedClaimIds }),
         ...(experience.metricSummary === undefined ? {} : { metricSummary: experience.metricSummary }),
         ...(experience.cases?.[0] === undefined ? {} : {
           positiveCaseSummary: experience.cases[0].positive.outcomeSummary,
@@ -575,7 +574,7 @@ export class PostgresHubProjection {
           'Passed public visibility, revocation, license, signature, redaction, and reference gates.',
           `Model × Harness compatibility: ${compatibility}.`,
           ...(query.modelMutability === 'provider_mutable' ? ['Provider-mutable model identity prevents an exact compatibility claim.'] : []),
-          `Maximum claim evidence: ${row.evidence_level}.`,
+          `Applicable claim evidence: ${selection.evidence}.`,
           ...selection.scoreExplanation,
         ],
         blocked: row.blocked,

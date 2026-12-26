@@ -230,7 +230,7 @@ describe('Reference Hub contribution ingress', () => {
     const target = JSON.parse(readFileSync(path, 'utf8')) as JsonRecord
     const attestations = target.attestations as JsonRecord[]
     const issuer = attestations[0]?.issuer as JsonRecord
-    issuer.displayName = 'sk-abcdefghijklmnopqrstuvwxyz012345'
+    issuer.displayName = ['sk', 'x'.repeat(32)].join('-') // synthetic scanner fixture
     writeFileSync(path, `${JSON.stringify(target, null, 2)}\n`)
     await expect(loadContributionBundle(fixture.directory, fixture.authorized)).rejects.toThrow('provider-api-key')
   })
@@ -365,6 +365,12 @@ describe('PostgreSQL Hub projection', () => {
         ?.find((selector) => selector.path === 'harness.configurationDigest')?.value as string,
     })
     expect(cards).toHaveLength(1)
+    const configured = loaded.target.applicability.harnessSelectors![0]!.value as string
+    expect(await projection.search({
+      modelProvider: 'deepseek', modelId: 'deepseek-reasoner',
+      harnessConfigurationDigest: configured, harnessManifestDigest: 'sha256:' + '3'.repeat(64),
+    })).toHaveLength(1)
+    expect(await projection.search({ minGenerality: 'scene_specific' })).toEqual([])
     expect(cards[0]).toMatchObject({
       digest: loaded.target.digest,
       revision: 2,
@@ -398,6 +404,8 @@ describe('PostgreSQL Hub projection', () => {
       createdAt: '2026-08-20T03:30:00Z',
     })
     await expect(projection.appendFeedback(feedback as unknown as JsonRecord)).resolves.toBeUndefined()
+    await projection.rebuild([loaded])
+    expect((await pool.query('SELECT digest FROM hub_feedback')).rows).toEqual([{ digest: feedback.digest }])
     const wrong = finalizeProtocolObject<FeedbackEvent>({
       ...feedback,
       feedbackId: 'urn:aen:feedback:hub-wrong-ref',
@@ -504,6 +512,8 @@ describe('PostgreSQL Hub projection', () => {
     expect(await projection.getExperience(experience.target.experienceId)).toMatchObject({
       digest: experience.target.digest,
     })
+    const [contested] = await projection.search()
+    expect(contested?.contestedClaimIds).toEqual([experience.target.claims[0]!.claimId])
     const contentions = await projection.listContentions(experience.target.experienceId)
     expect(contentions).toHaveLength(1)
     expect(contentions[0]).toMatchObject({

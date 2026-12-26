@@ -109,6 +109,28 @@
         }
       ]
     },
+    "verifiedGenerality": {
+      "anyOf": [
+        {
+          "const": "universal",
+          "type": "string"
+        },
+        {
+          "const": "domain",
+          "type": "string"
+        },
+        {
+          "const": "scene_specific",
+          "type": "string"
+        }
+      ]
+    },
+    "contestedClaimIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
     "metricSummary": {
       "type": "object",
       "required": [

@@ -1,6 +1,6 @@
 import { createServer, type IncomingMessage, type Server, type ServerResponse } from 'node:http'
 import {
-  validateApiPayload,
+  validateApiPayload, cardSection,
   type ExperienceCard,
   type ExperienceRevision,
   type JsonRecord,
@@ -69,51 +69,12 @@ function isTombstone(value: JsonRecord | HubTombstone | undefined): value is Hub
   return value !== undefined && value.tombstone === true
 }
 
-function maxEvidence(experience: ExperienceRevision): ExperienceCard['maxEvidenceLevel'] {
-  const order: Record<string, number> = { H0: 0, H1: 1, H2: 2, H3: 3, H4: 4 }
-  return experience.claims.map((claim) => claim.evidenceLevel)
-    .sort((left, right) => (order[right] ?? -1) - (order[left] ?? -1))[0] ?? 'H0'
-}
-
-function card(experience: ExperienceRevision): ExperienceCard {
-  const sections = ['card', 'claims', 'applicability', 'task', 'governance']
-  if (experience.recipe !== undefined) sections.push('recipe')
-  if (experience.cases !== undefined) sections.push('cases')
-  if (experience.evidenceRefs.length > 0) sections.push('evidence')
-  return {
-    experienceId: experience.experienceId,
-    revision: experience.revision,
-    digest: experience.digest,
-    title: experience.title,
-    summary: experience.summary,
-    intendedUseSummary: experience.intendedUses,
-    outOfScopeSummary: experience.outOfScopeUses,
-    knownFailureSummary: experience.knownFailureModes,
-    taskFamilies: experience.applicability.taskFamilies,
-    compatibility: 'unknown',
-    maxEvidenceLevel: maxEvidence(experience),
-    ...(experience.metricSummary === undefined ? {} : { metricSummary: experience.metricSummary }),
-    ...(experience.cases?.[0] === undefined ? {} : {
-      positiveCaseSummary: experience.cases[0].positive.outcomeSummary,
-      negativeCaseSummary: experience.cases[0].negative.outcomeSummary,
-    }),
-    safetyLabels: experience.governance.safetyLabels,
-    sourceSummary: `${experience.publisher.actorId}; ${experience.governance.license ?? 'no-license'}`,
-    availableSections: sections,
-    estimatedSectionTokens: Object.fromEntries(sections.map((section) => [section, Math.ceil(JSON.stringify(
-      section === 'card' ? { title: experience.title, summary: experience.summary } :
-        section === 'evidence' ? experience.evidenceRefs : (experience as unknown as JsonRecord)[section],
-    ).length / 4)])),
-    scoreExplanation: ['Immutable public revision read; compatibility must be evaluated against the consumer context.'],
-  }
-}
-
 function projectSections(experience: ExperienceRevision, include: string[]): JsonRecord {
   const allowed = new Set(['card', 'claims', 'applicability', 'recipe', 'cases', 'evidence', 'task', 'governance'])
   const sections: JsonRecord = {}
   for (const section of include) {
     if (!allowed.has(section)) throw new Error(`unsupported Experience section: ${section}`)
-    if (section === 'card') sections.card = card(experience)
+    if (section === 'card') sections.card = cardSection(experience)
     else if (section === 'evidence') sections.evidence = experience.evidenceRefs
     else {
       const value = (experience as unknown as JsonRecord)[section]
@@ -155,6 +116,7 @@ export function createHubServer(
           ...(url.searchParams.get('harnessManifestDigest') === null ? {} : { harnessManifestDigest: url.searchParams.get('harnessManifestDigest')! }),
           ...(url.searchParams.get('taskFamily') === null ? {} : { taskFamilies: url.searchParams.getAll('taskFamily') }),
           ...(url.searchParams.get('license') === null ? {} : { allowedLicenses: url.searchParams.getAll('license') }),
+          ...(url.searchParams.get('minGenerality') === null ? {} : { minGenerality: url.searchParams.get('minGenerality') as NonNullable<HubSearchQuery['minGenerality']> }),
           ...(url.searchParams.get('minEvidenceLevel') === null ? {} : { minEvidenceLevel: url.searchParams.get('minEvidenceLevel') as NonNullable<HubSearchQuery['minEvidenceLevel']> }),
           ...(url.searchParams.get('maxRiskClass') === null ? {} : { maxRiskClass: url.searchParams.get('maxRiskClass') as NonNullable<HubSearchQuery['maxRiskClass']> }),
           ...(url.searchParams.get('maxMeanCostUsd') === null ? {} : { maxMeanCostUsd: Number(url.searchParams.get('maxMeanCostUsd')) }),
@@ -168,6 +130,8 @@ export function createHubServer(
         if (!validation.ok) throw new Error(`invalid SearchRequest: ${validation.issues.map((issue) => issue.message).join('; ')}`)
         const search = value as unknown as SearchRequest
         const cards = await projection.search({
+          ...(search.context && { context: search.context }),
+          ...(search.policy?.minGenerality && { minGenerality: search.policy.minGenerality as NonNullable<HubSearchQuery['minGenerality']> }),
           ...(search.query === undefined ? {} : { query: search.query }),
           ...(search.task?.taxonomy === undefined ? {} : { taskFamilies: search.task.taxonomy }),
           ...(search.context?.model?.provider === undefined ? {} : { modelProvider: search.context.model.provider }),

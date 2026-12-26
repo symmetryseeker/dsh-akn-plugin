@@ -35,7 +35,7 @@ import {
   type ReviewDecision,
 } from '@aen/workbench'
 import {
-  comparisonEvidenceDecision,
+  comparisonEvidenceDecision, absCommand,
   parseEvaluationMatrixPlan,
   parsePilotPreregistration,
   runEvaluationMatrix,
@@ -444,6 +444,8 @@ program
         selector = revision.digest
         edited = { imported: path, revision: revision.revision, digest: revision.digest }
       }
+      // Validate the full packet before recording any irreversible review event.
+      buildReviewPacket(store, selector)
       let decision
       if (options.decision !== undefined) {
         const allowed: ReviewDecision[] = ['keep-private', 'reject', 'request-public', 'reset-draft']
@@ -1135,6 +1137,16 @@ conformance
     }
     process.stdout.write(`${JSON.stringify(summary, null, 2)}\n`)
     if (failures.length > 0) process.exitCode = 1
+  })
+
+program.command('abs <action> [argument]')
+  .description('ABS 0.1: list | template T01..T08 | smoke | validate file | report file')
+  .option('--formal', 'require validated and calibrated B2+ evidence')
+  .action(async (action, arg, options) => {
+    const value = ['report','validate'].includes(action) ? JSON.parse((await readFile(arg, 'utf8')).replace(/^\uFEFF/, '')) : undefined
+    const result = absCommand(action, arg, value, options.formal)
+    console.log(JSON.stringify(result, null, 2))
+    if ('ok' in result && !result.ok) process.exitCode = 1
   })
 
 await program.parseAsync(process.argv)

@@ -760,7 +760,9 @@ class DeepSeekHarnessLiveEvaluationDriver implements EvaluationDriver {
       independence: {
         evaluatorActor: evaluator,
         modelFamily: input.cell.model.modelId,
-        fixtureOriginHash: sha256(canonicalJson(input.benchmark.environment.fixtureRefs.map((ref) => ref.digest).sort())),
+        ...(input.benchmark.environment.fixtureRefs.length ? {
+          fixtureOriginHash: sha256(canonicalJson(input.benchmark.environment.fixtureRefs.map((ref) => ref.digest).sort())),
+        } : {}),
       },
       createdAt: new Date().toISOString(),
       extensions: {

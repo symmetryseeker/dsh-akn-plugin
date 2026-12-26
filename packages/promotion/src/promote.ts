@@ -1,3 +1,4 @@
+import { assertClaimSupport } from '@aen/protocol'
 import {
   canonicalJson,
   computeObjectDigest,
@@ -784,6 +785,7 @@ export function promoteExperience(
     assertNoRestrictedContent(value, `contribution object ${String(value.objectType)}`)
   }
   assertContributionGraphClosed(contributionObjects)
+  assertClaimSupport(target, contributionObjects)
   store.putBatch({ objects: [
     ...contributionObjects.map((value) => ({ object: value, role: 'public_promotion_output' })),
     { object: promotion as unknown as JsonRecord, role: 'local_promotion_audit' },

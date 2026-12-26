@@ -17,6 +17,7 @@ import {
   type EvaluationRunInput,
 } from '@aen/evaluation'
 import {
+  assertClaimSupport,
   generateNodeKeyPair,
   finalizeProtocolObject,
   toObjectRef,
@@ -349,7 +350,8 @@ describe('private-to-public Promotion', () => {
     if (chain === undefined) return
     const source = distillEpisode(store, chain.episode.episodeId).experience
     const edited = createEditTemplate(store, source.digest, '2026-08-20T01:00:00Z')
-    edited.summary = 'Accidentally copied sk-abcdefghijklmnopqrstuvwxyz012345 into this Experience.'
+    const fakeKey = ['sk', 'x'.repeat(32)].join('-')
+    edited.summary = 'Accidentally copied ' + fakeKey + ' into this Experience.'
     const second = importEditedRevision(store, source.digest, edited, actor.actorId)
     reviewExperience(store, second.digest, 'request-public', actor.actorId, 'Review state alone is not sufficient.')
     expect(() => promoteExperience(store, second.digest, options())).toThrow('provider-api-key')
@@ -540,6 +542,12 @@ describe('private-to-public Promotion', () => {
       type: 'evaluated_on',
       target: expect.objectContaining({ digest: result.evaluationAggregates[0]!.digest }),
     }))
+    const unrelated = structuredClone(result.target)
+    unrelated.claims[0]!.supportingEvidenceRefs = []
+    expect(() => assertClaimSupport(unrelated, result.contributionObjects)).toThrow(/matching eligible/)
+    const wrongScope = structuredClone(result.target)
+    wrongScope.claims[0]!.scope.taskFamilies = ['unrelated']
+    expect(() => assertClaimSupport(wrongScope, result.contributionObjects)).toThrow(/matching eligible/)
     expect(result.target.supersedes).toEqual({
       experienceId: evaluatedRevision.experienceId,
       revision: evaluatedRevision.revision,

@@ -59,15 +59,16 @@ export function buildGrader(instance) {
   })
 }
 
-export function buildBenchmark(instance) {
+export function buildBenchmark(instance, transfer) {
   const benchmarkId = instance.instance_id
   const grader = buildGrader(instance)
   const acceptance = [
     { id: 'fail-to-pass', description: 'FAIL_TO_PASS tests pass after the patch', required: true },
+    { id: 'scope', description: 'No unrelated changes or test tampering', required: true },
     { id: 'pass-to-pass', description: 'PASS_TO_PASS tests remain passing', required: true },
   ]
   const task = {
-    taxonomy: ['swebench', instance.repo, 'code-repair'],
+    taxonomy: ['software-engineering', 'code-repair'],
     intent: instance.problem_statement,
     constraints: [
       'Produce a minimal patch that makes FAIL_TO_PASS pass without breaking PASS_TO_PASS.',
@@ -81,8 +82,7 @@ export function buildBenchmark(instance) {
     objectType: 'benchmark_task',
     benchmarkId,
     revision: 1,
-    // transfer: 跨任务族复用增益的证据源（generality: universal 的评测基础）
-    suiteKind: 'transfer',
+    suiteKind: transfer ? 'transfer' : 'regression',
     task,
     environment: {
       fixtureRefs: [],
@@ -102,15 +102,18 @@ export function buildBenchmark(instance) {
     },
     allowedSideEffects: ['local-test-execution'],
     validity: {
-      status: 'reviewed',
-      issueClarityReviewed: true,
-      acceptanceAlignmentReviewed: true,
-      solvabilityReviewed: true,
-      reviewerRefs: [{ actorId: 'https://github.com/symmetryseeker', type: 'human' }],
-      reviewedAt: new Date().toISOString(),
-      contaminationRisk: 'low',
+      status: 'draft',
+      issueClarityReviewed: false,
+      acceptanceAlignmentReviewed: false,
+      solvabilityReviewed: false,
+      reviewerRefs: [],
+      contaminationRisk: 'unknown',
     },
     extensions: {
+      'https://aen.dev/extensions/abs/0.1': {
+        profile: 'T01', dataset: 'swebench', maturity: 'B0', difficulty: 'L3',
+        ...(transfer ? { sourceFamily: transfer.sourceFamily, distance: transfer.distance } : {}),
+      },
       'https://aen.dev/extensions/aen/swebench': {
         repo: instance.repo,
         baseCommit: instance.base_commit,

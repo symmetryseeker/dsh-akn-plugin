@@ -21,7 +21,7 @@ function tokenEstimate(card: ExperienceCard, section: string): number {
 
 function ordered(cards: readonly ExperienceCard[], ordering: ExperienceContextPlan['ordering']): ExperienceCard[] {
   return [...cards]
-    .filter((card) => card.compatibility !== 'incompatible')
+    .filter((card) => card.compatibility !== 'incompatible' && card.compatibility !== 'unknown' && !card.contestedClaimIds?.length)
     .sort((left, right) => {
       if (ordering === 'evidence_first') {
         const evidence = (EVIDENCE[right.maxEvidenceLevel] ?? -1) - (EVIDENCE[left.maxEvidenceLevel] ?? -1)

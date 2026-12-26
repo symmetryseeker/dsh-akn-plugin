@@ -1,3 +1,5 @@
+import { assertAbsIfDeclared } from './abs.js'
+import { assertBenchmarkCriteria } from '@aen/protocol'
 import {
   canonicalJson,
   type BenchmarkTask,
@@ -255,6 +257,12 @@ export function validatePilotPreregistration(
       continue
     }
     const benchmark = inspected.object as unknown as BenchmarkTask
+    try {
+      assertBenchmarkCriteria(benchmark)
+      assertAbsIfDeclared(benchmark, digest => store.getByDigest(digest), true)
+    } catch (error) {
+      errors.push('BENCHMARK_POLICY: ' + (error as Error).message)
+    }
     benchmarks.set(selector, benchmark)
     taskFamilies.add(benchmark.task.taxonomy[0] ?? benchmark.benchmarkId)
     if (benchmark.validity.status !== 'validated') errors.push(`BENCHMARK_NOT_VALIDATED: ${selector}`)

@@ -1,12 +1,14 @@
 import { spawnSync } from 'node:child_process'
 
-const executable = process.platform === 'win32' ? 'pnpm.cmd' : 'pnpm'
-const result = spawnSync(executable, ['licenses', 'list', '--prod', '--json'], {
+const cli = process.env.npm_execpath
+const args = ['licenses', 'list', '--prod', '--json']
+const result = spawnSync(cli ? process.execPath : 'pnpm', cli ? [cli, ...args] : args, {
   cwd: process.cwd(),
   encoding: 'utf8',
 })
 if (result.status !== 0) {
-  process.stderr.write(result.stderr)
+  if (result.error) throw result.error
+  process.stderr.write(result.stderr ?? '')
   process.exit(result.status ?? 1)
 }
 

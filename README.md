@@ -1,4 +1,15 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/aen-dark.svg">
+    <img src="./assets/aen.svg" alt="Agent Experience Network" width="108" height="108">
+  </picture>
+</p>
+
 # Agent Experience Network
+
+**独立版已拆分到 [symmetryseeker/aen](https://github.com/symmetryseeker/aen)**，可单独接入 Codex。本仓库保留 DSH 插件、适配器和兼容入口。两者使用相同的 [AEXP 0.1](./spec/AEXP-0.1.md) 和 [ABS 0.1 初始评测标准](./spec/ABS-0.1.md)。
+
+构建后运行 `node apps/cli/dist/main.js abs list` 查看八类任务，`node apps/cli/dist/main.js abs smoke` 检查模板和三组评分示例。用 `node apps/cli/dist/main.js abs report benchmarks/abs/example-synthetic.json` 查看五组配对报告。合成测试不计为真实收益。作者声明的通用性不再加分，检索只对符合条件的迁移证据加分。已有 Hub 应先迁移并从签名贡献重建索引，以填充新的证据字段。
 
 [![npm version](https://img.shields.io/npm/v/dsh-akn-plugin)](https://www.npmjs.com/package/dsh-akn-plugin)
 [![license](https://img.shields.io/github/license/symmetryseeker/dsh-akn-plugin)](https://github.com/symmetryseeker/dsh-akn-plugin/blob/main/LICENSE)

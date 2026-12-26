@@ -1,4 +1,6 @@
 export * from './aggregate.js'
+export * from './abs.js'
+export * from './abs-samples.js'
 export * from './coverage.js'
 export * from './evidence.js'
 export * from './plan.js'

@@ -90,6 +90,7 @@ describe('AEN MCP surface budget', () => {
       uri: 'aexp://experiences/urn%3Aaen%3Aexperience%3Atest/revisions/2/cases',
     })
     expect(resource.contents[0]?.text).toContain('"untrusted":true')
+    expect(resource.contents[0]?.text).toContain('"experienceId":"urn:aen:experience:test"')
   })
 
   it('refuses adopted feedback without a recorded ContextInjectionObservation', async () => {

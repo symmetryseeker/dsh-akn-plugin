@@ -2,7 +2,7 @@ import { mkdtempSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { createFeedbackEvent } from '@aen/client'
+import { createFeedbackEvent, HubResponseError } from '@aen/client'
 import { LocalEvidenceStore } from '@aen/local-store'
 import { createLocalFallbackBackend } from '../src/backend.js'
 
@@ -31,6 +31,18 @@ describe('MCP local fallback backend', () => {
     })
     await backend.feedback(event)
     expect(store.listObjects('feedback')).toHaveLength(1)
+    store.close()
+  })
+
+  it('never recovers withdrawn bodies through offline fallback', async () => {
+    const directory = mkdtempSync(join(tmpdir(), 'aen-revoke-'))
+    directories.push(directory)
+    const store = new LocalEvidenceStore(join(directory, 'test.sqlite'))
+    const remote = { read: vi.fn().mockRejectedValue(new HubResponseError(410)),
+      resolveRevision: vi.fn(), readObject: vi.fn(), search: vi.fn() }
+    const backend = createLocalFallbackBackend(store, { remote })
+    await expect(backend.read({ experienceId: 'x', revision: 1, digest: 'sha256:abc' }, ['card']))
+      .rejects.toMatchObject({ status: 410 })
     store.close()
   })
 

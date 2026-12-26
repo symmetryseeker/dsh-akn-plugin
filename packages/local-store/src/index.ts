@@ -660,7 +660,8 @@ export class LocalEvidenceStore {
     }))
   }
 
-  searchExperiences(query: string, limit = 3): LocalExperienceSearchHit[] {
+  searchExperiences(query: string, limit = 3, offset = 0): LocalExperienceSearchHit[] {
+    if (!Number.isSafeInteger(offset) || offset < 0) throw new Error('invalid search offset')
     if (!Number.isSafeInteger(limit) || limit < 1 || limit > 100) {
       throw new Error('experience search limit must be an integer between 1 and 100')
     }
@@ -678,8 +679,8 @@ export class LocalEvidenceStore {
           LEFT JOIN experience_reviews r ON r.object_digest = o.digest
           WHERE o.object_type = 'experience_revision'
             AND COALESCE(r.state, 'draft') <> 'rejected'
-          ORDER BY o.stored_at DESC LIMIT ?
-        `).all(limit)
+          ORDER BY o.stored_at DESC, o.digest LIMIT ? OFFSET ?
+        `).all(limit, offset)
       : this.#db.prepare(`
           SELECT o.digest, o.ref_id, o.revision, o.canonical_json,
                  r.state, bm25(experience_fts) AS score
@@ -693,8 +694,8 @@ export class LocalEvidenceStore {
           LEFT JOIN experience_reviews r ON r.object_digest = o.digest
           WHERE experience_fts MATCH ?
             AND COALESCE(r.state, 'draft') <> 'rejected'
-          ORDER BY score, o.revision DESC LIMIT ?
-        `).all(match, limit)) as unknown as ExperienceSearchRow[]
+          ORDER BY score, o.revision DESC, o.digest LIMIT ? OFFSET ?
+        `).all(match, limit, offset)) as unknown as ExperienceSearchRow[]
     return rows.map((row) => {
       const object = JSON.parse(row.canonical_json) as JsonRecord
       return {

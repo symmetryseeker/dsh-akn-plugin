@@ -9,10 +9,13 @@ import {
 } from '@aen/protocol'
 import type { ExperienceRevisionRef, ExperienceSectionRead, ExperienceSource } from './types.js'
 
+export class HubResponseError extends Error {
+  constructor(readonly status: number) { super('AEN Hub HTTP ' + status) }
+}
+
 async function json(response: Response): Promise<unknown> {
-  const value: unknown = await response.json()
-  if (!response.ok) throw new Error(`AEN Hub ${response.status}: ${JSON.stringify(value)}`)
-  return value
+  if (!response.ok) throw new HubResponseError(response.status)
+  return await response.json()
 }
 
 export class HubHttpExperienceSource implements ExperienceSource {

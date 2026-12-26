@@ -1,5 +1,8 @@
 import {
   canonicalJson,
+  assertUniqueTrials,
+  assertBenchmarkCriteria,
+  evidenceCounts,
   finalizeProtocolObject,
   sha256,
   toObjectRef,
@@ -305,6 +308,7 @@ export function aggregateExperiment(
     const trial = resolveObject<EvaluationTrial>(store, selector, 'evaluation_trial')
     const observation = resolveDigest<RunObservation>(store, trial.runObservationRef.digest, 'observation')
     const benchmark = resolveDigest<BenchmarkTask>(store, trial.benchmarkRef.digest, 'benchmark_task')
+    assertBenchmarkCriteria(benchmark)
     const row = { trial, observation, benchmark }
     validateResolved(row, options.experimentId)
     return row
@@ -313,6 +317,7 @@ export function aggregateExperiment(
     left.trial.trialIndex - right.trial.trialIndex ||
     left.trial.attemptIndex - right.trial.attemptIndex)
   if (rows.length === 0) throw new Error('aggregate requires at least one trial')
+  assertUniqueTrials(rows.map(r => r.trial))
   const grouped = new Map<string, ResolvedTrial[]>()
   for (const row of rows) {
     const values = grouped.get(row.trial.cellId) ?? []
@@ -369,6 +374,7 @@ export function aggregateExperiment(
     cellSummaries: [...cells.values()].map((cell) => cell.summary),
     comparisons,
     extensions: {
+      'https://aen.dev/extensions/aen/provenance-counts': evidenceCounts(rows.map(r => r.observation)),
       'https://aen.dev/extensions/aen/evaluation-aggregator': 'cell-aware-v1',
       'https://aen.dev/extensions/aen/confidence-level': options.confidenceLevel,
       'https://aen.dev/extensions/aen/min-valid-trials-per-cell': options.minValidTrialsPerCell,
