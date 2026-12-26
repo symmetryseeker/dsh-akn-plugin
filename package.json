@@ -1,0 +1,52 @@
+{
+  "name": "@symmetryseeker/aen",
+  "version": "0.1.0-preview.1",
+  "description": "Local-first Agent Experience Network for Codex and MCP clients. AEXP exchange, ABS benchmarks and verified retrieval.",
+  "license": "Apache-2.0",
+  "repository": "github:symmetryseeker/aen",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "packageManager": "pnpm@11.19.0",
+  "bin": {
+    "aen": "dist/aen.js",
+    "aen-mcp": "dist/mcp.js",
+    "aen-hub": "dist/hub.js",
+    "aen-codex": "dist/codex.js"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "benchmarks",
+    "spec",
+    "schemas",
+    "examples",
+    "NOTICE",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "pnpm build && node --test test/integration.test.mjs",
+    "abs": "node dist/aen.js abs",
+    "start": "node dist/mcp.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "@sinclair/typebox": "0.34.52",
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "canonicalize": "4.0.0",
+    "commander": "14.0.3",
+    "pg": "8.23.0",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "@types/node": "24.13.3",
+    "@types/pg": "8.23.1",
+    "esbuild": "0.28.2",
+    "typescript": "5.9.3"
+  }
+}

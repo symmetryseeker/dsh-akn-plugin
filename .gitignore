@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.work/
+.aen/
+*.sqlite*
+*.tgz
+*.zip
+*.log
+.env*
+*.pem
+*.key
+.DS_Store

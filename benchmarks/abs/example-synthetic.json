@@ -1,0 +1,122 @@
+[
+  {
+    "family": "software-engineering",
+    "cell": "synthetic-model-1-host-1",
+    "task": "boundary",
+    "repeat": 0,
+    "arm": "A",
+    "runId": "synthetic-boundary-A",
+    "success": false,
+    "costUsd": 0,
+    "latencyMs": 10,
+    "injected": false
+  },
+  {
+    "family": "software-engineering",
+    "cell": "synthetic-model-1-host-1",
+    "task": "boundary",
+    "repeat": 0,
+    "arm": "B",
+    "runId": "synthetic-boundary-B",
+    "success": false,
+    "costUsd": 0,
+    "latencyMs": 15,
+    "injected": true
+  },
+  {
+    "family": "software-engineering",
+    "cell": "synthetic-model-1-host-1",
+    "task": "boundary",
+    "repeat": 0,
+    "arm": "C",
+    "runId": "synthetic-boundary-C",
+    "success": false,
+    "costUsd": 0,
+    "latencyMs": 15,
+    "injected": true
+  },
+  {
+    "family": "software-engineering",
+    "cell": "synthetic-model-1-host-1",
+    "task": "boundary",
+    "repeat": 0,
+    "arm": "D",
+    "runId": "synthetic-boundary-D",
+    "success": true,
+    "costUsd": 0,
+    "latencyMs": 15,
+    "injected": true
+  },
+  {
+    "family": "software-engineering",
+    "cell": "synthetic-model-1-host-1",
+    "task": "boundary",
+    "repeat": 0,
+    "arm": "E",
+    "runId": "synthetic-boundary-E",
+    "success": true,
+    "costUsd": 0,
+    "latencyMs": 15,
+    "injected": true
+  },
+  {
+    "family": "software-engineering",
+    "cell": "synthetic-model-1-host-1",
+    "task": "regression",
+    "repeat": 0,
+    "arm": "A",
+    "runId": "synthetic-regression-A",
+    "success": true,
+    "costUsd": 0,
+    "latencyMs": 10,
+    "injected": false
+  },
+  {
+    "family": "software-engineering",
+    "cell": "synthetic-model-1-host-1",
+    "task": "regression",
+    "repeat": 0,
+    "arm": "B",
+    "runId": "synthetic-regression-B",
+    "success": true,
+    "costUsd": 0,
+    "latencyMs": 15,
+    "injected": true
+  },
+  {
+    "family": "software-engineering",
+    "cell": "synthetic-model-1-host-1",
+    "task": "regression",
+    "repeat": 0,
+    "arm": "C",
+    "runId": "synthetic-regression-C",
+    "success": true,
+    "costUsd": 0,
+    "latencyMs": 15,
+    "injected": true
+  },
+  {
+    "family": "software-engineering",
+    "cell": "synthetic-model-1-host-1",
+    "task": "regression",
+    "repeat": 0,
+    "arm": "D",
+    "runId": "synthetic-regression-D",
+    "success": false,
+    "costUsd": 0,
+    "latencyMs": 15,
+    "injected": false
+  },
+  {
+    "family": "software-engineering",
+    "cell": "synthetic-model-1-host-1",
+    "task": "regression",
+    "repeat": 0,
+    "arm": "E",
+    "runId": "synthetic-regression-E",
+    "success": true,
+    "costUsd": 0,
+    "latencyMs": 15,
+    "injected": true
+  }
+]
