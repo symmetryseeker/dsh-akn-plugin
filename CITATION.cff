@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this reference implementation, please cite the software and identify the revision you tested."
+type: software
+title: "Agent Experience Network (AEN) and AEXP reference implementation for DeepSeek Harness"
+authors:
+  - name: "symmetryseeker"
+    website: "https://github.com/symmetryseeker"
+  - given-names: "Jiaoyang"
+    family-names: "Li"
+    website: "https://github.com/jiaoyangli-shadow7day"
+repository-code: "https://github.com/symmetryseeker/dsh-akn-plugin"
+license: Apache-2.0

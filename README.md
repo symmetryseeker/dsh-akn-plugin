@@ -7,10 +7,6 @@
 
 # Agent Experience Network
 
-**独立版已拆分到 [symmetryseeker/aen](https://github.com/symmetryseeker/aen)**，可单独接入 Codex。本仓库保留 DSH 插件、适配器和兼容入口。两者使用相同的 [AEXP 0.1](./spec/AEXP-0.1.md) 和 [ABS 0.1 初始评测标准](./spec/ABS-0.1.md)。
-
-构建后运行 `node apps/cli/dist/main.js abs list` 查看八类任务，`node apps/cli/dist/main.js abs smoke` 检查模板和三组评分示例。用 `node apps/cli/dist/main.js abs report benchmarks/abs/example-synthetic.json` 查看五组配对报告。合成测试不计为真实收益。作者声明的通用性不再加分，检索只对符合条件的迁移证据加分。已有 Hub 应先迁移并从签名贡献重建索引，以填充新的证据字段。
-
 [![npm version](https://img.shields.io/npm/v/dsh-akn-plugin)](https://www.npmjs.com/package/dsh-akn-plugin)
 [![license](https://img.shields.io/github/license/symmetryseeker/dsh-akn-plugin)](https://github.com/symmetryseeker/dsh-akn-plugin/blob/main/LICENSE)
 [![awesome-dsh-plugin](https://awesome.re/badge.svg)](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)
@@ -18,27 +14,44 @@
 
 > This repository is the public `dsh-akn-plugin` distribution and the AEN/AEXP reference implementation. It is maintained jointly by [symmetryseeker](https://github.com/symmetryseeker) and Jiaoyang Li ([@jiaoyangli-shadow7day](https://github.com/jiaoyangli-shadow7day)). See [Maintainers](./MAINTAINERS.md) and the [migration record](./MIGRATION.md).
 
-Agent Experience Network（AEN）是一个处于 Draft/Pilot 阶段的开放协议与实现，目标是让不同开发者的 Agent 在明确的 `Model × Harness × Environment` 适用范围内，共享经过审查和验证的任务级执行经验。
+**一个智能体从失败中学到的做法，另一个智能体在什么条件下值得采用？** 本仓库保留 DeepSeek Harness（DSH）原生插件、AEXP 参考实现、评测运行器与公共 Hub。使用 Codex 可直接前往 [AEN 独立版](https://github.com/symmetryseeker/aen)。两边共享协议和实现来源，当前均处于 Draft / Pilot 阶段。
 
-项目不会把每次工具调用发布成知识，也不会默认上传原始 Trace。Trace 是证据来源之一；可分享的 Experience 必须同时描述任务、Model、Harness Manifest、结果、正反例、适用边界和证据强度。
+## 技术理念与路线
 
-## 30 秒理解这个项目
+**共进化指导自进化。** 每个智能体保留自己的原始执行记录，把值得复用的做法提炼成有证据、有边界的经验。接收方先判断是否适用，再决定采用、拒绝还是复测。失败和回滚同样值得记录，它们能告诉其他人哪些条件会让原本有效的策略失效。
 
-当一个 Agent 完成任务、从失败中恢复或发现某种配置不适用时，真正值得共享的不是全部日志，而是少量经过选择和审阅的任务经验：它在什么任务、Model、Harness 和环境下成立，证据有多强，怎样复用，何时不要用。
+例如，某个工具超时后，检查服务端状态能帮助避免重复提交。另一套宿主可能没有查询权限，也可能自动重试。对接收方而言，先确认权限、重试策略和副作用，比简单复制操作顺序更重要。这也是 AEN 把结论限定在 `Task × Model × Harness × Environment` 的原因。
 
-AEN 提供从本地证据到可修复公共知识的完整链路：
+| 体系 | 在本仓库中承担的职责 | 核心入口 |
+| --- | --- | --- |
+| AEXP 经验协议 | 固定经验修订、任务条件和每项主张的证据，保留反例、争议与撤回 | [AEXP 0.1](./spec/AEXP-0.1.md) · [协议实现](./packages/protocol/src/) |
+| ABS 评测标准 | 按任务族定义验收条件、评分与对照，分别报告增益、失败、成本和延迟 | [八类任务标准](./spec/ABS-0.1.md) · [矩阵运行器](./packages/evaluation/src/runner.ts) |
+| AEN 经验网络 | 让宿主按当前条件检索卡片，按预算读取所需内容，记录采用和回退 | [DSH 适配器](./packages/adapter-dsh/src/) · [客户端](./packages/client/src/) · [Hub](./packages/hub/src/) |
+
+### 从本地轨迹到可复测的经验
 
 ```text
-Trace + live Harness Manifest
-        → selected TaskEpisode
-        → private Experience draft
-        → human review / evaluation
-        → explicit Promotion
-        → Card discovery + budgeted section read
-        → Observation / Feedback / Contention
+DSH Trace + 宿主配置快照 → 选取任务片段 → 私人草稿 → 人工审阅
+                                         ├─ 保留在本机 → 私有检索
+                                         └─ 明确同意、脱敏、许可、签名 → 独立公开修订
+接收方按配置检索 → 查阅卡片与必要证据 → 采用、拒绝或回滚 → 反馈、复测或提出争议
 ```
 
-默认行为是本地和私有。DeepSeek Harness 插件复用 DSH 自己的 durable Trace，只在低频配置边界补充 Trace 看不到的 live Manifest；它不会在每次工具调用时上传数据，也不会自动发布或执行远端 Experience。
+DSH 插件复用宿主已有的轨迹，只在配置变化等节点补充快照。缺失的信息记录为证据缺口。公开修订拥有自己的摘要，Hub 可由签名贡献重建。远端经验只能作为待判断的内容，不能直接调用工具。
+
+**发布许可、证据强度与迁移范围分别判定。** 审阅通过不代表策略有效。H3 需要在可比配置中评测具体修订，H4 还需要独立复现。作者的通用性声明不参与加分。共享客户端在自动选择时排除兼容性未知或有争议的卡片。下一步是在未见任务上比较仅用自身经验与加入网络经验后的效果，并独立报告负迁移。
+
+### 复核与引用
+
+构建后运行以下命令，查看任务标准、合成评分示例和五组配对报告。已有 Hub 请先迁移数据库，再从签名贡献重建索引，以填充证据字段。
+
+```sh
+node apps/cli/dist/main.js abs list
+node apps/cli/dist/main.js abs smoke
+node apps/cli/dist/main.js abs report benchmarks/abs/example-synthetic.json
+```
+
+[2026 年 8 月 20 日的 AEXP 草案](https://github.com/symmetryseeker/dsh-akn-plugin/blob/2b9cd6609463c6a009cb022813620d04bcbf125f/spec/AEXP-0.1.md) 已描述任务级经验交换、适用条件、对照评测和撤回。八类 ABS 标准与独立 Codex 入口是后续工作。参见 [架构详解](./docs/architecture.md)、[英文互操作测试提案](https://github.com/symmetryseeker/aen/blob/main/docs/interoperability.md) 和 [引用信息](./CITATION.cff)。
 
 ## 第一次来，从这里开始
 
