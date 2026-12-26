@@ -41,6 +41,8 @@ jobs:
       - run: node scripts/studies/lineage/availability.mjs
       - run: node scripts/studies/drift/replay.mjs
       - run: python3 -B scripts/studies/drift/verify.py
+      - run: node scripts/studies/partial/replay.mjs
+      - run: python3 -B scripts/studies/partial/audit.py
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

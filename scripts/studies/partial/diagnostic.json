@@ -1,0 +1,92 @@
+{
+  "clean/full/1": {
+    "skipEffect": 0.0,
+    "reselectEffect": 0.0,
+    "randomRetentionExpectedUtility": 254.0
+  },
+  "clean/full/3": {
+    "skipEffect": 0.0,
+    "reselectEffect": 0.0,
+    "randomRetentionExpectedUtility": 205.5
+  },
+  "clean/randomHalf/1": {
+    "skipEffect": -166.0,
+    "reselectEffect": 8.0,
+    "randomRetentionExpectedUtility": 47.0
+  },
+  "clean/randomHalf/3": {
+    "skipEffect": -138.0,
+    "reselectEffect": 0.0,
+    "randomRetentionExpectedUtility": 38.043478
+  },
+  "clean/positiveHalf/1": {
+    "skipEffect": -74.0,
+    "reselectEffect": 29.5,
+    "randomRetentionExpectedUtility": 184.8
+  },
+  "clean/positiveHalf/3": {
+    "skipEffect": -46.0,
+    "reselectEffect": -7.5,
+    "randomRetentionExpectedUtility": 162.0
+  },
+  "fixed/full/1": {
+    "skipEffect": 0.0,
+    "reselectEffect": 0.0,
+    "randomRetentionExpectedUtility": 110.725
+  },
+  "fixed/full/3": {
+    "skipEffect": 0.0,
+    "reselectEffect": 0.0,
+    "randomRetentionExpectedUtility": 87.2375
+  },
+  "fixed/randomHalf/1": {
+    "skipEffect": -65.2125,
+    "reselectEffect": -0.1625,
+    "randomRetentionExpectedUtility": 11.47556
+  },
+  "fixed/randomHalf/3": {
+    "skipEffect": -48.75,
+    "reselectEffect": 1.6,
+    "randomRetentionExpectedUtility": 8.529022
+  },
+  "fixed/positiveHalf/1": {
+    "skipEffect": -34.275,
+    "reselectEffect": 23.9875,
+    "randomRetentionExpectedUtility": 47.822914
+  },
+  "fixed/positiveHalf/3": {
+    "skipEffect": 0.7375,
+    "reselectEffect": 22.25,
+    "randomRetentionExpectedUtility": 31.11321
+  },
+  "rotate/full/1": {
+    "skipEffect": 0.0,
+    "reselectEffect": 0.0,
+    "randomRetentionExpectedUtility": 57.8625
+  },
+  "rotate/full/3": {
+    "skipEffect": 0.0,
+    "reselectEffect": 0.0,
+    "randomRetentionExpectedUtility": -37.4875
+  },
+  "rotate/randomHalf/1": {
+    "skipEffect": -24.95,
+    "reselectEffect": 1.3625,
+    "randomRetentionExpectedUtility": 3.040229
+  },
+  "rotate/randomHalf/3": {
+    "skipEffect": 42.6875,
+    "reselectEffect": 1.85,
+    "randomRetentionExpectedUtility": -4.109987
+  },
+  "rotate/positiveHalf/1": {
+    "skipEffect": 11.5625,
+    "reselectEffect": 24.8875,
+    "randomRetentionExpectedUtility": 8.086273
+  },
+  "rotate/positiveHalf/3": {
+    "skipEffect": 31.775,
+    "reselectEffect": 13.3875,
+    "randomRetentionExpectedUtility": -21.615141
+  }
+}

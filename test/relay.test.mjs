@@ -1,6 +1,26 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import {chooseHistoryPeer} from '../packages/client/src/window.ts'
+import {chooseHistoryPeer,probeUtilityBounds} from '../packages/client/src/window.ts'
+test('missing feedback bounds cover all completions including abstentions and identical predictions',()=>{
+  const ids=[null,0,1,2]
+  for(const own of ids)for(const assisted of ids)for(const w of [1,1.5,2]){
+    const s=probeUtilityBounds([{own,assisted,label:null}],w)
+    const options=[0,1,2].map(y=>Number(y===assisted&&y!==own)-w*Number(y===own&&y!==assisted))
+    assert.equal(s.lower,Math.min(...options))
+    assert.equal(s.upper,Math.max(...options))
+    for(const label of [0,1,2]){
+      const full=probeUtilityBounds([{own,assisted,label}],w)
+      assert.equal(full.lower,options[label])
+      assert.equal(full.upper,options[label])
+    }
+  }
+  const sample=[{own:0,assisted:1,label:1},{own:null,assisted:1,label:null},
+    {own:2,assisted:2,label:null},{own:0,assisted:null,label:null}]
+  assert.deepEqual(probeUtilityBounds(sample,1.5),{gains:1,losses:0,missing:3,atRisk:1,
+    possibleGains:1,observed:1,lower:-.5,upper:2})
+  for(const v of [-1,undefined,NaN,1.1])assert.throws(()=>probeUtilityBounds([{own:0,assisted:1,label:v}],1))
+  for(const w of [0,Infinity,-1,NaN])assert.throws(()=>probeUtilityBounds([],w))
+})
 test('peer choice uses only the requested completed periods and can abstain',()=>{
   const rows=[[0,4,-2,-1],[0,-1,1,-1],[0,-1,0,-1]]
   assert.equal(chooseHistoryPeer(0,4,rows,2),2)

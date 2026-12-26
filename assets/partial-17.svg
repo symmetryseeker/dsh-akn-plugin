@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="590" viewBox="0 0 1140 590" role="img" aria-labelledby="t d">
+<title id="t">反馈不完整时，何时应当保守？</title>
+<desc id="d">受损来源轮换。按可见反馈和最坏情况计分，分别比较缺失与延迟条件下的实际测试净效用。</desc>
+<rect width="1140" height="590" rx="20" fill="#f8fbfd"/>
+<g font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="32" y="38" fill="#04755b" font-size="17" font-weight="700" text-anchor="start">AEN    /    17      ·      BANKING77</text>
+<text x="32" y="81" fill="#122f46" font-size="29" font-weight="700" text-anchor="start">缺失的是哪些反馈，会改变联网收益</text>
+<text x="1108" y="79" fill="#46637b" font-size="17" font-weight="450" text-anchor="end">3,072 条额外留出请求    ·    40 组错标排列</text>
+<path d="M32,105 L1108,105" stroke="#d6e3ec" stroke-width="1" fill="none"/>
+<text x="32" y="145" fill="#122f46" font-size="19" font-weight="650" text-anchor="start">相对本地的测试净效用</text>
+<path d="M518,139 L547,139" stroke="#215d9e" stroke-width="9" fill="none"/>
+<text x="562" y="145" fill="#215d9e" font-size="17" font-weight="600" text-anchor="start">仅计已知结果</text>
+<path d="M801,139 L830,139" stroke="#04755b" stroke-width="9" fill="none"/>
+<text x="845" y="145" fill="#04755b" font-size="17" font-weight="600" text-anchor="start">用历史下界选邻</text>
+<text x="32" y="224" fill="#122f46" font-size="17" font-weight="550" text-anchor="start">完整反馈</text>
+<text x="272" y="224" fill="#46637b" font-size="16" font-weight="400" text-anchor="end">延迟 1 期</text>
+<path d="M661,209 L1008.175,209" stroke="#215d9e" stroke-width="9" fill="none"/>
+<text x="1017.175" y="214" fill="#215d9e" font-size="15" font-weight="600" text-anchor="start">+57.86</text>
+<path d="M661,228 L1008.175,228" stroke="#04755b" stroke-width="9" fill="none"/>
+<text x="1017.175" y="233" fill="#04755b" font-size="15" font-weight="600" text-anchor="start">+57.86</text>
+<text x="32" y="273" fill="#122f46" font-size="17" font-weight="550" text-anchor="start">完整反馈</text>
+<text x="272" y="273" fill="#46637b" font-size="16" font-weight="400" text-anchor="end">延迟 3 期</text>
+<path d="M661,258 L436.07500000000005,258" stroke="#215d9e" stroke-width="9" fill="none"/>
+<text x="427.07500000000005" y="263" fill="#215d9e" font-size="15" font-weight="600" text-anchor="end">-37.49</text>
+<path d="M661,277 L436.07500000000005,277" stroke="#04755b" stroke-width="9" fill="none"/>
+<text x="427.07500000000005" y="282" fill="#04755b" font-size="15" font-weight="600" text-anchor="end">-37.49</text>
+<text x="32" y="322" fill="#122f46" font-size="17" font-weight="550" text-anchor="start">随机返回一半</text>
+<text x="272" y="322" fill="#46637b" font-size="16" font-weight="400" text-anchor="end">延迟 1 期</text>
+<path d="M661,307 L856.45,307" stroke="#215d9e" stroke-width="9" fill="none"/>
+<text x="865.45" y="312" fill="#215d9e" font-size="15" font-weight="600" text-anchor="start">+32.58</text>
+<path d="M661,326 L714.925,326" stroke="#04755b" stroke-width="9" fill="none"/>
+<text x="723.925" y="331" fill="#04755b" font-size="15" font-weight="600" text-anchor="start">+8.99</text>
+<text x="32" y="371" fill="#122f46" font-size="17" font-weight="550" text-anchor="start">随机返回一半</text>
+<text x="272" y="371" fill="#46637b" font-size="16" font-weight="400" text-anchor="end">延迟 3 期</text>
+<path d="M661,356 L407.42499999999995,356" stroke="#215d9e" stroke-width="9" fill="none"/>
+<text x="398.42499999999995" y="361" fill="#215d9e" font-size="15" font-weight="600" text-anchor="end">-42.26</text>
+<path d="M661,375 L674.65,375" stroke="#04755b" stroke-width="9" fill="none"/>
+<text x="683.65" y="380" fill="#04755b" font-size="15" font-weight="600" text-anchor="start">+2.27</text>
+<rect x="22" y="391" width="1094" height="47" rx="7" fill="#e4f5ee"/>
+<text x="32" y="420" fill="#122f46" font-size="17" font-weight="550" text-anchor="start">偏好成功的一半</text>
+<text x="272" y="420" fill="#46637b" font-size="16" font-weight="400" text-anchor="end">延迟 1 期</text>
+<path d="M661,405 L766.9,405" stroke="#215d9e" stroke-width="9" fill="none"/>
+<text x="775.9" y="410" fill="#215d9e" font-size="15" font-weight="600" text-anchor="start">+17.65</text>
+<path d="M661,424 L985.6,424" stroke="#04755b" stroke-width="9" fill="none"/>
+<text x="994.6" y="429" fill="#04755b" font-size="15" font-weight="600" text-anchor="start">+54.10</text>
+<text x="32" y="469" fill="#122f46" font-size="17" font-weight="550" text-anchor="start">偏好成功的一半</text>
+<text x="272" y="469" fill="#46637b" font-size="16" font-weight="400" text-anchor="end">延迟 3 期</text>
+<path d="M661,454 L363.1,454" stroke="#215d9e" stroke-width="9" fill="none"/>
+<text x="354.1" y="459" fill="#215d9e" font-size="15" font-weight="600" text-anchor="end">-49.65</text>
+<path d="M661,473 L634.075,473" stroke="#04755b" stroke-width="9" fill="none"/>
+<text x="625.075" y="478" fill="#04755b" font-size="15" font-weight="600" text-anchor="end">-4.49</text>
+<path d="M661,183 L661,488" stroke="#46637b" stroke-width="1" fill="none"/>
+<text x="661" y="174" fill="#46637b" font-size="15" font-weight="500" text-anchor="middle">0</text>
+<path d="M32,501 L1108,501" stroke="#d6e3ec" stroke-width="1" fill="none"/>
+<text x="32" y="537" fill="#122f46" font-size="17" font-weight="600" text-anchor="start">受损来源每四期轮换。每纠正一次得 1 分，新增错误扣 1.5 分，尚未扣除探针和查询成本。</text>
+<text x="32" y="570" fill="#46637b" font-size="16" font-weight="400" text-anchor="start">高亮行为主比较。偏好成功时，保守选邻减少错判也放弃部分纠正。反馈延迟三期时，仍可能不及本地。</text>
+</g></svg>
