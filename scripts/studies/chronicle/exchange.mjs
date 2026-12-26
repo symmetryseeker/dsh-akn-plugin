@@ -8,7 +8,7 @@ import {hash} from './common.mjs'
 const basic=Object.fromEntries(Object.entries(process.env).filter(([k])=>
   /^(PATH|USERPROFILE|SYSTEMROOT|WINDIR|TMP|TEMP|APPDATA|LOCALAPPDATA|HOME|PATHEXT|COMSPEC|SYSTEMDRIVE|PROGRAMDATA|PROGRAMFILES)$/i.test(k)))
 // Separate study-only H0 database per proposal. No default store or user configuration.
-export async function publish(dir,id,tip){
+export async function publish(dir,id,tip,{family='scientific-research',tag='past-science'}={}){
   assert.ok(typeof tip==='string'&&tip.length<=640&&tip.length>5&&/^[a-f0-9]{64}$/.test(id))
   const folder=resolve(dir,'isolated')
   mkdirSync(folder,{recursive:true})
@@ -21,11 +21,11 @@ export async function publish(dir,id,tip){
   }
   try{
     await client.connect(new StdioClientTransport({command:process.execPath,args:[resolve('dist/codex.js'),'--store',db],env:basic,stderr:'ignore'}))
-    const {digest}=await call('experience_draft',{family:'scientific-research',title:'Archived lessons '+id.slice(0,12),strategy:tip,
-      avoid:'Unverified suggestion. Check on fresh problems before use.',tags:['past-science']})
+    const {digest}=await call('experience_draft',{family,title:'Archived lessons '+id.slice(0,12),strategy:tip,
+      avoid:'Unverified suggestion. Check on fresh problems before use.',tags:[tag]})
     assert.match(digest,/^(sha256:)?[a-f0-9]{64}$/)
     execFileSync(process.execPath,[resolve('dist/aen.js'),'--store',db,'approve',digest],{env:basic,stdio:'pipe',windowsHide:true})
-    const {cards}=await call('experience_search',{taxonomy:['scientific-research','past-science'],riskClass:'read_only',maxCards:1})
+    const {cards}=await call('experience_search',{taxonomy:[family,tag],riskClass:'read_only',maxCards:1})
     assert.equal(cards.length,1)
     const x=cards[0],experienceId=x.experienceId??x.experienceRef?.experienceId
     assert.ok(experienceId&&x.digest===digest&&x.maxEvidenceLevel==='H0'&&x.summary===tip)
