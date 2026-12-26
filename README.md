@@ -63,6 +63,8 @@
 
 [第十二轮结果与传播矩阵](./docs/intent-study-12.md) · [预先提交的方案](./docs/study-12-plan.md) · [逐题记录](./scripts/studies/intent/evidence/scores.csv) · [复算](./scripts/studies/intent/README.md)
 
+**下一轮如何检验网络的独立贡献？** [第十三轮预注册设计](./docs/study-13-plan.md)将 CLINC150 划成 28 个不共用历史的池。七组分别控制共享范围、结果核对与选邻策略，用 4,200 条已知意图和 896 条超范围请求同时检查收益与误接收。已冻结[题目分配和路由](./scripts/studies/replication/README.md)，尚未运行模型。
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/chronicle-11-dark.svg">
   <img src="./assets/chronicle-11.svg" width="1000" alt="跨科学题库迁移中，AEN 联合检索和仅用自身经验均答对 249/320。两个方向分别多对和少对 4 题。">

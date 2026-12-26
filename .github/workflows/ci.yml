@@ -34,6 +34,8 @@ jobs:
       - run: node scripts/studies/intent/replay.mjs
       - run: python3 -B scripts/studies/intent/analyse.py
       - run: node scripts/studies/linked.mjs
+      - run: node --test scripts/studies/replication/check.mjs
+      - run: python3 -B scripts/studies/replication/check.py
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
