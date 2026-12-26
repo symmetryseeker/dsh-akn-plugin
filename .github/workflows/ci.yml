@@ -24,6 +24,7 @@ jobs:
       - run: python3 -B scripts/studies/transfer/analyse.py
       - run: node scripts/studies/demand/run.mjs
       - run: node scripts/studies/demand/run.mjs --check
+      - run: node scripts/studies/demand/challenge.mjs
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

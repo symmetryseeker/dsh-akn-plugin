@@ -104,3 +104,15 @@ export function filterUniqueAssignments(
   }
   return accepted
 }
+
+/** Compare the other replica's advertised values to the resident receipt.
+ * The replica roster and scope must be validated by the caller. Missing and
+ * inconsistent copies both block the key. A warning never supplies a value. */
+export function disputedReplicaKeys(
+  resident: ReadonlyMap<string, string>,
+  expected: readonly string[],
+  advertised: ReadonlyMap<string, string>,
+) {
+  return [...new Set(expected)].filter(key =>
+    !resident.get(key) || resident.get(key) !== advertised.get(key)).sort()
+}

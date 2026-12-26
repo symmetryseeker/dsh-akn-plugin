@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
-import { filterUniqueAssignments, planDemand, resolveMissingFact, supportsLookup } from '../../../packages/client/src/demand.ts'
+import { createHash } from 'node:crypto'
+import { disputedReplicaKeys, filterUniqueAssignments, planDemand, resolveMissingFact, supportsLookup } from '../../../packages/client/src/demand.ts'
 import { chooseCorroboratedValue } from '../../../packages/client/src/consensus.ts'
 
 const peers = ['0', '1', '2', '3']
@@ -63,7 +64,7 @@ export function route({scope, facts, tickets}, protocol, fault) {
     const wire = JSON.stringify({scope, from, to, kind, body})
     traffic.messages++
     traffic.bytes += Buffer.byteLength(wire, 'utf8')
-    traffic[kind] += kind === 'records' ? body.length : 1
+    traffic[kind] += kind === 'records' ? (body.rows ?? body).length : 1
     return JSON.parse(wire).body
   }
   const offers = exported(scope, facts, fault)
@@ -72,13 +73,45 @@ export function route({scope, facts, tickets}, protocol, fault) {
     peer, task: t.item, subject: t.answers[Number(peer)], scope
   }))
   const decisions = []
+  const compact = new Map()
+  const disputes = new Map()
+  if (protocol.compact) {
+    // The partition has a fixed replica roster. Only co-holders compare
+    // claims. The ordered ticket list is bound to every batch of predictions.
+    const tasks = tickets.map(t => t.item)
+    const batch = createHash('sha256').update(JSON.stringify([scope,tasks])).digest('hex')
+    for (const self of peers) {
+      const local = new Map(facts.filter(x => x.peer === self).map(x => [x.subject, x.value]))
+      const flags = new Set()
+      const received = []
+      for (const peer of peers.filter(x => x !== self)) {
+        const expected = facts.filter(x => x.peer === peer && local.has(x.subject)).map(x => x.subject)
+        const body = {batch, choices: predictions(peer).map(p => p.subject || '-').join('')}
+        if (protocol.challenge) {
+          // Fault split: a provider shows different claims to witnesses and consumers.
+          const claims = fault.split ? facts.filter(x => x.peer === peer) : owned(peer)
+          body.copies = claims.filter(x => expected.includes(x.subject) && !x.withdrawn)
+            .map(x => [x.subject,x.value])
+        }
+        const frame = send(peer, self, 'votes', body)
+        assert.ok(frame.batch === batch && frame.choices.length === tasks.length && /^[ABCD-]+$/.test(frame.choices))
+        tasks.forEach((task,i) => received.push({peer, scope, task, subject:frame.choices[i] === '-' ? '' : frame.choices[i]}))
+        if (protocol.challenge) {
+          for (const key of disputedReplicaKeys(local,expected,new Map(frame.copies))) flags.add(key)
+        }
+      }
+      compact.set(self,received)
+      disputes.set(self,flags)
+    }
+  }
   for (const self of peers) {
     const near = peers.filter(x => x !== self)
     const local = new Map(facts.filter(x => x.peer === self).map(x => [x.subject, x.value]))
-    const votes = minPeers ? near.flatMap(peer => send(peer, self, 'votes', predictions(peer))) : []
+    const votes = compact.get(self) ?? (minPeers ? near.flatMap(peer => send(peer, self, 'votes', predictions(peer))) : [])
     const own = predictions(self)
     const approved = own.filter(p => supportsLookup(p, votes, minPeers))
     const inbox = []
+    const blocked = new Set()
     if (transport === 'push') {
       for (const peer of near) inbox.push(...send(peer, self, 'records', owned(peer)))
     } else if (transport !== 'none') {
@@ -91,13 +124,18 @@ export function route({scope, facts, tickets}, protocol, fault) {
         const keys = send(self, peer, 'asks', subjects)
         const results = owned(peer).filter(x => keys.includes(x.subject))
         // An empty response is a real frame and charged even for a miss.
-        inbox.push(...send(peer, self, 'records', results))
+        if (protocol.challenge) {
+          const veto = keys.filter(k => disputes.get(peer).has(k))
+          const reply = send(peer, self, 'records', {rows:results, veto})
+          reply.veto.forEach(k => blocked.add(k))
+          inbox.push(...reply.rows)
+        } else inbox.push(...send(peer, self, 'records', results))
       }
     }
     const remote = new Map()
     for (const subject of new Set(inbox.map(x => x.subject))) {
       const v = accept(rule, scope, subject, inbox)
-      if (v !== null) remote.set(subject, v)
+      if (v !== null && !blocked.has(subject)) remote.set(subject, v)
     }
     const allowed = protocol.unique ? filterUniqueAssignments(local, remote) : remote
     for (const p of own) {

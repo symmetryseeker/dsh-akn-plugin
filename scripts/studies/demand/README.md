@@ -10,6 +10,7 @@
 node --test test/demand.test.mjs
 node scripts/studies/demand/run.mjs
 node scripts/studies/demand/run.mjs --check
+node scripts/studies/demand/challenge.mjs
 python -B scripts/studies/demand/figure.py
 ```
 
@@ -19,6 +20,10 @@ python -B scripts/studies/demand/figure.py
 - `results.csv` 和 `check-results.csv` 各含 10 种方案乘 31 种条件。每行使用同一批模型答复。受影响组件依次轮换，每个分区同轮使用同一字母。单源错误和撤回按提供方节点编号排序，各轮换一次。`swap` 穷举六对字母。重复利用输入不能扩大独立样本量。
 - `addedCorrect` 和 `addedWrong` 只统计本地会转交、共享后采取行动的位置。`badRule` 统计应用的队列值与所选组件的有效映射冲突的次数，组件判断错误但按该组件正确查表不会记在此列。`net1`、`net3`、`net5` 分别按 1、3、5 倍损失计算，未扣额外开销。各仓库列为三倍损失下的分项，`worstLeaveOneOut3` 为去掉任意一个仓库后的最低净值。
 - `messages` 统计点对点应用层数据帧，包括空回复。`records` 是实际发送的事实条数。`asks`、`notices`、`votes` 分别统计询问、目录通告、意见批次的帧数。`bytes` 为 UTF-8 JSON 长度之和，每个分区从空缓存开始，模型输入和真实网络传输开销另计。分区内合并同一接收者的全部需求。`latest` 的回复按提供者编号排列，属于确定性的最后回复优先，不能代表真实到达时间。
+
+## 追加的副本核对
+
+`challenge.mjs` 在扩展组上回放原三票、紧凑投票、紧凑投票加持有者核对。`challenge.csv` 包含 37 种条件乘 3 个实现。新增的六个 `split` 情况分别交换两个编号，但提供者给同一键的另一位持有者展示旧的正确版本。`copies` 单列附在投票中的简短键值对，已计入字节数，不是另外发送的完整证据记录。脚本逐题确认压缩没有改变原三票策略的任何选择。
 
 ## 从本机留存的第七轮试验重新生成
 

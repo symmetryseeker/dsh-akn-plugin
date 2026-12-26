@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { filterUniqueAssignments, planDemand, resolveMissingFact, supportsLookup } from '../packages/client/src/demand.ts'
+import { disputedReplicaKeys, filterUniqueAssignments, planDemand, resolveMissingFact, supportsLookup } from '../packages/client/src/demand.ts'
 import { route, protocols } from '../scripts/studies/demand/simulate.mjs'
 import { readFileSync } from 'node:fs'
 
@@ -43,6 +43,13 @@ test('one-to-one constraint protects resident records and rejects both sides of 
   assert.deepEqual(apply([['B','2'],['C','2']]),[])
   // A valid-looking swap cannot be detected without another authority.
   assert.deepEqual(apply([['B','3'],['C','2']]),[['B','3'],['C','2']])
+})
+test('co-holders can object to a missing or changed copy but cannot assign replacement values', () => {
+  const resident = new Map([['A','1'],['B','2'],['C','3']])
+  const claims = new Map([['A','1'],['B','4'],['D','2']])
+  assert.deepEqual(disputedReplicaKeys(resident,['A','B','B','C'],claims),['B','C'])
+  assert.equal(resident.get('B'),'2')
+  assert.deepEqual(disputedReplicaKeys(resident,[],claims),[])
 })
 test('routing cannot see answer keys and cached rules never bypass the admission decision', () => {
   const panel = JSON.parse(readFileSync(new URL('../scripts/studies/demand/panel.json',import.meta.url)))
