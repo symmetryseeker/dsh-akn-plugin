@@ -136,6 +136,7 @@ describe.skipIf(databaseUrl === undefined)('real PostgreSQL projection', () => {
       modelProvider: 'deepseek',
       modelId: 'deepseek-reasoner',
       harnessConfigurationDigest: `sha256:${'2'.repeat(64)}`,
+      harnessManifestDigest: `sha256:${'1'.repeat(64)}`,
       allowedLicenses: ['CC-BY-4.0'],
       maxRiskClass: 'reversible_write',
       maxMeanCostUsd: 0.05,
@@ -143,9 +144,19 @@ describe.skipIf(databaseUrl === undefined)('real PostgreSQL projection', () => {
     })
     expect(cards).toHaveLength(1)
     expect(cards[0]).toMatchObject({ digest: experience.digest, compatibility: 'exact' })
+    // This fixture explicitly pins both selectors. Neither alone establishes an exact match.
+    await expect(projection.search({
+      modelProvider: 'deepseek', modelId: 'deepseek-reasoner',
+      harnessConfigurationDigest: `sha256:${'2'.repeat(64)}`,
+    })).resolves.toMatchObject([{ compatibility: 'unknown' }])
     await expect(projection.search({
       harnessManifestDigest: `sha256:${'1'.repeat(64)}`,
-    })).resolves.toHaveLength(1)
+    })).resolves.toMatchObject([{ compatibility: 'unknown' }])
+    await expect(projection.search({
+      modelProvider: 'deepseek', modelId: 'deepseek-reasoner',
+      harnessConfigurationDigest: `sha256:${'2'.repeat(64)}`,
+      harnessManifestDigest: `sha256:${'3'.repeat(64)}`,
+    })).resolves.toEqual([])
     await expect(projection.search({ query: 'recovery', maxMeanCostUsd: 0.049 })).resolves.toEqual([])
     await expect(projection.search({ query: 'recovery', maxP95LatencyMs: 899 })).resolves.toEqual([])
     const feedback = finalizeProtocolObject<FeedbackEvent>({
