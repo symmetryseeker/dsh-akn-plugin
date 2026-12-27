@@ -1,0 +1,23 @@
+--- a/scripts/studies/live/context.mjs
++++ b/scripts/studies/live/context.mjs
+@@ -14,2 +14,2 @@
+-export async function prepare(item, dist, optimized = false) {
++export async function prepare(item, dist) {
+   const sdk = await import(pathToFileURL(join(dist, 'client.js')))
+@@ -67,3 +67,3 @@
+         async inject([{sections}]) {
+-          context = optimized ? sdk.formatVerificationContext(sections) : JSON.stringify(sections)
++          context = JSON.stringify(sections)
+           return {injectedSections:Object.keys(sections)}
+--- a/scripts/studies/live/run.mjs
++++ b/scripts/studies/live/run.mjs
+@@ -26,9 +26,2 @@
+   candidate:phase==='holdout' ? hash(['aen','client','codex'].map(n=>readFileSync(join('dist',n+'.js'),'utf8'))) : null }
+-if (phase === 'holdout') {
+-  const discovery = JSON.parse(readFileSync(join(target,'discovery.lock.json'),'utf8'))
+-  for (const field of ['cases','agent','config','cli','dist']) {
+-    if (hash(plan[field]) !== hash(discovery[field])) throw Error('Diagnostic baseline changed: ' + field)
+-  }
+-  if (plan.dist === plan.candidate) throw Error('Supply the original dist separately from the candidate')
+-}
+ if (live) {

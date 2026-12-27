@@ -1,0 +1,25 @@
+{
+  "cases": "075c456856a284b7b458ddec8e16f595d1e14fe305195b4d19a963aca6ad118d",
+  "agent": "3d780527d0106a85005c19ea9e020accbcc4170e4f6bffb32aba6e2eca9efe1b",
+  "config": {
+    "model": "gpt-6.3-astra",
+    "effort": "low",
+    "timeoutMs": 120000,
+    "maxCommands": 6,
+    "maxCards": 1,
+    "estimatedMaxTokens": 2048,
+    "concurrency": 5,
+    "seed": "aen-live-01"
+  },
+  "arms": [
+    "A",
+    "B",
+    "C",
+    "B2",
+    "C2"
+  ],
+  "cli": "codex-cli 0.180.0-alpha.5.1",
+  "script": "1c67fbfd061a20ae49e1e750ced443fe3d9271792ca490fdbded0e9a95755ad8",
+  "dist": "035bb8cfa2b51085e4efd6fe66776f5a325fb47f0e2de1ae3e7eef3a2af5d708",
+  "candidate": "52c49a594a5e54bd9a4766a2ac22033eed11c0c8035f7d660dca92e2648ff6be"
+}
