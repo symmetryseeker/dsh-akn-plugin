@@ -66,6 +66,12 @@ jobs:
           node scripts/studies/bounds/check.mjs
           node scripts/studies/bounds/messages.mjs
           git diff --exit-code -- scripts/studies/bounds
+      - name: Verify the aligned-history experiment
+        run: |
+          python3 -B scripts/studies/alignment/replay.py
+          python3 -B scripts/studies/alignment/draws.py | node scripts/studies/alignment/check.mjs
+          python3 -B scripts/studies/alignment/figure.py
+          git diff --exit-code -- scripts/studies/alignment assets/alignment-32*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

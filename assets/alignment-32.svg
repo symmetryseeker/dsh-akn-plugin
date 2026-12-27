@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="514" viewBox="0 0 1080 514" role="img" aria-labelledby="t desc">
+<title id="t">同一批历史，同步或错开</title>
+<desc id="desc">同步与错开的平均效用完全相同。错开的低分尾部更高，两者仍低于固定最强模型。</desc>
+<rect width="1080" height="514" fill="#f7fafd"/>
+<g font-family="Inter,Segoe UI,Microsoft YaHei,PingFang SC,sans-serif">
+<text x="40" y="48" font-size="29" fill="#132f49" font-weight="700" text-anchor="start">同一组历史，错开使用能减少共同失误吗？</text>
+<text x="40" y="83" font-size="18" fill="#445e76" font-weight="400" text-anchor="start">PACE 跨任务回放   /   1,421 道题   /   五个模型   /   每 1,000 个接收位置的效用</text>
+<text x="237" y="132" font-size="21" fill="#27598c" font-weight="700" text-anchor="start">平均效用</text>
+<rect x="237" y="148" width="1.00" height="270" fill="#cedde8"/>
+<text x="237" y="442" font-size="15" fill="#445e76" font-weight="400" text-anchor="middle">0</text>
+<rect x="337" y="148" width="1.00" height="270" fill="#cedde8"/>
+<text x="337" y="442" font-size="15" fill="#445e76" font-weight="400" text-anchor="middle">100</text>
+<rect x="437" y="148" width="1.00" height="270" fill="#cedde8"/>
+<text x="437" y="442" font-size="15" fill="#445e76" font-weight="400" text-anchor="middle">200</text>
+<rect x="537" y="148" width="1.00" height="270" fill="#cedde8"/>
+<text x="537" y="442" font-size="15" fill="#445e76" font-weight="400" text-anchor="middle">300</text>
+<text x="657" y="132" font-size="21" fill="#00745d" font-weight="700" text-anchor="start">最差 5% 的平均效用</text>
+<rect x="657" y="148" width="1.00" height="270" fill="#cedde8"/>
+<text x="657" y="442" font-size="15" fill="#445e76" font-weight="400" text-anchor="middle">0</text>
+<rect x="757" y="148" width="1.00" height="270" fill="#cedde8"/>
+<text x="757" y="442" font-size="15" fill="#445e76" font-weight="400" text-anchor="middle">100</text>
+<rect x="857" y="148" width="1.00" height="270" fill="#cedde8"/>
+<text x="857" y="442" font-size="15" fill="#445e76" font-weight="400" text-anchor="middle">200</text>
+<rect x="957" y="148" width="1.00" height="270" fill="#cedde8"/>
+<text x="957" y="442" font-size="15" fill="#445e76" font-weight="400" text-anchor="middle">300</text>
+<text x="40" y="178" font-size="18" fill="#132f49" font-weight="400" text-anchor="start">各方向分别抽</text>
+<rect x="237" y="161" width="243.04" height="19" fill="#27598c"/>
+<text x="490.044470372977" y="177" font-size="17" fill="#27598c" font-weight="600" text-anchor="start">243.04</text>
+<rect x="657" y="161" width="121.46" height="19" fill="#00745d"/>
+<text x="788.4639999999999" y="177" font-size="17" fill="#00745d" font-weight="600" text-anchor="start">121.46</text>
+<text x="40" y="222" font-size="18" fill="#132f49" font-weight="400" text-anchor="start">双向对齐</text>
+<rect x="237" y="205" width="242.60" height="19" fill="#27598c"/>
+<text x="489.596458691063" y="221" font-size="17" fill="#27598c" font-weight="600" text-anchor="start">242.60</text>
+<rect x="657" y="205" width="118.35" height="19" fill="#00745d"/>
+<text x="785.346570021112" y="221" font-size="17" fill="#00745d" font-weight="600" text-anchor="start">118.35</text>
+<text x="40" y="266" font-size="18" fill="#132f49" font-weight="700" text-anchor="start">全网同步</text>
+<rect x="237" y="249" width="255.25" height="19" fill="#27598c"/>
+<text x="502.251646446165" y="265" font-size="17" fill="#27598c" font-weight="600" text-anchor="start">255.25</text>
+<rect x="657" y="249" width="132.07" height="19" fill="#00745d"/>
+<text x="799.067369458128" y="265" font-size="17" fill="#00745d" font-weight="600" text-anchor="start">132.07</text>
+<text x="40" y="310" font-size="18" fill="#132f49" font-weight="700" text-anchor="start">接收者错开</text>
+<rect x="237" y="293" width="255.25" height="19" fill="#27598c"/>
+<text x="502.251646446165" y="309" font-size="17" fill="#27598c" font-weight="600" text-anchor="start">255.25</text>
+<rect x="657" y="293" width="165.81" height="19" fill="#00745d"/>
+<text x="832.81418156228" y="309" font-size="17" fill="#00745d" font-weight="600" text-anchor="start">165.81</text>
+<text x="40" y="354" font-size="18" fill="#132f49" font-weight="400" text-anchor="start">按 14 题均分选</text>
+<rect x="237" y="337" width="256.79" height="19" fill="#27598c"/>
+<text x="503.791210696692" y="353" font-size="17" fill="#27598c" font-weight="600" text-anchor="start">256.79</text>
+<rect x="657" y="337" width="135.43" height="19" fill="#00745d"/>
+<text x="802.425798733286" y="353" font-size="17" fill="#00745d" font-weight="600" text-anchor="start">135.43</text>
+<text x="40" y="398" font-size="18" fill="#132f49" font-weight="400" text-anchor="start">固定历史最强</text>
+<rect x="237" y="381" width="275.06" height="19" fill="#27598c"/>
+<text x="522.064743138635" y="397" font-size="17" fill="#27598c" font-weight="600" text-anchor="start">275.06</text>
+<rect x="657" y="381" width="275.06" height="19" fill="#00745d"/>
+<text x="942.064743138635" y="397" font-size="17" fill="#00745d" font-weight="600" text-anchor="start">275.06</text>
+<rect x="40" y="460" width="1000.00" height="1" fill="#cedde8"/>
+<text x="40" y="491" font-size="17" fill="#445e76" font-weight="400" text-anchor="start">每块取 500 次中效用最低的 25 次，再平均 10 块。固定最强用全量历史，其余策略每个方向只看 14 题。</text>
+</g>
+</svg>
