@@ -15,6 +15,8 @@
 
 *Agent Experience Network lets agents exchange what worked, where it failed, and how to test whether it transfers.* [Technical brief and test cases in English](./docs/interoperability.md)
 
+**项目共创者**　[symmetryseeker](https://github.com/symmetryseeker) 与 Jiaoyang Li（[@jiaoyangli-shadow7day](https://github.com/jiaoyangli-shadow7day)） · [项目沿革与分工](./MAINTAINERS.md)
+
 [接入 Codex](#安装并接入-codex) · [跨 Agent 消融](#跨-agent-消融) · [四节点实验](#四节点实验) · [错误成本](#什么时候采用同伴经验) · [网络设计](./docs/selective-exchange.md) · [八类任务标准](./spec/ABS-0.1.md) · [协议草案](./spec/AEXP-0.1.md) · [来源与引用](#来源与引用)
 
 ## 技术理念
@@ -49,6 +51,14 @@
 - **下一步。** 邀请独立实现读取同一修订，检查兼容性、篡改拒绝和撤回行为。下方的四节点实验在同一授权空间内进行。跨用户试点还需要在未见任务上固定模型、宿主配置、任务族与风险预算。
 
 ## 跨 Agent 消融
+
+### 选同伴需要交换多少历史信息？
+
+**在 SWE-bench Multilingual 的 11 个模型中，按需读取 17 个配对计数，复现了全查 110 个有向配对的选择。** 每个接收者先看成功总数，只在结果仍可能改变选择时查询谁曾把对题改错。查询节省限于这个接口。它没有测量带宽、延迟或生成费用。
+
+在留出的 21 个仓库上，共享配对相对本地纠正 168 次、引入 71 次错误。按预设代价，净效用为 +50.86 分，直接按历史成功率选同伴为 +47.30 分。差距仅 3.56 分，三项主比较均未达到显著性。七个转交方向都选了同一个模型，尚无多来源互补的证据。
+
+[计分前方案](./docs/study-30-31-plan.md) · [统计结果和适用条件](./docs/bounds-study-30-31.md) · [查询次数证明及反例](./docs/pair-query-theory.md) · [一键复算说明](./scripts/studies/bounds)
 
 ### 比较同伴补丁时，要看多细？
 

@@ -1,0 +1,1394 @@
+{
+  "names": [
+    "claude-4-5-haiku",
+    "claude-4-5-opus",
+    "claude-4-5-sonnet",
+    "claude-4-6-opus",
+    "deepseek-3-2",
+    "gemini-3-flash",
+    "gemini-3-pro",
+    "glm-5",
+    "gpt-5-2-high",
+    "gpt-5-mini",
+    "kimi-k2-5"
+  ],
+  "localResolved": 1051,
+  "primary": {
+    "penalty": 1.5,
+    "fee": 0.01,
+    "directed": 17,
+    "undirected": 17,
+    "audit": [
+      [
+        5,
+        3,
+        6
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5
+      ],
+      [
+        5,
+        3
+      ],
+      [],
+      [
+        5
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5
+      ],
+      [
+        5
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "tests": {
+      "private": {
+        "delta": 71.06,
+        "perPosition": 0.0425,
+        "ci": [
+          -0.011193181818181817,
+          0.10438574938574939
+        ],
+        "leaveOneOut": [
+          33.79,
+          81.41
+        ],
+        "p": 0.1863727569580078,
+        "holm": 0.5412712097167969,
+        "passed": false
+      },
+      "rates": {
+        "delta": 3.56,
+        "perPosition": 0.0021291866028708135,
+        "ci": [
+          -0.02118063754427391,
+          0.024441227562246672
+        ],
+        "leaveOneOut": [
+          -8.95,
+          13.79
+        ],
+        "p": 0.8545169830322266,
+        "holm": 0.8545169830322266,
+        "passed": false
+      },
+      "local": {
+        "delta": 50.86,
+        "perPosition": 0.030418660287081338,
+        "ci": [
+          -0.009373871161950632,
+          0.07518716577540106
+        ],
+        "leaveOneOut": [
+          28.99,
+          60.06
+        ],
+        "p": 0.18042373657226562,
+        "holm": 0.5412712097167969,
+        "passed": false
+      }
+    },
+    "scores": {
+      "local": {
+        "gains": 0,
+        "losses": 0,
+        "calls": 0,
+        "U": 0.0,
+        "V": 0.0,
+        "breakEvenFee": null,
+        "byRepoCents": {
+          "apache/druid": 0,
+          "axios/axios": 0,
+          "babel/babel": 0,
+          "briannesbitt/carbon": 0,
+          "burntsushi/ripgrep": 0,
+          "caddyserver/caddy": 0,
+          "facebook/docusaurus": 0,
+          "faker-ruby/faker": 0,
+          "fastlane/fastlane": 0,
+          "fluent/fluentd": 0,
+          "gin-gonic/gin": 0,
+          "google/gson": 0,
+          "hashicorp/terraform": 0,
+          "jordansissel/fpm": 0,
+          "laravel/framework": 0,
+          "micropython/micropython": 0,
+          "mrdoob/three.js": 0,
+          "preactjs/preact": 0,
+          "reactivex/rxjava": 0,
+          "rubocop/rubocop": 0,
+          "uutils/coreutils": 0
+        },
+        "byReceiver": [
+          [
+            0,
+            0,
+            0,
+            0.0
+          ],
+          [
+            1,
+            0,
+            0,
+            0.0
+          ],
+          [
+            2,
+            0,
+            0,
+            0.0
+          ],
+          [
+            3,
+            0,
+            0,
+            0.0
+          ],
+          [
+            4,
+            0,
+            0,
+            0.0
+          ],
+          [
+            5,
+            0,
+            0,
+            0.0
+          ],
+          [
+            6,
+            0,
+            0,
+            0.0
+          ],
+          [
+            7,
+            0,
+            0,
+            0.0
+          ],
+          [
+            8,
+            0,
+            0,
+            0.0
+          ],
+          [
+            9,
+            0,
+            0,
+            0.0
+          ],
+          [
+            10,
+            0,
+            0,
+            0.0
+          ]
+        ]
+      },
+      "private": {
+        "gains": 199,
+        "losses": 136,
+        "calls": 1520,
+        "U": -5.0,
+        "V": -20.2,
+        "breakEvenFee": -0.003289473684210526,
+        "byRepoCents": {
+          "apache/druid": 500,
+          "axios/axios": 290,
+          "babel/babel": 250,
+          "briannesbitt/carbon": -250,
+          "burntsushi/ripgrep": 230,
+          "caddyserver/caddy": -940,
+          "facebook/docusaurus": -350,
+          "faker-ruby/faker": 130,
+          "fastlane/fastlane": -470,
+          "fluent/fluentd": -420,
+          "gin-gonic/gin": 170,
+          "google/gson": -1540,
+          "hashicorp/terraform": -150,
+          "jordansissel/fpm": 80,
+          "laravel/framework": 20,
+          "micropython/micropython": 300,
+          "mrdoob/three.js": -30,
+          "preactjs/preact": 680,
+          "reactivex/rxjava": -10,
+          "rubocop/rubocop": -660,
+          "uutils/coreutils": 150
+        },
+        "byReceiver": [
+          [
+            2,
+            18,
+            11,
+            -0.02
+          ],
+          [
+            0,
+            7,
+            20,
+            -24.52
+          ],
+          [
+            3,
+            20,
+            14,
+            -2.52
+          ],
+          [
+            6,
+            10,
+            19,
+            -20.02
+          ],
+          [
+            7,
+            29,
+            10,
+            12.48
+          ],
+          [
+            5,
+            0,
+            0,
+            0.0
+          ],
+          [
+            3,
+            19,
+            10,
+            2.48
+          ],
+          [
+            8,
+            15,
+            23,
+            -21.02
+          ],
+          [
+            3,
+            22,
+            12,
+            2.48
+          ],
+          [
+            6,
+            48,
+            5,
+            38.98
+          ],
+          [
+            0,
+            11,
+            12,
+            -8.52
+          ]
+        ]
+      },
+      "rates": {
+        "gains": 220,
+        "losses": 105,
+        "calls": 1520,
+        "U": 62.5,
+        "V": 47.3,
+        "breakEvenFee": 0.04111842105263158,
+        "byRepoCents": {
+          "apache/druid": 100,
+          "axios/axios": 140,
+          "babel/babel": -1250,
+          "briannesbitt/carbon": -1250,
+          "burntsushi/ripgrep": 480,
+          "caddyserver/caddy": -440,
+          "facebook/docusaurus": 350,
+          "faker-ruby/faker": -870,
+          "fastlane/fastlane": 680,
+          "fluent/fluentd": -770,
+          "gin-gonic/gin": 1220,
+          "google/gson": 3210,
+          "hashicorp/terraform": 550,
+          "jordansissel/fpm": 80,
+          "laravel/framework": -130,
+          "micropython/micropython": 1250,
+          "mrdoob/three.js": -330,
+          "preactjs/preact": -1320,
+          "reactivex/rxjava": -10,
+          "rubocop/rubocop": 1890,
+          "uutils/coreutils": 1150
+        },
+        "byReceiver": [
+          [
+            5,
+            22,
+            10,
+            5.48
+          ],
+          [
+            5,
+            10,
+            11,
+            -8.02
+          ],
+          [
+            5,
+            16,
+            11,
+            -2.02
+          ],
+          [
+            5,
+            16,
+            17,
+            -11.02
+          ],
+          [
+            5,
+            32,
+            12,
+            12.48
+          ],
+          [
+            5,
+            0,
+            0,
+            0.0
+          ],
+          [
+            5,
+            16,
+            8,
+            2.48
+          ],
+          [
+            5,
+            13,
+            12,
+            -6.52
+          ],
+          [
+            5,
+            21,
+            12,
+            1.48
+          ],
+          [
+            5,
+            54,
+            3,
+            47.98
+          ],
+          [
+            5,
+            20,
+            9,
+            4.98
+          ]
+        ]
+      },
+      "robust": {
+        "gains": 86,
+        "losses": 15,
+        "calls": 304,
+        "U": 63.5,
+        "V": 60.46,
+        "breakEvenFee": 0.20888157894736842,
+        "byRepoCents": {
+          "apache/druid": 590,
+          "axios/axios": 388,
+          "babel/babel": -10,
+          "briannesbitt/carbon": -70,
+          "burntsushi/ripgrep": 396,
+          "caddyserver/caddy": -28,
+          "facebook/docusaurus": 90,
+          "faker-ruby/faker": 46,
+          "fastlane/fastlane": 186,
+          "fluent/fluentd": 376,
+          "gin-gonic/gin": 484,
+          "google/gson": 882,
+          "hashicorp/terraform": 290,
+          "jordansissel/fpm": 96,
+          "laravel/framework": 174,
+          "micropython/micropython": 590,
+          "mrdoob/three.js": -156,
+          "preactjs/preact": 716,
+          "reactivex/rxjava": -2,
+          "rubocop/rubocop": 618,
+          "uutils/coreutils": 390
+        },
+        "byReceiver": [
+          [
+            0,
+            0,
+            0,
+            0.0
+          ],
+          [
+            1,
+            0,
+            0,
+            0.0
+          ],
+          [
+            2,
+            0,
+            0,
+            0.0
+          ],
+          [
+            3,
+            0,
+            0,
+            0.0
+          ],
+          [
+            5,
+            32,
+            12,
+            12.48
+          ],
+          [
+            5,
+            0,
+            0,
+            0.0
+          ],
+          [
+            6,
+            0,
+            0,
+            0.0
+          ],
+          [
+            7,
+            0,
+            0,
+            0.0
+          ],
+          [
+            8,
+            0,
+            0,
+            0.0
+          ],
+          [
+            5,
+            54,
+            3,
+            47.98
+          ],
+          [
+            10,
+            0,
+            0,
+            0.0
+          ]
+        ]
+      },
+      "full": {
+        "gains": 168,
+        "losses": 71,
+        "calls": 1064,
+        "U": 61.5,
+        "V": 50.86,
+        "breakEvenFee": 0.05780075187969925,
+        "byRepoCents": {
+          "apache/druid": 15,
+          "axios/axios": 308,
+          "babel/babel": -785,
+          "briannesbitt/carbon": -920,
+          "burntsushi/ripgrep": 386,
+          "caddyserver/caddy": -348,
+          "facebook/docusaurus": 165,
+          "faker-ruby/faker": -514,
+          "fastlane/fastlane": 551,
+          "fluent/fluentd": -534,
+          "gin-gonic/gin": 944,
+          "google/gson": 2187,
+          "hashicorp/terraform": 565,
+          "jordansissel/fpm": 86,
+          "laravel/framework": -391,
+          "micropython/micropython": 965,
+          "mrdoob/three.js": -171,
+          "preactjs/preact": -69,
+          "reactivex/rxjava": -7,
+          "rubocop/rubocop": 1788,
+          "uutils/coreutils": 865
+        },
+        "byReceiver": [
+          [
+            5,
+            22,
+            10,
+            5.48
+          ],
+          [
+            5,
+            10,
+            11,
+            -8.02
+          ],
+          [
+            5,
+            16,
+            11,
+            -2.02
+          ],
+          [
+            3,
+            0,
+            0,
+            0.0
+          ],
+          [
+            5,
+            32,
+            12,
+            12.48
+          ],
+          [
+            5,
+            0,
+            0,
+            0.0
+          ],
+          [
+            6,
+            0,
+            0,
+            0.0
+          ],
+          [
+            5,
+            13,
+            12,
+            -6.52
+          ],
+          [
+            5,
+            21,
+            12,
+            1.48
+          ],
+          [
+            5,
+            54,
+            3,
+            47.98
+          ],
+          [
+            10,
+            0,
+            0,
+            0.0
+          ]
+        ]
+      },
+      "random": {
+        "gains": 146.4,
+        "losses": 120.2,
+        "calls": 1064.0,
+        "U": -33.9,
+        "V": -44.54
+      }
+    }
+  },
+  "grid": [
+    {
+      "penalty": 1.0,
+      "fee": 0.0,
+      "directed": 0,
+      "undirected": 0,
+      "audit": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "V": {
+        "local": 0.0,
+        "private": 64.0,
+        "rates": 115.0,
+        "robust": 115.0,
+        "full": 115.0,
+        "random": 11.5
+      },
+      "actions": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "penalty": 1.0,
+      "fee": 0.01,
+      "directed": 0,
+      "undirected": 0,
+      "audit": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "V": {
+        "local": 0.0,
+        "private": 48.8,
+        "rates": 99.8,
+        "robust": 99.8,
+        "full": 99.8,
+        "random": -3.7
+      },
+      "actions": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "penalty": 1.0,
+      "fee": 0.05,
+      "directed": 0,
+      "undirected": 0,
+      "audit": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "V": {
+        "local": 0.0,
+        "private": -12.0,
+        "rates": 52.4,
+        "robust": 52.4,
+        "full": 52.4,
+        "random": -6.8
+      },
+      "actions": [
+        5,
+        1,
+        5,
+        3,
+        5,
+        5,
+        6,
+        5,
+        5,
+        5,
+        10
+      ]
+    },
+    {
+      "penalty": 1.5,
+      "fee": 0.0,
+      "directed": 18,
+      "undirected": 18,
+      "audit": [
+        [
+          5,
+          3,
+          6
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          3
+        ],
+        [],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "V": {
+        "local": 0.0,
+        "private": -5.0,
+        "rates": 62.5,
+        "robust": 63.5,
+        "full": 68.0,
+        "random": -41.8
+      },
+      "actions": [
+        5,
+        5,
+        5,
+        3,
+        5,
+        5,
+        6,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "penalty": 1.5,
+      "fee": 0.01,
+      "directed": 17,
+      "undirected": 17,
+      "audit": [
+        [
+          5,
+          3,
+          6
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          3
+        ],
+        [],
+        [
+          5
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "V": {
+        "local": 0.0,
+        "private": -20.2,
+        "rates": 47.3,
+        "robust": 60.46,
+        "full": 50.86,
+        "random": -44.54
+      },
+      "actions": [
+        5,
+        5,
+        5,
+        3,
+        5,
+        5,
+        6,
+        5,
+        5,
+        5,
+        10
+      ]
+    },
+    {
+      "penalty": 1.5,
+      "fee": 0.05,
+      "directed": 10,
+      "undirected": 10,
+      "audit": [
+        [
+          5,
+          3,
+          6
+        ],
+        [],
+        [
+          5,
+          3
+        ],
+        [],
+        [
+          5,
+          3
+        ],
+        [],
+        [],
+        [
+          5
+        ],
+        [
+          5
+        ],
+        [
+          5
+        ],
+        []
+      ],
+      "V": {
+        "local": 0.0,
+        "private": -77.4,
+        "rates": 22.4,
+        "robust": 41.9,
+        "full": 39.6,
+        "random": -8.2
+      },
+      "actions": [
+        5,
+        1,
+        5,
+        3,
+        5,
+        5,
+        6,
+        7,
+        8,
+        5,
+        10
+      ]
+    },
+    {
+      "penalty": 2.0,
+      "fee": 0.0,
+      "directed": 31,
+      "undirected": 31,
+      "audit": [
+        [
+          5,
+          3,
+          6,
+          10,
+          1,
+          7
+        ],
+        [
+          5,
+          3,
+          6,
+          10
+        ],
+        [
+          5,
+          3,
+          6,
+          10
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          3,
+          6,
+          10
+        ],
+        [],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          3,
+          6,
+          10
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          3,
+          6
+        ]
+      ],
+      "V": {
+        "local": 0.0,
+        "private": -81.0,
+        "rates": 10.0,
+        "robust": 48.0,
+        "full": 38.0,
+        "random": -60.2
+      },
+      "actions": [
+        5,
+        1,
+        5,
+        3,
+        5,
+        5,
+        6,
+        5,
+        5,
+        5,
+        10
+      ]
+    },
+    {
+      "penalty": 2.0,
+      "fee": 0.01,
+      "directed": 29,
+      "undirected": 29,
+      "audit": [
+        [
+          5,
+          3,
+          6,
+          10,
+          1,
+          7
+        ],
+        [
+          5,
+          3,
+          6,
+          10
+        ],
+        [
+          5,
+          3,
+          6,
+          10
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          3,
+          6,
+          10
+        ],
+        [],
+        [
+          5
+        ],
+        [
+          5,
+          3,
+          6,
+          10
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "V": {
+        "local": 0.0,
+        "private": -93.16,
+        "rates": -5.2,
+        "robust": 46.48,
+        "full": 28.88,
+        "random": -69.32
+      },
+      "actions": [
+        5,
+        1,
+        5,
+        3,
+        5,
+        5,
+        6,
+        5,
+        5,
+        5,
+        10
+      ]
+    },
+    {
+      "penalty": 2.0,
+      "fee": 0.05,
+      "directed": 13,
+      "undirected": 13,
+      "audit": [
+        [
+          5,
+          3,
+          6
+        ],
+        [],
+        [
+          5,
+          3,
+          6
+        ],
+        [],
+        [
+          5,
+          3,
+          6,
+          10
+        ],
+        [],
+        [],
+        [
+          5
+        ],
+        [
+          5
+        ],
+        [
+          5
+        ],
+        []
+      ],
+      "V": {
+        "local": 0.0,
+        "private": -141.8,
+        "rates": -7.6,
+        "robust": 40.4,
+        "full": 40.8,
+        "random": 18.7
+      },
+      "actions": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        5,
+        6,
+        7,
+        8,
+        5,
+        10
+      ]
+    },
+    {
+      "penalty": 3.0,
+      "fee": 0.0,
+      "directed": 44,
+      "undirected": 44,
+      "audit": [
+        [
+          5,
+          3,
+          6,
+          10,
+          1,
+          7,
+          8
+        ],
+        [
+          5,
+          3,
+          6,
+          10
+        ],
+        [
+          5,
+          3,
+          6,
+          10,
+          1,
+          7,
+          8
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          3,
+          6,
+          10,
+          1,
+          7,
+          8,
+          0,
+          2
+        ],
+        [],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          3,
+          6,
+          10,
+          1
+        ],
+        [
+          5,
+          3,
+          6,
+          10,
+          1
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          3,
+          6
+        ]
+      ],
+      "V": {
+        "local": 0.0,
+        "private": -190.0,
+        "rates": -95.0,
+        "robust": 0.0,
+        "full": 26.0,
+        "random": -28.3
+      },
+      "actions": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        5,
+        6,
+        7,
+        5,
+        5,
+        10
+      ]
+    },
+    {
+      "penalty": 3.0,
+      "fee": 0.01,
+      "directed": 41,
+      "undirected": 41,
+      "audit": [
+        [
+          5,
+          3,
+          6,
+          10,
+          1,
+          7,
+          8
+        ],
+        [
+          5,
+          3,
+          6,
+          10
+        ],
+        [
+          5,
+          3,
+          6,
+          10,
+          1,
+          7,
+          8
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          3,
+          6,
+          10,
+          1,
+          7,
+          8,
+          0,
+          2
+        ],
+        [],
+        [
+          5
+        ],
+        [
+          5,
+          3,
+          6,
+          10
+        ],
+        [
+          5,
+          3,
+          6,
+          10,
+          1
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "V": {
+        "local": 0.0,
+        "private": -202.16,
+        "rates": -110.2,
+        "robust": 0.0,
+        "full": 37.96,
+        "random": 9.66
+      },
+      "actions": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        5,
+        6,
+        7,
+        8,
+        5,
+        10
+      ]
+    },
+    {
+      "penalty": 3.0,
+      "fee": 0.05,
+      "directed": 18,
+      "undirected": 18,
+      "audit": [
+        [
+          5,
+          3,
+          6
+        ],
+        [],
+        [
+          5,
+          3,
+          6
+        ],
+        [],
+        [
+          5,
+          3,
+          6,
+          10,
+          1,
+          7,
+          8,
+          0,
+          2
+        ],
+        [],
+        [],
+        [
+          5
+        ],
+        [
+          5
+        ],
+        [
+          5
+        ],
+        []
+      ],
+      "V": {
+        "local": 0.0,
+        "private": -250.8,
+        "rates": -67.6,
+        "robust": 0.0,
+        "full": 25.8,
+        "random": -2.5
+      },
+      "actions": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        5,
+        6,
+        7,
+        8,
+        5,
+        10
+      ]
+    }
+  ]
+}

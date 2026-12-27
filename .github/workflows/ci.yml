@@ -58,6 +58,11 @@ jobs:
       - run: node --test scripts/studies/agreement/check.mjs
       - run: node scripts/studies/agreement/replay.mjs
       - run: python3 -B scripts/studies/agreement/audit.py
+      - run: |
+          python3 -B scripts/studies/bounds/replay.py
+          python3 -B scripts/studies/bounds/certificates.py
+          node scripts/studies/bounds/check.mjs
+          git diff --exit-code -- scripts/studies/bounds
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
