@@ -1,0 +1,45 @@
+{
+  "seed": 3032,
+  "repeats": 1000,
+  "samplePerEdge": 14,
+  "historicalReads": 1540,
+  "directed": {
+    "uniqueIssues": 147.999,
+    "twoCycle": 424,
+    "anyCycle": 816,
+    "negative": 756,
+    "meanV": -17.53478,
+    "meanWorstFivePercent": -70.9768,
+    "percentiles": [
+      -68.72,
+      -16.72,
+      27.84
+    ]
+  },
+  "reciprocal": {
+    "uniqueIssues": 147.358,
+    "twoCycle": 0,
+    "anyCycle": 745,
+    "negative": 736,
+    "meanV": -16.70212,
+    "meanWorstFivePercent": -71.4568,
+    "percentiles": [
+      -68.2,
+      -15.22,
+      29.8
+    ]
+  },
+  "common": {
+    "uniqueIssues": 14,
+    "twoCycle": 0,
+    "anyCycle": 0,
+    "negative": 345,
+    "meanV": 6.25512,
+    "meanWorstFivePercent": -132.0128,
+    "percentiles": [
+      -124.2,
+      41.82,
+      73.32
+    ]
+  }
+}

@@ -62,6 +62,7 @@ jobs:
           python3 -B scripts/studies/bounds/replay.py
           python3 -B scripts/studies/bounds/certificates.py
           python3 -B scripts/studies/bounds/structure.py
+          python3 -B scripts/studies/bounds/equal_audits.py
           node scripts/studies/bounds/check.mjs
           node scripts/studies/bounds/messages.mjs
           git diff --exit-code -- scripts/studies/bounds
