@@ -4,6 +4,7 @@ import { mkdtempSync, rmSync } from 'node:fs'
 import { join } from 'node:path'
 import { tmpdir } from 'node:os'
 import { createRequire } from 'node:module'
+import { execFileSync } from 'node:child_process'
 import { build } from 'esbuild'
 
 const dir = mkdtempSync(join(tmpdir(), 'aen-outcomes-'))
@@ -291,4 +292,133 @@ test('legacy standalone rollback remains terminal and conflicting imports stay o
     assert.equal(report.summary.corrected,0)
     assert.equal(report.measuredRuns,filter === secondRef.digest ? 0 : 1)
   }
+})
+
+test('one receipt cannot support multiple measured runs, even after reopening the store', t => {
+  const path = join(dir, 'ownership.sqlite')
+  const receipt = observation()
+  const adopted = event({ decision: 'adopted', injectionObservation: receipt })
+  const row = { runId, before: false, after: true }
+  const initial = withMeasurement(adopted, row)
+  const original = new LocalEvidenceStore(path)
+  try { saveFeedback(original, initial, receipt) } finally { original.close() }
+  const store = new LocalEvidenceStore(path)
+  t.after(() => store.close())
+  const other = withMeasurement(adopted, { ...row, runId: runId.replace(/1$/, '2') })
+  assert.throws(() => saveFeedback(store, other, receipt), /another measured run/)
+  assert.equal(store.getByDigest(other.digest), undefined)
+  assert.equal(saveFeedback(store, initial, receipt).duplicate, true)
+  assert.equal(reuseReport(store).summary.corrected, 1)
+  // A historical import is still observable, but neither run can claim the same receipt.
+  put(store, other)
+  for (const report of [reuseReport(store), reuseReport(store, experienceRef.digest),
+    reuseReport(store, undefined, { runIds: [runId] })]) {
+    assert.equal(report.stages.adopted, 0)
+    assert.equal(report.stages.injected, 0)
+    assert.equal(report.stages.fetched, 0)
+    assert.equal(report.summary.corrected, 0)
+    assert.equal(report.ambiguousReceiptRuns, report.measuredRuns)
+    assert.equal(report.taskSummary.corrected, report.measuredRuns)
+  }
+})
+
+test('a cohort retains misses, independent successes and missing reports, excludes unrelated feedback', t => {
+  const store = database(t)
+  const ids = Array.from({length: 6}, (_, i) => runId.replace(/1$/, String(i + 1)))
+  const receipt = observation()
+  const adoption = event({ decision: 'adopted', injectionObservation: receipt })
+  saveFeedback(store, withMeasurement(adoption, { runId, before: false, after: true, extraCost: 3 }), receipt)
+  saveFeedback(store, withMeasurement(event({ decision: 'rejected' }),
+    { runId: ids[1], before: true, after: true, extraCost: 0 }))
+  saveFeedback(store, withMeasurement(event(), { runId: ids[5], before: true, after: false, extraCost: 50 }))
+  const roster = { runIds: ids.slice(0, 5), withoutCard: [
+    { runId: ids[2], reason: 'no_match', before: true, after: false, extraCost: 1 },
+    { runId: ids[3], reason: 'not_searched', before: false, after: true, extraCost: 0 },
+  ] }
+  const report = reuseReport(store, undefined, roster)
+  assert.equal(report.feedback, 2)
+  assert.equal(report.measuredRuns, 4)
+  assert.equal(report.taskSummary.corrected, 2)
+  assert.equal(report.taskSummary.regressed, 1)
+  assert.equal(report.summary.corrected, 1)
+  assert.equal(report.summary.regressed, 0)
+  assert.equal(report.summary.observedCost, 4)
+  assert.equal(report.withoutAdoptionSummary.total, 3)
+  assert.equal(report.cohort.planned, 5)
+  assert.equal(report.cohort.withFeedback, 2)
+  assert.equal(report.cohort.withoutCard, 2)
+  assert.equal(report.cohort.missingReports, 1)
+  assert.equal(report.cohort.unpaired, 1)
+  assert.deepEqual(report.cohort.byReason, { not_searched: 1, no_match: 1, blocked: 0, unavailable: 0, withdrawn: 0 })
+  assert.deepEqual(report.cohort.netChangeBounds, [0, 0.4])
+  assert.equal(reuseReport(store, undefined, { runIds: [...roster.runIds].reverse() }).cohort.rosterDigest,
+    report.cohort.rosterDigest)
+  saveFeedback(store, withMeasurement(event({ decision:'rolled_back' }), { runId, after: false, extraCost: 4 }))
+  const final = reuseReport(store, undefined, roster)
+  assert.equal(final.cohort.withFeedback, 2)
+  assert.equal(final.taskSummary.corrected, 1)
+  assert.equal(final.initialSummary.corrected, 2)
+  assert.equal(final.summary.rollbacks, 1)
+  assert.equal(final.summary.observedCost, 5)
+  assert.equal(final.summary.corrected, 0)
+  assert.deepEqual(final.cohort.netChangeBounds, [-0.2, 0.2])
+  assert.equal(reuseReport(store).measuredRuns, 3)
+})
+
+test('cohort results fail on contradictory or extra rows and distinguish incomplete from missing', t => {
+  const store = database(t)
+  const noCard = { runId, reason: 'no_match', before: false }
+  const runIds = [runId.toUpperCase()]
+  const summarize = input => reuseReport(store, undefined, input)
+  const report = summarize({ runIds, withoutCard: [noCard] })
+  assert.equal(report.cohort.unpaired, 1)
+  assert.equal(report.cohort.missingReports, 0)
+  assert.deepEqual(report.cohort.netChangeBounds, [0, 1])
+  assert.deepEqual(summarize({ runIds }).cohort.netChangeBounds, [-1, 1])
+  assert.throws(() => reuseReport(store, experienceRef.digest, { runIds }), /filtered/)
+  for (const input of [{runIds: []}, {runIds: [runId, ...runIds]}, {runIds, withoutCard: [noCard, noCard]},
+    {runIds, withoutCard: [{ ...noCard, runId: runId.replace(/1$/, '9') }]},
+    ...[{text:'raw prompt'}, {extraCost:-1}, {reason:'adopted'}, {rolledBack:true}].map(change =>
+      ({runIds, withoutCard: [{...noCard, ...change}]}))]) assert.throws(() => summarize(input))
+  saveFeedback(store, withMeasurement(event(), {runId}))
+  assert.throws(() => summarize({runIds, withoutCard: [noCard]}), /both feedback/)
+  put(store, withMeasurement(event({experienceRef:secondRef}), {runId}))
+  assert.throws(() => summarize({runIds}), /Conflicting feedback/)
+})
+
+test('CLI cohort example reports unobserved outcomes without creating feedback', () => {
+  const args = ['dist/aen.js', '--store', ':memory:', 'outcomes', '--cohort', 'examples/cohort.json']
+  const report = JSON.parse(execFileSync(process.execPath, args, {encoding: 'utf8'}))
+  assert.equal(report.cohort.planned, 4)
+  assert.equal(report.cohort.missingReports, 1)
+  assert.equal(report.cohort.unpaired, 2)
+  assert.equal(report.taskSummary.corrected, 1)
+  assert.equal(report.taskSummary.regressed, 1)
+  assert.equal(report.summary.corrected, 0)
+  assert.equal(report.feedback, 0)
+  assert.deepEqual(report.cohort.netChangeBounds, [-0.25, 0.5])
+})
+
+test('legacy delivery identity survives token annotations and additional revision metadata', t => {
+  const store = database(t)
+  const adoption = (receipt, id) => withMeasurement(event({ decision: 'adopted',
+    injectionObservation: receipt }), { runId: id, before: false, after: true, extraCost: 5 })
+  const first = observation()
+  const { digest, ...payload } = adoption(first, runId)
+  payload.experienceRef = { ...experienceRef, origin:'sample' }
+  put(store, first, finalize(payload))
+  const second = runId.replace(/1$/, '2')
+  const annotated = observation({ actualTokens: 20, createdAt: '2026-08-20T00:00:00.000Z' })
+  assert.throws(() => saveFeedback(store, adoption(annotated, second), annotated), /another measured run/)
+  assert.equal(store.getByDigest(annotated.digest), undefined)
+  const later = observation({ createdAt: '2026-08-20T00:01:00Z' })
+  saveFeedback(store, adoption(later, second), later)
+  assert.equal(reuseReport(store).summary.corrected, 2)
+  const rollback = withMeasurement(event({ decision: 'rolled_back' }), { runId, after: false, extraCost: 0 })
+  saveFeedback(store, rollback)
+  const report = reuseReport(store)
+  assert.equal(report.summary.corrected, 1)
+  assert.equal(report.summary.rollbacks, 1)
+  assert.equal(report.summary.observedCost, 10)
+  assert.equal(report.decreasingCostRuns, 1)
 })

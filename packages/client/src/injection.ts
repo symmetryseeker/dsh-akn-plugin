@@ -1,3 +1,4 @@
+import { randomUUID } from 'node:crypto'
 import {
   canonicalJson,
   finalizeProtocolObject,
@@ -109,21 +110,48 @@ function revisionReceipts(result: InjectionResult, digests: string[]) {
 }
 
 export async function injectContextPlan(input: InjectionInput): Promise<ContextInjectionObservation[]> {
-  const digests = input.plan.selections.map(s => s.experienceRef.digest)
+  // Keep the requested scope and budgets stable across asynchronous adapters.
+  const plan = structuredClone(input.plan)
+  const digests = plan.selections.map(s => s.experienceRef.digest)
   if (digests.length === 0) return []
   if (new Set(digests).size !== digests.length) throw new Error('Duplicate revision digest in Context Plan')
-  const payload: Array<{ experienceRef: typeof input.plan.selections[number]['experienceRef']; sections: JsonRecord }> = []
+  if (digests.length > Math.min(plan.totalBudget.maxExperiences ?? 3, 3))
+    throw new ContextBudgetExceededError('Context Plan card budget exceeded')
+  const payload: Array<{ experienceRef: ExperienceRevisionRef; sections: JsonRecord }> = []
+  const adopting = plan.extensions?.['https://aen.dev/extensions/aen/context-purpose'] === 'adopt'
   let totalBytes = 0
   let totalEstimatedTokens = 0
-  for (const selection of input.plan.selections) {
-    const read = await input.source.read(selection.experienceRef, selection.sections)
+  for (const selection of plan.selections) {
+    const expected = new Set<string>(selection.sections)
+    if (!expected.size || expected.size !== selection.sections.length ||
+        selection.sections.some(key => !['card', 'recipe', 'cases', 'evidence'].includes(key)) ||
+        (selection.requiredNegativeCase && !expected.has('cases'))) {
+      throw new Error('Invalid Context Plan sections')
+    }
+    const read = await input.source.read({ ...selection.experienceRef }, [...selection.sections])
     if (
       read.experienceRef.experienceId !== selection.experienceRef.experienceId ||
       read.experienceRef.revision !== selection.experienceRef.revision ||
       read.experienceRef.digest !== selection.experienceRef.digest
     ) throw new Error('resource read returned a different immutable Experience revision')
-    for (const section of selection.sections) {
-      if (!(section in read.sections)) throw new Error(`resource read omitted required section without a plan change: ${section}`)
+    if (Object.keys(read.sections).some(key => !expected.has(key))) {
+      throw new Error('resource read returned unplanned sections')
+    }
+    for (const section of expected) {
+      if (!Object.hasOwn(read.sections, section) || read.sections[section] == null)
+        throw new Error(`resource read omitted required section without a plan change: ${section}`)
+    }
+    if (selection.requiredNegativeCase && (!Array.isArray(read.sections.cases) ||
+        !read.sections.cases.some(pair => typeof pair?.negative?.outcomeSummary === 'string' &&
+          pair.negative.outcomeSummary.trim()))) {
+      throw new Error('resource read lacks the required negative case')
+    }
+    // Private safety labels can change after search without changing the
+    // immutable revision. A fresh veto invalidates the pending delivery.
+    const labels = (read.sections.card as JsonRecord | undefined)?.safetyLabels
+    if (Array.isArray(labels) && (labels.includes('local-rollback-or-harm') || labels.includes('local-retest-required') ||
+        (adopting && labels.includes('unverified')))) {
+      throw new Error('Experience requires review before injection')
     }
     const sectionBytes = bytes(read.sections)
     const estimate = Math.ceil(sectionBytes / 4)
@@ -132,10 +160,10 @@ export async function injectContextPlan(input: InjectionInput): Promise<ContextI
     }
     totalBytes += sectionBytes
     totalEstimatedTokens += estimate
-    if (input.plan.totalBudget.maxBytes !== undefined && totalBytes > input.plan.totalBudget.maxBytes) {
+    if (plan.totalBudget.maxBytes !== undefined && totalBytes > plan.totalBudget.maxBytes) {
       throw new ContextBudgetExceededError('Context Plan byte budget exceeded')
     }
-    if (totalEstimatedTokens > input.plan.totalBudget.estimatedMaxTokens) {
+    if (totalEstimatedTokens > plan.totalBudget.estimatedMaxTokens) {
       throw new ContextBudgetExceededError('Context Plan token budget exceeded')
     }
     // Snapshot the fetched content before the next read or the host callback.
@@ -144,13 +172,19 @@ export async function injectContextPlan(input: InjectionInput): Promise<ContextI
   const result = await input.inject(structuredClone(payload))
   const receipts = revisionReceipts(result, digests)
   const now = input.now ?? new Date().toISOString()
+  // Independent deliveries may share a millisecond. An explicit timestamp
+  // preserves the deterministic replay format used by offline evaluations.
+  const delivery = input.now === undefined ? randomUUID() : undefined
   const observations = payload.map((item, index) => {
-    const selection = input.plan.selections[index]!
+    const selection = plan.selections[index]!
     const { injectedSections, actualTokens } = receipts.get(item.experienceRef.digest) ?? { injectedSections: [] }
     const allowed = new Set<string>(selection.sections)
     if (!Array.isArray(injectedSections) || injectedSections.some(section => !allowed.has(section)) ||
         new Set(injectedSections).size !== injectedSections.length) {
       throw new Error('injector reported duplicate or unplanned sections for a revision')
+    }
+    if (selection.requiredNegativeCase && injectedSections.length && !injectedSections.includes('cases')) {
+      throw new Error('injector omitted required negative cases')
     }
     if (actualTokens !== undefined && (!Number.isSafeInteger(actualTokens) || actualTokens < 0 ||
         (injectedSections.length === 0 && actualTokens !== 0))) throw new Error('Invalid per-revision token count')
@@ -159,8 +193,8 @@ export async function injectContextPlan(input: InjectionInput): Promise<ContextI
     return finalizeProtocolObject<ContextInjectionObservation>({
       protocolVersion: '0.1',
       objectType: 'context_injection_observation',
-      injectionId: `urn:aen:context-injection:${sha256(canonicalJson({ plan: input.plan.digest, experience: selection.experienceRef.digest, contentDigests, injectedSections })).slice(7, 31)}`,
-      planId: input.plan.planId,
+      injectionId: `urn:aen:context-injection:${sha256(canonicalJson({ plan: plan.digest, experience: selection.experienceRef.digest, contentDigests, injectedSections, delivery })).slice(7, 31)}`,
+      planId: plan.planId,
       experienceRef: selection.experienceRef,
       fetchedSections: selection.sections,
       injectedSections: [...injectedSections],

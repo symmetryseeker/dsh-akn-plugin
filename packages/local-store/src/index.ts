@@ -695,6 +695,26 @@ export class LocalEvidenceStore {
     `).all(...ids).map(row => JSON.parse(String(row.canonical_json)))
   }
 
+  // Look up all versions of a receipt using its stable AEXP reference ID.
+  // Call from the conditional append transaction to serialize concurrent reports.
+  feedbackForReceipt(revision: Digest, injectionId: string, markerPrefix: string): FeedbackEvent[] {
+    return this.#db.prepare(`
+      SELECT canonical_json FROM objects WHERE object_type = 'feedback'
+        AND json_extract(canonical_json, '$.experienceRef.digest') = ?
+        AND json_extract(canonical_json, '$.sharingScope') = 'local'
+        AND EXISTS (
+          SELECT 1 FROM json_each(objects.canonical_json, '$.reasonCodes') AS marker
+          JOIN objects AS receipt ON marker.value = ? || receipt.digest
+          WHERE receipt.object_type = 'context_injection_observation' AND receipt.ref_id = ?
+        )
+    `).all(revision, markerPrefix, injectionId).map(row => JSON.parse(String(row.canonical_json)))
+  }
+
+  *feedbackEvents(): Iterable<FeedbackEvent> {
+    const statement = this.#db.prepare("SELECT canonical_json FROM objects WHERE object_type = 'feedback'")
+    for (const row of statement.iterate()) yield JSON.parse(String(row.canonical_json))
+  }
+
   localFeedbackFor(digest: Digest): FeedbackEvent[] {
     return this.#db.prepare(`
       SELECT canonical_json FROM objects WHERE object_type = 'feedback'
@@ -717,8 +737,8 @@ export class LocalEvidenceStore {
     `).get(ref.digest, ref.experienceId, ref.revision) !== undefined
   }
 
-  latestLocalNote(strategyKey: string) {
-    return latestNote(this.#db, strategyKey)
+  latestLocalNote(strategyKey: string, options?: { preferReviewed?: boolean }) {
+    return latestNote(this.#db, strategyKey, options?.preferReviewed)
   }
 
   // A receiver's own rollback survives a fresh invitation or a title change.

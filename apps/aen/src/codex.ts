@@ -3,7 +3,7 @@ import { Command } from 'commander'
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
 import { LOCAL_NOTES, LocalEvidenceStore, searchLocalExperiences } from '@aen/local-store'
 import { decideReuse, LocalStoreExperienceSource } from '@aen/client'
-import { canonicalJson, sha256, type ExperienceRevision, type FeedbackEvent, type SearchRequest } from '@aen/protocol'
+import { canonicalJson, sha256, type ExperienceCard, type ExperienceRevision, type FeedbackEvent, type SearchRequest } from '@aen/protocol'
 import { ABS_PROFILES } from '@aen/evaluation'
 import { createAenMcpServer } from '../../mcp/src/server.js'
 import { draftInput, recordNote } from './notes.js'
@@ -41,15 +41,22 @@ const server = createAenMcpServer({
   async searchTask(request, { abstractIntent, allowPeer, peerBudget, retry }) {
     peer?.beginTask()
     const task = attempt.start(request, abstractIntent, peerBudget, retry)
-    const cards = localCards(request, abstractIntent, task.eligible)
-    const usable = cards.filter(card => !['reject', 'abstain'].includes(
-      decideReuse(card, retry?.checksByDigest[card.digest]).decision))
+    const usableCard = (card: ExperienceCard) => !['reject', 'abstain'].includes(
+      decideReuse(card, retry?.checksByDigest[card.digest]).decision)
+    // Evaluate exact passed revisions before filling the remaining slots. A
+    // host check neither restores a withdrawn revision nor upgrades its H0.
+    const passed = task.passed.size ? localCards(request, abstractIntent,
+      e => task.passed.has(e.digest) && task.eligible(e)).filter(usableCard) : []
+    const cards = passed.length === task.maxCards ? passed : [
+      ...passed, ...localCards(request, abstractIntent, e => !task.passed.has(e.digest) && task.eligible(e)),
+    ].slice(0, task.maxCards)
+    const usable = cards.filter(usableCard)
     if (usable.length || !peer || !allowPeer || !task.budget || !request.query) {
       return { route: 'local', cards, ...task.remember(usable.map(card => card.digest)) }
     }
     const result = await peer.search({ ...request, policy: { ...request.policy, visibility: ['private'] } },
       abstractIntent, task.failed)
-    return { route: result.route, cards: [...result.cards, ...cards].slice(0, request.limit ?? 3) }
+    return { route: result.route, cards: [...result.cards, ...cards].slice(0, task.maxCards) }
   },
   async resolveRevision(id, revision) {
     if (peer && id.startsWith('urn:aen:peer:')) return peer.resolve(id, revision)

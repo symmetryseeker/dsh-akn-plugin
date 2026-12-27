@@ -1,0 +1,29 @@
+{
+  "runIds": [
+    "62f4cb73-68cb-4652-8fbe-d118bad9fa11",
+    "59f51dfc-3969-4353-89e3-1025ff4273db",
+    "62223cf1-5cc5-4138-814f-fe9262bc2be3",
+    "bed9db9b-9391-43e6-83c5-f87a745bd73e"
+  ],
+  "withoutCard": [
+    {
+      "runId": "62f4cb73-68cb-4652-8fbe-d118bad9fa11",
+      "reason": "not_searched",
+      "before": false,
+      "after": true,
+      "extraCost": 0
+    },
+    {
+      "runId": "59f51dfc-3969-4353-89e3-1025ff4273db",
+      "reason": "no_match",
+      "before": true,
+      "after": false,
+      "extraCost": 1
+    },
+    {
+      "runId": "62223cf1-5cc5-4138-814f-fe9262bc2be3",
+      "reason": "unavailable",
+      "before": false
+    }
+  ]
+}

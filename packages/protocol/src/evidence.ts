@@ -3,6 +3,8 @@ import { matchScope } from './applicability.js'
 import type { BenchmarkTask, EvaluationAggregate, EvaluationTrial, ExperienceRevision, GraderDefinition, RunObservation } from './schemas.js'
 
 import { ABS_KEY, absIssues, assertBenchmarkCriteria, type AbsMetadata } from './abs.js'
+import * as comparisonStats from './comparison-statistics.js'
+export { comparisonStats }
 
 export function assertUniqueTrials(trials: EvaluationTrial[]): void {
   const digests = new Set<string>(), observations = new Set<string>(), coordinates = new Set<string>()
@@ -62,6 +64,55 @@ export function coversTrialPlan(indices: number[], repetitions: number): boolean
     indices.every(i => Number.isSafeInteger(i) && i >= 0 && i < repetitions)
 }
 
+type Summary = Pick<EvaluationAggregate, 'validTrials' | 'excludedTrialCounts' | 'statusCounts'>
+type Comparison = EvaluationAggregate['comparisons'][number]
+type Arm = comparisonStats.ObservedTrial[]
+
+function countsAgree(summary: Summary, trials: EvaluationTrial[]) {
+  const counts = new Map<string, number>()
+  for (const t of trials) counts.set(t.status, (counts.get(t.status) ?? 0) + 1)
+  if ([...counts].some(([status, n]) => summary.statusCounts[status] !== n) ||
+      Object.entries(summary.statusCounts).some(([status, n]) => n !== (counts.get(status) ?? 0))) return false
+  let excluded = 0
+  for (const [status, n] of Object.entries(summary.excludedTrialCounts)) {
+    if (!comparisonStats.permittedExclusion(status) || n !== (counts.get(status) ?? 0)) return false
+    excluded += n
+  }
+  return summary.validTrials === trials.length - excluded
+}
+
+// Replay the measurements, including confidence bounds, before accepting a
+// reported conclusion. Allow rounding differences and wider intervals.
+function replayComparison(c: Comparison, baseline: Arm, treatment: Arm, successes: [number, number]) {
+  const { lower, upper, confidenceLevel } = c.uncertainty
+  if (lower === undefined || upper === undefined || !(lower < upper) ||
+      !(confidenceLevel > 0 && 0.5 + confidenceLevel / 2 < 1)) return false
+  let a: number, b: number, lo: number, hi: number
+  if (c.primaryMetric === 'success_rate') {
+    const x = comparisonStats.wilsonInterval(successes[0], baseline.length, confidenceLevel)
+    const y = comparisonStats.wilsonInterval(successes[1], treatment.length, confidenceLevel)
+    a = x.estimate
+    b = y.estimate
+    lo = y.lower - x.upper
+    hi = y.upper - x.lower
+  } else {
+    const x = comparisonStats.continuousValues(baseline, c.primaryMetric)
+    const y = comparisonStats.continuousValues(treatment, c.primaryMetric)
+    if (x.length !== baseline.length || y.length !== treatment.length) return false
+    const interval = comparisonStats.continuousDifferenceInterval(x, y, confidenceLevel)
+    if (interval?.lower === undefined || interval.upper === undefined || !(interval.lower < interval.upper)) return false
+    a = interval.baseline
+    b = interval.treatment
+    lo = interval.lower
+    hi = interval.upper
+  }
+  if (![a, b, lo, hi].every(Number.isFinite)) return false
+  const close = (x: number, y: number) => Math.abs(x - y) <= Number.EPSILON * 64 * Math.max(Math.abs(x), Math.abs(y))
+  return close(c.baselineEstimate, a) && close(c.treatmentEstimate, b) && close(c.absoluteDifference, b - a) &&
+    (lower <= lo || close(lower, lo)) && (upper >= hi || close(upper, hi)) &&
+    c.conclusion === comparisonStats.intervalConclusion(c.primaryMetric, lower, upper)
+}
+
 /** Bind each causal claim to an actual treatment and its prior public revision (ADR-0013). */
 export function claimSupport(experience: ExperienceRevision, lookup: Lookup) {
   const supported = new Set<string>()
@@ -95,34 +146,42 @@ export function claimSupport(experience: ExperienceRevision, lookup: Lookup) {
     if (trials.some(t => t?.objectType !== 'evaluation_trial' || t.benchmarkRef.digest !== b.digest)) continue
     const all = trials as EvaluationTrial[]
     assertUniqueTrials(all)
+    const byDigest = new Map(all.map(t => [t.digest, t]))
     const cells = a.cellSummaries.flatMap(cell => cell.trialRefs.map(r => r.digest))
     if (a.totalTrials !== all.length || cells.length !== all.length || new Set(cells).size !== all.length ||
-      all.some(t => !cells.includes(t.digest))) continue
+      cells.some(d => !byDigest.has(d)) || !countsAgree(a, all)) continue
+    const minimum = a.extensions?.['https://aen.dev/extensions/aen/min-valid-trials-per-cell'] ?? 1
+    const level = a.extensions?.['https://aen.dev/extensions/aen/confidence-level']
+    if (typeof minimum !== 'number' || !Number.isSafeInteger(minimum) || minimum < 1) continue
     for (const comparison of a.comparisons) {
       if (comparison.counterfactualEligibility.status !== 'eligible' || comparison.confounders.length ||
-          comparison.comparisonKind !== 'experience_uplift' || comparison.primaryMetric !== b.trialPlan.primaryMetric) continue
+          comparison.comparisonKind !== 'experience_uplift' || comparison.primaryMetric !== b.trialPlan.primaryMetric ||
+          (level !== undefined && level !== comparison.uncertainty.confidenceLevel)) continue
       const baseline = a.cellSummaries.find(c => c.cellId === comparison.baselineCellId)
       const treatment = a.cellSummaries.find(c => c.cellId === comparison.treatmentCellId)
       if (baseline?.treatment !== 'baseline' || treatment?.treatment !== 'experience_applied') continue
       const configurations = new Set<string>()
-      const applied: RunObservation[] = []
-      const rates: number[] = []
+      const arms: [Arm, Arm] = [[], []]
       const valid = [baseline, treatment].every(cell => {
-        if (!cell.validTrials || cell.totalTrials !== cell.trialRefs.length) return false
+        if (cell.validTrials < minimum || cell.totalTrials !== cell.trialRefs.length) return false
+        const arm = cell === baseline ? arms[0] : arms[1]
+        const cellTrials = cell.trialRefs.map(ref => byDigest.get(ref.digest)!)
+        if (!countsAgree(cell, cellTrials)) return false
         const indices: number[] = []
-        let validCount = 0, successes = 0
-        const resolved = cell.trialRefs.every(ref => {
-          const t = all.find(x => x.digest === ref.digest)
-          if (!t || t.cellId !== cell.cellId || t.experimentId !== a.experimentId) return false
+        let successes = 0
+        const resolved = cellTrials.every(t => {
+          if (t.cellId !== cell.cellId || t.experimentId !== a.experimentId ||
+              Object.hasOwn(cell.excludedTrialCounts, t.status) !== Object.hasOwn(a.excludedTrialCounts, t.status)) return false
           indices.push(t.trialIndex)
           const o = lookup(t.runObservationRef.digest) as RunObservation | undefined
           const mode = t.extensions?.[modeKey]
           if (!o || o.objectType !== 'observation' || !['recorded_run','live'].includes(String(mode)) ||
               mode !== o.extensions?.[modeKey] || o.treatment !== cell.treatment || o.taskRef !== b.benchmarkId ||
               o.experiment?.experimentId !== a.experimentId || o.experiment.cellId !== t.cellId ||
-              o.experiment.trialIndex !== t.trialIndex || o.experiment.attemptIndex !== t.attemptIndex) return false
+              o.experiment.trialIndex !== t.trialIndex || o.experiment.attemptIndex !== t.attemptIndex ||
+              !comparisonStats.agreesWithSchedule(o, b)) return false
           if (!Object.hasOwn(cell.excludedTrialCounts, t.status)) {
-            validCount++
+            arm.push({ trial: t, observation: o })
             if (t.status === 'success' && o.outcome === 'success' && b.task.acceptance.every(c =>
               !c.required || t.graderResults.some(g => g.criterionId === c.id && g.passed))) successes++
           }
@@ -132,20 +191,17 @@ export function claimSupport(experience: ExperienceRevision, lookup: Lookup) {
           if (cell === baseline) return o.experienceRef === undefined
           const measured = t.extensions?.[TREATMENT_STRATEGY_KEY]
           if (measured === undefined ? !predecessor : measured !== strategy) return false
-          applied.push(o)
           return o.experienceRef?.digest === prior.digest && o.experienceRef.revision === prior.revision &&
             o.experienceRef.experienceId === prior.experienceId
         })
         if (!resolved || !coversTrialPlan(indices, b.trialPlan.repetitions) ||
-            validCount !== cell.validTrials || successes !== cell.successes) return false
-        rates.push(successes / validCount)
+            arm.length !== cell.validTrials || successes !== cell.successes) return false
         return true
       })
-      if (!valid || configurations.size !== 1) continue
-      if (comparison.primaryMetric === 'success_rate' && (comparison.baselineEstimate !== rates[0] ||
-          comparison.treatmentEstimate !== rates[1] || comparison.absoluteDifference !== rates[1]! - rates[0]!)) continue
+      if (!valid || configurations.size !== 1 || comparisonStats.pairingIssue(...arms) ||
+          !replayComparison(comparison, ...arms, [baseline.successes, treatment.successes])) continue
       for (const claim of claims) {
-        if (claim.mode !== 'causal' || !applied.some(o =>
+        if (claim.mode !== 'causal' || !arms[1].some(({ observation: o }) =>
           claim.supportingEvidenceRefs.some(r => r.objectType === 'observation' && r.digest === o.digest) &&
           ['compatible', 'exact'].includes(matchScope(claim.scope, { context: o.configurationCell, taskFamilies: b.task.taxonomy }))
         )) continue
@@ -155,7 +211,8 @@ export function claimSupport(experience: ExperienceRevision, lookup: Lookup) {
             baseline.totalTrials === baseline.validTrials && treatment.totalTrials === treatment.validTrials &&
             comparison.conclusion === 'improved' && comparison.uncertainty.confidenceLevel >= 0.95 &&
             (comparison.uncertainty.lower ?? 0) > 0 && !claim.contradictingEvidenceRefs.length &&
-            wilsonBound(rates[1]!, treatment.validTrials, -1) > wilsonBound(rates[0]!, baseline.validTrials, 1)) {
+            wilsonBound(treatment.successes / treatment.validTrials, treatment.validTrials, -1) >
+              wilsonBound(baseline.successes / baseline.validTrials, baseline.validTrials, 1)) {
           const families = transfers.get(claim.claimId) ?? new Set<string>()
           families.add(b.task.taxonomy[0]!)
           transfers.set(claim.claimId, families)

@@ -21,6 +21,16 @@ export function comparisonEvidenceDecision(
       conclusion: comparison.conclusion,
     }
   }
+  // Older aggregates could label an unavailable interval as eligible.
+  const { lower, upper } = comparison.uncertainty
+  if (lower === undefined || upper === undefined || !(lower < upper)) {
+    return {
+      maximumEvidenceLevel: 'H2',
+      mode: 'observational',
+      reasonCodes: ['PRIMARY_METRIC_UNCERTAINTY_UNAVAILABLE'],
+      conclusion: 'inconclusive',
+    }
+  }
   return {
     maximumEvidenceLevel: 'H3',
     mode: 'causal',

@@ -46,11 +46,16 @@ export function noteIndexer(db: DatabaseSync) {
   }
 }
 
-export function latestNote(db: DatabaseSync, key: string): ExperienceRevision | undefined {
+export function latestNote(db: DatabaseSync, key: string, preferReviewed = false): ExperienceRevision | undefined {
+  // Authoring follows the newest draft. A peer lookup must not let an
+  // unreviewed title or tag change hide the last explicit local decision.
   const row = db.prepare(`
     SELECT o.canonical_json FROM local_note_keys k JOIN objects o ON o.digest = k.digest
-    WHERE k.strategy_key = ? ORDER BY o.stored_at DESC, o.revision DESC, o.digest LIMIT 1
-  `).get(key)
+    LEFT JOIN experience_reviews r ON r.object_digest = k.digest
+    WHERE k.strategy_key = ?
+    ORDER BY CASE WHEN ? AND r.state IN ('approved_private', 'rejected') THEN 1 ELSE 0 END DESC,
+      o.stored_at DESC, o.revision DESC, o.digest LIMIT 1
+  `).get(key, Number(preferReviewed))
   return row ? JSON.parse(String(row.canonical_json)) : undefined
 }
 

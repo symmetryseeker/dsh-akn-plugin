@@ -22,7 +22,9 @@ function local(fn: (store: LocalEvidenceStore) => unknown) {
 registerLearnCommand(program, local)
 registerShareCommand(program)
 program.command('outcomes [digest]').description('Summarize host-reported outcomes and separate peer signals')
-  .action(digest => local(store => reuseReport(store, digest)))
+  .option('--cohort <file>', 'Evaluate a fixed list of run IDs, including unsearched tasks and misses')
+  .action((digest, options) => local(store => reuseReport(store, digest,
+    options.cohort === undefined ? undefined : json(options.cohort))))
 program.command('abs <action> [argument]').description('list | template T01..T08 | smoke | validate file | report file')
   .option('--formal','check prerequisites for B2+')
   .action((action,arg,options) => {

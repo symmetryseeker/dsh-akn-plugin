@@ -74,7 +74,15 @@ function matches(event: FeedbackEvent, observation: ContextInjectionObservation)
 type MeasuredEvent = { event: FeedbackEvent, row: Measurement }
 
 function sameRevision(a: FeedbackEvent, b: FeedbackEvent) {
-  return canonicalJson(a.experienceRef) === canonicalJson(b.experienceRef)
+  const x = a.experienceRef, y = b.experienceRef
+  return x.digest === y.digest && x.revision === y.revision && x.experienceId === y.experienceId
+}
+
+// A token-count correction changes the content digest, not the delivery.
+// Legacy SDKs reused injectionId for the same plan at different times.
+function deliveryKey(receipt: ContextInjectionObservation) {
+  const { experienceId, revision, digest } = receipt.experienceRef
+  return sha256(canonicalJson([experienceId, revision, digest, receipt.injectionId, Date.parse(receipt.createdAt)]))
 }
 
 function follows(initial: MeasuredEvent, rollback: MeasuredEvent) {
@@ -126,6 +134,16 @@ export function saveFeedback(store: LocalEvidenceStore, event: FeedbackEvent, in
     { object: event, role: 'local_consumer_feedback' },
   ] }, () => {
     if (row) prior = priorDelivery(store, { event, row })
+    if (!prior && row && injection) {
+      for (const other of store.feedbackForReceipt(event.experienceRef.digest, injection.injectionId, injectionPrefix)) {
+        const previous = readMeasurement(other)
+        if (!previous || previous.runId === row.runId || !sameRevision(other, event)) continue
+        const receipt = verifiedReceipt(store, other)
+        if (receipt && deliveryKey(receipt) === deliveryKey(injection)) {
+          throw new Error('Injection observation already belongs to another measured run')
+        }
+      }
+    }
     return !prior
   })
   return { feedbackDigest: prior ?? event.digest, ...(prior && { duplicate: true }) }
@@ -160,15 +178,48 @@ function readMeasurement(event: FeedbackEvent) {
   }
 }
 
-type ReportEvent = MeasuredEvent & { fetched: boolean, injected: boolean }
+type ReportEvent = MeasuredEvent & { receipt?: Digest, injected: boolean }
 
-function summarizeRuns(runs: Iterable<ReportEvent[]>, digest?: string) {
-  const initial: Measurement[] = []
-  const tasks: Measurement[] = []
-  const reuse: Measurement[] = []
-  const withoutAdoption: Measurement[] = []
-  const stages = { measured: 0, fetched: 0, injected: 0, adopted: 0, retained: 0, rolledBack: 0 }
+// A preselected roster keeps misses and absent reports observable. These rows
+// are local report inputs only. They never produce feedback or fake revisions.
+function parseCohort(input: unknown) {
+  const byReason = { not_searched: 0, no_match: 0, blocked: 0, unavailable: 0, withdrawn: 0 }
+  const schema = z.strictObject({
+    runIds: z.array(z.uuid()).min(1),
+    withoutCard: z.array(measurementSchema.omit({ rolledBack: true }).extend({
+      reason: z.enum(['not_searched', 'no_match', 'blocked', 'unavailable', 'withdrawn']),
+    })).default([]),
+  })
+  const { runIds, withoutCard } = schema.parse(input)
+  const ids = new Set(runIds.map(id => id.toLowerCase()))
+  if (ids.size !== runIds.length) throw new Error('Duplicate cohort runId')
+  const seen = new Set<string>()
+  const noCard = withoutCard.map(({ reason, runId, ...values }) => {
+    const id = runId.toLowerCase()
+    if (!ids.has(id)) throw new Error('No-card outcome outside the cohort')
+    if (seen.has(id)) throw new Error('Duplicate no-card runId')
+    seen.add(id)
+    byReason[reason]++
+    return { ...values, runId: id, rolledBack: false }
+  })
+  return { ids, noCard, byReason }
+}
+
+function coverageOnly({ before, after, ...coverage }: Measurement) {
+  return coverage
+}
+
+function summarizeRuns(runs: Iterable<ReportEvent[]>, conflicts: Set<Digest>, digest?: string, noCard: Measurement[] = []) {
+  const initial: Measurement[] = [...noCard]
+  const tasks: Measurement[] = [...noCard]
+  const reuse: Measurement[] = noCard.map(coverageOnly)
+  const withoutAdoption: Measurement[] = [...noCard]
+  const stages = { measured: noCard.length, fetched: 0, injected: 0, adopted: 0, retained: 0, rolledBack: 0 }
+  const fetched = (item: ReportEvent) => !!item.receipt && !conflicts.has(item.receipt)
+  const injected = (item: ReportEvent) => item.injected && fetched(item)
   let duplicateRuns = 0
+  let ambiguousReceiptRuns = 0
+  let decreasingCostRuns = 0
   let amended = false
   for (const history of runs) {
     if (digest && !history.some(item => item.event.experienceRef.digest === digest)) continue
@@ -185,6 +236,11 @@ function summarizeRuns(runs: Iterable<ReportEvent[]>, digest?: string) {
       // Missing final acceptance stays unknown. Costs are cumulative host totals.
       const { after, ...baseline } = first.row
       final = { ...baseline, ...last.row }
+      if (first.row.extraCost !== undefined && last.row.extraCost !== undefined && last.row.extraCost < first.row.extraCost) {
+        // Keep the safety signal and the known lower bound on cumulative cost.
+        final.extraCost = first.row.extraCost
+        decreasingCostRuns++
+      }
     }
     initial.push(first.row)
     tasks.push(final)
@@ -192,10 +248,11 @@ function summarizeRuns(runs: Iterable<ReportEvent[]>, digest?: string) {
     // Each stage counts runs, never feedback events. A receipt on a later
     // rollback cannot retroactively validate an unverified adoption.
     stages.measured++
-    if (history.some(item => item.fetched)) stages.fetched++
-    if (history.some(item => item.injected)) stages.injected++
+    if (history.some(item => item.receipt && conflicts.has(item.receipt))) ambiguousReceiptRuns++
+    if (history.some(fetched)) stages.fetched++
+    if (history.some(injected)) stages.injected++
     if (final.rolledBack) stages.rolledBack++
-    const adopted = first.event.decision === 'adopted' && first.injected
+    const adopted = first.event.decision === 'adopted' && injected(first)
     if (adopted) stages.adopted++
     else withoutAdoption.push(final)
     if (adopted && !final.rolledBack) {
@@ -204,40 +261,50 @@ function summarizeRuns(runs: Iterable<ReportEvent[]>, digest?: string) {
     } else {
       // Preserve the full denominator, cost and rollback coverage. Only a
       // retained adoption supplies an acceptance pair to the reuse summary.
-      const { before, after, ...coverage } = final
-      reuse.push(coverage)
+      reuse.push(coverageOnly(final))
     }
   }
-  return {
+  return { tasks, report: {
     measuredRuns: tasks.length, duplicateRuns, stages,
+    ...(ambiguousReceiptRuns && { ambiguousReceiptRuns }),
+    ...(decreasingCostRuns && { decreasingCostRuns }),
     ...(amended && { initialSummary: summarizeReuseOutcomes(initial) }),
     taskSummary: summarizeReuseOutcomes(tasks),
     withoutAdoptionSummary: summarizeReuseOutcomes(withoutAdoption),
     summary: summarizeReuseOutcomes(reuse),
-  }
+  } }
 }
 
 /** Descriptive host outcomes only. Peer signals never enter local measurements,
  * receipt counts or evidence levels. Even retained adoption cannot prove causality. */
-export function reuseReport(store: LocalEvidenceStore, digest?: string) {
+export function reuseReport(store: LocalEvidenceStore, digest?: string, cohortInput?: unknown) {
   if (digest !== undefined && !exactDigest.test(digest)) throw new Error('Expected an exact experience digest')
+  if (digest && cohortInput !== undefined) throw new Error('A cohort cannot be filtered by experience')
+  const cohort = cohortInput === undefined ? undefined : parseCohort(cohortInput)
   const counts = {
     feedback: 0, adopted: 0, adoptedWithInjection: 0, harmful: 0, rolledBack: 0,
     peerFeedback: 0, peerHelpful: 0, peerHarmful: 0, peerRolledBack: 0,
   }
   const receipts = new Set<string>()
   const runs = new Map<string, ReportEvent[]>()
-  for (const ref of store.listObjects('feedback')) {
-    const event = store.getByDigest(ref.digest) as FeedbackEvent
-    const included = digest === undefined || event.experienceRef.digest === digest
-    const receipt = included && event.sharingScope === 'local' ? verifiedReceipt(store, event) : undefined
-    const injection = receipt?.injectedSections.length ? receipt.digest : undefined
-    // Group before filtering so an imported conflict on another revision cannot
-    // silently turn into a valid measurement in a digest-scoped report.
+  const owners = new Map<Digest, string>()
+  const conflicts = new Set<Digest>()
+  for (const event of store.feedbackEvents()) {
     const row = readMeasurement(event)
-    if (row) {
+    const included = cohort ? !!row && cohort.ids.has(row.runId) : !digest || event.experienceRef.digest === digest
+    const receipt = (included || row) && event.sharingScope === 'local' ? verifiedReceipt(store, event) : undefined
+    const key = receipt && deliveryKey(receipt)
+    const injection = receipt?.injectedSections.length ? key : undefined
+    // Identify ambiguous historical receipts before filtering. Selecting one
+    // task out of several claimants cannot turn the receipt into proof.
+    if (row && key) {
+      const owner = owners.get(key)
+      if (owner && owner !== row.runId) conflicts.add(key)
+      owners.set(key, row.runId)
+    }
+    if (row && (!cohort || included)) {
       const history = runs.get(row.runId) ?? []
-      history.push({ event, row, fetched: !!receipt, injected: !!injection })
+      history.push({ event, row, ...(key && { receipt: key }), injected: !!injection })
       runs.set(row.runId, history)
     }
     if (!included) continue
@@ -258,5 +325,25 @@ export function reuseReport(store: LocalEvidenceStore, digest?: string) {
       if (injection) counts.adoptedWithInjection++
     }
   }
-  return { ...counts, injected: receipts.size, ...summarizeRuns(runs.values(), digest) }
+  if (cohort) {
+    if (cohort.noCard.some(row => runs.has(row.runId))) throw new Error('Task has both feedback and a no-card outcome')
+    const { report, tasks } = summarizeRuns(runs.values(), conflicts, undefined, cohort.noCard)
+    if (report.duplicateRuns) throw new Error('Conflicting feedback for an enrolled run')
+    const planned = cohort.ids.size
+    const missingReports = planned - report.measuredRuns
+    // Bound after - before using just the known outcomes. For example, a
+    // baseline failure with unknown follow-up cannot have regressed.
+    let lower = -missingReports, upper = missingReports
+    for (const row of tasks) {
+      lower += Number(row.after ?? false) - Number(row.before ?? true)
+      upper += Number(row.after ?? true) - Number(row.before ?? false)
+    }
+    return { ...counts, injected: receipts.size, ...report, cohort: {
+      planned, rosterDigest: sha256(canonicalJson([...cohort.ids].sort())),
+      withFeedback: runs.size, withoutCard: cohort.noCard.length, byReason: cohort.byReason,
+      missingReports, unpaired: planned - report.taskSummary.paired,
+      netChangeBounds: [lower / planned, upper / planned],
+    } }
+  }
+  return { ...counts, injected: receipts.size, ...summarizeRuns(runs.values(), conflicts, digest).report }
 }

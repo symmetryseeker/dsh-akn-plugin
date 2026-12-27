@@ -32,20 +32,25 @@ type Retry = z.infer<typeof retrySchema>
 // Like the peer read scope, only the immediately preceding task may be resumed.
 // Retain no task text. A retry is consumed synchronously before any network I/O.
 export class LocalAttempt {
-  #last: { token: string, scope: Digest, strategies: Map<string, Digest>, budget: number } | undefined
+  #last: { token: string, scope: Digest, strategies: Map<string, Digest>, budget: number, maxCards: number } | undefined
 
   start(request: SearchRequest, intent: string | undefined, budget: number, retry?: Retry) {
     // The MCP server supplies a fresh observation timestamp on each request.
-    const context = request.context
+    const { context, limit, responseBudget, ...task } = request
     const model = context?.model && { ...context.model, observedAt: undefined }
-    const scope = sha256(canonicalJson({ ...request, context: { ...context, model }, intent }))
+    // A host can reduce its remaining slots without changing task identity.
+    const maxCards = Math.min(limit ?? 3, responseBudget?.maxCards ?? 3)
+    const scope = sha256(canonicalJson({ ...task, context: { ...context, model }, intent,
+      responseBudget: { ...responseBudget, maxCards: undefined } }))
     const previous = this.#last
     this.#last = undefined
     const failed = new Set<Digest>()
+    const passed = new Set<string>()
     if (retry) {
       if (!previous || previous.token !== retry.token || previous.scope !== scope) {
         throw new Error('Retry requires the preceding local result and unchanged task scope')
       }
+      if (maxCards > previous.maxCards) throw new Error('Retry cannot increase the card budget')
       budget = Math.min(budget, previous.budget)
       for (const [digest, check] of Object.entries(retry.checksByDigest)) {
         const key = previous.strategies.get(digest)
@@ -55,14 +60,15 @@ export class LocalAttempt {
           throw new Error('Failed traits must refer to the original acceptance criteria')
         }
         if (check.localChecks === 'failed') failed.add(key)
+        else passed.add(digest)
       }
       // Passing a local check never opens a peer lookup, even if the author
       // withdrew the note between the first search and this follow-up.
-      if (!failed.size) budget = 0
+      if (passed.size) budget = 0
     }
     const strategies = new Map<string, Digest>()
     return {
-      budget, failed,
+      budget, failed, passed, maxCards,
       eligible(note: ExperienceRevision) {
         const key = noteKeyForRevision(note)
         if (failed.has(key) || !coversAcceptance(request.task?.outputTraits,
@@ -73,7 +79,7 @@ export class LocalAttempt {
       remember: (digests: Digest[]) => {
         if (retry || !digests.length) return {}
         const token = randomUUID()
-        this.#last = { token, scope, budget, strategies: new Map(digests.map(d => [d, strategies.get(d)!])) }
+        this.#last = { token, scope, budget, maxCards, strategies: new Map(digests.map(d => [d, strategies.get(d)!])) }
         return { retryToken: token }
       },
     }
