@@ -17,14 +17,35 @@ export const note = z.object({
     .describe('When explicitly revising an existing note, supply its latest digest.'),
 }).strict()
 
-// One local authoring event. Never represent a note as a successful run or a live host Manifest.
+export interface LearningOrigin {
+  sourceDigest: string
+  trigger: 'repeated_failure' | 'rework' | 'breakthrough'
+  fromSeq: number
+  correctionSeq: number
+  verificationSeq: number
+  signal: string
+  checkpoint: string
+}
+
 export function recordNote(store: LocalEvidenceStore, value: unknown) {
+  return writeNote(store, value).digest
+}
+
+export function recordLearnedNote(store: LocalEvidenceStore, value: unknown, origin: LearningOrigin) {
+  return writeNote(store, value, origin)
+}
+
+// Both paths author private guidance. A reported check is not a measured trial.
+function writeNote(store: LocalEvidenceStore, value: unknown, origin?: LearningOrigin) {
   const { supersedes, ...n } = note.parse(value)
   if (!ABS_PROFILES.some(p => p[1] === n.family)) throw new Error('Use a family from aen abs list')
   assertNoRestrictedContent(n, 'local note')
   assertNoHazardousInstructions(n, 'local note')
-  const sessionDigest = sha256(canonicalJson(n))
+  const sessionDigest = origin?.sourceDigest ?? sha256(canonicalJson(n))
   const sameStrategy = store.latestLocalNote(noteStrategyKey(n))
+  // A new run cannot revise, reopen or upgrade any existing note, even after rejection.
+  if (origin && supersedes) throw new Error('Only manual edits can revise a note')
+  if (origin && sameStrategy) return { created: false, digest: sameStrategy.digest }
   const prior = supersedes ? store.inspect(supersedes)?.object as ExperienceRevision | undefined : sameStrategy
   if (supersedes && (!prior || prior.objectType !== 'experience_revision' || prior.namespace !== LOCAL_NOTES ||
       prior.governance.visibility !== 'private' || prior.task.taxonomy[0] !== n.family)) {
@@ -37,16 +58,19 @@ export function recordNote(store: LocalEvidenceStore, value: unknown) {
   if (sameStrategy && prior?.digest === sameStrategy.digest &&
       prior.title === n.title && prior.summary === n.strategy && prior.outOfScopeUses[0] === n.avoid &&
       canonicalJson(prior.task.taxonomy.slice(1)) === canonicalJson(n.tags) &&
-      hasDeclaredCapabilities(prior) === (n.requiredCapabilities !== undefined)) return prior.digest
+      hasDeclaredCapabilities(prior) === (n.requiredCapabilities !== undefined)) return { created: false, digest: prior.digest }
   const revision = (prior?.revision ?? 0) + 1
   const eventId = id + ':v' + revision
   const now = new Date().toISOString()
-  const actor = { actorId: 'urn:aen:actor:local-editor', type: 'human' }
-  const range = { fromSeq: 0, toSeq: 0 }
+  const actor = origin ? { actorId: 'urn:aen:actor:local-learner', type: 'service' }
+    : { actorId: 'urn:aen:actor:local-editor', type: 'human' }
+  const range = origin ? { fromSeq: origin.fromSeq, toSeq: origin.verificationSeq } : { fromSeq: 0, toSeq: 0 }
   // AEXP requires a concrete risk. Use its conservative upper bound when unspecified.
   const risk = n.riskClass ?? 'destructive'
   const requiredCapabilities = capabilitySelectors(n.requiredCapabilities ?? [])
-  const task = { taxonomy: [n.family,...n.tags], intent: n.title, riskClass: risk, constraints: [], acceptance: [] }
+  const task = { taxonomy: [n.family,...n.tags], intent: n.title, riskClass: risk,
+    constraints: origin ? [origin.signal] : [],
+    acceptance: origin ? [{ id: 'verify', description: origin.checkpoint, required: true }] : [] }
   const scope = { taskFamilies: [n.family], requiredCapabilities }
   const redaction = { scannerVersions: { 'aen-local': '0.1' }, transformations: [], residualRisk: 'unknown', humanReviewed: false }
   const finalize = (x: JsonRecord) => finalizeProtocolObject<JsonRecord>({ protocolVersion: '0.1', ...x })
@@ -57,11 +81,16 @@ export function recordNote(store: LocalEvidenceStore, value: unknown) {
       consequence: 'Authored guidance only. No measured outcome.' }],
   })
   const episode = finalize({ objectType: 'task_episode', episodeId, sessionDigest, eventRange: range,
-    task, boundaryReasons: ['explicit_local_authoring'], outcome: 'unknown', evidenceGapReportRef: toObjectRef(gap) })
+    task, boundaryReasons: [origin?.trigger ?? 'explicit_local_authoring'], outcome: 'unknown', evidenceGapReportRef: toObjectRef(gap) })
   const trace = finalize({ objectType: 'trace_evidence', evidenceId: eventId + ':event', eventRange: range,
     episodeDigest: episode.digest, excerpts: [], disclosure: 'metadata', redaction,
-    source: { harness: 'aen-local-editor', sessionDigest, schemaNamespace: 'urn:aen:local-note',
-      mappingProfile: 'manual-authoring', mappingVersion: '0.1' } })
+    ...(origin && { extensions: { 'https://aen.dev/extensions/aen/local-learning': {
+      trigger: origin.trigger, correctionSeq: origin.correctionSeq, verificationSeq: origin.verificationSeq,
+    } } }),
+    source: origin ? { harness: 'aen-local-learner', sessionDigest, schemaNamespace: 'urn:aen:structured-run',
+      mappingProfile: 'reported-verification', mappingVersion: '0.1' }
+      : { harness: 'aen-local-editor', sessionDigest, schemaNamespace: 'urn:aen:local-note',
+        mappingProfile: 'manual-authoring', mappingVersion: '0.1' } })
   const evidenceRefs = [toObjectRef(trace)]
   const experience = finalize({
     objectType: 'experience_revision', experienceId: id, revision, createdAt: now,
@@ -74,10 +103,14 @@ export function recordNote(store: LocalEvidenceStore, value: unknown) {
       evidenceLevel: 'H0', scope, supportingEvidenceRefs: evidenceRefs, contradictingEvidenceRefs: [],
       falsificationConditions: [n.avoid], assumptions: [] }],
     applicability: scope, evidenceRefs, artifactRefs: [],
-    recipe: { strategy: n.strategy, checkpoints: [], fallbacks: [], stopConditions: [n.avoid],
-      preconditions: requiredCapabilities.map(({path}) => ({
-        checkId: 'requires-' + path, description: 'Confirm capability ' + path, required: true,
-      })),
+    recipe: { strategy: n.strategy, fallbacks: [], stopConditions: [n.avoid],
+      checkpoints: origin ? [{ checkId: 'verify', description: origin.checkpoint, required: true }] : [],
+      preconditions: [
+        ...(origin ? [{ checkId: 'signal', description: origin.signal, required: true }] : []),
+        ...requiredCapabilities.map(({path}) => ({
+          checkId: 'requires-' + path, description: 'Confirm capability ' + path, required: true,
+        })),
+      ],
       steps: [{ stepId: 'review', instruction: n.strategy, riskClass: risk, requiredCapabilities }] },
     governance: { visibility: 'private', owner: actor, dataClasses: ['internal'], redistribution: 'none',
       sourcePolicy: 'local-authoring-only', redactionReport: redaction,
@@ -85,5 +118,5 @@ export function recordNote(store: LocalEvidenceStore, value: unknown) {
         n.requiredCapabilities === undefined ? 'capabilities-unspecified' : 'capabilities-declared'] },
   })
   store.putBatch({ objects: [gap,episode,trace,experience].map(object => ({ object, role: 'local_authoring' })) })
-  return experience.digest as string
+  return { created: true, digest: experience.digest as string }
 }

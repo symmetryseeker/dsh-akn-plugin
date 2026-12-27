@@ -13,7 +13,7 @@
 
 **让 Codex 和 MCP 客户端在本地复用经过审阅的经验。** 你可以保存一条做法，写清它需要的能力、可能的副作用和停止条件。下次遇到相似任务，Agent 能检索相关卡片，查看适用范围，并记录采用或回滚的结果。私人笔记默认留在本机。
 
-例如，提交请求超时后，先查询服务端状态可以避免重复提交。若这条经验要求 `status.read`，没有确认查询能力的客户端就不会收到它。[试用这条经验](./examples/timeout.json) · [安装并接入 Codex](#安装并接入-codex) · [旧版 DSH 插件源码](https://github.com/symmetryseeker/dsh-akn-plugin/tree/377031cfe2339d7b498782164eb5a68eb0f790a9)
+例如，提交请求超时后，先查询服务端状态可以避免重复提交。若这条经验要求 `status.read`，没有确认查询能力的客户端就不会收到它。[试用这条经验](./examples/timeout.json) · [两个 Agent 复用同一条经验](#两个-agent-复用同一条经验) · [安装并接入 Codex](#安装并接入-codex) · [旧版 DSH 插件源码](https://github.com/symmetryseeker/dsh-akn-plugin/tree/377031cfe2339d7b498782164eb5a68eb0f790a9)
 
 *Agent Experience Network lets agents exchange what worked, where it failed, and how to test whether it transfers.* [Technical brief and test cases in English](./docs/interoperability.md)
 
@@ -37,7 +37,7 @@
 
 ### 一条经验如何流转
 
-1. **留在本机。** Codex 接受主动编写的私人草稿。缺失的证据保留为未知。
+1. **留在本机。** Codex 接受主动编写的私人草稿，也可从宿主上报的脱敏任务事件提炼待审建议。缺失的证据保留为未知。
 2. **决定可见范围。** 本机批准只让私人笔记进入本机检索。公开流程另行脱敏、审阅、确认许可并签名，生成独立的公开修订。原始会话默认留在本地。
 3. **按条件复用。** 先看卡片，再按需读策略和证据。共享客户端默认优先匹配宿主和任务，自动选择时跳过兼容性未知或有争议的卡片。远端内容不带执行权限。
 4. **用结果修正。** 记录采用、拒绝和回滚。收到反例后可以提出争议、收窄下一版的适用范围或撤回旧版。单次“有帮助”反馈不会提高证据等级。
@@ -46,7 +46,7 @@
 
 ## 目前能验证什么
 
-- **已实现。** [Codex 本地入口](./apps/aen/src/codex.ts) 支持草稿、审核后检索、反馈和撤回。它使用独立 SQLite 库，无需安装 DSH，也不会自动连接公共 Hub。
+- **已实现。** [Codex 本地入口](./apps/aen/src/codex.ts) 支持草稿、审核后检索、反馈和撤回。它使用独立 SQLite 库，无需安装 DSH，也不会自动连接公共 Hub。可选的同机邀请允许两个独立进程在各自的库之间按需复用一条经验。
 - **已具备评测工具。** ABS 覆盖八类任务模板，其中软件工程、数学和多轮任务有合成评分示例。五组报告区分无经验、等预算通用检索、仅自身、仅网络和二者结合。用“自身加网络”与“仅自身”的差值衡量网络的额外贡献，同时报告失败增加、费用和延迟。
 - **下一步。** 邀请独立实现读取同一修订，检查兼容性、篡改拒绝和撤回行为。下方的四节点实验在同一授权空间内进行。跨用户试点还需要在未见任务上固定模型、宿主配置、任务族与风险预算。
 
@@ -270,7 +270,7 @@ node dist/aen.js reject $digest
 ```
 
 - `experience_draft` 只写入 H0 草稿，不采集会话。只提供抽象策略、适用任务族和失败边界。请勿输入原始对话、敏感路径、客户内容或凭据。扫描器无法识别所有敏感信息。
-- `experience_search` 按任务族和意图返回至多三张已批准的私人卡片。通过 `aexp://experiences/{id}/revisions/{revision}/recipe` 按需读取策略，id 用 URI 组件编码。只开放 card 和 recipe。所有内容都应当作待判断的建议。
+- `experience_search` 默认按任务族和意图返回至多三张已批准的私人卡片。通过 `aexp://experiences/{id}/revisions/{revision}/recipe` 按需读取策略，id 用 URI 组件编码。只开放 card 和 recipe。所有内容都应当作待判断的建议。
 - `experience_feedback` 记录本地使用反馈。采纳事件需提供对应注入记录。反馈与审批均不会提升证据等级。撤回后检索和资源读取立即失效，历史记录仍保留。
 - Windows 默认库在 `%LOCALAPPDATA%\AEN\codex.sqlite`，其他系统默认在 `~/.local/share/AEN/codex.sqlite`。SQLite 文件未加密，请使用受保护的本机目录。CLI 与 MCP 可通过 `--store` 指向同一独立库。命令行属于本机操作者权限范围，审批不能隔离拥有同一系统账户写权限的程序。
 
@@ -291,6 +291,19 @@ node dist/aen.js reject $digest
 笔记的 `riskClass` 写策略中风险最高的一步。Codex 检索时，同名参数表示本次允许的风险上限。超限的笔记不返回。没有明确声明风险的旧笔记按 `unknown` 展示。能力名由调用方提供，只用于匹配。实际权限由宿主检查，停止条件仍需人工或 Agent 对照任务判断。操作者也可用 `node dist/aen.js search 超时 --capabilities status.read` 检查草稿。
 
 写笔记时，`requiredCapabilities` 填实际需要的能力。确认不需要任何能力时填 `[]`。漏填会标记 `capabilities-unspecified` 并保留给人工复核。旧笔记里空数组的来源无法确认时也按未知处理。
+
+### 换种说法也能搜到吗
+
+批准超时示例后，可以比较下面两次查询。
+
+```powershell
+node dist/aen.js search "提交超时" --capabilities status.read
+node dist/aen.js search "超时" --intent "如何避免重复提交" --capabilities status.read
+```
+
+MCP 用 `query` 和可选的 `abstractIntent`。两路分别查找原词、分词组合和有限的中英同义表达，按修订去重后再取前几条。两路都有明确命中的卡优先，`scoreExplanation` 说明命中方式。显式排除条件对两路都生效。能力、任务族和风险上限依旧独立检查。
+
+在[超时回归用例](./test/hybrid-search.test.mjs)中，“查询状态”“超时后怎么避免重复提交”和 “request timed out” 都能找到适用的提示。“重试”“支付失败”不会命中。当前实现使用本地词法规则，未接入外部 Embedding 服务，未覆盖的同义表达仍可能漏召。
 
 ### 怎样避免推荐错误的经验
 
@@ -316,6 +329,63 @@ node dist/aen.js approve $next
 
 **升级提醒**　首次打开 v3 或 v4 SQLite 库时会自动升级至 v5，重建检索索引和策略关联索引。原始对象、摘要和审批记录保持不变。旧客户端无法打开 v5 库，升级前请关闭相关进程并备份本地库。
 
+## 两个 Agent 复用同一条经验
+
+**最快复现**　在源码目录构建后运行 `node --test test/peer.test.mjs`。这会启动两个独立的 MCP 进程、两份临时 SQLite 库和一个只监听本机的分享进程。测试宿主模拟服务端已受理但客户端超时，比较直接重试和先查询状态两种结果，同时检查缺少能力、撤回、过期、离线和回滚。全程无需模型或外部 Hub。测试结果只证明这条流程能工作。
+
+### 让 A 从纠正中生成草稿
+
+宿主在一次任务结束时提交[结构化事件样例](./examples/learning.json)。支持连续两次以上同一失败信号、明确返工或遇阻后的突破。最终修正必须改变操作，紧接着的验证事件要引用这次修正，检查名称、预设目标、实测值和通过标记须一致。普通成功、零散重试、未通过的修正不会生成草稿。同策略重报不覆盖原审核决定。
+
+```powershell
+$a = ".aen/author.sqlite"
+$draft = node dist/aen.js --store $a learn examples/learning.json | ConvertFrom-Json
+$digest = $draft.digest
+node dist/aen.js --store $a show $digest
+```
+
+自动接入可在宿主任务结束时将一份最多 64 KiB 的脱敏 JSON 送入 `node dist/aen.js --store .aen/author.sqlite learn -`，或以 `--learn` 启动 `aen-codex`，调用 `experience_learn` 提交同样的对象。只提交抽象动作、失败信号和验收结果。系统不监听会话，也不会执行验证器。它依据上报事件提炼前提、策略、核验项和停止条件，在本机保留来源摘要和事件序号，生成的经验仍是待审 H0。
+
+### 分开批准本机使用和分享
+
+以下步骤只适用于已审阅、可披露的内容。请在受保护的目录中操作。先批准 A 本机使用，再检查准备给 B 的字段。
+
+```powershell
+node dist/aen.js --store $a approve $digest
+node dist/aen.js --store $a share $digest
+```
+
+单独的 `share` 只做预览。确认标题、任务族、策略、条件、能力、风险、核验项及停止条件均可共享后，再在 A 的终端执行下面一行。此操作会占用当前终端，结束进程即可停止分享。
+
+```powershell
+node dist/aen.js --store $a share $digest --consent --invite .aen/peer.json --ttl 900
+```
+
+邀请文件包含访问凭据，持有者在有效期内可读取这条经验。只让受信任的接收方访问，勿发送到聊天或提交到版本库。进程只监听 `127.0.0.1`，最长一小时。不会开放 A 的私库、标签、原始事件或其他笔记。系统账户权限仍由宿主管理。
+
+### 让 B 先查自己的库
+
+给 B 的 MCP 客户端配置命令 `node dist/codex.js --store .aen/receiver.sqlite --peer .aen/peer.json`，工作目录指向同一源码目录。调用 `experience_search` 时明确允许本次查询使用邀请。
+
+```json
+{"query":"提交超时","taxonomy":["software-engineering"],"riskClass":"read_only","capabilities":["status.read"],"allowPeer":true,"maxCards":1}
+```
+
+本地已有兼容且无争议的经验时不访问 A。只有本地不足且已启用邀请时，B 才会获取该条授权内容，在临时内存索引里核验任务条件。查询内容和宿主能力不发给 A。返回的 `route` 说明所查来源，`decisions` 给出建议及原因。B 按卡片引用读取 `card` 或 `recipe`，每次都重新检查授权。作者撤回、本次授权失效或离线时，不会读取旧缓存。已交付的内容无法从接收方记忆或其他副本中收回。
+
+[SDK 的复用建议](./packages/client/src/reuse.ts)区分 `verify`、`adapt`、`reject`、`abstain`、`adopt`。H0 须先核验，存在冲突或本地已回滚时拒绝，条件未知时保留原方案。建议不授予执行权限。分享不会把 B 收到的内容变成本机已批准的笔记。
+
+### 区分读取、采用和结果
+
+`experience_feedback` 的 `adopted` 要求宿主提供相同修订的 `injectionObservation`。只读资源不计采用。可选的 `measurement` 记录每次任务的随机 UUID `runId`、独立基线验收 `before`、复用后验收 `after`、同一单位的额外成本 `extraCost` 和 `rolledBack`。缺失项保持未知。明确回滚用 `decision=rolled_back`。
+
+```powershell
+node dist/aen.js --store .aen/receiver.sqlite outcomes
+node dist/aen.js --store .aen/author.sqlite outcomes $digest
+```
+
+B 默认只在本机反馈。读过同伴经验并获准回传时，可单次设置 `shareOutcome=true`，仅返回结果类别和回滚标志。用户侧通过 `delivery` 检查是否送达。A 收到的同伴反馈与自己的验收、成本及采用记录分开计数，不提升证据等级。报告只描述宿主上报的变化，不能据此推断因果收益。
+
 ## 测试与评测
 
 ```sh
@@ -334,7 +404,7 @@ node dist/aen.js abs report benchmarks/abs/example-synthetic.json
 
 ## 组件边界
 
-`aen-codex` 仅连接本机私有库。通用 `aen-mcp` 保留两个工具，可另行指定 `--hub` 连接公开索引，务必与私人库分开使用。`aen-hub` 提供 verify、migrate、rebuild、serve，使用前需自行配置 PostgreSQL、签名贡献与授权公钥。本项目不会自动启动 Hub 或上传私有记录。
+`aen-codex` 默认只连本机私有库，结构化提炼和本机邀请需分别开启。通用 `aen-mcp` 保留两个工具，建议使用独立的库。指定 `--hub` 后先查本地私人和团队内容。只有本地缺少合适候选、调用方明确提供已获准对外查询的脱敏 `abstractIntent` 时，才会向 Hub 发送该意图、任务族、风险上限和结果预算。不要把原始提示或私有标识写进这些字段。`query`、额外约束和宿主指纹不会随搜索发送。已缓存的公开修订仍由 Hub 裁决，明确撤回时不会回退到缓存。`aen-hub` 提供 verify、migrate、rebuild、serve，使用前需自行配置 PostgreSQL、签名贡献与授权公钥。本项目不会自动启动 Hub 或上传私有记录。
 
 当前主分支基于 [AEN 独立版源码](https://github.com/symmetryseeker/aen/tree/1ea04305729d67ad6bd495a44c339c5f74bdf47e)。原 [DSH 插件、宿主适配器与一致性样本](https://github.com/symmetryseeker/dsh-akn-plugin/tree/377031cfe2339d7b498782164eb5a68eb0f790a9) 可从历史提交获取。请勿再用主分支安装 DSH 插件。两者共享实现来源，详见[许可说明](./NOTICE)。
 

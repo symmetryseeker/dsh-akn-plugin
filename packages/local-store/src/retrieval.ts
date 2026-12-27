@@ -1,6 +1,6 @@
 import {
   selectMvpExperienceCandidates, type MvpRankCandidate, type Contention, type Revocation,
-  assessment, cardSection, claimSupport, evaluateCandidate, expired, sectionTokens,
+  assessment, cardSection, claimSupport, evaluateCandidate, expired, matchExperience, sectionTokens,
   type ExperienceCard,
   type ExperienceRevision,
   type JsonRecord,
@@ -48,16 +48,25 @@ function localState(store: LocalEvidenceStore) {
 }
 
 function eligible(store: LocalEvidenceStore, state: ReturnType<typeof localState>, experience: ExperienceRevision,
-  request: SearchRequest, now: Date, query?: string) {
+  request: SearchRequest, now: Date, query?: string, secondaryQuery?: string) {
   if (store.isSupersededNote(experience)) return undefined
   if (state.revoked.has(experience.digest) || experience.evidenceRefs.some(ref => state.revoked.has(ref.digest))) return undefined
   const evidence = claimSupport(experience, digest => state.revoked.has(digest as Revocation['digest'])
     ? undefined : store.getByDigest(digest as Revocation['digest']))
-  const match = evaluateCandidate(experience, {
-    ...(query && { query }),
+  const context = {
     ...(request.context && { context: request.context }),
     ...(request.task?.taxonomy && { taskFamilies: request.task.taxonomy }),
-  }, now, assessment(evidence), state.disputes.filter(c => c.claimRef.experienceRef.digest === experience.digest)
+  }
+  // Recall is a union, but eligibility is an intersection. A second query
+  // cannot restore an excluded note or raise evidence via an excluded claim.
+  let scoped = experience
+  if (secondaryQuery && secondaryQuery !== query) {
+    const other = matchExperience(experience, { ...context, query: secondaryQuery }, now)
+    if (!other) return undefined
+    scoped = { ...experience, claims: other.claims }
+  }
+  const match = evaluateCandidate(scoped, { ...context, ...(query && { query }) },
+    now, assessment(evidence), state.disputes.filter(c => c.claimRef.experienceRef.digest === experience.digest)
     .map(c => c.claimRef.claimId), request.policy?.minGenerality)
   if (!match || experience.namespace !== LOCAL_NOTES) return match
 
@@ -150,20 +159,22 @@ export function searchLocalExperiences(
   request: SearchRequest,
   now = new Date(),
   allow?: (experience: ExperienceRevision) => boolean,
+  secondaryQuery?: string,
 ): LocalSearchResult {
   const limit = Math.min(3, request.responseBudget?.maxCards ?? request.limit ?? 3)
   const accepted: MvpRankCandidate[] = []
   const state = localState(store)
+  const reasons = new Map<string, string>()
   const budget = Math.max(limit * 20, 20)
   for (let offset = 0; accepted.length < budget; offset += 100) {
-    const page = store.searchExperiences(request.query ?? '', 100, offset)
+    const page = store.searchExperiences(request.query ?? '', 100, offset, secondaryQuery)
     for (const candidate of page) {
       const object = store.getByDigest(candidate.digest)
       if (object === undefined) continue
       const experience = asExperience(object)
       if (allow && !allow(experience)) continue
       if (request.policy?.visibility && !request.policy.visibility.includes(experience.governance.visibility)) continue
-      const match = eligible(store, state, experience, request, now, request.query)
+      const match = eligible(store, state, experience, request, now, request.query, secondaryQuery)
       if (!match) continue
       if (
         request.policy?.maxRiskClass !== undefined &&
@@ -188,13 +199,17 @@ export function searchLocalExperiences(
           experience.metricSummary.latencyMs.p95 > request.policy.maxP95LatencyMs)
       ) continue
       accepted.push({ experience, ...match, recallRank: accepted.length })
+      if (candidate.lexicalMatch) reasons.set(experience.digest, candidate.lexicalMatch)
       if (accepted.length >= budget) break
     }
     if (page.length < 100) break
   }
   return {
     cards: selectMvpExperienceCandidates(accepted, limit, now)
-      .map((ranked) => card(store, ranked, ranked.scoreExplanation, state.warnings.get(ranked.experience.digest))),
+      .map((ranked) => card(store, ranked, [
+        reasons.get(ranked.experience.digest) ?? 'Local browsing without a text query.',
+        ...ranked.scoreExplanation,
+      ], state.warnings.get(ranked.experience.digest))),
   }
 }
 

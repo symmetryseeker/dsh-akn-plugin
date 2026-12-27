@@ -11,6 +11,7 @@ import {
   type ObjectRef,
 } from '@aen/protocol'
 
+import { ftsText, localQuery } from './query.js'
 import { initNoteIndex, latestNote, noteIndexer, noteWarnings, supersededNote, RETESTED } from './note-history.js'
 export { noteStrategyKey, hasDeclaredCapabilities, LOCAL_NOTES, RETESTED } from './note-history.js'
 
@@ -42,6 +43,7 @@ export interface LocalExperienceSearchHit {
   summary: string
   state: ExperienceReviewState
   score: number
+  lexicalMatch?: string
 }
 
 export interface LocalSessionRecord {
@@ -143,6 +145,8 @@ interface ExperienceSearchRow {
   canonical_json: string
   state: ExperienceReviewState | null
   score: number
+  primary_hit: number
+  secondary_hit: number
 }
 
 function isRecord(value: unknown): value is JsonRecord {
@@ -235,43 +239,6 @@ function searchableExperience(experience: ExperienceRevision): string[] {
   ].map(ftsText)
 }
 
-// unicode61 treats a whole Han sentence as one token. Index overlapping pairs
-// and query them as a phrase so a substring can match without an OR over words.
-function ftsText(value: string): string {
-  return value.normalize('NFC').replace(/\p{Script=Han}{2,}/gu, (run) => {
-    const chars = Array.from(run)
-    return ' ' + chars.slice(1).map((c, i) => chars[i]! + c).join(' ') + ' '
-  })
-}
-
-const REQUEST_PREFIX = new Set(['please', 'how', 'to', 'fix', 'debug', 'repair', 'resolve', 'troubleshoot'])
-
-function ftsQuery(value: string): { match: string; prefer?: string } | undefined {
-  const tokens = (value.normalize('NFC').match(/[\p{L}\p{N}_-]+/gu) ?? [])
-    .filter(token => /[\p{L}\p{N}]/u.test(token)).slice(0, 16)
-  if (!tokens.length) return undefined
-  const quoted = tokens.map(token => `"${ftsText(token).replaceAll('"', '""')}"*`)
-  const strict = quoted.join(' AND ')
-  // Keep every subject term. Only relax introductory words when at least
-  // two distinct substantive terms remain, e.g. "fix range checks".
-  const start = tokens.findIndex(token => !REQUEST_PREFIX.has(token.toLowerCase()))
-  if (start < 0) return { match: strict }
-  const subjects = tokens.slice(start)
-  const substantive = subjects.filter(t => /^[a-z]{3,}$/i.test(t) && !/^(the|and|for|with|this|that)$/i.test(t))
-  if (new Set(substantive.map(t => t.toLowerCase())).size < 2) return { match: strict }
-  const relaxed = subjects.map((token, i) => {
-    const literal = quoted[i + start]!
-    // unicode61 has no English stemming. Keep this inflection explicit and
-    // bounded rather than shortening every word to a broad root.
-    return /^[a-z]{3,}[^aeiou]y$/i.test(token)
-      ? `(${literal} OR "${token.slice(0, -1)}ies")`
-      : literal
-  }).join(' AND ')
-  // Only relax queries against the main prose, not tags or examples.
-  if (relaxed === strict) return { match: strict }
-  return { match: `(${strict}) OR {title summary} : (${relaxed})`, prefer: strict }
-}
-
 function scalarDigestLinks(value: JsonRecord): ObjectLink[] {
   const links: ObjectLink[] = []
   if (value.objectType === 'trace_evidence' && typeof value.episodeDigest === 'string') {
@@ -299,8 +266,8 @@ export class LocalEvidenceStore {
   readonly #db: DatabaseSync
 
   constructor(path: string) {
-    this.path = resolve(path)
-    mkdirSync(dirname(this.path), { recursive: true })
+    this.path = path === ':memory:' ? path : resolve(path)
+    if (path !== ':memory:') mkdirSync(dirname(this.path), { recursive: true })
     this.#db = new DatabaseSync(this.path)
     this.#db.exec('PRAGMA foreign_keys = ON')
     this.#db.exec('PRAGMA journal_mode = WAL')
@@ -713,6 +680,21 @@ export class LocalEvidenceStore {
     return latestNote(this.#db, strategyKey)
   }
 
+  // A receiver's own rollback survives a fresh invitation or a title change.
+  // Feedback sent by someone else has team scope and cannot trigger this veto.
+  hasAdversePeerFeedback(strategyKey: Digest) {
+    return this.#db.prepare(`
+      SELECT 1 FROM objects WHERE object_type = 'feedback'
+        AND json_extract(canonical_json, '$.sharingScope') = 'local'
+        AND json_extract(canonical_json, '$.experienceRef.revision') = 1
+        AND json_extract(canonical_json, '$.experienceRef.experienceId') =
+          ? || substr(json_extract(canonical_json, '$.experienceRef.digest'), 8)
+        AND (json_extract(canonical_json, '$.decision') = 'rolled_back'
+          OR json_extract(canonical_json, '$.outcome') = 'harmful')
+      LIMIT 1
+    `).get('urn:aen:peer:' + strategyKey.slice(7) + ':') !== undefined
+  }
+
   isSupersededNote(experience: ExperienceRevision) {
     return supersededNote(this.#db, experience)
   }
@@ -755,13 +737,13 @@ export class LocalEvidenceStore {
     }))
   }
 
-  searchExperiences(query: string, limit = 3, offset = 0): LocalExperienceSearchHit[] {
+  searchExperiences(query: string, limit = 3, offset = 0, secondaryQuery?: string): LocalExperienceSearchHit[] {
     if (!Number.isSafeInteger(offset) || offset < 0) throw new Error('invalid search offset')
     if (!Number.isSafeInteger(limit) || limit < 1 || limit > 100) {
       throw new Error('experience search limit must be an integer between 1 and 100')
     }
-    const match = ftsQuery(query)
-    if (!match && query.trim()) return []
+    const match = localQuery(query, secondaryQuery)
+    if (match === null) return []
     const rows = (match === undefined
       ? this.#db.prepare(`
           SELECT o.digest, o.ref_id, o.revision, o.canonical_json,
@@ -775,16 +757,17 @@ export class LocalEvidenceStore {
         `).all(limit, offset)
       : this.#db.prepare(`
           SELECT o.digest, o.ref_id, o.revision, o.canonical_json,
-                 r.state, bm25(experience_fts) AS score
-          FROM experience_fts
+                 r.state, hits.score, hits.primary_hit, hits.secondary_hit
+          FROM (${match.sql}) hits
+          JOIN experience_fts ON experience_fts.rowid = hits.hit
           JOIN objects o ON o.digest = experience_fts.digest
           LEFT JOIN experience_reviews r ON r.object_digest = o.digest
-          WHERE experience_fts MATCH ?
-            AND ${SEARCHABLE_REVISION}
+          WHERE ${SEARCHABLE_REVISION}
             AND COALESCE(r.state, 'draft') <> 'rejected'
-          ORDER BY ${match.prefer ? 'experience_fts.rowid IN (SELECT rowid FROM experience_fts WHERE experience_fts MATCH ?) DESC,' : ''}
-                   score, o.revision DESC, o.digest LIMIT ? OFFSET ?
-        `).all(match.match, ...(match.prefer ? [match.prefer] : []), limit, offset)) as unknown as ExperienceSearchRow[]
+          ORDER BY hits.primary_hit + hits.secondary_hit DESC,
+                   MAX(hits.primary_hit, hits.secondary_hit) DESC, hits.primary_hit DESC,
+                   hits.score, o.revision DESC, o.digest LIMIT ? OFFSET ?
+        `).all(...match.params, limit, offset)) as unknown as ExperienceSearchRow[]
     return rows.map((row) => {
       const object = JSON.parse(row.canonical_json) as JsonRecord
       return {
@@ -795,6 +778,7 @@ export class LocalEvidenceStore {
         summary: String(object.summary),
         state: row.state ?? 'draft',
         score: row.score,
+        ...(match && { lexicalMatch: match.explanation(row.primary_hit, row.secondary_hit) }),
       }
     })
   }

@@ -5,6 +5,9 @@ import { absCommand, parsePilotPreregistration, validatePilotPreregistration } f
 import { validateProtocolObject, type ExperienceRevision } from '@aen/protocol'
 import { LOCAL_NOTES, LocalEvidenceStore, RETESTED, searchLocalExperiences } from '@aen/local-store'
 import { recordNote } from './notes.js'
+import { registerLearnCommand } from './learn.js'
+import { reuseReport } from './outcomes.js'
+import { registerShareCommand } from './share.js'
 import { defaultStore } from './paths.js'
 import { capabilityNames, capabilitySelectors } from '../../mcp/src/note-input.js'
 
@@ -16,6 +19,10 @@ function local(fn: (store: LocalEvidenceStore) => unknown) {
   const store = new LocalEvidenceStore(program.opts().store)
   try { print(fn(store)) } finally { store.close() }
 }
+registerLearnCommand(program, local)
+registerShareCommand(program)
+program.command('outcomes [digest]').description('Summarize host-reported outcomes and separate peer signals')
+  .action(digest => local(store => reuseReport(store, digest)))
 program.command('abs <action> [argument]').description('list | template T01..T08 | smoke | validate file | report file')
   .option('--formal','check prerequisites for B2+')
   .action((action,arg,options) => {
@@ -64,11 +71,12 @@ for (const [command, state] of [['approve','approved_private'],['reject','reject
   }))
 }
 program.command('search [query]').description('Operator view, includes drafts')
+  .option('--intent <text>', 'Additional abstract intent, searched alongside the local query')
   .option('--capabilities <names...>', 'Confirmed capability names for scoped notes')
   .action((query, options) => local(store => searchLocalExperiences(store, {
-    query: query ?? '',
+    query: query ?? options.intent ?? '',
     ...(options.capabilities && { context: { capabilities: capabilitySelectors(capabilityNames.parse(options.capabilities)) } }),
-  })))
+  }, new Date(), undefined, options.intent)))
 try { await program.parseAsync() } catch (error) {
   console.error((error as Error).message)
   process.exitCode = 1
