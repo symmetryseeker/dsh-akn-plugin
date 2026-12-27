@@ -62,6 +62,7 @@ jobs:
           python3 -B scripts/studies/bounds/replay.py
           python3 -B scripts/studies/bounds/certificates.py
           node scripts/studies/bounds/check.mjs
+          node scripts/studies/bounds/messages.mjs
           git diff --exit-code -- scripts/studies/bounds
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod

@@ -58,7 +58,7 @@
 
 在留出的 21 个仓库上，共享配对相对本地纠正 168 次、引入 71 次错误。按预设代价，净效用为 +50.86 分，直接按历史成功率选同伴为 +47.30 分。差距仅 3.56 分，三项主比较均未达到显著性。七个转交方向都选了同一个模型，尚无多来源互补的证据。
 
-[计分前方案](./docs/study-30-31-plan.md) · [统计结果和适用条件](./docs/bounds-study-30-31.md) · [查询次数证明及反例](./docs/pair-query-theory.md) · [一键复算说明](./scripts/studies/bounds)
+[计分前方案](./docs/study-30-31-plan.md) · [统计结果和通信模拟](./docs/bounds-study-30-31.md) · [查询次数证明及反例](./docs/pair-query-theory.md) · [复算说明](./scripts/studies/bounds)
 
 ### 比较同伴补丁时，要看多细？
 

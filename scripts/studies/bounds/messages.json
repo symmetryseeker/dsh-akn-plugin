@@ -1,0 +1,290 @@
+[
+  {
+    "penalty": 1,
+    "fee": 0,
+    "allPairs": {
+      "messages": 330,
+      "bytes": 3300,
+      "bitmapCopies": 110
+    },
+    "selective": {
+      "messages": 110,
+      "bytes": 440,
+      "bitmapCopies": 0
+    },
+    "broadcast": {
+      "messages": 110,
+      "bytes": 2420,
+      "bitmapCopies": 110
+    },
+    "central": {
+      "messages": 22,
+      "bytes": 286,
+      "bitmapCopies": 11
+    }
+  },
+  {
+    "penalty": 1,
+    "fee": 0.01,
+    "allPairs": {
+      "messages": 330,
+      "bytes": 3300,
+      "bitmapCopies": 110
+    },
+    "selective": {
+      "messages": 110,
+      "bytes": 440,
+      "bitmapCopies": 0
+    },
+    "broadcast": {
+      "messages": 110,
+      "bytes": 2420,
+      "bitmapCopies": 110
+    },
+    "central": {
+      "messages": 22,
+      "bytes": 286,
+      "bitmapCopies": 11
+    }
+  },
+  {
+    "penalty": 1,
+    "fee": 0.05,
+    "allPairs": {
+      "messages": 330,
+      "bytes": 3300,
+      "bitmapCopies": 110
+    },
+    "selective": {
+      "messages": 110,
+      "bytes": 440,
+      "bitmapCopies": 0
+    },
+    "broadcast": {
+      "messages": 110,
+      "bytes": 2420,
+      "bitmapCopies": 110
+    },
+    "central": {
+      "messages": 22,
+      "bytes": 286,
+      "bitmapCopies": 11
+    }
+  },
+  {
+    "penalty": 1.5,
+    "fee": 0,
+    "allPairs": {
+      "messages": 330,
+      "bytes": 3300,
+      "bitmapCopies": 110
+    },
+    "selective": {
+      "messages": 146,
+      "bytes": 908,
+      "bitmapCopies": 18
+    },
+    "broadcast": {
+      "messages": 110,
+      "bytes": 2420,
+      "bitmapCopies": 110
+    },
+    "central": {
+      "messages": 22,
+      "bytes": 286,
+      "bitmapCopies": 11
+    }
+  },
+  {
+    "penalty": 1.5,
+    "fee": 0.01,
+    "allPairs": {
+      "messages": 330,
+      "bytes": 3300,
+      "bitmapCopies": 110
+    },
+    "selective": {
+      "messages": 144,
+      "bytes": 882,
+      "bitmapCopies": 17
+    },
+    "broadcast": {
+      "messages": 110,
+      "bytes": 2420,
+      "bitmapCopies": 110
+    },
+    "central": {
+      "messages": 22,
+      "bytes": 286,
+      "bitmapCopies": 11
+    }
+  },
+  {
+    "penalty": 1.5,
+    "fee": 0.05,
+    "allPairs": {
+      "messages": 330,
+      "bytes": 3300,
+      "bitmapCopies": 110
+    },
+    "selective": {
+      "messages": 130,
+      "bytes": 700,
+      "bitmapCopies": 10
+    },
+    "broadcast": {
+      "messages": 110,
+      "bytes": 2420,
+      "bitmapCopies": 110
+    },
+    "central": {
+      "messages": 22,
+      "bytes": 286,
+      "bitmapCopies": 11
+    }
+  },
+  {
+    "penalty": 2,
+    "fee": 0,
+    "allPairs": {
+      "messages": 330,
+      "bytes": 3300,
+      "bitmapCopies": 110
+    },
+    "selective": {
+      "messages": 172,
+      "bytes": 1246,
+      "bitmapCopies": 31
+    },
+    "broadcast": {
+      "messages": 110,
+      "bytes": 2420,
+      "bitmapCopies": 110
+    },
+    "central": {
+      "messages": 22,
+      "bytes": 286,
+      "bitmapCopies": 11
+    }
+  },
+  {
+    "penalty": 2,
+    "fee": 0.01,
+    "allPairs": {
+      "messages": 330,
+      "bytes": 3300,
+      "bitmapCopies": 110
+    },
+    "selective": {
+      "messages": 168,
+      "bytes": 1194,
+      "bitmapCopies": 29
+    },
+    "broadcast": {
+      "messages": 110,
+      "bytes": 2420,
+      "bitmapCopies": 110
+    },
+    "central": {
+      "messages": 22,
+      "bytes": 286,
+      "bitmapCopies": 11
+    }
+  },
+  {
+    "penalty": 2,
+    "fee": 0.05,
+    "allPairs": {
+      "messages": 330,
+      "bytes": 3300,
+      "bitmapCopies": 110
+    },
+    "selective": {
+      "messages": 136,
+      "bytes": 778,
+      "bitmapCopies": 13
+    },
+    "broadcast": {
+      "messages": 110,
+      "bytes": 2420,
+      "bitmapCopies": 110
+    },
+    "central": {
+      "messages": 22,
+      "bytes": 286,
+      "bitmapCopies": 11
+    }
+  },
+  {
+    "penalty": 3,
+    "fee": 0,
+    "allPairs": {
+      "messages": 330,
+      "bytes": 3300,
+      "bitmapCopies": 110
+    },
+    "selective": {
+      "messages": 198,
+      "bytes": 1584,
+      "bitmapCopies": 44
+    },
+    "broadcast": {
+      "messages": 110,
+      "bytes": 2420,
+      "bitmapCopies": 110
+    },
+    "central": {
+      "messages": 22,
+      "bytes": 286,
+      "bitmapCopies": 11
+    }
+  },
+  {
+    "penalty": 3,
+    "fee": 0.01,
+    "allPairs": {
+      "messages": 330,
+      "bytes": 3300,
+      "bitmapCopies": 110
+    },
+    "selective": {
+      "messages": 192,
+      "bytes": 1506,
+      "bitmapCopies": 41
+    },
+    "broadcast": {
+      "messages": 110,
+      "bytes": 2420,
+      "bitmapCopies": 110
+    },
+    "central": {
+      "messages": 22,
+      "bytes": 286,
+      "bitmapCopies": 11
+    }
+  },
+  {
+    "penalty": 3,
+    "fee": 0.05,
+    "allPairs": {
+      "messages": 330,
+      "bytes": 3300,
+      "bitmapCopies": 110
+    },
+    "selective": {
+      "messages": 146,
+      "bytes": 908,
+      "bitmapCopies": 18
+    },
+    "broadcast": {
+      "messages": 110,
+      "bytes": 2420,
+      "bitmapCopies": 110
+    },
+    "central": {
+      "messages": 22,
+      "bytes": 286,
+      "bitmapCopies": 11
+    }
+  }
+]

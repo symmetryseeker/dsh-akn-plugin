@@ -6,6 +6,7 @@ Recompute from the repository root with Python 3.10+ and Node 22+. The default p
 python -B scripts/studies/bounds/replay.py
 python -B scripts/studies/bounds/certificates.py
 node scripts/studies/bounds/check.mjs
+node scripts/studies/bounds/messages.mjs
 git diff --exit-code -- scripts/studies/bounds
 ```
 
@@ -14,6 +15,7 @@ git diff --exit-code -- scripts/studies/bounds
 - `route.py` only receives history. Parameters are in hundredths of one corrected answer. Local wins ties, then the smaller column index. `replay.py` writes `summary.json`. Each byReceiver array contains the chosen zero-based index, gains, regressions and utility after the fee. byRepoCents uses hundredths. The audit list contains the ordered queried indices for each receiver. Random results are exact expectations.
 - `certificates.py` writes `certificates.json`. Each panel entry holds the minimum and actual queries. This follow-up uses only historical rows. The toy check enumerates all candidate disclosures for each of four receivers. The subgroup stress test uses the proven formula. It is not an independent replication.
 - `check.mjs` separately reimplements centralized selection, changes all held-out outcomes before selection, checks the 12 price settings and enumerates all sign flips. This checks code agreement, not external replication.
+- `messages.mjs` serializes and decodes four in-memory protocols over the 148 historical rows only. It writes [packet counts](./messages.json) and compares the actions against the dense reference. It does not open sockets. The [post hoc protocol audit](../../../docs/bounds-study-30-31.md) specifies the encoding and trust assumptions.
 
 ## Optional source rebuild
 
