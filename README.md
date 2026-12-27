@@ -17,7 +17,9 @@
 
 *Agent Experience Network lets agents exchange what worked, where it failed, and how to test whether it transfers.* [Technical brief and test cases in English](./docs/interoperability.md)
 
-[接入 Codex](#安装并接入-codex) · [跨 Agent 消融](#跨-agent-消融) · [四节点实验](#四节点实验) · [错误成本](#什么时候采用同伴经验) · [网络设计](./docs/selective-exchange.md) · [八类任务标准](./spec/ABS-0.1.md) · [协议草案](./spec/AEXP-0.1.md) · [来源与引用](#来源与引用)
+**开始试用**　[接入 Codex](#安装并接入-codex) · [保存第一条经验](#第一条私人经验) · [核验失败后重查](#本地核验失败后如何再查一次) · [检查完整任务集](#怎样把没搜到经验的任务也算进去)
+
+**研究和协议**　[跨 Agent 消融](#跨-agent-消融) · [四节点实验](#四节点实验) · [错误成本](#什么时候采用同伴经验) · [网络设计](./docs/selective-exchange.md) · [八类任务标准](./spec/ABS-0.1.md) · [协议草案](./spec/AEXP-0.1.md) · [来源与引用](#来源与引用)
 
 ## 技术理念
 
@@ -399,17 +401,22 @@ const retryRequest = {
 }
 ```
 
-只接受上次返回的本地候选。失败的策略在本次任务内跳过，优先查找其他合适的本地经验。仍未找到时，须本次明确允许访问同伴，且剩余查询预算为 1，才会再求助一次。初次或重查时指定 `peerBudget: 0` 都会阻止求助。重查不能更改任务范围、能力或风险上限，不能反复使用同一令牌。一次未通过不自动写入长期回滚记录。
+只接受上次返回的本地候选。重查可以调低 `maxCards`，不能增加卡位、更改任务范围、能力或风险上限。已经核验通过且仍可用的修订优先，失败的策略在本次任务内跳过。一次未通过不自动写入长期回滚记录。
+
+多张卡一起核验时，只要有一张通过，本次重查就不会访问同伴，即使通过的修订刚被撤回。只有本地仍无合适经验、本次明确允许访问同伴、剩余查询预算为 1 时，才会再求助一次。初次或重查指定 `peerBudget: 0` 都会阻止求助。令牌只能用一次。已明确拒绝的策略不会因为新建一份改名草稿就重新从同伴进入。
 
 [SDK 的复用建议](./packages/client/src/reuse.ts)区分 `verify`、`adapt`、`reject`、`abstain`、`adopt`。H0 须先核验，存在冲突或本地已回滚时拒绝，条件未知时保留原方案。建议不授予执行权限。分享不会把 B 收到的内容变成本机已批准的笔记。
 
 SDK 的 `createContextPlan(capsule, cards, { estimatedMaxTokens: 4096, checksByDigest })` 使用同一份检查结果，分配卡位前排除拒绝或弃用的候选。默认计划只供核验，标记 `VERIFICATION_ONLY`。要生成采用计划，传入 `purpose: 'adopt'`，只保留明确通过本地检查且建议为 `adopt` 的卡片。H0 即使通过本地检查也只能用于核验。SDK 不保存上次调用的检查结果，宿主须显式传入。
 
+合并首次和重查结果时，同一修订只占一个卡位，有拒绝信号时跳过。可同时指定 `maxBytes` 和 token 预算。计划阶段用估算值选择内容，交付前核对实际 UTF-8 字节数、分区和最新本地警告。读取适配器只应返回请求的分区。计划要求反例时，宿主须一并注入反例或跳过整条经验。仅注入正文会导致回执校验失败，SDK 无法撤销宿主已执行的操作。
+
 ### 区分读取、采用和结果
 
 `experience_feedback` 的 `adopted` 要求宿主提供相同修订的 `injectionObservation`。只读资源不计采用。可选的 `measurement` 记录每次任务的随机 UUID `runId`、独立基线验收 `before`、复用后验收 `after`、同一单位的额外成本 `extraCost` 和 `rolledBack`。缺失项保持未知。明确回滚用 `decision=rolled_back`。
 
-- 同一任务后续回滚时，沿用原始 `experienceId`、`revision`、`digest` 和 `measurement.runId`，填写最终验收 `after`。缺少最终验收时结果为未知。若补报 `extraCost`，请填该任务的累计成本，省略则保留先前的数值。不能改写原基线。
+- 同一任务后续回滚时，沿用原始 `experienceId`、`revision`、`digest` 和 `measurement.runId`，填写最终验收 `after`。缺少最终验收时结果为未知。若补报 `extraCost`，请填该任务的累计成本，省略则保留先前的数值。若补报值下降，仍记录回滚，保留原成本下限并计入 `decreasingCostRuns`。不能改写原基线。
+- 同一份注入回执只能归属一次任务测量。SDK 默认每次交付生成独立回执。固定 `now` 用于可复现的离线回放。历史数据中若多个任务共用一份回执，报告以 `ambiguousReceiptRuns` 标出受影响的任务数，保留任务结果，冲突的回执不计入采用收益。
 - 每次任务可记录一次初报和一次最终回滚。重复提交相同测量会返回原 `feedbackDigest` 和 `duplicate=true`，不会再次向同伴发送。未带 `measurement` 的回滚会触发本地警告，仅计入反馈事件，无法归到某次测量。
 - 成功读取同伴内容时，本机只为这次读取保存修订引用的摘要，不保存分享正文、查询或邀请凭据。重启或离线时可据此补报本地回滚或有害结果，无需重新搜索或配置 `--peer`。从旧库升级时也可使用已有的有效注入回执。历史记录不授予读取或回传权限。
 
@@ -418,7 +425,7 @@ node dist/aen.js --store .aen/receiver.sqlite outcomes
 node dist/aen.js --store .aen/author.sqlite outcomes $digest
 ```
 
-报告按 `runId` 去重。**原先读取 `summary.corrected` 统计所有任务改善的调用方，请改读 `taskSummary.corrected`。** 一条被拒绝的经验对应的任务即使后来通过，也只计入任务改善。
+报告按 `runId` 去重。顶层 `feedback`、`adoptedWithInjection` 等统计原始反馈事件，`injected` 统计不重复的注入记录。按任务核对有效采用请读 `stages`。**原先读取 `summary.corrected` 统计所有任务改善的调用方，请改读 `taskSummary.corrected`。** 一条被拒绝的经验对应的任务即使后来通过，也只计入任务改善。
 
 | 字段 | 统计范围 |
 | --- | --- |
@@ -428,6 +435,24 @@ node dist/aen.js --store .aen/author.sqlite outcomes $digest
 | `stages` | 分别统计测量、可核对的读取、实际注入、采用、保留采用、回滚的任务数。缺少读取回执时不推断已读取 |
 
 B 默认只在本机反馈。读过同伴经验并获准回传时，可单次设置 `shareOutcome=true`，仅返回结果类别和回滚标志。用户侧通过 `delivery` 检查是否送达。A 收到的同伴反馈与自己的验收、成本及采用记录分开计数，不提升证据等级。报告只描述宿主上报的变化，不能据此推断因果收益。
+
+### 怎样把没搜到经验的任务也算进去
+
+先用内存库运行[四个合成任务](./examples/cohort.json)，不会写入日常经验库。
+
+```sh
+node dist/aen.js --store :memory: outcomes --cohort examples/cohort.json
+```
+
+示例中一个任务没检索也通过了，一个未命中的任务退步了，一个服务不可用的任务缺少最终验收，另一个完全没有上报。共 4 个任务，2 个能做前后对比，0 个有采用凭证。根据已知验收结果，全部任务通过率的变化范围是 **−25 到 +50 个百分点**。只看前两个任务会得到净变化为零，遗漏剩余的不确定性。
+
+实际试用时，把 `:memory:` 换成接收方的 SQLite 文件，并按以下步骤准备清单。
+
+1. 在看到结果前为每项任务分配随机 UUID，固定 `runIds`。运行前后对照 `cohort.rosterDigest`，检查任务集合是否改变。摘要不能证明清单在运行前已冻结。
+2. 有卡片的任务照常用 `experience_feedback` 提交相同的 `measurement.runId`，包括拒绝和仅查看。没有卡片的任务填入 `withoutCard`，原因可为 `not_searched`、`no_match`、`blocked`、`withdrawn` 或 `unavailable`。按实际观测填写 `before`、`after` 和 `extraCost`，未知值留空。清单只参与本次报告，不写入反馈库。
+3. 先查 `cohort.planned`、`missingReports` 和 `unpaired`。前者是完整分母，后两者分别统计完全没上报、无法配对的任务数。再看 `taskSummary` 的任务变化和 `summary` 的保留采用结果。两份汇总的总数只含有记录的任务。
+
+`cohort.netChangeBounds` 按完整分母计算。把缺失的验收分别补成最差和最好结果，得到通过率变化的上下界。该范围只反映结果缺失造成的不确定性，不能充当统计置信区间或经验收益估计。重复 ID、同一任务两种来源并报或同时指定单卡摘要时，命令会报错。
 
 ## 测试与评测
 

@@ -305,14 +305,10 @@ test('a lexical match without the requested checks does not suppress a qualified
   assert.equal((await search(explicit)).cards[0].digest,local) // failure was task-local
 })
 
-test('one scoped retry after local failure respects permission, budget and exact revisions', async t => {
-  const { a,b,receiver,search,start,digest,connect,invite } = await pair(t)
-  a('approve',digest)
-  const peer = await start()
+async function countPeerLookups(t, invite, preview) {
   // Count actual peer lookups. The listener returns the author's reviewed
   // projection, so checking it never needs task text, host checks or a retry ID.
   const calls = []
-  const {preview} = a('share',digest)
   const listener = createServer(async (req,res) => {
     let body = ''
     for await (const part of req) body += part
@@ -324,6 +320,14 @@ test('one scoped retry after local failure respects permission, budget and exact
   t.after(() => listener.close())
   const grant = JSON.parse(readFileSync(invite,'utf8'))
   writeFileSync(invite,JSON.stringify({...grant,port:listener.address().port}))
+  return calls
+}
+
+test('one scoped retry after local failure respects permission, budget and exact revisions', async t => {
+  const { a,b,receiver,search,start,digest,connect,invite } = await pair(t)
+  a('approve',digest)
+  const peer = await start()
+  const calls = await countPeerLookups(t,invite,a('share',digest).preview)
   const learner = await connect('receiver','--learn')
   const alternative = structuredClone(run)
   alternative.events.at(-2).action = '通过本地历史记录核对提交结果'
@@ -379,6 +383,72 @@ test('one scoped retry after local failure respects permission, budget and exact
   assert.deepEqual(revoked.cards,[])
   assert.deepEqual(calls,[{url:'/lesson',body:''}])
   assert.equal(b('outcomes').feedback,0)
+})
+
+test('a passed revision keeps priority over unchecked matches without opening an extra peer lookup', async t => {
+  const { a,b,receiver,search,start,digest,connect,invite } = await pair(t)
+  a('approve',digest)
+  const peer = await start()
+  const calls = await countPeerLookups(t,invite,a('share',digest).preview)
+  const learner = await connect('receiver','--learn')
+  for (const action of ['核验提交历史记录','核对本地提交时间','查看服务端提交历史']) {
+    const input = structuredClone(run)
+    input.events.at(-2).action = action
+    const entry = await call(learner,'experience_learn',input)
+    b('approve',entry.digest)
+  }
+  const request = { maxCards:3,acceptanceTraits:['服务端成功记录数 = 1'] }
+  const first = await search(request)
+  assert.equal(first.cards.length,3)
+  const [failed,untested,passed] = first.cards.map(c => c.digest)
+  const mixed = { [failed]:{localChecks:'failed'}, [passed]:{localChecks:'passed'} }
+  const retry = (result,checksByDigest=mixed,maxCards=3) => search({
+    ...request,maxCards,retry:{token:result.retryToken,checksByDigest},
+  })
+  const prioritized = await retry(first)
+  assert.deepEqual(prioritized.cards.map(c => c.digest),[passed,untested])
+  assert.equal(prioritized.decisions[0].decision,'verify')
+  assert.equal(prioritized.retryToken,undefined)
+  const reduced = await retry(await search(request),mixed,1)
+  assert.deepEqual(reduced.cards.map(c => c.digest),[passed])
+  const limited = await search({...request,maxCards:1})
+  const upgrade = await receiver.callTool({name:'experience_search',arguments:{
+    ...task,...request,allowPeer:true,retry:{token:limited.retryToken,
+      checksByDigest:{[limited.cards[0].digest]:{localChecks:'failed'}}},
+  }})
+  assert.equal(upgrade.isError,true)
+
+  // The host already passed one option. Revocation must hide that option,
+  // not silently convert the mixed result into permission to ask the peer.
+  const last = await search(request)
+  b('reject',passed)
+  const withdrawn = await retry(last,{ ...mixed,[untested]:{localChecks:'failed'} },1)
+  assert.equal(withdrawn.route,'local')
+  assert.deepEqual(withdrawn.cards,[])
+  assert.deepEqual(calls,[])
+  const allFailed = await retry(await search(request),{
+    [failed]:{localChecks:'failed'},[untested]:{localChecks:'failed'},
+  },1)
+  assert.deepEqual(allFailed.cards.map(c => c.digest),[peer.digest])
+  assert.deepEqual(calls,[{url:'/lesson',body:''}])
+})
+
+test('a pending rename cannot undo the last rejection of a peer strategy', async t => {
+  const { a,b,receiver,search,start,digest,read } = await pair(t)
+  a('approve',digest)
+  const peer = await start()
+  assert.equal((await search()).cards[0].digest,peer.digest)
+  const copy = b('learn','examples/learning.json')
+  b('reject',copy.digest)
+  const renamed = await call(receiver,'experience_draft',{supersedes:copy.digest,title:'提交超时后核实处理结果'})
+  await assert.rejects(read(peer))
+  const pending = await search()
+  assert.equal(pending.route,'blocked')
+  assert.deepEqual(pending.cards,[])
+  // Drafting still follows the newest revision, independently of routing.
+  assert.equal(b('learn','examples/learning.json').digest,renamed.digest)
+  b('approve',renamed.digest)
+  assert.equal((await search()).cards[0].digest,renamed.digest)
 })
 
 test('a check name may itself begin with the verification prefix', async t => {

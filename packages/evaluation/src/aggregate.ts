@@ -1,5 +1,6 @@
 import {
   canonicalJson,
+  comparisonStats,
   coversTrialPlan,
   assertUniqueTrials,
   assertBenchmarkCriteria,
@@ -42,7 +43,7 @@ interface ResolvedTrial {
 interface InternalCell {
   summary: EvaluationAggregate['cellSummaries'][number]
   rows: ResolvedTrial[]
-  metricValues: Record<'quality' | 'cost_usd' | 'latency_ms', number[]>
+  valid: ResolvedTrial[]
 }
 
 function resolveObject<T>(store: LocalEvidenceStore, selector: string, type: string): T {
@@ -132,11 +133,7 @@ function summarizeCell(
       excludedTrialCounts: excludedCounts(rows, excluded),
     },
     rows,
-    metricValues: {
-      quality: valid.flatMap((row) => row.observation.metrics.qualityScore === undefined ? [] : [row.observation.metrics.qualityScore]),
-      cost_usd: valid.flatMap((row) => row.observation.metrics.totalCostUsd === undefined ? [] : [row.observation.metrics.totalCostUsd]),
-      latency_ms: valid.flatMap((row) => row.observation.metrics.latencyMs === undefined ? [] : [row.observation.metrics.latencyMs]),
-    },
+    valid,
   }
 }
 
@@ -176,6 +173,14 @@ function comparisonEligibility(
   if (allBenchmarks.some((benchmark) => benchmark.validity.status !== 'validated')) {
     reasons.push('BENCHMARK_NOT_VALIDATED')
   }
+  if (allBenchmarks.some(b => b.trialPlan.primaryMetric !== plan.primaryMetric)) {
+    reasons.push('PRIMARY_METRIC_DISAGREES_WITH_BENCHMARK')
+  }
+  const issue = comparisonStats.pairingIssue(baseline.valid, treatment.valid)
+  if (issue) reasons.push(issue)
+  if ([...baseline.rows, ...treatment.rows].some(row => !comparisonStats.agreesWithSchedule(row.observation, row.benchmark))) {
+    reasons.push('TRIAL_SCHEDULE_DISAGREES_WITH_BENCHMARK')
+  }
   const baselineConfig = configKeys(baseline.rows)
   const treatmentConfig = configKeys(treatment.rows)
   const same = (left: Set<string>, right: Set<string>) =>
@@ -187,6 +192,9 @@ function comparisonEligibility(
     if (!same(baselineConfig.environments, treatmentConfig.environments)) reasons.push('ENVIRONMENT_CHANGED_IN_EXPERIENCE_UPLIFT')
     if (baseline.rows.some((row) => row.observation.experienceRef !== undefined)) reasons.push('BASELINE_CONTAINS_EXPERIENCE')
     if (treatment.rows.some((row) => row.observation.experienceRef === undefined)) reasons.push('TREATMENT_MISSING_EXPERIENCE')
+    else if (new Set(treatment.rows.map(row => canonicalJson(row.observation.experienceRef))).size !== 1) {
+      reasons.push('MULTIPLE_TREATMENT_REVISIONS')
+    }
   } else if (plan.comparisonKind === 'model_effect') {
     if (same(baselineConfig.models, treatmentConfig.models)) reasons.push('MODEL_DID_NOT_CHANGE')
     if (!same(baselineConfig.harnesses, treatmentConfig.harnesses)) reasons.push('HARNESS_CHANGED_IN_MODEL_EFFECT')
@@ -203,11 +211,6 @@ function comparisonEligibility(
     reasons.push('SYNTHETIC_TEST_EVIDENCE')
   }
   return [...new Set(reasons)].sort()
-}
-
-function metricValues(cell: InternalCell, metric: ComparisonPlan['primaryMetric']): number[] {
-  if (metric === 'success_rate') return []
-  return cell.metricValues[metric]
 }
 
 function buildComparison(
@@ -231,7 +234,7 @@ function buildComparison(
       baselineEstimate = 0
       treatmentEstimate = 0
       difference = 0
-      method = 'Newcombe-Wilson interval unavailable'
+      method = 'No valid trials in one or both cells. Numeric fields are placeholders.'
       reasons.push('PRIMARY_METRIC_UNAVAILABLE')
     } else {
       baselineEstimate = baselineRate.estimate
@@ -246,16 +249,17 @@ function buildComparison(
       method = `Newcombe-style difference from Wilson score intervals (${confidenceLevel})`
     }
   } else {
-    const interval = continuousDifferenceInterval(
-      metricValues(baseline, plan.primaryMetric),
-      metricValues(treatment, plan.primaryMetric),
-      confidenceLevel,
-    )
+    const a = comparisonStats.continuousValues(baseline.valid, plan.primaryMetric)
+    const b = comparisonStats.continuousValues(treatment.valid, plan.primaryMetric)
+    const incomplete = a.length !== baseline.valid.length || b.length !== treatment.valid.length
+    if (incomplete) reasons.push('PRIMARY_METRIC_INCOMPLETE')
+    const interval = continuousDifferenceInterval(a, b, confidenceLevel)
     if (interval === undefined) {
+      // AEXP 0.1 requires three numeric fields even for an unavailable result.
       baselineEstimate = 0
       treatmentEstimate = 0
       difference = 0
-      method = 'continuous metric interval unavailable'
+      method = 'Primary metric unavailable in one or both cells. Numeric fields are placeholders.'
       reasons.push('PRIMARY_METRIC_UNAVAILABLE')
     } else {
       baselineEstimate = interval.baseline
@@ -264,15 +268,26 @@ function buildComparison(
       lower = interval.lower
       upper = interval.upper
       method = interval.method
+      if (!incomplete && (lower === undefined || upper === undefined || lower >= upper)) {
+        reasons.push('PRIMARY_METRIC_UNCERTAINTY_UNAVAILABLE')
+        lower = upper = undefined
+        method = 'Observed means only. Insufficient observations or variation for a difference interval.'
+      }
+    }
+    if (incomplete) {
+      lower = upper = undefined
+      method = (interval ? 'Observed means only.' : method) +
+        ` Primary metric observed in ${a.length}/${baseline.valid.length} baseline and ${b.length}/${treatment.valid.length} treatment trials.`
     }
   }
+  if (reasons.includes('UNPAIRED_VALID_TRIALS') && lower !== undefined) {
+    lower = upper = undefined
+    method = 'Descriptive estimates only. Valid trial coordinates differ between cells.'
+  }
   const eligibility = reasons.length === 0 ? 'eligible' : 'ineligible'
-  const higherIsBetter = plan.primaryMetric === 'success_rate' || plan.primaryMetric === 'quality'
   const conclusion = eligibility === 'ineligible' || lower === undefined || upper === undefined
     ? 'inconclusive'
-    : higherIsBetter
-      ? lower > 0 ? 'improved' : upper < 0 ? 'harmed' : 'no_significant_difference'
-      : upper < 0 ? 'improved' : lower > 0 ? 'harmed' : 'no_significant_difference'
+    : comparisonStats.intervalConclusion(plan.primaryMetric, lower, upper)
   return {
     comparisonId: plan.comparisonId,
     comparisonKind: plan.comparisonKind,
@@ -305,7 +320,7 @@ export function aggregateExperiment(
   }
   const excluded = new Set(options.excludedStatuses)
   for (const status of excluded) {
-    if (!['infra_error', 'grader_error', 'aborted'].includes(status)) {
+    if (!comparisonStats.permittedExclusion(status)) {
       throw new Error(`status ${status} cannot be excluded from task outcome statistics`)
     }
   }

@@ -95,7 +95,7 @@ export class PeerReader {
     if (digest !== ref.digest) throw new Blocked()
     const key = noteStrategyKey(lesson)
     if (failed?.has(key)) throw new Blocked()
-    const local = this.store.latestLocalNote(key)
+    const local = this.store.latestLocalNote(key, { preferReviewed: true })
     if (this.store.hasAdversePeerFeedback(key) || (local && (this.store.localNoteWarnings(local).length ||
         this.store.getExperienceReview(local.digest)?.state === 'rejected' || this.store.isSupersededNote(local)))) {
       throw new Blocked()

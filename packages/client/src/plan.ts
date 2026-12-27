@@ -15,19 +15,35 @@ const EVIDENCE: Record<string, number> = { H4: 4, H3: 3, H2: 2, H1: 1, H0: 0 }
 
 function tokenEstimate(card: ExperienceCard, section: string): number {
   const declared = card.estimatedSectionTokens?.[section]
-  if (declared !== undefined) return declared
-  if (section === 'card') return Math.ceil(JSON.stringify(card).length / 4)
+  if (declared !== undefined && declared > 0) return declared
+  if (section === 'card') return Math.ceil(Buffer.byteLength(JSON.stringify(card), 'utf8') / 4)
   return 256
 }
 
-function ordered(cards: readonly ExperienceCard[], ordering: ExperienceContextPlan['ordering']): ExperienceCard[] {
-  return cards
-    .slice()
+function ordered(cards: readonly ExperienceCard[], options: ContextPlanOptions): ExperienceCard[] {
+  // A local retry can repeat an earlier candidate. Reserve one slot at most.
+  // A veto in either projection wins over a stale positive copy.
+  const candidates = new Map<string, ExperienceCard>()
+  const vetoed = new Set<string>()
+  for (const card of cards) {
+    const { digest, availableSections } = card
+    if (vetoed.has(digest)) continue
+    const { decision } = decideReuse(card, options.checksByDigest?.[digest])
+    const previous = candidates.get(digest)
+    if (decision === 'reject' || decision === 'abstain' || (options.purpose === 'adopt' && decision !== 'adopt') ||
+        !availableSections.includes('card') || (card.negativeCaseSummary !== undefined && !availableSections.includes('cases')) ||
+        (previous && (previous.experienceId !== card.experienceId || previous.revision !== card.revision ||
+          previous.negativeCaseSummary !== card.negativeCaseSummary))) {
+      candidates.delete(digest)
+      vetoed.add(digest)
+    } else if (!previous) candidates.set(digest, card)
+  }
+  return [...candidates.values()]
     .sort((left, right) => {
       const compatibility = (COMPATIBILITY[right.compatibility] ?? -1) - (COMPATIBILITY[left.compatibility] ?? -1)
       const evidence = (EVIDENCE[right.maxEvidenceLevel] ?? -1) - (EVIDENCE[left.maxEvidenceLevel] ?? -1)
       // A zero comparator keeps the retriever's ranking through the stable sort.
-      return ordering === 'evidence_first' ? evidence || compatibility : compatibility || evidence
+      return options.ordering === 'evidence_first' ? evidence || compatibility : compatibility || evidence
     })
 }
 
@@ -41,19 +57,22 @@ export function createContextPlan(
   if (!Number.isSafeInteger(options.estimatedMaxTokens) || options.estimatedMaxTokens < 1) {
     throw new Error('estimatedMaxTokens must be a positive integer')
   }
+  if (options.maxBytes !== undefined && (!Number.isSafeInteger(options.maxBytes) || options.maxBytes < 1)) {
+    throw new Error('maxBytes must be a positive integer')
+  }
   const ordering = options.ordering ?? 'compatibility_first'
   const purpose = options.purpose ?? 'verify'
   if (purpose !== 'verify' && purpose !== 'adopt') throw new Error('Unknown Context Plan purpose')
-  let remaining = options.estimatedMaxTokens
+  // Section estimates use four UTF-8 bytes per token. The injector checks the
+  // exact serialized size before delivery, including rounding differences.
+  let remaining = options.maxBytes === undefined ? options.estimatedMaxTokens
+    : Math.min(options.estimatedMaxTokens, Math.ceil(options.maxBytes / 4))
   const selections: ExperienceContextPlan['selections'] = []
-  for (const card of ordered(cards, ordering)) {
+  for (const card of ordered(cards, options)) {
     if (selections.length >= maxExperiences) break
-    const checks = options.checksByDigest?.[card.digest]
-    const { decision } = decideReuse(card, checks)
-    if (decision === 'reject' || decision === 'abstain' || (purpose === 'adopt' && decision !== 'adopt')) continue
     const sections: Array<'card' | 'recipe' | 'cases' | 'evidence'> = ['card']
     let tokens = tokenEstimate(card, 'card')
-    const requiresNegativeCase = card.negativeCaseSummary !== undefined && card.availableSections.includes('cases')
+    const requiresNegativeCase = card.negativeCaseSummary !== undefined
     if (requiresNegativeCase) {
       sections.push('cases')
       tokens += tokenEstimate(card, 'cases')
@@ -87,9 +106,10 @@ export function createContextPlan(
     remaining -= tokens
   }
   const policyDigest = options.policyDigest ?? sha256(canonicalJson({
-    profile: 'aen.mvp.context-policy.v2',
+    profile: 'aen.mvp.context-policy.v3',
     purpose,
     maxExperiences,
+    maxBytes: options.maxBytes,
     estimatedMaxTokens: options.estimatedMaxTokens,
     ordering,
     tieBreak: 'retrieval_order',
