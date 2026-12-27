@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="544" viewBox="0 0 1140 544" role="img" aria-labelledby="tt dd">
+<title id="tt">选对同伴减少了损失，仍然低于只用本地</title>
+<desc id="dd">相同访问安排下，相比随机同伴，卫星任务多得44.54分，笔迹任务多得209.24分，但与本地还差122.39分和48.93分。</desc>
+<rect width="1140" height="544" rx="18" fill="#f8fbfd"/>
+<g font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="35" y="50" font-size="30" fill="#102f46" font-weight="700" text-anchor="start">同样的访问次数，选对同伴能挽回多少损失？</text>
+<text x="36" y="85" font-size="18" fill="#4b6378" font-weight="400" text-anchor="start">UCI 留出测试集  /  两个受损来源每四期轮换，外发错标概率 60%  /  以仅用本地为零点</text>
+<rect x="28" y="112" width="534" height="305" rx="12" fill="#edf3f8"/>
+<text x="51" y="152" font-size="22" fill="#102f46" font-weight="650" text-anchor="start">Landsat  ·  2,000 条</text>
+<text x="537" y="152" font-size="17" fill="#00755f" font-weight="600" text-anchor="end">优于随机  38 / 40</text>
+<rect x="50" y="184" width="488" height="1" rx="0" fill="#c5d5df"/>
+<text x="539" y="177" font-size="14" fill="#4b6378" font-weight="500" text-anchor="end">本地  0</text>
+<rect x="63" y="184" width="100" height="88.47325333510003" rx="3" fill="#b83e2a"/>
+<rect x="163" y="271.4732533351" width="75" height="2" rx="0" fill="#c5d5df"/>
+<rect x="238" y="248.86617" width="100" height="23.607083335100015" rx="3" fill="#00755f"/>
+<rect x="338" y="247.86617" width="75" height="2" rx="0" fill="#c5d5df"/>
+<rect x="413" y="184" width="100" height="64.86617000000001" rx="3" fill="#b83e2a"/>
+<text x="113" y="296.4732533351" font-size="19" fill="#b83e2a" font-weight="650" text-anchor="middle">−166.93</text>
+<text x="113" y="390" font-size="18" fill="#102f46" font-weight="600" text-anchor="middle">随机同伴</text>
+<text x="288" y="238.86617" font-size="19" fill="#00755f" font-weight="650" text-anchor="middle">+44.54</text>
+<text x="288" y="390" font-size="18" fill="#102f46" font-weight="600" text-anchor="middle">选邻挽回</text>
+<text x="463" y="272.86617" font-size="19" fill="#b83e2a" font-weight="650" text-anchor="middle">−122.39</text>
+<text x="463" y="390" font-size="18" fill="#102f46" font-weight="600" text-anchor="middle">选邻后净值</text>
+<rect x="578" y="112" width="534" height="305" rx="12" fill="#edf3f8"/>
+<text x="601" y="152" font-size="22" fill="#102f46" font-weight="650" text-anchor="start">PenDigits  ·  3,498 条</text>
+<text x="1087" y="152" font-size="17" fill="#00755f" font-weight="600" text-anchor="end">优于随机  40 / 40</text>
+<rect x="600" y="184" width="488" height="1" rx="0" fill="#c5d5df"/>
+<text x="1089" y="177" font-size="14" fill="#4b6378" font-weight="500" text-anchor="end">本地  0</text>
+<rect x="613" y="184" width="100" height="136.8283333351" rx="3" fill="#b83e2a"/>
+<rect x="713" y="319.8283333351" width="75" height="2" rx="0" fill="#c5d5df"/>
+<rect x="788" y="209.93025" width="100" height="110.89808333510001" rx="3" fill="#00755f"/>
+<rect x="888" y="208.93025" width="75" height="2" rx="0" fill="#c5d5df"/>
+<rect x="963" y="184" width="100" height="25.93025" rx="3" fill="#b83e2a"/>
+<text x="663" y="344.8283333351" font-size="19" fill="#b83e2a" font-weight="650" text-anchor="middle">−258.17</text>
+<text x="663" y="390" font-size="18" fill="#102f46" font-weight="600" text-anchor="middle">随机同伴</text>
+<text x="838" y="199.93025" font-size="19" fill="#00755f" font-weight="650" text-anchor="middle">+209.24</text>
+<text x="838" y="390" font-size="18" fill="#102f46" font-weight="600" text-anchor="middle">选邻挽回</text>
+<text x="1013" y="233.93025" font-size="19" fill="#b83e2a" font-weight="650" text-anchor="middle">−48.93</text>
+<text x="1013" y="390" font-size="18" fill="#102f46" font-weight="600" text-anchor="middle">选邻后净值</text>
+<text x="35" y="460" font-size="20" fill="#102f46" font-weight="650" text-anchor="start">两项任务都减少了错误传播，但纠正占全部对错翻转的比例只有 25.0% 和 50.8%。</text>
+<text x="35" y="495" font-size="16" fill="#4b6378" font-weight="400" text-anchor="start">每次纠正得 1 分，新增错误扣 1.5 分。含每次访问 0.01 分的假设成本，40 次共用目标，分别配对取均值。</text>
+<text x="35" y="522" font-size="16" fill="#4b6378" font-weight="400" text-anchor="start">随机对照与选邻策略在相同节点、相同时期访问同样多次。图中为任务总分，不跨任务加总。</text>
+</g></svg>

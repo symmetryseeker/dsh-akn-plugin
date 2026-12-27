@@ -1,0 +1,1925 @@
+{
+  "pins": {
+    "sat": "e5d9414d1a9ea8e11dd0446575c623aa8dac8565af0f3348ee378060d7ef398d",
+    "pen": "bd37b19610fab909abeb8a45d0848d3a6ff8f3a91ae3cc939d27a35901dee374"
+  },
+  "traces": "2ba713655f9e2e90761279224e9036b4621c90aec2f9355572f59cf5deac898f",
+  "gates": {
+    "22": {
+      "k": "bounded-local",
+      "details": {
+        "sat": {
+          "V": -122.389,
+          "delta": -122.389,
+          "wins": 0,
+          "pass": false
+        },
+        "pen": {
+          "V": -48.925,
+          "delta": -48.925,
+          "wins": 4,
+          "pass": false
+        }
+      },
+      "pass": false
+    },
+    "23": {
+      "k": "bounded-matched",
+      "details": {
+        "sat": {
+          "V": -122.389,
+          "delta": 44.54166667,
+          "wins": 38,
+          "pass": false
+        },
+        "pen": {
+          "V": -48.925,
+          "delta": 209.24166667,
+          "wins": 40,
+          "pass": false
+        }
+      },
+      "pass": false
+    },
+    "24": {
+      "k": "bounded-full3",
+      "details": {
+        "sat": {
+          "V": -122.389,
+          "delta": 165.5235,
+          "wins": 40,
+          "pass": false
+        },
+        "pen": {
+          "V": -48.925,
+          "delta": 412.4,
+          "wins": 40,
+          "pass": false
+        }
+      },
+      "pass": false
+    }
+  },
+  "grid": {
+    "sat/rotate60": {
+      "stats": {
+        "local": {
+          "correct": 1684,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.842,
+          "U": 0,
+          "V": 0,
+          "freeCopy": 0
+        },
+        "local3": {
+          "correct": 1694,
+          "gains": 74,
+          "losses": 64,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.847,
+          "U": -22,
+          "V": -22,
+          "freeCopy": -22
+        },
+        "bounded": {
+          "correct": 1627.225,
+          "gains": 28.325,
+          "losses": 85.1,
+          "remote": 770.4,
+          "probes": 1536,
+          "accuracy": 0.8136125,
+          "U": -99.325,
+          "V": -122.389,
+          "freeCopy": -122.389
+        },
+        "matched": {
+          "correct": 1596.33333333,
+          "gains": 24.73333333,
+          "losses": 112.4,
+          "remote": 770.4,
+          "probes": 1536,
+          "accuracy": 0.79816667,
+          "U": -143.86666667,
+          "V": -166.93066667,
+          "freeCopy": -166.93066667
+        },
+        "volume": {
+          "correct": 1595.35025833,
+          "gains": 26.30499167,
+          "losses": 114.95473333,
+          "remote": 770.4,
+          "probes": 1536,
+          "accuracy": 0.79767513,
+          "U": -146.12710833,
+          "V": -169.19110833,
+          "freeCopy": -169.19110833
+        },
+        "full": {
+          "correct": 1359.4,
+          "gains": 110.75,
+          "losses": 435.35,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.6797,
+          "U": -542.275,
+          "V": -542.275,
+          "freeCopy": -542.275
+        },
+        "full3": {
+          "correct": 1528.8,
+          "gains": 110.225,
+          "losses": 265.425,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.7644,
+          "U": -287.9125,
+          "V": -287.9125,
+          "freeCopy": -287.9125
+        },
+        "screened3": {
+          "correct": 1666.35,
+          "gains": 76.625,
+          "losses": 94.275,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.833175,
+          "U": -64.7875,
+          "V": -80.1475,
+          "freeCopy": -64.7875
+        },
+        "copy": {
+          "correct": 1627.225,
+          "gains": 28.325,
+          "losses": 85.1,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.8136125,
+          "U": -99.325,
+          "V": -114.685,
+          "freeCopy": -99.325
+        }
+      },
+      "comparisons": {
+        "bounded-local": {
+          "delta": -122.389,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": -99.325,
+          "freeCopy": -122.389,
+          "min": -183.74,
+          "max": -45.35
+        },
+        "bounded-matched": {
+          "delta": 44.54166667,
+          "wins": 38,
+          "ties": 0,
+          "zeroPrice": 44.54166667,
+          "freeCopy": 44.54166667,
+          "min": -7,
+          "max": 101.16666667
+        },
+        "bounded-full3": {
+          "delta": 165.5235,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 188.5875,
+          "freeCopy": 165.5235,
+          "min": 82.26,
+          "max": 245.45
+        },
+        "bounded-local3": {
+          "delta": -100.389,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": -77.325,
+          "freeCopy": -100.389,
+          "min": -161.74,
+          "max": -23.35
+        },
+        "bounded-volume": {
+          "delta": 46.80210833,
+          "wins": 39,
+          "ties": 0,
+          "zeroPrice": 46.80210833,
+          "freeCopy": 46.80210833,
+          "min": -3.71533333,
+          "max": 102.8425
+        },
+        "matched-volume": {
+          "delta": 2.26044167,
+          "wins": 23,
+          "ties": 0,
+          "zeroPrice": 2.26044167,
+          "freeCopy": 2.26044167,
+          "min": -20.13083333,
+          "max": 24.10583333
+        },
+        "bounded-full": {
+          "delta": 419.886,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 442.95,
+          "freeCopy": 419.886,
+          "min": 353.18,
+          "max": 510.45
+        },
+        "bounded-screened3": {
+          "delta": -42.2415,
+          "wins": 1,
+          "ties": 0,
+          "zeroPrice": -34.5375,
+          "freeCopy": -57.6015,
+          "min": -76.63,
+          "max": 13.01
+        },
+        "bounded-copy": {
+          "delta": -7.704,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": 0,
+          "freeCopy": -23.064,
+          "min": -9.69,
+          "max": -4.99
+        }
+      }
+    },
+    "sat/rotate00": {
+      "stats": {
+        "local": {
+          "correct": 1684,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.842,
+          "U": 0,
+          "V": 0,
+          "freeCopy": 0
+        },
+        "local3": {
+          "correct": 1694,
+          "gains": 74,
+          "losses": 64,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.847,
+          "U": -22,
+          "V": -22,
+          "freeCopy": -22
+        },
+        "bounded": {
+          "correct": 1702.45,
+          "gains": 50.675,
+          "losses": 32.225,
+          "remote": 1184.9,
+          "probes": 1536,
+          "accuracy": 0.851225,
+          "U": 2.3375,
+          "V": -24.8715,
+          "freeCopy": -24.8715
+        },
+        "matched": {
+          "correct": 1699.19166667,
+          "gains": 51.075,
+          "losses": 35.88333333,
+          "remote": 1184.9,
+          "probes": 1536,
+          "accuracy": 0.84959583,
+          "U": -2.75,
+          "V": -29.959,
+          "freeCopy": -29.959
+        },
+        "volume": {
+          "correct": 1700.78608333,
+          "gains": 53.12301667,
+          "losses": 36.33693333,
+          "remote": 1184.9,
+          "probes": 1536,
+          "accuracy": 0.85039304,
+          "U": -1.38238333,
+          "V": -28.59138333,
+          "freeCopy": -28.59138333
+        },
+        "full": {
+          "correct": 1747,
+          "gains": 148,
+          "losses": 85,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.8735,
+          "U": 20.5,
+          "V": 20.5,
+          "freeCopy": 20.5
+        },
+        "full3": {
+          "correct": 1748,
+          "gains": 138,
+          "losses": 74,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.874,
+          "U": 27,
+          "V": 27,
+          "freeCopy": 27
+        },
+        "screened3": {
+          "correct": 1716.475,
+          "gains": 94.075,
+          "losses": 61.6,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.8582375,
+          "U": 1.675,
+          "V": -13.685,
+          "freeCopy": 1.675
+        },
+        "copy": {
+          "correct": 1702.45,
+          "gains": 50.675,
+          "losses": 32.225,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.851225,
+          "U": 2.3375,
+          "V": -13.0225,
+          "freeCopy": 2.3375
+        }
+      },
+      "comparisons": {
+        "bounded-local": {
+          "delta": -24.8715,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": 2.3375,
+          "freeCopy": -24.8715,
+          "min": -43.81,
+          "max": -13.41
+        },
+        "bounded-matched": {
+          "delta": 5.0875,
+          "wins": 31,
+          "ties": 1,
+          "zeroPrice": 5.0875,
+          "freeCopy": 5.0875,
+          "min": -9.5,
+          "max": 20.83333333
+        },
+        "bounded-full3": {
+          "delta": -51.8715,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": -24.6625,
+          "freeCopy": -51.8715,
+          "min": -70.81,
+          "max": -40.41
+        },
+        "bounded-local3": {
+          "delta": -2.8715,
+          "wins": 14,
+          "ties": 0,
+          "zeroPrice": 24.3375,
+          "freeCopy": -2.8715,
+          "min": -21.81,
+          "max": 8.59
+        },
+        "bounded-volume": {
+          "delta": 3.71988333,
+          "wins": 28,
+          "ties": 0,
+          "zeroPrice": 3.71988333,
+          "freeCopy": 3.71988333,
+          "min": -16.2225,
+          "max": 15.56916667
+        },
+        "matched-volume": {
+          "delta": -1.36761667,
+          "wins": 12,
+          "ties": 0,
+          "zeroPrice": -1.36761667,
+          "freeCopy": -1.36761667,
+          "min": -8.80266667,
+          "max": 3.51416667
+        },
+        "bounded-full": {
+          "delta": -45.3715,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": -18.1625,
+          "freeCopy": -45.3715,
+          "min": -64.31,
+          "max": -33.91
+        },
+        "bounded-screened3": {
+          "delta": -11.1865,
+          "wins": 5,
+          "ties": 0,
+          "zeroPrice": 0.6625,
+          "freeCopy": -26.5465,
+          "min": -24.95,
+          "max": 1.62
+        },
+        "bounded-copy": {
+          "delta": -11.849,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": 0,
+          "freeCopy": -27.209,
+          "min": -13.45,
+          "max": -9.7
+        }
+      }
+    },
+    "sat/rotate10": {
+      "stats": {
+        "local": {
+          "correct": 1684,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.842,
+          "U": 0,
+          "V": 0,
+          "freeCopy": 0
+        },
+        "local3": {
+          "correct": 1694,
+          "gains": 74,
+          "losses": 64,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.847,
+          "U": -22,
+          "V": -22,
+          "freeCopy": -22
+        },
+        "bounded": {
+          "correct": 1677.225,
+          "gains": 43.775,
+          "losses": 50.55,
+          "remote": 1048.625,
+          "probes": 1536,
+          "accuracy": 0.8386125,
+          "U": -32.05,
+          "V": -57.89625,
+          "freeCopy": -57.89625
+        },
+        "matched": {
+          "correct": 1674.525,
+          "gains": 43,
+          "losses": 52.475,
+          "remote": 1048.625,
+          "probes": 1536,
+          "accuracy": 0.8372625,
+          "U": -35.7125,
+          "V": -61.55875,
+          "freeCopy": -61.55875
+        },
+        "volume": {
+          "correct": 1676.365375,
+          "gains": 45.158475,
+          "losses": 52.7931,
+          "remote": 1048.625,
+          "probes": 1536,
+          "accuracy": 0.83818269,
+          "U": -34.031175,
+          "V": -59.877425,
+          "freeCopy": -59.877425
+        },
+        "full": {
+          "correct": 1683.525,
+          "gains": 141.725,
+          "losses": 142.2,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.8417625,
+          "U": -71.575,
+          "V": -71.575,
+          "freeCopy": -71.575
+        },
+        "full3": {
+          "correct": 1734.375,
+          "gains": 134.875,
+          "losses": 84.5,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.8671875,
+          "U": 8.125,
+          "V": 8.125,
+          "freeCopy": 8.125
+        },
+        "screened3": {
+          "correct": 1706.325,
+          "gains": 88.35,
+          "losses": 66.025,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.8531625,
+          "U": -10.6875,
+          "V": -26.0475,
+          "freeCopy": -10.6875
+        },
+        "copy": {
+          "correct": 1677.225,
+          "gains": 43.775,
+          "losses": 50.55,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.8386125,
+          "U": -32.05,
+          "V": -47.41,
+          "freeCopy": -32.05
+        }
+      },
+      "comparisons": {
+        "bounded-local": {
+          "delta": -57.89625,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": -32.05,
+          "freeCopy": -57.89625,
+          "min": -98.92,
+          "max": -32.03
+        },
+        "bounded-matched": {
+          "delta": 3.6625,
+          "wins": 27,
+          "ties": 0,
+          "zeroPrice": 3.6625,
+          "freeCopy": 3.6625,
+          "min": -32.16666667,
+          "max": 23.5
+        },
+        "bounded-full3": {
+          "delta": -66.02125,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": -40.175,
+          "freeCopy": -66.02125,
+          "min": -108.42,
+          "max": -30.34
+        },
+        "bounded-local3": {
+          "delta": -35.89625,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": -10.05,
+          "freeCopy": -35.89625,
+          "min": -76.92,
+          "max": -10.03
+        },
+        "bounded-volume": {
+          "delta": 1.981175,
+          "wins": 25,
+          "ties": 0,
+          "zeroPrice": 1.981175,
+          "freeCopy": 1.981175,
+          "min": -33.17766667,
+          "max": 24.04583333
+        },
+        "matched-volume": {
+          "delta": -1.681325,
+          "wins": 16,
+          "ties": 0,
+          "zeroPrice": -1.681325,
+          "freeCopy": -1.681325,
+          "min": -11.68433333,
+          "max": 7.30733333
+        },
+        "bounded-full": {
+          "delta": 13.67875,
+          "wins": 34,
+          "ties": 0,
+          "zeroPrice": 39.525,
+          "freeCopy": 13.67875,
+          "min": -20.42,
+          "max": 46.07
+        },
+        "bounded-screened3": {
+          "delta": -31.84875,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": -21.3625,
+          "freeCopy": -47.20875,
+          "min": -79.56,
+          "max": -3.94
+        },
+        "bounded-copy": {
+          "delta": -10.48625,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": 0,
+          "freeCopy": -25.84625,
+          "min": -12.2,
+          "max": -8.11
+        }
+      }
+    },
+    "sat/rotate30": {
+      "stats": {
+        "local": {
+          "correct": 1684,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.842,
+          "U": 0,
+          "V": 0,
+          "freeCopy": 0
+        },
+        "local3": {
+          "correct": 1694,
+          "gains": 74,
+          "losses": 64,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.847,
+          "U": -22,
+          "V": -22,
+          "freeCopy": -22
+        },
+        "bounded": {
+          "correct": 1651.375,
+          "gains": 34.125,
+          "losses": 66.75,
+          "remote": 853.15,
+          "probes": 1536,
+          "accuracy": 0.8256875,
+          "U": -66,
+          "V": -89.8915,
+          "freeCopy": -89.8915
+        },
+        "matched": {
+          "correct": 1640.01666667,
+          "gains": 31.75833333,
+          "losses": 75.74166667,
+          "remote": 853.15,
+          "probes": 1536,
+          "accuracy": 0.82000833,
+          "U": -81.85416667,
+          "V": -105.74566667,
+          "freeCopy": -105.74566667
+        },
+        "volume": {
+          "correct": 1641.29335417,
+          "gains": 33.9599375,
+          "losses": 76.66658333,
+          "remote": 853.15,
+          "probes": 1536,
+          "accuracy": 0.82064668,
+          "U": -81.0399375,
+          "V": -104.9314375,
+          "freeCopy": -104.9314375
+        },
+        "full": {
+          "correct": 1555.575,
+          "gains": 130.375,
+          "losses": 258.8,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.7777875,
+          "U": -257.825,
+          "V": -257.825,
+          "freeCopy": -257.825
+        },
+        "full3": {
+          "correct": 1677.4,
+          "gains": 127.025,
+          "losses": 133.625,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.8387,
+          "U": -73.4125,
+          "V": -73.4125,
+          "freeCopy": -73.4125
+        },
+        "screened3": {
+          "correct": 1689.575,
+          "gains": 81.325,
+          "losses": 75.75,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.8447875,
+          "U": -32.3,
+          "V": -47.66,
+          "freeCopy": -32.3
+        },
+        "copy": {
+          "correct": 1651.375,
+          "gains": 34.125,
+          "losses": 66.75,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.8256875,
+          "U": -66,
+          "V": -81.36,
+          "freeCopy": -66
+        }
+      },
+      "comparisons": {
+        "bounded-local": {
+          "delta": -89.8915,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": -66,
+          "freeCopy": -89.8915,
+          "min": -156.8,
+          "max": -38.6
+        },
+        "bounded-matched": {
+          "delta": 15.85416667,
+          "wins": 30,
+          "ties": 0,
+          "zeroPrice": 15.85416667,
+          "freeCopy": 15.85416667,
+          "min": -24,
+          "max": 66
+        },
+        "bounded-full3": {
+          "delta": -16.479,
+          "wins": 11,
+          "ties": 0,
+          "zeroPrice": 7.4125,
+          "freeCopy": -16.479,
+          "min": -78.99,
+          "max": 41.4
+        },
+        "bounded-local3": {
+          "delta": -67.8915,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": -44,
+          "freeCopy": -67.8915,
+          "min": -134.8,
+          "max": -16.6
+        },
+        "bounded-volume": {
+          "delta": 15.0399375,
+          "wins": 31,
+          "ties": 0,
+          "zeroPrice": 15.0399375,
+          "freeCopy": 15.0399375,
+          "min": -24.58,
+          "max": 59.70066667
+        },
+        "matched-volume": {
+          "delta": -0.81422917,
+          "wins": 19,
+          "ties": 0,
+          "zeroPrice": -0.81422917,
+          "freeCopy": -0.81422917,
+          "min": -16.32833333,
+          "max": 11.09733333
+        },
+        "bounded-full": {
+          "delta": 167.9335,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 191.825,
+          "freeCopy": 167.9335,
+          "min": 104.01,
+          "max": 241.14
+        },
+        "bounded-screened3": {
+          "delta": -42.2315,
+          "wins": 1,
+          "ties": 0,
+          "zeroPrice": -33.7,
+          "freeCopy": -57.5915,
+          "min": -100.63,
+          "max": 0.93
+        },
+        "bounded-copy": {
+          "delta": -8.5315,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": 0,
+          "freeCopy": -23.8915,
+          "min": -10.94,
+          "max": -6.24
+        }
+      }
+    },
+    "sat/fixed60": {
+      "stats": {
+        "local": {
+          "correct": 1684,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.842,
+          "U": 0,
+          "V": 0,
+          "freeCopy": 0
+        },
+        "local3": {
+          "correct": 1694,
+          "gains": 74,
+          "losses": 64,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.847,
+          "U": -22,
+          "V": -22,
+          "freeCopy": -22
+        },
+        "bounded": {
+          "correct": 1703.15,
+          "gains": 46.175,
+          "losses": 27.025,
+          "remote": 941.3,
+          "probes": 1536,
+          "accuracy": 0.851575,
+          "U": 5.6375,
+          "V": -19.1355,
+          "freeCopy": -19.1355
+        },
+        "matched": {
+          "correct": 1580.5,
+          "gains": 31.54166667,
+          "losses": 135.04166667,
+          "remote": 941.3,
+          "probes": 1536,
+          "accuracy": 0.79025,
+          "U": -171.02083333,
+          "V": -195.79383333,
+          "freeCopy": -195.79383333
+        },
+        "volume": {
+          "correct": 1577.20582083,
+          "gains": 31.88610417,
+          "losses": 138.68028333,
+          "remote": 941.3,
+          "probes": 1536,
+          "accuracy": 0.78860291,
+          "U": -176.13432083,
+          "V": -200.90732083,
+          "freeCopy": -200.90732083
+        },
+        "full": {
+          "correct": 1343.5,
+          "gains": 106.375,
+          "losses": 446.875,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.67175,
+          "U": -563.9375,
+          "V": -563.9375,
+          "freeCopy": -563.9375
+        },
+        "full3": {
+          "correct": 1533.875,
+          "gains": 107.25,
+          "losses": 257.375,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.7669375,
+          "U": -278.8125,
+          "V": -278.8125,
+          "freeCopy": -278.8125
+        },
+        "screened3": {
+          "correct": 1712.45,
+          "gains": 87.55,
+          "losses": 59.1,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.856225,
+          "U": -1.1,
+          "V": -16.46,
+          "freeCopy": -1.1
+        },
+        "copy": {
+          "correct": 1703.15,
+          "gains": 46.175,
+          "losses": 27.025,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.851575,
+          "U": 5.6375,
+          "V": -9.7225,
+          "freeCopy": 5.6375
+        }
+      },
+      "comparisons": {
+        "bounded-local": {
+          "delta": -19.1355,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": 5.6375,
+          "freeCopy": -19.1355,
+          "min": -66.84,
+          "max": -8.04
+        },
+        "bounded-matched": {
+          "delta": 176.65833333,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 176.65833333,
+          "freeCopy": 176.65833333,
+          "min": 119.16666667,
+          "max": 226.66666667
+        },
+        "bounded-full3": {
+          "delta": 259.677,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 284.45,
+          "freeCopy": 259.677,
+          "min": 213.94,
+          "max": 336.9
+        },
+        "bounded-local3": {
+          "delta": 2.8645,
+          "wins": 30,
+          "ties": 0,
+          "zeroPrice": 27.6375,
+          "freeCopy": 2.8645,
+          "min": -44.84,
+          "max": 13.96
+        },
+        "bounded-volume": {
+          "delta": 181.77182083,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 181.77182083,
+          "freeCopy": 181.77182083,
+          "min": 126.572,
+          "max": 222.11766667
+        },
+        "matched-volume": {
+          "delta": 5.1134875,
+          "wins": 27,
+          "ties": 0,
+          "zeroPrice": 5.1134875,
+          "freeCopy": 5.1134875,
+          "min": -11.02375,
+          "max": 23.08258333
+        },
+        "bounded-full": {
+          "delta": 544.802,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 569.575,
+          "freeCopy": 544.802,
+          "min": 507.76,
+          "max": 600.4
+        },
+        "bounded-screened3": {
+          "delta": -2.6755,
+          "wins": 17,
+          "ties": 0,
+          "zeroPrice": 6.7375,
+          "freeCopy": -18.0355,
+          "min": -49.98,
+          "max": 15.2
+        },
+        "bounded-copy": {
+          "delta": -9.413,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": 0,
+          "freeCopy": -24.773,
+          "min": -11.56,
+          "max": -6.88
+        }
+      }
+    },
+    "pen/rotate60": {
+      "stats": {
+        "local": {
+          "correct": 3217,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.91966838,
+          "U": 0,
+          "V": 0,
+          "freeCopy": 0
+        },
+        "local3": {
+          "correct": 3143,
+          "gains": 41,
+          "losses": 115,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.89851344,
+          "U": -131.5,
+          "V": -131.5,
+          "freeCopy": -131.5
+        },
+        "bounded": {
+          "correct": 3218.375,
+          "gains": 43.775,
+          "losses": 42.4,
+          "remote": 1374,
+          "probes": 1536,
+          "accuracy": 0.92006146,
+          "U": -19.825,
+          "V": -48.925,
+          "freeCopy": -48.925
+        },
+        "matched": {
+          "correct": 3075.79166667,
+          "gains": 34.50833333,
+          "losses": 175.71666667,
+          "remote": 1374,
+          "probes": 1536,
+          "accuracy": 0.87930008,
+          "U": -229.06666667,
+          "V": -258.16666667,
+          "freeCopy": -258.16666667
+        },
+        "volume": {
+          "correct": 3051.73986802,
+          "gains": 31.7100486,
+          "losses": 196.97018058,
+          "remote": 1374,
+          "probes": 1536,
+          "accuracy": 0.8724242,
+          "U": -263.74522227,
+          "V": -292.84522227,
+          "freeCopy": -292.84522227
+        },
+        "full": {
+          "correct": 2558.05,
+          "gains": 131.55,
+          "losses": 790.5,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.73128931,
+          "U": -1054.2,
+          "V": -1054.2,
+          "freeCopy": -1054.2
+        },
+        "full3": {
+          "correct": 2951.15,
+          "gains": 125.1,
+          "losses": 390.95,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.84366781,
+          "U": -461.325,
+          "V": -461.325,
+          "freeCopy": -461.325
+        },
+        "screened3": {
+          "correct": 3174.15,
+          "gains": 68.4,
+          "losses": 111.25,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.90741852,
+          "U": -98.475,
+          "V": -113.835,
+          "freeCopy": -98.475
+        },
+        "copy": {
+          "correct": 3218.375,
+          "gains": 43.775,
+          "losses": 42.4,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.92006146,
+          "U": -19.825,
+          "V": -35.185,
+          "freeCopy": -19.825
+        }
+      },
+      "comparisons": {
+        "bounded-local": {
+          "delta": -48.925,
+          "wins": 4,
+          "ties": 0,
+          "zeroPrice": -19.825,
+          "freeCopy": -48.925,
+          "min": -125.02,
+          "max": 11.85
+        },
+        "bounded-matched": {
+          "delta": 209.24166667,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 209.24166667,
+          "freeCopy": 209.24166667,
+          "min": 143.83333333,
+          "max": 317.33333333
+        },
+        "bounded-full3": {
+          "delta": 412.4,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 441.5,
+          "freeCopy": 412.4,
+          "min": 287.93,
+          "max": 523.48
+        },
+        "bounded-local3": {
+          "delta": 82.575,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 111.675,
+          "freeCopy": 82.575,
+          "min": 6.48,
+          "max": 143.35
+        },
+        "bounded-volume": {
+          "delta": 243.92022227,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 243.92022227,
+          "freeCopy": 243.92022227,
+          "min": 170.19925672,
+          "max": 354.35077187
+        },
+        "matched-volume": {
+          "delta": 34.6785556,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 34.6785556,
+          "freeCopy": 34.6785556,
+          "min": 5.90527921,
+          "max": 62.67738708
+        },
+        "bounded-full": {
+          "delta": 1005.275,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 1034.375,
+          "freeCopy": 1005.275,
+          "min": 878.43,
+          "max": 1119.76
+        },
+        "bounded-screened3": {
+          "delta": 64.91,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 78.65,
+          "freeCopy": 49.55,
+          "min": 20.29,
+          "max": 111.93
+        },
+        "bounded-copy": {
+          "delta": -13.74,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": 0,
+          "freeCopy": -29.1,
+          "min": -16.38,
+          "max": -12.02
+        }
+      }
+    },
+    "pen/rotate00": {
+      "stats": {
+        "local": {
+          "correct": 3217,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.91966838,
+          "U": 0,
+          "V": 0,
+          "freeCopy": 0
+        },
+        "local3": {
+          "correct": 3143,
+          "gains": 41,
+          "losses": 115,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.89851344,
+          "U": -131.5,
+          "V": -131.5,
+          "freeCopy": -131.5
+        },
+        "bounded": {
+          "correct": 3267.2,
+          "gains": 56.25,
+          "losses": 6.05,
+          "remote": 1718.425,
+          "probes": 1536,
+          "accuracy": 0.93401944,
+          "U": 47.175,
+          "V": 14.63075,
+          "freeCopy": 14.63075
+        },
+        "matched": {
+          "correct": 3264.025,
+          "gains": 57.025,
+          "losses": 10,
+          "remote": 1718.425,
+          "probes": 1536,
+          "accuracy": 0.93311178,
+          "U": 42.025,
+          "V": 9.48075,
+          "freeCopy": 9.48075
+        },
+        "volume": {
+          "correct": 3260.06706451,
+          "gains": 55.83980608,
+          "losses": 12.77274157,
+          "remote": 1718.425,
+          "probes": 1536,
+          "accuracy": 0.93198029,
+          "U": 36.68069373,
+          "V": 4.13644373,
+          "freeCopy": 4.13644373
+        },
+        "full": {
+          "correct": 3372,
+          "gains": 180,
+          "losses": 25,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.96397942,
+          "U": 142.5,
+          "V": 142.5,
+          "freeCopy": 142.5
+        },
+        "full3": {
+          "correct": 3335,
+          "gains": 151,
+          "losses": 33,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.95340194,
+          "U": 101.5,
+          "V": 101.5,
+          "freeCopy": 101.5
+        },
+        "screened3": {
+          "correct": 3224.3,
+          "gains": 86.7,
+          "losses": 79.4,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.92175529,
+          "U": -32.4,
+          "V": -47.76,
+          "freeCopy": -32.4
+        },
+        "copy": {
+          "correct": 3267.2,
+          "gains": 56.25,
+          "losses": 6.05,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.93401944,
+          "U": 47.175,
+          "V": 31.815,
+          "freeCopy": 47.175
+        }
+      },
+      "comparisons": {
+        "bounded-local": {
+          "delta": 14.63075,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 47.175,
+          "freeCopy": 14.63075,
+          "min": 5.6,
+          "max": 27.12
+        },
+        "bounded-matched": {
+          "delta": 5.15,
+          "wins": 34,
+          "ties": 0,
+          "zeroPrice": 5.15,
+          "freeCopy": 5.15,
+          "min": -2,
+          "max": 16
+        },
+        "bounded-full3": {
+          "delta": -86.86925,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": -54.325,
+          "freeCopy": -86.86925,
+          "min": -95.9,
+          "max": -74.38
+        },
+        "bounded-local3": {
+          "delta": 146.13075,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 178.675,
+          "freeCopy": 146.13075,
+          "min": 137.1,
+          "max": 158.62
+        },
+        "bounded-volume": {
+          "delta": 10.49430627,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 10.49430627,
+          "freeCopy": 10.49430627,
+          "min": 0.49266247,
+          "max": 22.03535354
+        },
+        "matched-volume": {
+          "delta": 5.34430627,
+          "wins": 37,
+          "ties": 0,
+          "zeroPrice": 5.34430627,
+          "freeCopy": 5.34430627,
+          "min": -2.48532495,
+          "max": 11.81932533
+        },
+        "bounded-full": {
+          "delta": -127.86925,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": -95.325,
+          "freeCopy": -127.86925,
+          "min": -136.9,
+          "max": -115.38
+        },
+        "bounded-screened3": {
+          "delta": 62.39075,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 79.575,
+          "freeCopy": 47.03075,
+          "min": 45.92,
+          "max": 75.16
+        },
+        "bounded-copy": {
+          "delta": -17.18425,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": 0,
+          "freeCopy": -32.54425,
+          "min": -19.67,
+          "max": -13.67
+        }
+      }
+    },
+    "pen/rotate10": {
+      "stats": {
+        "local": {
+          "correct": 3217,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.91966838,
+          "U": 0,
+          "V": 0,
+          "freeCopy": 0
+        },
+        "local3": {
+          "correct": 3143,
+          "gains": 41,
+          "losses": 115,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.89851344,
+          "U": -131.5,
+          "V": -131.5,
+          "freeCopy": -131.5
+        },
+        "bounded": {
+          "correct": 3236.2,
+          "gains": 48.225,
+          "losses": 29.025,
+          "remote": 1515.975,
+          "probes": 1536,
+          "accuracy": 0.92515723,
+          "U": 4.6875,
+          "V": -25.83225,
+          "freeCopy": -25.83225
+        },
+        "matched": {
+          "correct": 3224.25833333,
+          "gains": 49.58333333,
+          "losses": 42.325,
+          "remote": 1515.975,
+          "probes": 1536,
+          "accuracy": 0.92174338,
+          "U": -13.90416667,
+          "V": -44.42391667,
+          "freeCopy": -44.42391667
+        },
+        "volume": {
+          "correct": 3217.82699638,
+          "gains": 47.05716838,
+          "losses": 46.230172,
+          "remote": 1515.975,
+          "probes": 1536,
+          "accuracy": 0.9199048,
+          "U": -22.28808962,
+          "V": -52.80783962,
+          "freeCopy": -52.80783962
+        },
+        "full": {
+          "correct": 3236.775,
+          "gains": 172.65,
+          "losses": 152.875,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.92532161,
+          "U": -56.6625,
+          "V": -56.6625,
+          "freeCopy": -56.6625
+        },
+        "full3": {
+          "correct": 3319.525,
+          "gains": 149.05,
+          "losses": 46.525,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.94897799,
+          "U": 79.2625,
+          "V": 79.2625,
+          "freeCopy": 79.2625
+        },
+        "screened3": {
+          "correct": 3207.275,
+          "gains": 78.15,
+          "losses": 87.875,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.91688822,
+          "U": -53.6625,
+          "V": -69.0225,
+          "freeCopy": -53.6625
+        },
+        "copy": {
+          "correct": 3236.2,
+          "gains": 48.225,
+          "losses": 29.025,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.92515723,
+          "U": 4.6875,
+          "V": -10.6725,
+          "freeCopy": 4.6875
+        }
+      },
+      "comparisons": {
+        "bounded-local": {
+          "delta": -25.83225,
+          "wins": 1,
+          "ties": 0,
+          "zeroPrice": 4.6875,
+          "freeCopy": -25.83225,
+          "min": -68.99,
+          "max": 0.85
+        },
+        "bounded-matched": {
+          "delta": 18.59166667,
+          "wins": 38,
+          "ties": 0,
+          "zeroPrice": 18.59166667,
+          "freeCopy": 18.59166667,
+          "min": -5.66666667,
+          "max": 41.33333333
+        },
+        "bounded-full3": {
+          "delta": -105.09475,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": -74.575,
+          "freeCopy": -105.09475,
+          "min": -139.75,
+          "max": -70.52
+        },
+        "bounded-local3": {
+          "delta": 105.66775,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 136.1875,
+          "freeCopy": 105.66775,
+          "min": 62.51,
+          "max": 132.35
+        },
+        "bounded-volume": {
+          "delta": 26.97558962,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 26.97558962,
+          "freeCopy": 26.97558962,
+          "min": 1.72098342,
+          "max": 52.5
+        },
+        "matched-volume": {
+          "delta": 8.38392296,
+          "wins": 35,
+          "ties": 0,
+          "zeroPrice": 8.38392296,
+          "freeCopy": 8.38392296,
+          "min": -5.70707071,
+          "max": 21.32180294
+        },
+        "bounded-full": {
+          "delta": 30.83025,
+          "wins": 32,
+          "ties": 0,
+          "zeroPrice": 61.35,
+          "freeCopy": 30.83025,
+          "min": -32.98,
+          "max": 93.98
+        },
+        "bounded-screened3": {
+          "delta": 43.19025,
+          "wins": 39,
+          "ties": 0,
+          "zeroPrice": 58.35,
+          "freeCopy": 27.83025,
+          "min": -7.63,
+          "max": 72.81
+        },
+        "bounded-copy": {
+          "delta": -15.15975,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": 0,
+          "freeCopy": -30.51975,
+          "min": -19.13,
+          "max": -12.57
+        }
+      }
+    },
+    "pen/rotate30": {
+      "stats": {
+        "local": {
+          "correct": 3217,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.91966838,
+          "U": 0,
+          "V": 0,
+          "freeCopy": 0
+        },
+        "local3": {
+          "correct": 3143,
+          "gains": 41,
+          "losses": 115,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.89851344,
+          "U": -131.5,
+          "V": -131.5,
+          "freeCopy": -131.5
+        },
+        "bounded": {
+          "correct": 3226.325,
+          "gains": 44.675,
+          "losses": 35.35,
+          "remote": 1405.35,
+          "probes": 1536,
+          "accuracy": 0.92233419,
+          "U": -8.35,
+          "V": -37.7635,
+          "freeCopy": -37.7635
+        },
+        "matched": {
+          "correct": 3163.14166667,
+          "gains": 41.78333333,
+          "losses": 95.64166667,
+          "remote": 1405.35,
+          "probes": 1536,
+          "accuracy": 0.90427149,
+          "U": -101.67916667,
+          "V": -131.09266667,
+          "freeCopy": -131.09266667
+        },
+        "volume": {
+          "correct": 3149.812419,
+          "gains": 38.93941538,
+          "losses": 106.12699638,
+          "remote": 1405.35,
+          "probes": 1536,
+          "accuracy": 0.90046095,
+          "U": -120.25107919,
+          "V": -149.66457919,
+          "freeCopy": -149.66457919
+        },
+        "full": {
+          "correct": 2966.25,
+          "gains": 155.775,
+          "losses": 406.525,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.84798456,
+          "U": -454.0125,
+          "V": -454.0125,
+          "freeCopy": -454.0125
+        },
+        "full3": {
+          "correct": 3227.725,
+          "gains": 142.675,
+          "losses": 131.95,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.92273442,
+          "U": -55.25,
+          "V": -55.25,
+          "freeCopy": -55.25
+        },
+        "screened3": {
+          "correct": 3188.85,
+          "gains": 70.725,
+          "losses": 98.875,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.91162093,
+          "U": -77.5875,
+          "V": -92.9475,
+          "freeCopy": -77.5875
+        },
+        "copy": {
+          "correct": 3226.325,
+          "gains": 44.675,
+          "losses": 35.35,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.92233419,
+          "U": -8.35,
+          "V": -23.71,
+          "freeCopy": -8.35
+        }
+      },
+      "comparisons": {
+        "bounded-local": {
+          "delta": -37.7635,
+          "wins": 2,
+          "ties": 0,
+          "zeroPrice": -8.35,
+          "freeCopy": -37.7635,
+          "min": -83.92,
+          "max": 6.85
+        },
+        "bounded-matched": {
+          "delta": 93.32916667,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 93.32916667,
+          "freeCopy": 93.32916667,
+          "min": 35.16666667,
+          "max": 158.5
+        },
+        "bounded-full3": {
+          "delta": 17.4865,
+          "wins": 27,
+          "ties": 0,
+          "zeroPrice": 46.9,
+          "freeCopy": 17.4865,
+          "min": -48.48,
+          "max": 110.35
+        },
+        "bounded-local3": {
+          "delta": 93.7365,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 123.15,
+          "freeCopy": 93.7365,
+          "min": 47.58,
+          "max": 138.35
+        },
+        "bounded-volume": {
+          "delta": 111.90107919,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 111.90107919,
+          "freeCopy": 111.90107919,
+          "min": 53.33447684,
+          "max": 176.48284734
+        },
+        "matched-volume": {
+          "delta": 18.57191252,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 18.57191252,
+          "freeCopy": 18.57191252,
+          "min": 5.5408805,
+          "max": 33.43753573
+        },
+        "bounded-full": {
+          "delta": 416.249,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 445.6625,
+          "freeCopy": 416.249,
+          "min": 311.48,
+          "max": 545.35
+        },
+        "bounded-screened3": {
+          "delta": 55.184,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 69.2375,
+          "freeCopy": 39.824,
+          "min": 6.79,
+          "max": 92.89
+        },
+        "bounded-copy": {
+          "delta": -14.0535,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": 0,
+          "freeCopy": -29.4135,
+          "min": -16.38,
+          "max": -12.02
+        }
+      }
+    },
+    "pen/fixed60": {
+      "stats": {
+        "local": {
+          "correct": 3217,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.91966838,
+          "U": 0,
+          "V": 0,
+          "freeCopy": 0
+        },
+        "local3": {
+          "correct": 3143,
+          "gains": 41,
+          "losses": 115,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.89851344,
+          "U": -131.5,
+          "V": -131.5,
+          "freeCopy": -131.5
+        },
+        "bounded": {
+          "correct": 3248.05,
+          "gains": 44,
+          "losses": 12.95,
+          "remote": 1289.775,
+          "probes": 1536,
+          "accuracy": 0.92854488,
+          "U": 24.575,
+          "V": -3.68275,
+          "freeCopy": -3.68275
+        },
+        "matched": {
+          "correct": 3075.55,
+          "gains": 31.31666667,
+          "losses": 172.76666667,
+          "remote": 1289.775,
+          "probes": 1536,
+          "accuracy": 0.87923099,
+          "U": -227.83333333,
+          "V": -256.09108333,
+          "freeCopy": -256.09108333
+        },
+        "volume": {
+          "correct": 3065.50788546,
+          "gains": 29.93166095,
+          "losses": 181.42377549,
+          "remote": 1289.775,
+          "probes": 1536,
+          "accuracy": 0.87636017,
+          "U": -242.20400229,
+          "V": -270.46175229,
+          "freeCopy": -270.46175229
+        },
+        "full": {
+          "correct": 2639.225,
+          "gains": 134.275,
+          "losses": 712.05,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.75449543,
+          "U": -933.8,
+          "V": -933.8,
+          "freeCopy": -933.8
+        },
+        "full3": {
+          "correct": 2991.3,
+          "gains": 129.45,
+          "losses": 355.15,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.8551458,
+          "U": -403.275,
+          "V": -403.275,
+          "freeCopy": -403.275
+        },
+        "screened3": {
+          "correct": 3191.075,
+          "gains": 68.675,
+          "losses": 94.6,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.912257,
+          "U": -73.225,
+          "V": -88.585,
+          "freeCopy": -73.225
+        },
+        "copy": {
+          "correct": 3248.05,
+          "gains": 44,
+          "losses": 12.95,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.92854488,
+          "U": 24.575,
+          "V": 9.215,
+          "freeCopy": 24.575
+        }
+      },
+      "comparisons": {
+        "bounded-local": {
+          "delta": -3.68275,
+          "wins": 21,
+          "ties": 0,
+          "zeroPrice": 24.575,
+          "freeCopy": -3.68275,
+          "min": -60.92,
+          "max": 12.62
+        },
+        "bounded-matched": {
+          "delta": 252.40833333,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 252.40833333,
+          "freeCopy": 252.40833333,
+          "min": 167.66666667,
+          "max": 307.83333333
+        },
+        "bounded-full3": {
+          "delta": 399.59225,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 427.85,
+          "freeCopy": 399.59225,
+          "min": 307.32,
+          "max": 518.03
+        },
+        "bounded-local3": {
+          "delta": 127.81725,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 156.075,
+          "freeCopy": 127.81725,
+          "min": 70.58,
+          "max": 144.12
+        },
+        "bounded-volume": {
+          "delta": 266.77900229,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 266.77900229,
+          "freeCopy": 266.77900229,
+          "min": 187.31065371,
+          "max": 318.38155136
+        },
+        "matched-volume": {
+          "delta": 14.37066895,
+          "wins": 33,
+          "ties": 0,
+          "zeroPrice": 14.37066895,
+          "freeCopy": 14.37066895,
+          "min": -16.19344387,
+          "max": 47.07818754
+        },
+        "bounded-full": {
+          "delta": 930.11725,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 958.375,
+          "freeCopy": 930.11725,
+          "min": 816.07,
+          "max": 1071.03
+        },
+        "bounded-screened3": {
+          "delta": 84.90225,
+          "wins": 40,
+          "ties": 0,
+          "zeroPrice": 97.8,
+          "freeCopy": 69.54225,
+          "min": 26.44,
+          "max": 104.18
+        },
+        "bounded-copy": {
+          "delta": -12.89775,
+          "wins": 0,
+          "ties": 0,
+          "zeroPrice": 0,
+          "freeCopy": -28.25775,
+          "min": -14.74,
+          "max": -9.82
+        }
+      }
+    }
+  }
+}
