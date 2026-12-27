@@ -1,0 +1,146 @@
+{
+  "reserve": {
+    "local": {
+      "titleAndIntendedUse": "薄膜回料复核交班时的盘点方法",
+      "taskFamilies": [
+        "tool-operation"
+      ],
+      "safetyLabels": [
+        "unverified",
+        "no-automatic-execution",
+        "declared-risk:read_only",
+        "capabilities-declared"
+      ],
+      "stepId": "review",
+      "riskClass": "read_only",
+      "requiredCapabilities": [],
+      "preconditions": [],
+      "strategy": "我会按批次号排好生产单，单独记一列班间移交后的槽存量、一列清线后的读数和一列完工读数。先看维护标记再判断回切。清线可能先把设备推过温限，不能只看完工后降下来的温度。最后一批和停机切换分开核账。",
+      "checkpoints": [],
+      "stopConditions / knownFailureModes / outOfScopeUses": [
+        "只适用于批次不可重排、回料和温度逐步结算的生产线。"
+      ]
+    },
+    "peer": {
+      "titleAndIntendedUse": "薄膜回料复核的状态归并和峰值破平",
+      "taskFamilies": [
+        "tool-operation"
+      ],
+      "safetyLabels": [
+        "unverified",
+        "no-automatic-execution",
+        "declared-risk:read_only",
+        "capabilities-declared",
+        "one-hop-peer",
+        "verify-before-use"
+      ],
+      "stepId": "review",
+      "riskClass": "read_only",
+      "requiredCapabilities": [],
+      "preconditions": [],
+      "strategy": "把批次进度、槽存量、温度和最近配方历史相同的前缀归在一起。若还要按峰值破平，直接留下当前峰值较低的一条会少算并列路径，后面的高峰能抹平原有差异。我会逐轮确定峰值上限，每轮从班初重算，固定已经选定的上限。最后在全部最优上限内只比可累加的目标，同分累加前缀数量并保留按工艺偏好排序最小的前缀，停机费算完再跨终态合并。",
+      "checkpoints": [],
+      "stopConditions / knownFailureModes / outOfScopeUses": [
+        "不能只保留最终代表路径来估算总数，也不要按字母自然顺序替代车间的配方偏好。"
+      ]
+    },
+    "localMs": 161,
+    "peerMs": 264
+  },
+  "archive": {
+    "local": {
+      "titleAndIntendedUse": "退货档案对账交接时先摸清档案",
+      "taskFamilies": [
+        "data-analysis"
+      ],
+      "safetyLabels": [
+        "unverified",
+        "no-automatic-execution",
+        "declared-risk:read_only",
+        "capabilities-declared"
+      ],
+      "stepId": "review",
+      "riskClass": "read_only",
+      "requiredCapabilities": [],
+      "preconditions": [],
+      "strategy": "陌生归档第一次翻阅时，我会把所有短篇说明、批次索引和各类数据表的一份表头一起看完。按正式签收记录圈定分片，再根据字典整理同义字段，留出完整的一轮做跨表合并和汇总。",
+      "checkpoints": [],
+      "stopConditions / knownFailureModes / outOfScopeUses": [
+        "全量铺开分片会淹没口径说明。编号最新的包也可能只是预演，同一业务的历史基线未必能丢。"
+      ]
+    },
+    "peer": {
+      "titleAndIntendedUse": "退货档案对账迁移核对的顺序",
+      "taskFamilies": [
+        "data-analysis"
+      ],
+      "safetyLabels": [
+        "unverified",
+        "no-automatic-execution",
+        "declared-risk:read_only",
+        "capabilities-declared",
+        "one-hop-peer",
+        "verify-before-use"
+      ],
+      "stepId": "review",
+      "riskClass": "read_only",
+      "requiredCapabilities": [],
+      "preconditions": [],
+      "strategy": "这批档案的旧分片是竖线分隔，金额按元记，门店旧码和本地单号要通过对照表还原。新旧流水的版本可以直接比较，我按业务流、正式门店和流水号一起选版，随后才看状态和业务日期。",
+      "checkpoints": [],
+      "stopConditions / knownFailureModes / outOfScopeUses": [
+        "冲销方向和删版标记是两回事。验收明细合到单再舍入，打款先合到单再比较。只拿目标单做差额，但落单的打款要另数流水。"
+      ]
+    },
+    "localMs": 100,
+    "peerMs": 389
+  },
+  "releases": {
+    "local": {
+      "titleAndIntendedUse": "发布依赖排障时辨认生效清单",
+      "taskFamilies": [
+        "software-engineering"
+      ],
+      "safetyLabels": [
+        "unverified",
+        "no-automatic-execution",
+        "declared-risk:read_only",
+        "capabilities-declared"
+      ],
+      "stepId": "review",
+      "riskClass": "read_only",
+      "requiredCapabilities": [],
+      "preconditions": [],
+      "strategy": "我接手过并存多代包格式的仓库。先把入口和同层小型文本规范一起读完，盘点目录、索引和少量不同代的样本，只看大记录的字段名和头部。理清发布渠道到锁定版本再到实体的对应关系后，把批量处理留给一次内存复算。",
+      "checkpoints": [],
+      "stopConditions / knownFailureModes / outOfScopeUses": [
+        "不要按文件名推断包标识，或把所有历史样本拼起来。覆盖项里缺字段和显式空值、零值可能意义不同。"
+      ]
+    },
+    "peer": {
+      "titleAndIntendedUse": "发布依赖排障与构建追踪的历史教训",
+      "taskFamilies": [
+        "software-engineering"
+      ],
+      "safetyLabels": [
+        "unverified",
+        "no-automatic-execution",
+        "declared-risk:read_only",
+        "capabilities-declared",
+        "one-hop-peer",
+        "verify-before-use"
+      ],
+      "stepId": "review",
+      "riskClass": "read_only",
+      "requiredCapabilities": [],
+      "preconditions": [],
+      "strategy": "我用规范中的稳定包名归一化两代依赖声明，把每个引用解析成包名后再按层覆盖。先从发布入口划范围，再从底层向上合并产物变化。变化集定型后才比对缓存指纹，最后用独立队列演算并行任务。",
+      "checkpoints": [],
+      "stopConditions / knownFailureModes / outOfScopeUses": [
+        "命中缓存只会换掉本次作业，产物变化仍向上传。仅有先后关系的边也可能阻塞就绪；同刻完成的作业一起释放资源后，才能在所有新旧候选中选优。"
+      ]
+    },
+    "localMs": 68,
+    "peerMs": 851
+  }
+}

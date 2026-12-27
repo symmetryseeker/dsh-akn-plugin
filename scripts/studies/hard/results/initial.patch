@@ -1,0 +1,24 @@
+--- a/scripts/studies/hard/agent.mjs
++++ b/scripts/studies/hard/agent.mjs
+@@ -17 +16,0 @@
+-  const exits = []
+@@ -41 +39,0 @@
+-        if (e.item.type === 'command_execution') exits.push(e.item.exit_code)
+@@ -55 +53 @@
+-      return { id:item.id, arm, status, ...retrieval, elapsedMs, commands, successfulCommands, computed, exits,
++      return { id:item.id, arm, status, ...retrieval, elapsedMs, commands, successfulCommands, computed,
+--- a/scripts/studies/hard/cases.mjs
++++ b/scripts/studies/hard/cases.mjs
+@@ -4,3 +3,0 @@
+-import { build as reserve } from './reserve.mjs'
+-import { build as archive } from './archive.mjs'
+-import { build as releases } from './releases.mjs'
+@@ -12,4 +9 @@
+-const additional = {reserve,archive,releases}
+-export const extension = Object.keys(additional)
+-Object.assign(generators,additional)
+-const types = [...singles,...combinations,...extension]
++const types = [...singles,...combinations]
+@@ -41 +35 @@
+-  const count = ['screen','joint','extension'].includes(phase) ? config.screenSize : types.length===1 ? 6 : 4
++  const count = phase==='screen' || phase==='joint' ? config.screenSize : types.length===1 ? 6 : 4
