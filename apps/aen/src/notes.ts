@@ -1,7 +1,7 @@
 import { z } from 'zod'
 import { ABS_PROFILES } from '@aen/evaluation'
-import { canonicalJson, finalizeProtocolObject, sha256, toObjectRef, type ExperienceRevision, type JsonRecord } from '@aen/protocol'
-import { hasDeclaredCapabilities, LOCAL_NOTES, noteStrategyKey, type LocalEvidenceStore } from '@aen/local-store'
+import { canonicalJson, digestContent, finalizeProtocolObject, sha256, toObjectRef, type ExperienceRevision, type JsonRecord } from '@aen/protocol'
+import { hasDeclaredCapabilities, LOCAL_NOTES, noteKeyForRevision, noteStrategyKey, type LocalEvidenceStore } from '@aen/local-store'
 import { assertNoHazardousInstructions, assertNoRestrictedContent } from '@aen/promotion'
 import { capabilityNames, capabilitySelectors, riskClass } from '../../mcp/src/note-input.js'
 
@@ -12,10 +12,18 @@ export const note = z.object({
   avoid: z.string().min(1).max(500),
   riskClass: riskClass.optional().describe('Highest risk of the recommended steps. Omit only when unknown.'),
   requiredCapabilities: capabilityNames.optional().describe('Required capabilities such as status.read. Use [] for confirmed none, omit if unknown.'),
-  tags: z.array(z.string().min(1).max(60)).max(8).default([]),
+  tags: z.array(z.string().min(1).max(60)).max(8).optional(),
   supersedes: z.string().regex(/^sha256:[0-9a-f]{64}$/).optional()
     .describe('When explicitly revising an existing note, supply its latest digest.'),
 }).strict()
+
+// MCP advertises a single object. Both entry points enforce the two strict
+// forms below so a partial strategy edit cannot silently become a rename.
+export const draftInput = note.partial({ family: true, title: true, strategy: true, avoid: true })
+const metadataEdit = draftInput.pick({ supersedes: true, title: true, tags: true })
+  .required({ supersedes: true }).refine(edit => edit.title !== undefined || edit.tags !== undefined)
+const draft = z.union([note, metadataEdit])
+const editor = { actorId: 'urn:aen:actor:local-editor', type: 'human' }
 
 export interface LearningOrigin {
   sourceDigest: string
@@ -37,38 +45,54 @@ export function recordLearnedNote(store: LocalEvidenceStore, value: unknown, ori
 
 // Both paths author private guidance. A reported check is not a measured trial.
 function writeNote(store: LocalEvidenceStore, value: unknown, origin?: LearningOrigin) {
-  const { supersedes, ...n } = note.parse(value)
-  if (!ABS_PROFILES.some(p => p[1] === n.family)) throw new Error('Use a family from aen abs list')
+  const { supersedes, ...n } = draft.parse(value)
+  const partial = !('family' in n)
+  if (!partial && !ABS_PROFILES.some(p => p[1] === n.family)) throw new Error('Use a family from aen abs list')
   assertNoRestrictedContent(n, 'local note')
   assertNoHazardousInstructions(n, 'local note')
-  const sessionDigest = origin?.sourceDigest ?? sha256(canonicalJson(n))
-  const sameStrategy = store.latestLocalNote(noteStrategyKey(n))
   // A new run cannot revise, reopen or upgrade any existing note, even after rejection.
   if (origin && supersedes) throw new Error('Only manual edits can revise a note')
-  if (origin && sameStrategy) return { created: false, digest: sameStrategy.digest }
-  const prior = supersedes ? store.inspect(supersedes)?.object as ExperienceRevision | undefined : sameStrategy
+  const key = partial ? undefined : noteStrategyKey(n)
+  const prior = supersedes ? store.inspect(supersedes)?.object as ExperienceRevision | undefined
+    : key ? store.latestLocalNote(key) : undefined
+  if (origin && prior) return { created: false, digest: prior.digest }
   if (supersedes && (!prior || prior.objectType !== 'experience_revision' || prior.namespace !== LOCAL_NOTES ||
-      prior.governance.visibility !== 'private' || prior.task.taxonomy[0] !== n.family)) {
+      prior.governance.visibility !== 'private' || (!partial && prior.task.taxonomy[0] !== n.family))) {
     throw new Error('Expected the exact digest of a private local note in the same family')
   }
-  const id = prior?.experienceId ?? 'urn:aen:note:' + sessionDigest.slice(7)
-  if (prior && store.inspect(id)?.summary.digest !== prior.digest) {
+  if (prior && store.inspect(prior.experienceId)?.summary.digest !== prior.digest) {
     throw new Error('An updated note already exists. Supply the latest digest to revise it.')
   }
-  if (sameStrategy && prior?.digest === sameStrategy.digest &&
-      prior.title === n.title && prior.summary === n.strategy && prior.outOfScopeUses[0] === n.avoid &&
-      canonicalJson(prior.task.taxonomy.slice(1)) === canonicalJson(n.tags) &&
-      hasDeclaredCapabilities(prior) === (n.requiredCapabilities !== undefined)) return { created: false, digest: prior.digest }
+  if (partial || (prior && noteKeyForRevision(prior) === key &&
+      prior.summary === n.strategy && prior.outOfScopeUses[0] === n.avoid &&
+      hasDeclaredCapabilities(prior) === (n.requiredCapabilities !== undefined))) {
+    if (!prior) throw new Error('Metadata edits require an existing note')
+    // Keep the original episode and evidence graph. An edit is not a new run.
+    const title = n.title ?? prior.title
+    const taxonomy = n.tags ? [prior.task.taxonomy[0], ...n.tags] : prior.task.taxonomy
+    if (title === prior.title && canonicalJson(taxonomy) === canonicalJson(prior.task.taxonomy)) {
+      return { created: false, digest: prior.digest }
+    }
+    const object = finalizeProtocolObject<ExperienceRevision>({
+      ...digestContent(prior), createdAt: new Date().toISOString(), revision: prior.revision + 1,
+      supersedes: { experienceId: prior.experienceId, revision: prior.revision, digest: prior.digest },
+      publisher: editor, governance: { ...prior.governance, owner: editor },
+      title, intendedUses: [title], task: { ...prior.task, intent: title, taxonomy },
+    })
+    store.putBatch({ objects: [{ object, role: 'local_authoring' }] })
+    return { created: true, digest: object.digest }
+  }
+  const sessionDigest = origin?.sourceDigest ?? sha256(canonicalJson({ tags: [], ...n }))
+  const id = prior?.experienceId ?? 'urn:aen:note:' + sessionDigest.slice(7)
   const revision = (prior?.revision ?? 0) + 1
   const eventId = id + ':v' + revision
   const now = new Date().toISOString()
-  const actor = origin ? { actorId: 'urn:aen:actor:local-learner', type: 'service' }
-    : { actorId: 'urn:aen:actor:local-editor', type: 'human' }
+  const actor = origin ? { actorId: 'urn:aen:actor:local-learner', type: 'service' } : editor
   const range = origin ? { fromSeq: origin.fromSeq, toSeq: origin.verificationSeq } : { fromSeq: 0, toSeq: 0 }
   // AEXP requires a concrete risk. Use its conservative upper bound when unspecified.
   const risk = n.riskClass ?? 'destructive'
   const requiredCapabilities = capabilitySelectors(n.requiredCapabilities ?? [])
-  const task = { taxonomy: [n.family,...n.tags], intent: n.title, riskClass: risk,
+  const task = { taxonomy: [n.family,...(n.tags ?? [])], intent: n.title, riskClass: risk,
     constraints: origin ? [origin.signal] : [],
     acceptance: origin ? [{ id: 'verify', description: origin.checkpoint, required: true }] : [] }
   const scope = { taskFamilies: [n.family], requiredCapabilities }
@@ -97,7 +121,9 @@ function writeNote(store: LocalEvidenceStore, value: unknown, origin?: LearningO
     ...(prior && { supersedes: { experienceId: id, revision: prior.revision, digest: prior.digest } }),
     kind: 'execution_strategy', namespace: LOCAL_NOTES, publisher: actor, languages: ['und'],
     title: n.title, summary: n.strategy, intendedUses: [n.title], outOfScopeUses: [n.avoid],
-    knownLimitations: ['H0. Unverified local guidance.'], knownFailureModes: [n.avoid], task,
+    knownLimitations: ['H0. Unverified local guidance.', ...(prior?.task.acceptance.length
+      ? ['Strategy or prerequisites changed. Previous checks do not carry over. Review before approval.'] : [])],
+    knownFailureModes: [n.avoid], task,
     relations: [{ type: 'derived_from', target: toObjectRef(episode) }],
     claims: [{ claimId: id + '#guidance', type: 'strategy_works', mode: 'observational', statement: n.strategy,
       evidenceLevel: 'H0', scope, supportingEvidenceRefs: evidenceRefs, contradictingEvidenceRefs: [],

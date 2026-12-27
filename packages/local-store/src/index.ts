@@ -7,15 +7,19 @@ import {
   validateProtocolObject,
   type Digest,
   type ExperienceRevision,
+  type FeedbackEvent,
   type JsonRecord,
   type ObjectRef,
 } from '@aen/protocol'
 
 import { ftsText, localQuery } from './query.js'
-import { initNoteIndex, latestNote, noteIndexer, noteWarnings, supersededNote, RETESTED } from './note-history.js'
-export { noteStrategyKey, hasDeclaredCapabilities, LOCAL_NOTES, RETESTED } from './note-history.js'
+import {
+  hasAdversePeerFeedback, initNoteIndex, initPeerFeedbackIndex, latestNote,
+  noteIndexer, noteWarnings, supersededNote, RETESTED,
+} from './note-history.js'
+export { noteStrategyKey, noteKeyForRevision, hasDeclaredCapabilities, LOCAL_NOTES, RETESTED } from './note-history.js'
 
-const SCHEMA_VERSION = 5
+const SCHEMA_VERSION = 6
 
 export type ExperienceReviewState =
   | 'draft'
@@ -396,7 +400,7 @@ export class LocalEvidenceStore {
       // original validated objects once, atomically, using the live write path.
       this.#transaction(() => {
         const current = this.#db.prepare('PRAGMA user_version').get()?.user_version
-        if (current === 5) return
+        if (current === 5 || current === 6) return
         if (current !== 3 && current !== 4) throw new Error('unexpected schema version during search migration')
         this.#db.exec(`
           CREATE INDEX IF NOT EXISTS feedback_experience_idx
@@ -415,6 +419,16 @@ export class LocalEvidenceStore {
         }
         this.#db.exec('PRAGMA user_version = 5')
       })
+      version = 5
+    }
+    if (version === 5) {
+      this.#transaction(() => {
+        initPeerFeedbackIndex(this.#db)
+        this.#db.exec(`
+          CREATE TABLE IF NOT EXISTS local_peer_reads (ref_hash TEXT PRIMARY KEY);
+          PRAGMA user_version = 6;
+        `)
+      })
     }
   }
 
@@ -422,7 +436,8 @@ export class LocalEvidenceStore {
     this.#db.close()
   }
 
-  putBatch(batch: EvidenceImportBatch): StoredObjectSummary[] {
+  // Evaluate a conditional append under the same write lock as all its objects.
+  putBatch(batch: EvidenceImportBatch, shouldAppend?: () => boolean): StoredObjectSummary[] {
     const insertObject = this.#db.prepare(`
       INSERT INTO objects(digest, object_type, ref_id, revision, canonical_json, stored_at)
       VALUES (?, ?, ?, ?, ?, ?)
@@ -450,6 +465,7 @@ export class LocalEvidenceStore {
     const indexNote = noteIndexer(this.#db)
 
     return this.#transaction(() => {
+      if (shouldAppend && !shouldAppend()) return []
       if (batch.session !== undefined) {
         insertSession.run(
           batch.session.sessionDigest,
@@ -662,6 +678,31 @@ export class LocalEvidenceStore {
     }
   }
 
+  // A read fingerprint permits delayed local feedback only. No content or grant is retained.
+  rememberPeerRead(refHash: Digest) {
+    this.#db.prepare('INSERT OR IGNORE INTO local_peer_reads(ref_hash) VALUES (?)').run(refHash)
+  }
+
+  hasPeerRead(refHash: Digest) {
+    return !!this.#db.prepare('SELECT 1 FROM local_peer_reads WHERE ref_hash = ?').get(refHash)
+  }
+
+  feedbackById(...ids: string[]): FeedbackEvent[] {
+    if (!ids.length) return []
+    return this.#db.prepare(`
+      SELECT canonical_json FROM objects WHERE object_type = 'feedback'
+        AND ref_id IN (${ids.map(() => '?').join(',')})
+    `).all(...ids).map(row => JSON.parse(String(row.canonical_json)))
+  }
+
+  localFeedbackFor(digest: Digest): FeedbackEvent[] {
+    return this.#db.prepare(`
+      SELECT canonical_json FROM objects WHERE object_type = 'feedback'
+        AND json_extract(canonical_json, '$.experienceRef.digest') = ?
+        AND json_extract(canonical_json, '$.sharingScope') = 'local'
+    `).all(digest).map(row => JSON.parse(String(row.canonical_json)))
+  }
+
   /** Exact-revision lookup for existing callers. For revision history use localNoteWarnings. */
   hasAdverseLocalFeedback(ref: { digest: Digest; experienceId: string; revision: number }): boolean {
     return this.#db.prepare(`
@@ -683,16 +724,7 @@ export class LocalEvidenceStore {
   // A receiver's own rollback survives a fresh invitation or a title change.
   // Feedback sent by someone else has team scope and cannot trigger this veto.
   hasAdversePeerFeedback(strategyKey: Digest) {
-    return this.#db.prepare(`
-      SELECT 1 FROM objects WHERE object_type = 'feedback'
-        AND json_extract(canonical_json, '$.sharingScope') = 'local'
-        AND json_extract(canonical_json, '$.experienceRef.revision') = 1
-        AND json_extract(canonical_json, '$.experienceRef.experienceId') =
-          ? || substr(json_extract(canonical_json, '$.experienceRef.digest'), 8)
-        AND (json_extract(canonical_json, '$.decision') = 'rolled_back'
-          OR json_extract(canonical_json, '$.outcome') = 'harmful')
-      LIMIT 1
-    `).get('urn:aen:peer:' + strategyKey.slice(7) + ':') !== undefined
+    return hasAdversePeerFeedback(this.#db, strategyKey)
   }
 
   isSupersededNote(experience: ExperienceRevision) {

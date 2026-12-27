@@ -5,6 +5,7 @@ import { once } from 'node:events'
 import { execFileSync, spawn } from 'node:child_process'
 import { mkdtempSync, existsSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
+import { DatabaseSync } from 'node:sqlite'
 import { join } from 'node:path'
 import { Client } from '@modelcontextprotocol/sdk/client/index.js'
 import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js'
@@ -72,11 +73,11 @@ async function pair(t) {
     if (process.platform !== 'win32') assert.equal(statSync(invite).mode & 0o777, 0o600)
     return first.projection
   }
-  return { a,b,author,receiver,search,read,start,stop,digest,invite }
+  return { a,b,author,receiver,search,read,start,stop,digest,invite,connect,db }
 }
 
 test('one-hop recovery from a reviewed draft needs two permissions, confirmed capability and an actual host receipt', async t => {
-  const { a,b,author,receiver,search,read,start,stop,digest,invite } = await pair(t)
+  const { a,b,author,receiver,search,read,start,stop,digest,invite,connect,db } = await pair(t)
   assert.throws(() => a('share',digest,'--consent','--invite',invite))
   assert.equal(existsSync(invite),false)
   a('approve',digest)
@@ -149,17 +150,50 @@ test('one-hop recovery from a reviewed draft needs two permissions, confirmed ca
   assert.equal(a('outcomes',digest).measuredRuns,0)
   assert.equal(a('show',digest).claims[0].evidenceLevel,'H0')
   assert.deepEqual(b('list'),[])
-  await call(receiver,'experience_feedback',{...ref,decision:'rolled_back',outcome:'harmful'})
+  // Redelivery creates a fresh MCP timestamp, but cannot send another peer signal.
+  const repeated = await call(receiver,'experience_feedback',{
+    ...ref,decision:'adopted',outcome:'helpful',injectionObservation:receipt,measurement,shareOutcome:true,
+  })
+  assert.equal(repeated.feedbackDigest,ack.feedbackDigest)
+  assert.equal(repeated.duplicate,true)
+  await receiver.close()
+  // An upgraded v5 receiver retains its verified injection but has no new read fingerprint.
+  const legacy = new DatabaseSync(db('receiver'))
+  try {
+    legacy.exec('DROP TABLE local_peer_reads; DROP INDEX feedback_peer_strategy_idx; PRAGMA user_version = 5')
+  } finally { legacy.close() }
+  const offline = await connect('receiver')
+  const correction = { ...ref, decision:'rolled_back', outcome:'harmful',
+    measurement:{runId:measurement.runId,after:false} }
+  const rollback = await call(offline,'experience_feedback',correction)
+  assert.equal(rollback.delivery,'local')
+  assert.notEqual(rollback.feedbackDigest,ack.feedbackDigest)
+  const retry = await call(offline,'experience_feedback',correction)
+  assert.equal(retry.feedbackDigest,rollback.feedbackDigest)
+  assert.equal(retry.duplicate,true)
+  const final = b('outcomes',ref.digest)
+  assert.equal(final.feedback,2)
+  assert.equal(final.rolledBack,1)
+  assert.equal(final.injected,1)
+  assert.equal(final.initialSummary.corrected,1)
+  assert.equal(final.summary.corrected,0)
+  assert.equal(final.summary.unchangedFail,1)
+  assert.equal(final.summary.rollbacks,1)
+  assert.equal(final.summary.observedCost,2)
+  assert.equal(final.measuredRuns,1)
+  assert.equal(final.duplicateRuns,0)
+  const reopened = await connect('receiver','--peer',invite)
   assert.equal(a('outcomes',digest).peerFeedback,1)
-  assert.equal((await search()).route,'blocked')
-  await assert.rejects(read(ref))
+  const searchAgain = () => call(reopened,'experience_search',{ ...task,allowPeer:true })
+  assert.equal((await searchAgain()).route,'blocked')
+  await assert.rejects(reopened.readResource({uri:resource(ref,'recipe')}))
   await stop()
   const { conditions, checks, ...same } = preview
   const edited = await call(author,'experience_draft',{...same,title:'提交超时后查询状态'})
   a('approve',edited.digest)
   const revised = await start(edited.digest)
   assert.notEqual(revised.digest,ref.digest)
-  assert.equal((await search()).route,'blocked')
+  assert.equal((await searchAgain()).route,'blocked')
 })
 
 test('a rejected, replaced, expired or offline grant cannot serve cached lessons, and local matches stay available', async t => {
@@ -195,4 +229,41 @@ test('a rejected, replaced, expired or offline grant cannot serve cached lessons
   b('approve',local)
   assert.equal((await search()).route,'local')
   assert.equal((await search()).cards[0].digest,local)
+})
+
+test('a past peer read permits only exact local adverse follow-up, without granting access', async t => {
+  const { a,b,digest,receiver,search,read,start,stop,connect,invite,db } = await pair(t)
+  a('approve',digest)
+  const ref = await start()
+  await search()
+  const other = await connect('receiver','--peer',invite)
+  const rollback = { ...ref,decision:'rolled_back',outcome:'harmful' }
+  const denied = async args => assert.equal((await other.callTool({
+    name:'experience_feedback',arguments:{...rollback,...args},
+  })).isError,true)
+  await denied({}) // A search hit alone leaves no persisted receipt.
+  await read(ref)
+  await receiver.close()
+  await denied({revision:2})
+  await denied({experienceId:ref.experienceId+'-forged'})
+  await denied({digest:'sha256:'+'0'.repeat(64)})
+  await denied({decision:'viewed',outcome:'helpful'})
+  await denied({shareOutcome:true})
+  await assert.rejects(other.readResource({uri:resource(ref,'recipe')}))
+  assert.equal(a('outcomes').peerFeedback,0)
+  assert.equal(b('outcomes').feedback,0)
+  const sqlite = new DatabaseSync(db('receiver'),{readOnly:true})
+  try {
+    const rows = sqlite.prepare('SELECT * FROM local_peer_reads').all()
+    assert.equal(rows.length,1)
+    assert.deepEqual(Object.keys(rows[0]),['ref_hash'])
+    assert.match(rows[0].ref_hash,/^sha256:[a-f0-9]{64}$/)
+    assert.equal(sqlite.prepare('SELECT COUNT(*) AS n FROM objects').get().n,0)
+  } finally { sqlite.close() }
+  await stop()
+  const local = await connect('receiver')
+  assert.equal((await call(local,'experience_feedback',rollback)).delivery,'local')
+  assert.equal(b('outcomes').rolledBack,1)
+  assert.equal(b('outcomes').measuredRuns,0)
+  await assert.rejects(local.readResource({uri:resource(ref,'recipe')}))
 })

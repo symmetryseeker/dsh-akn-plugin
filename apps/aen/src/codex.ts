@@ -6,11 +6,11 @@ import { LocalStoreExperienceSource } from '@aen/client'
 import { canonicalJson, sha256, type ExperienceRevision, type FeedbackEvent, type SearchRequest } from '@aen/protocol'
 import { ABS_PROFILES } from '@aen/evaluation'
 import { createAenMcpServer } from '../../mcp/src/server.js'
-import { note, recordNote } from './notes.js'
+import { draftInput, recordNote } from './notes.js'
 import { defaultStore } from './paths.js'
 import { registerLearnTool } from './learn.js'
 import { PeerReader } from './peer.js'
-import { saveFeedback } from './outcomes.js'
+import { hasPriorInjection, saveFeedback } from './outcomes.js'
 
 // No network or automatic learning unless configured by the operator.
 const options = new Command().name('aen-codex').option('--store <file>', 'Private SQLite store',defaultStore)
@@ -64,7 +64,18 @@ const server = createAenMcpServer({
     await local.feedback(event)
   },
   async recordFeedback(event, share, injection) {
-    if (peer && event.experienceRef.experienceId.startsWith('urn:aen:peer:')) return peer.feedback(event, share, injection)
+    const ref = event.experienceRef
+    const fromPeer = ref.experienceId.startsWith('urn:aen:peer:')
+    // A negative follow-up can outlive its invitation, process or approval.
+    // Historical evidence grants no read, new injection or outbound permission.
+    if (!share && !injection && (event.decision === 'rolled_back' || event.outcome === 'harmful') &&
+        ((fromPeer && store.hasPeerRead(sha256(canonicalJson(ref)))) || hasPriorInjection(store, event))) {
+      return { ...saveFeedback(store, event), delivery: 'local' }
+    }
+    if (fromPeer) {
+      if (!peer) throw new Error('No authorized peer match')
+      return peer.feedback(event, share, injection)
+    }
     if (share) throw new Error('A local note has no peer recipient')
     await validateLocal(event)
     if (injection) {
@@ -75,15 +86,14 @@ const server = createAenMcpServer({
         throw new Error('Receipt differs from the local note')
       }
     }
-    saveFeedback(store, event, injection)
-    return 'local'
+    return { ...saveFeedback(store, event, injection), delivery: 'local' }
   },
 }, { localNotes: true, peer: !!peer })
 if (options.learn) registerLearnTool(server, store)
 server.registerTool('experience_draft', {
   title: 'Save a private AEN draft',
-  description: 'Only when explicitly asked to remember a reusable lesson. Write a short de-identified H0 note for operator review. Never copy a prompt, path, identifier, credential, source text or transcript. No publication or automatic approval. Families: ' + ABS_PROFILES.map(p => p[1]).join(', '),
-  inputSchema: note.shape,
+  description: 'Only when explicitly asked to remember a reusable lesson. Write a short de-identified H0 note for operator review. Supply family, title, strategy and avoid. To edit only title or tags, supply supersedes and just those changes. Never copy a prompt, path, identifier, credential, source text or transcript. No publication or automatic approval. Families: ' + ABS_PROFILES.map(p => p[1]).join(', '),
+  inputSchema: draftInput,
 }, async input => ({
   content: [{ type: 'text', text: JSON.stringify({ digest: recordNote(store,input), requiresLocalReview: true }) }],
 }))

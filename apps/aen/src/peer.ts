@@ -134,6 +134,7 @@ export class PeerReader {
       throw new Error('Peer permission or lesson no longer available')
     }
     const sections = Object.fromEntries(names.map(k => [k,current.sections[k]]))
+    if (names.length) this.store.rememberPeerRead(sha256(canonicalJson(ref)))
     for (const key of names) access.read.set(key, sha256(canonicalJson(sections[key])))
     return { experienceRef: ref, sections, provenance: {
       source: 'peer', untrusted: true, contentDigest: sha256(canonicalJson(sections)),
@@ -148,13 +149,13 @@ export class PeerReader {
       throw new Error('Receipt does not match the peer sections read')
     }
     if (share && !read.size) throw new Error('Read the peer lesson before returning an outcome')
-    saveFeedback(this.store, event, injection)
-    if (!share) return 'local'
+    const saved = saveFeedback(this.store, event, injection)
+    if (!share || saved.duplicate) return { ...saved, delivery: 'local' }
     try {
       const result = await exchange(this.file, '/feedback', canonicalJson({
         outcome: event.outcome ?? 'unknown', rolledBack: event.decision === 'rolled_back',
       }), ref.digest)
-      return (result.value as JsonRecord)?.accepted === true ? 'peer' : 'unavailable'
-    } catch (error) { return failure(error) }
+      return { ...saved, delivery: (result.value as JsonRecord)?.accepted === true ? 'peer' : 'unavailable' }
+    } catch (error) { return { ...saved, delivery: failure(error) } }
   }
 }

@@ -315,6 +315,8 @@ MCP 用 `query` 和可选的 `abstractIntent`。两路分别查找原词、分�
 
 只改标题或标签会产生同一经验的下一修订，保留历史回滚或有害反馈。自动关联时要求任务族、策略、停止条件、风险和能力集合一致。实质修改时请通过 CLI 的 `--supersedes` 或 `experience_draft` 的 `supersedes` 字段明确给出当前最新修订摘要。系统不会根据文本相似度猜测跨策略关系。
 
+只改元数据时，`updated.json` 可以只写 `{"title":"提交超时后核对处理结果"}`。用 MCP 时把最新摘要放在同一对象的 `supersedes` 字段里。省略 `tags` 会保留原标签，传 `[]` 可清空。原始证据引用、触发条件和核验项随修订保留，分享预览也会保留这些条件和检查。实质修改策略、停止条件、风险或能力要求须提交完整表单，并重新审核适用的检查项。旧版本中已经丢失的字段不会自动恢复。
+
 ```powershell
 # 从 list 复制最新摘要，编辑本地副本后创建待审修订
 node dist/aen.js list
@@ -325,9 +327,9 @@ node dist/aen.js approve $next
 
 新版获批前，Codex 继续使用此前获批的版本。批准新版后，旧版停止推荐和资源读取，历史仍可通过 CLI 查看。撤回新版不会恢复旧版。
 
-同策略的回滚告警不能靠重新批准、改标题或改标签解除。若关联的策略或适用条件确有变更，`list` 可能显示 `local-retest-required`。操作者实际复测通过后可用 `node dist/aen.js approve $next --retested` 确认。该标记仅记录本地人工确认，不运行测试，也不提高 H0 证据等级。新反馈仍会触发复核。
+接收方自己的回滚和有害反馈对私人笔记与同伴分享双向生效。相同策略不能靠重新批准、改标题或改标签解除告警。他人发回的团队反馈只单独计数。若关联的策略或适用条件确有变更，`list` 可能显示 `local-retest-required`。操作者实际复测通过后可用 `node dist/aen.js approve $next --retested` 确认。该标记仅记录本地人工确认，不运行测试，也不提高 H0 证据等级。新反馈仍会触发复核。
 
-**升级提醒**　首次打开 v3 或 v4 SQLite 库时会自动升级至 v5，重建检索索引和策略关联索引。原始对象、摘要和审批记录保持不变。旧客户端无法打开 v5 库，升级前请关闭相关进程并备份本地库。
+**升级提醒**　升级前请关闭相关进程并备份本地 SQLite 库。新版首次打开 v3 至 v5 库时会自动升级至 v6，建立同伴负反馈索引和读取记录表。原始对象、摘要和审批记录保持不变。旧客户端无法打开 v6 库。
 
 ## 两个 Agent 复用同一条经验
 
@@ -378,6 +380,10 @@ node dist/aen.js --store $a share $digest --consent --invite .aen/peer.json --tt
 ### 区分读取、采用和结果
 
 `experience_feedback` 的 `adopted` 要求宿主提供相同修订的 `injectionObservation`。只读资源不计采用。可选的 `measurement` 记录每次任务的随机 UUID `runId`、独立基线验收 `before`、复用后验收 `after`、同一单位的额外成本 `extraCost` 和 `rolledBack`。缺失项保持未知。明确回滚用 `decision=rolled_back`。
+
+- 同一任务后续回滚时，沿用原始 `experienceId`、`revision`、`digest` 和 `measurement.runId`，填写最终验收 `after`。缺少最终验收时结果为未知。若补报 `extraCost`，请填该任务的累计成本，省略则保留先前的数值。不能改写原基线。
+- 每次任务可记录一次初报和一次最终回滚。重复提交相同测量会返回原 `feedbackDigest` 和 `duplicate=true`，不会再次向同伴发送。报告按任务去重，`summary` 反映最终结果，有后续回滚时另给出 `initialSummary` 供对照。未带 `measurement` 的回滚会触发本地警告，仅计入反馈事件，无法归到某次测量。
+- 成功读取同伴内容时，本机只为这次读取保存修订引用的摘要，不保存分享正文、查询或邀请凭据。重启或离线时可据此补报本地回滚或有害结果，无需重新搜索或配置 `--peer`。从旧库升级时也可使用已有的有效注入回执。历史记录不授予读取或回传权限。
 
 ```powershell
 node dist/aen.js --store .aen/receiver.sqlite outcomes

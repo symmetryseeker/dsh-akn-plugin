@@ -1,7 +1,7 @@
 import { summarizeReuseOutcomes } from '@aen/client'
 import type { LocalEvidenceStore } from '@aen/local-store'
 import {
-  finalizeProtocolObject, sha256, validateProtocolObject,
+  canonicalJson, finalizeProtocolObject, sha256, validateProtocolObject,
   type ContextInjectionObservation, type Digest, type FeedbackEvent,
 } from '@aen/protocol'
 import { z } from 'zod'
@@ -25,8 +25,10 @@ function assertLocal(event: FeedbackEvent) {
   }
 }
 
-function measurementId(runId: string) {
-  return `urn:aen:feedback:run:${sha256(runId.toLowerCase()).slice(7)}`
+// One immutable initial report and at most one terminal rollback per task.
+// The original ID remains readable for all v5 events, including standalone rollbacks.
+function measurementId(runId: string, rollback = false) {
+  return `urn:aen:feedback:run:${sha256(runId.toLowerCase()).slice(7)}${rollback ? ':rollback' : ''}`
 }
 
 function normalize(event: FeedbackEvent, input: unknown): Measurement {
@@ -46,7 +48,7 @@ export function withMeasurement(event: FeedbackEvent, measurement?: Measurement)
   const { digest, ...draft } = event
   return finalizeProtocolObject<FeedbackEvent>({
     ...draft,
-    feedbackId: measurementId(row.runId),
+    feedbackId: measurementId(row.runId, row.rolledBack),
     extensions: { ...event.extensions, [measurementKey]: row },
   })
 }
@@ -69,7 +71,45 @@ function matches(event: FeedbackEvent, observation: ContextInjectionObservation)
     (injectedSections.length > 0 || (observation.actualTokens ?? 0) === 0)
 }
 
-export function saveFeedback(store: LocalEvidenceStore, event: FeedbackEvent, injection?: ContextInjectionObservation): void {
+type MeasuredEvent = { event: FeedbackEvent, row: Measurement }
+
+function sameRevision(a: FeedbackEvent, b: FeedbackEvent) {
+  return canonicalJson(a.experienceRef) === canonicalJson(b.experienceRef)
+}
+
+function follows(initial: MeasuredEvent, rollback: MeasuredEvent) {
+  return !initial.row.rolledBack && rollback.row.rolledBack &&
+    rollback.event.feedbackId === measurementId(initial.row.runId, true) &&
+    sameRevision(initial.event, rollback.event) &&
+    (initial.row.before === undefined || rollback.row.before === undefined ||
+      initial.row.before === rollback.row.before)
+}
+
+// MCP assigns a fresh timestamp even to a retry. Compare the immutable payload
+// and return the original digest so callers never get a pointer to a discarded event.
+function payload({ createdAt, digest, feedbackId, ...rest }: FeedbackEvent) {
+  return canonicalJson(rest)
+}
+
+function priorDelivery(store: LocalEvidenceStore, current: MeasuredEvent) {
+  const id = measurementId(current.row.runId)
+  const history = store.feedbackById(id, id + ':rollback')
+  let prior: Digest | undefined
+  for (const event of history) {
+    const row = readMeasurement(event)
+    if (!row) throw new Error('Invalid stored measurement')
+    if (Boolean(row.rolledBack) === Boolean(current.row.rolledBack)) {
+      if (prior || payload(current.event) !== payload(event)) throw new Error('Duplicate measurement runId')
+      prior = event.digest
+    } else if (!follows({ event, row }, current) && !follows(current, { event, row })) {
+      throw new Error('Duplicate measurement runId')
+    }
+  }
+  if (!prior && history.length && !current.row.rolledBack) throw new Error('Cannot reopen a rolled-back run')
+  return prior
+}
+
+export function saveFeedback(store: LocalEvidenceStore, event: FeedbackEvent, injection?: ContextInjectionObservation) {
   assertLocal(event)
   const links = markers(event)
   if (injection === undefined) {
@@ -78,17 +118,17 @@ export function saveFeedback(store: LocalEvidenceStore, event: FeedbackEvent, in
       (event.decision === 'adopted' && !injection.injectedSections.length)) {
     throw new Error('Invalid or mismatched injection observation')
   }
-  const input = event.extensions?.[measurementKey]
-  if (input !== undefined) {
-    const row = normalize(event, input)
-    if (event.feedbackId !== measurementId(row.runId)) throw new Error('Invalid measurement identity')
-    const existing = store.inspect(event.feedbackId)
-    if (existing && existing.summary.digest !== event.digest) throw new Error('Duplicate measurement runId')
-  }
+  const row = readMeasurement(event)
+  if (event.extensions?.[measurementKey] !== undefined && !row) throw new Error('Invalid measurement identity')
+  let prior: Digest | undefined
   store.putBatch({ objects: [
     ...(injection ? [{ object: injection, role: 'local_context_injection' }] : []),
     { object: event, role: 'local_consumer_feedback' },
-  ] })
+  ] }, () => {
+    if (row) prior = priorDelivery(store, { event, row })
+    return !prior
+  })
+  return { feedbackDigest: prior ?? event.digest, ...(prior && { duplicate: true }) }
 }
 
 function injectedReceipt(store: LocalEvidenceStore, event: FeedbackEvent) {
@@ -100,12 +140,20 @@ function injectedReceipt(store: LocalEvidenceStore, event: FeedbackEvent) {
   if (receipt && receipt.digest === digest && matches(event, receipt) && receipt.injectedSections.length) return digest
 }
 
+// Stores upgraded from v5 have no read fingerprints. A verified historical
+// injection for this exact revision is sufficient for a local adverse report.
+export function hasPriorInjection(store: LocalEvidenceStore, event: FeedbackEvent) {
+  return store.localFeedbackFor(event.experienceRef.digest).some(previous =>
+    sameRevision(event, previous) && injectedReceipt(store, previous))
+}
+
 function readMeasurement(event: FeedbackEvent) {
   const input = event.extensions?.[measurementKey]
   if (event.sharingScope !== 'local' || input === undefined) return
   try {
     const row = normalize(event, input)
-    if (event.feedbackId === measurementId(row.runId)) return row
+    if (event.feedbackId === measurementId(row.runId) ||
+        (row.rolledBack && event.feedbackId === measurementId(row.runId, true))) return row
   } catch {
     // An invalid extension on an imported event cannot suppress a rollback.
     return
@@ -121,19 +169,17 @@ export function reuseReport(store: LocalEvidenceStore, digest?: string) {
     peerFeedback: 0, peerHelpful: 0, peerHarmful: 0, peerRolledBack: 0,
   }
   const receipts = new Set<string>()
-  const runs = new Map<string, Measurement>()
-  const seen = new Set<string>()
-  const duplicates = new Set<string>()
+  const runs = new Map<string, MeasuredEvent[]>()
   for (const ref of store.listObjects('feedback')) {
     const event = store.getByDigest(ref.digest) as FeedbackEvent
     const included = digest === undefined || event.experienceRef.digest === digest
-    // Parallel writers and imports can bypass the pre-write uniqueness check.
-    // A conflict across revisions must also be excluded in a filtered report.
+    // Group before filtering so an imported conflict on another revision cannot
+    // silently turn into a valid measurement in a digest-scoped report.
     const row = readMeasurement(event)
     if (row) {
-      if (seen.has(row.runId) && (included || runs.has(row.runId))) duplicates.add(row.runId)
-      seen.add(row.runId)
-      if (included) runs.set(row.runId, row)
+      const history = runs.get(row.runId) ?? []
+      history.push({ event, row })
+      runs.set(row.runId, history)
     }
     if (!included) continue
     if (event.sharingScope === 'team') {
@@ -154,9 +200,33 @@ export function reuseReport(store: LocalEvidenceStore, digest?: string) {
       if (receipt) counts.adoptedWithInjection++
     }
   }
-  for (const id of duplicates) runs.delete(id)
+  const initial: Measurement[] = []
+  const final: Measurement[] = []
+  let duplicateRuns = 0
+  let amended = false
+  for (const history of runs.values()) {
+    if (digest && !history.some(item => item.event.experienceRef.digest === digest)) continue
+    if (history.length === 1) {
+      initial.push(history[0]!.row)
+      final.push(history[0]!.row)
+      continue
+    }
+    const first = history.find(item => !item.row.rolledBack)
+    const last = history.find(item => item.row.rolledBack)
+    if (history.length !== 2 || !first || !last || !follows(first, last)) {
+      duplicateRuns++
+      continue
+    }
+    amended = true
+    initial.push(first.row)
+    // A rollback supersedes the original result. Missing final acceptance stays
+    // unknown. Costs are cumulative host totals, never charged once per event.
+    const { after, ...baseline } = first.row
+    final.push({ ...baseline, ...last.row })
+  }
   return {
-    ...counts, injected: receipts.size, measuredRuns: runs.size, duplicateRuns: duplicates.size,
-    summary: summarizeReuseOutcomes([...runs.values()]),
+    ...counts, injected: receipts.size, measuredRuns: final.length, duplicateRuns,
+    ...(amended && { initialSummary: summarizeReuseOutcomes(initial) }),
+    summary: summarizeReuseOutcomes(final),
   }
 }

@@ -32,7 +32,8 @@ export interface TaskSearchResult {
 
 export interface McpExperienceBackend extends ExperienceSource {
   searchTask?(request: SearchRequest, options: TaskSearchOptions): Promise<TaskSearchResult>
-  recordFeedback?(event: FeedbackEvent, share: boolean, observation?: ContextInjectionObservation): Promise<string>
+  recordFeedback?(event: FeedbackEvent, share: boolean, observation?: ContextInjectionObservation):
+    Promise<{ feedbackDigest: string, delivery: string, duplicate?: boolean }>
   resolveRevision(experienceId: string, revision: number): Promise<ExperienceRevisionRef>
   readObject(digest: string): Promise<JsonRecord>
 }
@@ -143,7 +144,7 @@ export function createAenMcpServer(backend: McpExperienceBackend, options: { loc
       outcome: z.enum(['helpful', 'neutral', 'harmful', 'unknown']).optional(),
       reasonCodes: z.array(z.string().max(120)).max(20).optional(),
       injectionObservation: z.record(z.string(), z.unknown()).optional(),
-      ...(options.localNotes && { measurement: measurementSchema.optional().describe('Optional host measurements for one run. No task text. Use a fresh random UUID per run.') }),
+      ...(options.localNotes && { measurement: measurementSchema.optional().describe('Use a fresh UUID per task. For a later rollback use the same runId and revision, final acceptance if known, and cumulative cost. No task text.') }),
       ...(options.peer && { shareOutcome: z.boolean().optional().describe('With explicit permission, send only the coarse outcome and rollback flag back to the peer after reading.') }),
     },
   }, async (args) => {
@@ -167,11 +168,11 @@ export function createAenMcpServer(backend: McpExperienceBackend, options: { loc
       ...(injectionObservation === undefined ? {} : { injectionObservation }),
       sharingScope: 'local',
     }), args.measurement)
-    const delivery = backend.recordFeedback
+    const receipt = backend.recordFeedback
       ? await backend.recordFeedback(event, args.shareOutcome === true, injectionObservation)
-      : await backend.feedback(event).then(() => 'local')
+      : await backend.feedback(event).then(() => ({ delivery: 'local', feedbackDigest: event.digest }))
     return {
-      content: [{ type: 'text', text: canonicalJson({ accepted: true, feedbackDigest: event.digest, changesEvidenceLevel: false, delivery }) }],
+      content: [{ type: 'text', text: canonicalJson({ accepted: true, changesEvidenceLevel: false, ...receipt }) }],
       _meta: { untrusted: false, provenance: 'aen.local_client' },
     }
   })
