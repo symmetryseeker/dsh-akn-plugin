@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="606" viewBox="0 0 1140 606" role="img" aria-labelledby="title desc">
+<title id="title">四项预注册检验均未达到双任务门槛</title>
+<desc id="desc">两种任务上混合加权的平均效用高于偏好反馈，过期回退方向不一，自适应切换均落后于固定窗口和本地。</desc>
+<rect width="1140" height="606" rx="18" fill="#f8fbfd"/>
+<g font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="32" y="49" font-size="31" fill="#102d44" font-weight="700" text-anchor="start">核对预算相同，什么能改善选邻？</text>
+<text x="32" y="85" font-size="18" fill="#486178" font-weight="400" text-anchor="start">受损来源轮换  /  每节点每期仅核对 4 条探针  /  横条为两策略的平均效用差，右列为严格胜出次数</text>
+<rect x="24" y="110" width="1092" height="55" rx="8" fill="#e9f1f7"/>
+<text x="40" y="145" font-size="19" fill="#102d44" font-weight="600" text-anchor="start">实验组 − 对照组</text>
+<text x="350" y="145" font-size="19" fill="#102d44" font-weight="600" text-anchor="start">BANKING77  ·  2,048</text>
+<text x="705" y="145" font-size="16" fill="#486178" font-weight="600" text-anchor="end">胜出</text>
+<line x1="486" y1="172" x2="486" y2="478" stroke="#486178" stroke-width="1"/>
+<text x="486" y="188" font-size="13" fill="#486178" font-weight="500" text-anchor="middle">0</text>
+<text x="740" y="145" font-size="19" fill="#102d44" font-weight="600" text-anchor="start">UCI Letter  ·  4,000</text>
+<text x="1095" y="145" font-size="16" fill="#486178" font-weight="600" text-anchor="end">胜出</text>
+<line x1="876" y1="172" x2="876" y2="478" stroke="#486178" stroke-width="1"/>
+<text x="876" y="188" font-size="13" fill="#486178" font-weight="500" text-anchor="middle">0</text>
+<text x="40" y="223" font-size="19" fill="#102d44" font-weight="600" text-anchor="start">18   混合加权 − 偏好反馈</text>
+<line x1="32" y1="255" x2="1108" y2="255" stroke="#d3dfe7" stroke-width="1"/>
+<line x1="486" y1="217" x2="555.884375" y2="217" stroke="#00755f" stroke-width="14"/>
+<text x="564.884375" y="223" font-size="17" fill="#00755f" font-weight="600" text-anchor="start">+13.06</text>
+<text x="705" y="223" font-size="17" fill="#102d44" font-weight="600" text-anchor="end">29 / 40</text>
+<line x1="876" y1="217" x2="923.784" y2="217" stroke="#00755f" stroke-width="14"/>
+<text x="932.784" y="223" font-size="17" fill="#00755f" font-weight="600" text-anchor="start">+49.78</text>
+<text x="1095" y="223" font-size="17" fill="#102d44" font-weight="600" text-anchor="end">33 / 40</text>
+<text x="40" y="299" font-size="19" fill="#102d44" font-weight="600" text-anchor="start">19   严格时效 − 固定窗口</text>
+<line x1="32" y1="331" x2="1108" y2="331" stroke="#d3dfe7" stroke-width="1"/>
+<line x1="486" y1="293" x2="536.95875" y2="293" stroke="#00755f" stroke-width="14"/>
+<text x="545.95875" y="299" font-size="17" fill="#00755f" font-weight="600" text-anchor="start">+9.53</text>
+<text x="705" y="299" font-size="17" fill="#102d44" font-weight="600" text-anchor="end">26 / 40</text>
+<line x1="876" y1="293" x2="867.3" y2="293" stroke="#b33f29" stroke-width="14"/>
+<text x="858.3" y="299" font-size="17" fill="#b33f29" font-weight="600" text-anchor="end">-9.06</text>
+<text x="1095" y="299" font-size="17" fill="#102d44" font-weight="600" text-anchor="end">14 / 40</text>
+<text x="40" y="375" font-size="19" fill="#102d44" font-weight="600" text-anchor="start">20   动态切换 − 固定窗口</text>
+<line x1="32" y1="407" x2="1108" y2="407" stroke="#d3dfe7" stroke-width="1"/>
+<line x1="486" y1="369" x2="410.69875" y2="369" stroke="#b33f29" stroke-width="14"/>
+<text x="401.69875" y="375" font-size="17" fill="#b33f29" font-weight="600" text-anchor="end">-14.08</text>
+<text x="705" y="375" font-size="17" fill="#102d44" font-weight="600" text-anchor="end">11 / 40</text>
+<line x1="876" y1="369" x2="799.86" y2="369" stroke="#b33f29" stroke-width="14"/>
+<text x="790.86" y="375" font-size="17" fill="#b33f29" font-weight="600" text-anchor="end">-79.31</text>
+<text x="1095" y="375" font-size="17" fill="#102d44" font-weight="600" text-anchor="end">1 / 40</text>
+<text x="40" y="451" font-size="19" fill="#102d44" font-weight="600" text-anchor="start">21   动态切换 − 仅本地</text>
+<line x1="486" y1="445" x2="414.778125" y2="445" stroke="#b33f29" stroke-width="14"/>
+<text x="405.778125" y="451" font-size="17" fill="#b33f29" font-weight="600" text-anchor="end">-13.31</text>
+<text x="705" y="451" font-size="17" fill="#102d44" font-weight="600" text-anchor="end">13 / 40</text>
+<line x1="876" y1="445" x2="860.412" y2="445" stroke="#b33f29" stroke-width="14"/>
+<text x="851.412" y="451" font-size="17" fill="#b33f29" font-weight="600" text-anchor="end">-16.24</text>
+<text x="1095" y="451" font-size="17" fill="#102d44" font-weight="600" text-anchor="end">15 / 40</text>
+<line x1="32" y1="489" x2="1108" y2="489" stroke="#d3dfe7" stroke-width="1"/>
+<text x="32" y="526" font-size="18" fill="#102d44" font-weight="600" text-anchor="start">四项均未通过双任务门槛。两项任务都须均差为正、至少赢 32 次，且实验组相对本地的平均效用为正。</text>
+<text x="32" y="561" font-size="16" fill="#486178" font-weight="400" text-anchor="start">第 18 项延迟一期，其余为一或三期随机到达。每次纠正得 1 分，每次退步扣 1.5 分。未扣访问成本。</text>
+<text x="32" y="588" font-size="16" fill="#486178" font-weight="400" text-anchor="start">两列使用各自的分值刻度。40 次共用同一批请求，改变抽样和错标，不能当作 40 个独立数据集。</text>
+</g></svg>

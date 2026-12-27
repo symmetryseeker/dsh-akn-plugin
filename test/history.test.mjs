@@ -1,8 +1,31 @@
 import {test} from 'node:test'
+import {estimateAuditTotal,deliveredPeriods} from '../packages/client/src/audit.ts'
 import assert from 'node:assert/strict'
 import {createEpisodeIndex,compareHits} from '../packages/client/src/history.ts'
 import {build} from '../scripts/studies/chronicle/route.mjs'
 import {cleanLessons,parseLetters,datasets} from '../scripts/studies/chronicle/common.mjs'
+
+test('a random two of six exactly recover the fixed-peer total in expectation',()=>{
+  const pool=[1,-1.5,1,-1.5,0,0]
+  let sum=0
+  for(let i=0;i<6;i++)for(let j=i+1;j<6;j++)
+    sum+=estimateAuditTotal([1,1],[pool[i],pool[j]],8)
+  assert.equal(sum,15)
+  assert.equal(estimateAuditTotal([1,-1.5],[],2),-.5)
+  for(const args of [[[],[],1],[[],[1,2],1],[[1],[],0],[[],[Infinity],2],[[],[0],1.5]])
+    assert.throws(()=>estimateAuditTotal(...args))
+})
+
+test('reordered, tied and late deliveries obey the as-of boundary',()=>{
+  const times=[3,2,3,6]
+  assert.deepEqual(deliveredPeriods(times,3,'arrival'),[0,2])
+  assert.deepEqual(deliveredPeriods(times,3,'recent'),[1,2])
+  assert.deepEqual(deliveredPeriods(times,3,'prefix'),[0,1,2])
+  assert.deepEqual(deliveredPeriods(times,5,'ttl'),[])
+  assert.deepEqual(deliveredPeriods(times,2,'ttl'),[1])
+  for(const args of [[[0],1,'recent'],[[2],2,'bad'],[[2],1,'prefix',0]])
+    assert.throws(()=>deliveredPeriods(...args))
+})
 
 const rows=[
   {key:'b',source:'1',terms:['ice','ice','water']},
