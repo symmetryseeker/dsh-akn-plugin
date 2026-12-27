@@ -1,0 +1,2662 @@
+{
+  "primary": {
+    "n": 1024,
+    "correct": 845,
+    "invalid": 24,
+    "gains": 7,
+    "losses": 6,
+    "net": 1,
+    "pp": 0.0977,
+    "control": "self",
+    "arm": "governed",
+    "blocks": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        -5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "interval": [
+      -1.172,
+      1.172
+    ],
+    "p": 1.0
+  },
+  "all": {
+    "none": {
+      "n": 1024,
+      "correct": 834,
+      "invalid": 24,
+      "gains": 53,
+      "losses": 63,
+      "net": -10,
+      "pp": -0.9766
+    },
+    "self": {
+      "n": 1024,
+      "correct": 844,
+      "invalid": 24,
+      "gains": 0,
+      "losses": 0,
+      "net": 0,
+      "pp": 0.0
+    },
+    "peer": {
+      "n": 1024,
+      "correct": 823,
+      "invalid": 32,
+      "gains": 41,
+      "losses": 62,
+      "net": -21,
+      "pp": -2.0508
+    },
+    "governed": {
+      "n": 1024,
+      "correct": 845,
+      "invalid": 24,
+      "gains": 7,
+      "losses": 6,
+      "net": 1,
+      "pp": 0.0977
+    },
+    "vote": {
+      "n": 1024,
+      "correct": 961,
+      "invalid": 3,
+      "gains": 123,
+      "losses": 6,
+      "net": 117,
+      "pp": 11.4258
+    },
+    "expert": {
+      "n": 1024,
+      "correct": 944,
+      "invalid": 32,
+      "gains": 137,
+      "losses": 37,
+      "net": 100,
+      "pp": 9.7656
+    },
+    "team": {
+      "n": 1024,
+      "correct": 944,
+      "invalid": 10,
+      "gains": 100,
+      "losses": 0,
+      "net": 100,
+      "pp": 9.7656
+    },
+    "vote3": {
+      "n": 768,
+      "correct": 691,
+      "invalid": 2,
+      "gains": 91,
+      "losses": 8,
+      "net": 83,
+      "pp": 10.8073
+    },
+    "team3": {
+      "n": 768,
+      "correct": 685,
+      "invalid": 10,
+      "gains": 80,
+      "losses": 3,
+      "net": 77,
+      "pp": 10.026
+    }
+  },
+  "nodes": {
+    "0": {
+      "none": {
+        "n": 256,
+        "correct": 157,
+        "invalid": 16,
+        "gains": 23,
+        "losses": 38,
+        "net": -15,
+        "pp": -5.8594
+      },
+      "self": {
+        "n": 256,
+        "correct": 172,
+        "invalid": 8,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "peer": {
+        "n": 256,
+        "correct": 171,
+        "invalid": 16,
+        "gains": 22,
+        "losses": 23,
+        "net": -1,
+        "pp": -0.3906
+      },
+      "governed": {
+        "n": 256,
+        "correct": 173,
+        "invalid": 8,
+        "gains": 7,
+        "losses": 6,
+        "net": 1,
+        "pp": 0.3906
+      },
+      "vote": {
+        "n": 256,
+        "correct": 239,
+        "invalid": 1,
+        "gains": 67,
+        "losses": 0,
+        "net": 67,
+        "pp": 26.1719
+      },
+      "expert": {
+        "n": 256,
+        "correct": 236,
+        "invalid": 8,
+        "gains": 72,
+        "losses": 8,
+        "net": 64,
+        "pp": 25.0
+      },
+      "team": {
+        "n": 256,
+        "correct": 233,
+        "invalid": 2,
+        "gains": 61,
+        "losses": 0,
+        "net": 61,
+        "pp": 23.8281
+      },
+      "vote3": {
+        "n": 256,
+        "correct": 228,
+        "invalid": 2,
+        "gains": 59,
+        "losses": 3,
+        "net": 56,
+        "pp": 21.875
+      },
+      "team3": {
+        "n": 256,
+        "correct": 228,
+        "invalid": 2,
+        "gains": 59,
+        "losses": 3,
+        "net": 56,
+        "pp": 21.875
+      }
+    },
+    "1": {
+      "none": {
+        "n": 256,
+        "correct": 201,
+        "invalid": 0,
+        "gains": 5,
+        "losses": 11,
+        "net": -6,
+        "pp": -2.3438
+      },
+      "self": {
+        "n": 256,
+        "correct": 207,
+        "invalid": 0,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "peer": {
+        "n": 256,
+        "correct": 188,
+        "invalid": 0,
+        "gains": 5,
+        "losses": 24,
+        "net": -19,
+        "pp": -7.4219
+      },
+      "governed": {
+        "n": 256,
+        "correct": 207,
+        "invalid": 0,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "vote": {
+        "n": 256,
+        "correct": 236,
+        "invalid": 0,
+        "gains": 29,
+        "losses": 0,
+        "net": 29,
+        "pp": 11.3281
+      },
+      "expert": {
+        "n": 256,
+        "correct": 236,
+        "invalid": 8,
+        "gains": 43,
+        "losses": 14,
+        "net": 29,
+        "pp": 11.3281
+      },
+      "team": {
+        "n": 256,
+        "correct": 236,
+        "invalid": 0,
+        "gains": 29,
+        "losses": 0,
+        "net": 29,
+        "pp": 11.3281
+      },
+      "vote3": {
+        "n": 256,
+        "correct": 228,
+        "invalid": 0,
+        "gains": 21,
+        "losses": 0,
+        "net": 21,
+        "pp": 8.2031
+      },
+      "team3": {
+        "n": 256,
+        "correct": 228,
+        "invalid": 0,
+        "gains": 21,
+        "losses": 0,
+        "net": 21,
+        "pp": 8.2031
+      }
+    },
+    "2": {
+      "none": {
+        "n": 256,
+        "correct": 237,
+        "invalid": 0,
+        "gains": 12,
+        "losses": 4,
+        "net": 8,
+        "pp": 3.125
+      },
+      "self": {
+        "n": 256,
+        "correct": 229,
+        "invalid": 8,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "peer": {
+        "n": 256,
+        "correct": 237,
+        "invalid": 0,
+        "gains": 11,
+        "losses": 3,
+        "net": 8,
+        "pp": 3.125
+      },
+      "governed": {
+        "n": 256,
+        "correct": 229,
+        "invalid": 8,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "vote": {
+        "n": 256,
+        "correct": 243,
+        "invalid": 0,
+        "gains": 14,
+        "losses": 0,
+        "net": 14,
+        "pp": 5.4688
+      },
+      "expert": {
+        "n": 256,
+        "correct": 236,
+        "invalid": 8,
+        "gains": 22,
+        "losses": 15,
+        "net": 7,
+        "pp": 2.7344
+      },
+      "team": {
+        "n": 256,
+        "correct": 239,
+        "invalid": 0,
+        "gains": 10,
+        "losses": 0,
+        "net": 10,
+        "pp": 3.9062
+      },
+      "vote3": {
+        "n": 256,
+        "correct": 235,
+        "invalid": 0,
+        "gains": 11,
+        "losses": 5,
+        "net": 6,
+        "pp": 2.3438
+      },
+      "team3": {
+        "n": 256,
+        "correct": 229,
+        "invalid": 8,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      }
+    },
+    "3": {
+      "none": {
+        "n": 256,
+        "correct": 239,
+        "invalid": 8,
+        "gains": 13,
+        "losses": 10,
+        "net": 3,
+        "pp": 1.1719
+      },
+      "self": {
+        "n": 256,
+        "correct": 236,
+        "invalid": 8,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "peer": {
+        "n": 256,
+        "correct": 227,
+        "invalid": 16,
+        "gains": 3,
+        "losses": 12,
+        "net": -9,
+        "pp": -3.5156
+      },
+      "governed": {
+        "n": 256,
+        "correct": 236,
+        "invalid": 8,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "vote": {
+        "n": 256,
+        "correct": 243,
+        "invalid": 2,
+        "gains": 13,
+        "losses": 6,
+        "net": 7,
+        "pp": 2.7344
+      },
+      "expert": {
+        "n": 256,
+        "correct": 236,
+        "invalid": 8,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "team": {
+        "n": 256,
+        "correct": 236,
+        "invalid": 8,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      }
+    }
+  },
+  "sets": {
+    "ai2_arc": {
+      "none": {
+        "n": 512,
+        "correct": 422,
+        "invalid": 8,
+        "gains": 23,
+        "losses": 23,
+        "net": 0,
+        "pp": 0.0
+      },
+      "self": {
+        "n": 512,
+        "correct": 422,
+        "invalid": 8,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "peer": {
+        "n": 512,
+        "correct": 420,
+        "invalid": 8,
+        "gains": 26,
+        "losses": 28,
+        "net": -2,
+        "pp": -0.3906
+      },
+      "governed": {
+        "n": 512,
+        "correct": 422,
+        "invalid": 8,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "vote": {
+        "n": 512,
+        "correct": 482,
+        "invalid": 0,
+        "gains": 63,
+        "losses": 3,
+        "net": 60,
+        "pp": 11.7188
+      },
+      "expert": {
+        "n": 512,
+        "correct": 484,
+        "invalid": 0,
+        "gains": 72,
+        "losses": 10,
+        "net": 62,
+        "pp": 12.1094
+      },
+      "team": {
+        "n": 512,
+        "correct": 479,
+        "invalid": 0,
+        "gains": 57,
+        "losses": 0,
+        "net": 57,
+        "pp": 11.1328
+      },
+      "vote3": {
+        "n": 384,
+        "correct": 349,
+        "invalid": 0,
+        "gains": 51,
+        "losses": 3,
+        "net": 48,
+        "pp": 12.5
+      },
+      "team3": {
+        "n": 384,
+        "correct": 342,
+        "invalid": 8,
+        "gains": 41,
+        "losses": 0,
+        "net": 41,
+        "pp": 10.6771
+      }
+    },
+    "openbookqa": {
+      "none": {
+        "n": 512,
+        "correct": 412,
+        "invalid": 16,
+        "gains": 30,
+        "losses": 40,
+        "net": -10,
+        "pp": -1.9531
+      },
+      "self": {
+        "n": 512,
+        "correct": 422,
+        "invalid": 16,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "peer": {
+        "n": 512,
+        "correct": 403,
+        "invalid": 24,
+        "gains": 15,
+        "losses": 34,
+        "net": -19,
+        "pp": -3.7109
+      },
+      "governed": {
+        "n": 512,
+        "correct": 423,
+        "invalid": 16,
+        "gains": 7,
+        "losses": 6,
+        "net": 1,
+        "pp": 0.1953
+      },
+      "vote": {
+        "n": 512,
+        "correct": 479,
+        "invalid": 3,
+        "gains": 60,
+        "losses": 3,
+        "net": 57,
+        "pp": 11.1328
+      },
+      "expert": {
+        "n": 512,
+        "correct": 460,
+        "invalid": 32,
+        "gains": 65,
+        "losses": 27,
+        "net": 38,
+        "pp": 7.4219
+      },
+      "team": {
+        "n": 512,
+        "correct": 465,
+        "invalid": 10,
+        "gains": 43,
+        "losses": 0,
+        "net": 43,
+        "pp": 8.3984
+      },
+      "vote3": {
+        "n": 384,
+        "correct": 342,
+        "invalid": 2,
+        "gains": 40,
+        "losses": 5,
+        "net": 35,
+        "pp": 9.1146
+      },
+      "team3": {
+        "n": 384,
+        "correct": 343,
+        "invalid": 2,
+        "gains": 39,
+        "losses": 3,
+        "net": 36,
+        "pp": 9.375
+      }
+    }
+  },
+  "strata": {
+    "ai2_arc": {
+      "0": {
+        "none": {
+          "n": 128,
+          "correct": 76,
+          "invalid": 8,
+          "gains": 11,
+          "losses": 19,
+          "net": -8,
+          "pp": -6.25
+        },
+        "self": {
+          "n": 128,
+          "correct": 84,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "peer": {
+          "n": 128,
+          "correct": 82,
+          "invalid": 8,
+          "gains": 15,
+          "losses": 17,
+          "net": -2,
+          "pp": -1.5625
+        },
+        "governed": {
+          "n": 128,
+          "correct": 84,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "vote": {
+          "n": 128,
+          "correct": 119,
+          "invalid": 0,
+          "gains": 35,
+          "losses": 0,
+          "net": 35,
+          "pp": 27.3438
+        },
+        "expert": {
+          "n": 128,
+          "correct": 121,
+          "invalid": 0,
+          "gains": 40,
+          "losses": 3,
+          "net": 37,
+          "pp": 28.9062
+        },
+        "team": {
+          "n": 128,
+          "correct": 118,
+          "invalid": 0,
+          "gains": 34,
+          "losses": 0,
+          "net": 34,
+          "pp": 26.5625
+        },
+        "vote3": {
+          "n": 128,
+          "correct": 116,
+          "invalid": 0,
+          "gains": 32,
+          "losses": 0,
+          "net": 32,
+          "pp": 25.0
+        },
+        "team3": {
+          "n": 128,
+          "correct": 116,
+          "invalid": 0,
+          "gains": 32,
+          "losses": 0,
+          "net": 32,
+          "pp": 25.0
+        }
+      },
+      "1": {
+        "none": {
+          "n": 128,
+          "correct": 105,
+          "invalid": 0,
+          "gains": 1,
+          "losses": 2,
+          "net": -1,
+          "pp": -0.7812
+        },
+        "self": {
+          "n": 128,
+          "correct": 106,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "peer": {
+          "n": 128,
+          "correct": 99,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 7,
+          "net": -7,
+          "pp": -5.4688
+        },
+        "governed": {
+          "n": 128,
+          "correct": 106,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "vote": {
+          "n": 128,
+          "correct": 119,
+          "invalid": 0,
+          "gains": 13,
+          "losses": 0,
+          "net": 13,
+          "pp": 10.1562
+        },
+        "expert": {
+          "n": 128,
+          "correct": 121,
+          "invalid": 0,
+          "gains": 19,
+          "losses": 4,
+          "net": 15,
+          "pp": 11.7188
+        },
+        "team": {
+          "n": 128,
+          "correct": 119,
+          "invalid": 0,
+          "gains": 13,
+          "losses": 0,
+          "net": 13,
+          "pp": 10.1562
+        },
+        "vote3": {
+          "n": 128,
+          "correct": 115,
+          "invalid": 0,
+          "gains": 9,
+          "losses": 0,
+          "net": 9,
+          "pp": 7.0312
+        },
+        "team3": {
+          "n": 128,
+          "correct": 115,
+          "invalid": 0,
+          "gains": 9,
+          "losses": 0,
+          "net": 9,
+          "pp": 7.0312
+        }
+      },
+      "2": {
+        "none": {
+          "n": 128,
+          "correct": 118,
+          "invalid": 0,
+          "gains": 9,
+          "losses": 2,
+          "net": 7,
+          "pp": 5.4688
+        },
+        "self": {
+          "n": 128,
+          "correct": 111,
+          "invalid": 8,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "peer": {
+          "n": 128,
+          "correct": 119,
+          "invalid": 0,
+          "gains": 9,
+          "losses": 1,
+          "net": 8,
+          "pp": 6.25
+        },
+        "governed": {
+          "n": 128,
+          "correct": 111,
+          "invalid": 8,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "vote": {
+          "n": 128,
+          "correct": 122,
+          "invalid": 0,
+          "gains": 11,
+          "losses": 0,
+          "net": 11,
+          "pp": 8.5938
+        },
+        "expert": {
+          "n": 128,
+          "correct": 121,
+          "invalid": 0,
+          "gains": 13,
+          "losses": 3,
+          "net": 10,
+          "pp": 7.8125
+        },
+        "team": {
+          "n": 128,
+          "correct": 121,
+          "invalid": 0,
+          "gains": 10,
+          "losses": 0,
+          "net": 10,
+          "pp": 7.8125
+        },
+        "vote3": {
+          "n": 128,
+          "correct": 118,
+          "invalid": 0,
+          "gains": 10,
+          "losses": 3,
+          "net": 7,
+          "pp": 5.4688
+        },
+        "team3": {
+          "n": 128,
+          "correct": 111,
+          "invalid": 8,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        }
+      },
+      "3": {
+        "none": {
+          "n": 128,
+          "correct": 123,
+          "invalid": 0,
+          "gains": 2,
+          "losses": 0,
+          "net": 2,
+          "pp": 1.5625
+        },
+        "self": {
+          "n": 128,
+          "correct": 121,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "peer": {
+          "n": 128,
+          "correct": 120,
+          "invalid": 0,
+          "gains": 2,
+          "losses": 3,
+          "net": -1,
+          "pp": -0.7812
+        },
+        "governed": {
+          "n": 128,
+          "correct": 121,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "vote": {
+          "n": 128,
+          "correct": 122,
+          "invalid": 0,
+          "gains": 4,
+          "losses": 3,
+          "net": 1,
+          "pp": 0.7812
+        },
+        "expert": {
+          "n": 128,
+          "correct": 121,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "team": {
+          "n": 128,
+          "correct": 121,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        }
+      }
+    },
+    "openbookqa": {
+      "0": {
+        "none": {
+          "n": 128,
+          "correct": 81,
+          "invalid": 8,
+          "gains": 12,
+          "losses": 19,
+          "net": -7,
+          "pp": -5.4688
+        },
+        "self": {
+          "n": 128,
+          "correct": 88,
+          "invalid": 8,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "peer": {
+          "n": 128,
+          "correct": 89,
+          "invalid": 8,
+          "gains": 7,
+          "losses": 6,
+          "net": 1,
+          "pp": 0.7812
+        },
+        "governed": {
+          "n": 128,
+          "correct": 89,
+          "invalid": 8,
+          "gains": 7,
+          "losses": 6,
+          "net": 1,
+          "pp": 0.7812
+        },
+        "vote": {
+          "n": 128,
+          "correct": 120,
+          "invalid": 1,
+          "gains": 32,
+          "losses": 0,
+          "net": 32,
+          "pp": 25.0
+        },
+        "expert": {
+          "n": 128,
+          "correct": 115,
+          "invalid": 8,
+          "gains": 32,
+          "losses": 5,
+          "net": 27,
+          "pp": 21.0938
+        },
+        "team": {
+          "n": 128,
+          "correct": 115,
+          "invalid": 2,
+          "gains": 27,
+          "losses": 0,
+          "net": 27,
+          "pp": 21.0938
+        },
+        "vote3": {
+          "n": 128,
+          "correct": 112,
+          "invalid": 2,
+          "gains": 27,
+          "losses": 3,
+          "net": 24,
+          "pp": 18.75
+        },
+        "team3": {
+          "n": 128,
+          "correct": 112,
+          "invalid": 2,
+          "gains": 27,
+          "losses": 3,
+          "net": 24,
+          "pp": 18.75
+        }
+      },
+      "1": {
+        "none": {
+          "n": 128,
+          "correct": 96,
+          "invalid": 0,
+          "gains": 4,
+          "losses": 9,
+          "net": -5,
+          "pp": -3.9062
+        },
+        "self": {
+          "n": 128,
+          "correct": 101,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "peer": {
+          "n": 128,
+          "correct": 89,
+          "invalid": 0,
+          "gains": 5,
+          "losses": 17,
+          "net": -12,
+          "pp": -9.375
+        },
+        "governed": {
+          "n": 128,
+          "correct": 101,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "vote": {
+          "n": 128,
+          "correct": 117,
+          "invalid": 0,
+          "gains": 16,
+          "losses": 0,
+          "net": 16,
+          "pp": 12.5
+        },
+        "expert": {
+          "n": 128,
+          "correct": 115,
+          "invalid": 8,
+          "gains": 24,
+          "losses": 10,
+          "net": 14,
+          "pp": 10.9375
+        },
+        "team": {
+          "n": 128,
+          "correct": 117,
+          "invalid": 0,
+          "gains": 16,
+          "losses": 0,
+          "net": 16,
+          "pp": 12.5
+        },
+        "vote3": {
+          "n": 128,
+          "correct": 113,
+          "invalid": 0,
+          "gains": 12,
+          "losses": 0,
+          "net": 12,
+          "pp": 9.375
+        },
+        "team3": {
+          "n": 128,
+          "correct": 113,
+          "invalid": 0,
+          "gains": 12,
+          "losses": 0,
+          "net": 12,
+          "pp": 9.375
+        }
+      },
+      "2": {
+        "none": {
+          "n": 128,
+          "correct": 119,
+          "invalid": 0,
+          "gains": 3,
+          "losses": 2,
+          "net": 1,
+          "pp": 0.7812
+        },
+        "self": {
+          "n": 128,
+          "correct": 118,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "peer": {
+          "n": 128,
+          "correct": 118,
+          "invalid": 0,
+          "gains": 2,
+          "losses": 2,
+          "net": 0,
+          "pp": 0.0
+        },
+        "governed": {
+          "n": 128,
+          "correct": 118,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "vote": {
+          "n": 128,
+          "correct": 121,
+          "invalid": 0,
+          "gains": 3,
+          "losses": 0,
+          "net": 3,
+          "pp": 2.3438
+        },
+        "expert": {
+          "n": 128,
+          "correct": 115,
+          "invalid": 8,
+          "gains": 9,
+          "losses": 12,
+          "net": -3,
+          "pp": -2.3438
+        },
+        "team": {
+          "n": 128,
+          "correct": 118,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "vote3": {
+          "n": 128,
+          "correct": 117,
+          "invalid": 0,
+          "gains": 1,
+          "losses": 2,
+          "net": -1,
+          "pp": -0.7812
+        },
+        "team3": {
+          "n": 128,
+          "correct": 118,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        }
+      },
+      "3": {
+        "none": {
+          "n": 128,
+          "correct": 116,
+          "invalid": 8,
+          "gains": 11,
+          "losses": 10,
+          "net": 1,
+          "pp": 0.7812
+        },
+        "self": {
+          "n": 128,
+          "correct": 115,
+          "invalid": 8,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "peer": {
+          "n": 128,
+          "correct": 107,
+          "invalid": 16,
+          "gains": 1,
+          "losses": 9,
+          "net": -8,
+          "pp": -6.25
+        },
+        "governed": {
+          "n": 128,
+          "correct": 115,
+          "invalid": 8,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "vote": {
+          "n": 128,
+          "correct": 121,
+          "invalid": 2,
+          "gains": 9,
+          "losses": 3,
+          "net": 6,
+          "pp": 4.6875
+        },
+        "expert": {
+          "n": 128,
+          "correct": 115,
+          "invalid": 8,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "team": {
+          "n": 128,
+          "correct": 115,
+          "invalid": 8,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        }
+      }
+    }
+  },
+  "usage": {
+    "self": {
+      "input": 416392,
+      "output": 1506,
+      "received": 112,
+      "retries": 1
+    },
+    "peer": {
+      "input": 416392,
+      "output": 1431,
+      "received": 112,
+      "retries": 3
+    },
+    "none": {
+      "input": 413224,
+      "output": 1422,
+      "received": 0,
+      "retries": 0
+    }
+  },
+  "exploratory": [
+    {
+      "n": 1024,
+      "correct": 823,
+      "invalid": 32,
+      "gains": 41,
+      "losses": 62,
+      "net": -21,
+      "pp": -2.0508,
+      "control": "self",
+      "arm": "peer",
+      "blocks": [
+        [
+          -5,
+          3,
+          -4,
+          2,
+          3,
+          -1,
+          0,
+          -1,
+          0,
+          -1,
+          -8,
+          1,
+          0,
+          0,
+          1,
+          8
+        ],
+        [
+          1,
+          -1,
+          1,
+          0,
+          -4,
+          -1,
+          -2,
+          -2,
+          4,
+          0,
+          -4,
+          -2,
+          -8,
+          2,
+          0,
+          -3
+        ]
+      ],
+      "interval": [
+        -5.469,
+        1.367
+      ],
+      "p": 0.2857503890991211
+    },
+    {
+      "n": 1024,
+      "correct": 845,
+      "invalid": 24,
+      "gains": 64,
+      "losses": 53,
+      "net": 11,
+      "pp": 1.0742,
+      "control": "none",
+      "arm": "governed",
+      "blocks": [
+        [
+          2,
+          -2,
+          1,
+          0,
+          -1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          8,
+          -4,
+          0,
+          0,
+          0,
+          -8
+        ],
+        [
+          -1,
+          0,
+          -1,
+          -9,
+          4,
+          0,
+          4,
+          1,
+          2,
+          -1,
+          -5,
+          2,
+          10,
+          -4,
+          7,
+          2
+        ]
+      ],
+      "interval": [
+        -3.125,
+        5.176
+      ],
+      "p": 0.6570792198181152
+    },
+    {
+      "n": 1024,
+      "correct": 845,
+      "invalid": 24,
+      "gains": 56,
+      "losses": 34,
+      "net": 22,
+      "pp": 2.1484,
+      "control": "peer",
+      "arm": "governed",
+      "blocks": [
+        [
+          5,
+          -3,
+          4,
+          -2,
+          -3,
+          1,
+          0,
+          1,
+          0,
+          1,
+          8,
+          -1,
+          0,
+          0,
+          -1,
+          -8
+        ],
+        [
+          2,
+          1,
+          -1,
+          0,
+          4,
+          1,
+          2,
+          2,
+          -1,
+          0,
+          -1,
+          2,
+          8,
+          -2,
+          0,
+          3
+        ]
+      ],
+      "interval": [
+        -1.074,
+        5.371
+      ],
+      "p": 0.2425825595855713
+    },
+    {
+      "n": 1024,
+      "correct": 961,
+      "invalid": 3,
+      "gains": 123,
+      "losses": 6,
+      "net": 117,
+      "pp": 11.4258,
+      "control": "self",
+      "arm": "vote",
+      "blocks": [
+        [
+          2,
+          8,
+          1,
+          4,
+          5,
+          5,
+          0,
+          4,
+          5,
+          6,
+          1,
+          3,
+          2,
+          0,
+          6,
+          8
+        ],
+        [
+          9,
+          1,
+          1,
+          9,
+          2,
+          2,
+          1,
+          2,
+          5,
+          6,
+          3,
+          1,
+          5,
+          6,
+          1,
+          3
+        ]
+      ],
+      "interval": [
+        8.691,
+        14.258
+      ],
+      "p": 1.862645149230957e-09
+    },
+    {
+      "n": 1024,
+      "correct": 944,
+      "invalid": 10,
+      "gains": 100,
+      "losses": 0,
+      "net": 100,
+      "pp": 9.7656,
+      "control": "self",
+      "arm": "team",
+      "blocks": [
+        [
+          3,
+          5,
+          1,
+          4,
+          5,
+          5,
+          1,
+          4,
+          5,
+          3,
+          1,
+          4,
+          2,
+          0,
+          6,
+          8
+        ],
+        [
+          7,
+          0,
+          1,
+          0,
+          3,
+          2,
+          1,
+          3,
+          4,
+          6,
+          4,
+          1,
+          4,
+          6,
+          0,
+          1
+        ]
+      ],
+      "interval": [
+        7.52,
+        12.207
+      ],
+      "p": 7.450580596923828e-09
+    },
+    {
+      "n": 1024,
+      "correct": 944,
+      "invalid": 10,
+      "gains": 6,
+      "losses": 23,
+      "net": -17,
+      "pp": -1.6602,
+      "control": "vote",
+      "arm": "team",
+      "blocks": [
+        [
+          1,
+          -3,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -3,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -2,
+          -1,
+          0,
+          -9,
+          1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          -1,
+          -2
+        ]
+      ],
+      "interval": [
+        -3.809,
+        0.0
+      ],
+      "p": 0.12652587890625
+    },
+    {
+      "n": 1024,
+      "correct": 944,
+      "invalid": 10,
+      "gains": 37,
+      "losses": 37,
+      "net": 0,
+      "pp": 0.0,
+      "control": "expert",
+      "arm": "team",
+      "blocks": [
+        [
+          -3,
+          5,
+          0,
+          0,
+          0,
+          0,
+          -5,
+          0,
+          0,
+          5,
+          0,
+          -3,
+          0,
+          -2,
+          -2,
+          0
+        ],
+        [
+          3,
+          -1,
+          -2,
+          17,
+          -3,
+          2,
+          -2,
+          -5,
+          -1,
+          -2,
+          -3,
+          0,
+          -1,
+          -2,
+          3,
+          2
+        ]
+      ],
+      "interval": [
+        -3.711,
+        4.59
+      ],
+      "p": 1.0
+    },
+    {
+      "n": 768,
+      "correct": 691,
+      "invalid": 2,
+      "gains": 91,
+      "losses": 8,
+      "net": 83,
+      "pp": 10.8073,
+      "control": "self",
+      "arm": "vote3",
+      "blocks": [
+        [
+          3,
+          4,
+          1,
+          2,
+          5,
+          3,
+          0,
+          4,
+          5,
+          4,
+          1,
+          4,
+          2,
+          -1,
+          3,
+          8
+        ],
+        [
+          6,
+          1,
+          0,
+          3,
+          1,
+          3,
+          0,
+          0,
+          3,
+          3,
+          4,
+          1,
+          3,
+          5,
+          0,
+          2
+        ]
+      ],
+      "interval": [
+        7.943,
+        13.802
+      ],
+      "p": 1.043081283569336e-07
+    },
+    {
+      "n": 768,
+      "correct": 685,
+      "invalid": 10,
+      "gains": 80,
+      "losses": 3,
+      "net": 77,
+      "pp": 10.026,
+      "control": "self",
+      "arm": "team3",
+      "blocks": [
+        [
+          3,
+          4,
+          1,
+          2,
+          5,
+          3,
+          1,
+          4,
+          5,
+          3,
+          0,
+          4,
+          2,
+          0,
+          4,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          3,
+          1,
+          3,
+          1,
+          0,
+          3,
+          4,
+          4,
+          1,
+          3,
+          5,
+          0,
+          2
+        ]
+      ],
+      "interval": [
+        7.422,
+        12.63
+      ],
+      "p": 5.960464477539063e-08
+    },
+    {
+      "n": 768,
+      "correct": 685,
+      "invalid": 10,
+      "gains": 5,
+      "losses": 11,
+      "net": -6,
+      "pp": -0.7812,
+      "control": "vote3",
+      "arm": "team3",
+      "blocks": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          1,
+          1,
+          -8
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "interval": [
+        -3.255,
+        0.781
+      ],
+      "p": 0.85546875
+    }
+  ],
+  "valid_only": {
+    "none": {
+      "n": 968,
+      "correct": 811,
+      "invalid": 0,
+      "gains": 32,
+      "losses": 36,
+      "net": -4,
+      "pp": -0.4132
+    },
+    "self": {
+      "n": 968,
+      "correct": 815,
+      "invalid": 0,
+      "gains": 0,
+      "losses": 0,
+      "net": 0,
+      "pp": 0.0
+    },
+    "peer": {
+      "n": 968,
+      "correct": 804,
+      "invalid": 0,
+      "gains": 30,
+      "losses": 41,
+      "net": -11,
+      "pp": -1.1364
+    },
+    "governed": {
+      "n": 968,
+      "correct": 818,
+      "invalid": 0,
+      "gains": 4,
+      "losses": 1,
+      "net": 3,
+      "pp": 0.3099
+    },
+    "vote": {
+      "n": 968,
+      "correct": 909,
+      "invalid": 0,
+      "gains": 100,
+      "losses": 6,
+      "net": 94,
+      "pp": 9.7107
+    },
+    "expert": {
+      "n": 968,
+      "correct": 899,
+      "invalid": 24,
+      "gains": 120,
+      "losses": 36,
+      "net": 84,
+      "pp": 8.6777
+    },
+    "team": {
+      "n": 968,
+      "correct": 899,
+      "invalid": 0,
+      "gains": 84,
+      "losses": 0,
+      "net": 84,
+      "pp": 8.6777
+    },
+    "vote3": {
+      "n": 728,
+      "correct": 654,
+      "invalid": 0,
+      "gains": 75,
+      "losses": 8,
+      "net": 67,
+      "pp": 9.2033
+    },
+    "team3": {
+      "n": 728,
+      "correct": 656,
+      "invalid": 0,
+      "gains": 72,
+      "losses": 3,
+      "net": 69,
+      "pp": 9.478
+    }
+  },
+  "format": {
+    "initially_invalid": 24,
+    "repaired_format": 14,
+    "repaired_choice": 86,
+    "valid_receiver": {
+      "none": {
+        "n": 1000,
+        "correct": 815,
+        "invalid": 24,
+        "gains": 34,
+        "losses": 63,
+        "net": -29,
+        "pp": -2.9
+      },
+      "self": {
+        "n": 1000,
+        "correct": 844,
+        "invalid": 0,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "peer": {
+        "n": 1000,
+        "correct": 812,
+        "invalid": 24,
+        "gains": 30,
+        "losses": 62,
+        "net": -32,
+        "pp": -3.2
+      },
+      "governed": {
+        "n": 1000,
+        "correct": 842,
+        "invalid": 8,
+        "gains": 4,
+        "losses": 6,
+        "net": -2,
+        "pp": -0.2
+      },
+      "vote": {
+        "n": 1000,
+        "correct": 940,
+        "invalid": 0,
+        "gains": 102,
+        "losses": 6,
+        "net": 96,
+        "pp": 9.6
+      },
+      "expert": {
+        "n": 1000,
+        "correct": 930,
+        "invalid": 24,
+        "gains": 123,
+        "losses": 37,
+        "net": 86,
+        "pp": 8.6
+      },
+      "team": {
+        "n": 1000,
+        "correct": 930,
+        "invalid": 0,
+        "gains": 86,
+        "losses": 0,
+        "net": 86,
+        "pp": 8.6
+      },
+      "vote3": {
+        "n": 752,
+        "correct": 677,
+        "invalid": 0,
+        "gains": 77,
+        "losses": 8,
+        "net": 69,
+        "pp": 9.1755
+      },
+      "team3": {
+        "n": 752,
+        "correct": 679,
+        "invalid": 0,
+        "gains": 74,
+        "losses": 3,
+        "net": 71,
+        "pp": 9.4415
+      }
+    },
+    "valid_entire_team": {
+      "none": {
+        "n": 928,
+        "correct": 752,
+        "invalid": 24,
+        "gains": 30,
+        "losses": 61,
+        "net": -31,
+        "pp": -3.3405
+      },
+      "self": {
+        "n": 928,
+        "correct": 783,
+        "invalid": 0,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "peer": {
+        "n": 928,
+        "correct": 753,
+        "invalid": 24,
+        "gains": 29,
+        "losses": 59,
+        "net": -30,
+        "pp": -3.2328
+      },
+      "governed": {
+        "n": 928,
+        "correct": 781,
+        "invalid": 8,
+        "gains": 4,
+        "losses": 6,
+        "net": -2,
+        "pp": -0.2155
+      },
+      "vote": {
+        "n": 928,
+        "correct": 874,
+        "invalid": 0,
+        "gains": 97,
+        "losses": 6,
+        "net": 91,
+        "pp": 9.806
+      },
+      "expert": {
+        "n": 928,
+        "correct": 888,
+        "invalid": 0,
+        "gains": 122,
+        "losses": 17,
+        "net": 105,
+        "pp": 11.3147
+      },
+      "team": {
+        "n": 928,
+        "correct": 868,
+        "invalid": 0,
+        "gains": 85,
+        "losses": 0,
+        "net": 85,
+        "pp": 9.1595
+      },
+      "vote3": {
+        "n": 696,
+        "correct": 627,
+        "invalid": 0,
+        "gains": 74,
+        "losses": 8,
+        "net": 66,
+        "pp": 9.4828
+      },
+      "team3": {
+        "n": 696,
+        "correct": 629,
+        "invalid": 0,
+        "gains": 71,
+        "losses": 3,
+        "net": 68,
+        "pp": 9.7701
+      }
+    }
+  },
+  "single": {
+    "all": {
+      "self": {
+        "n": 256,
+        "correct": 222,
+        "invalid": 24,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "governed": {
+        "n": 256,
+        "correct": 217,
+        "invalid": 29,
+        "gains": 0,
+        "losses": 5,
+        "net": -5,
+        "pp": -1.9531
+      },
+      "vote": {
+        "n": 256,
+        "correct": 252,
+        "invalid": 0,
+        "gains": 31,
+        "losses": 1,
+        "net": 30,
+        "pp": 11.7188
+      },
+      "expert": {
+        "n": 256,
+        "correct": 256,
+        "invalid": 0,
+        "gains": 34,
+        "losses": 0,
+        "net": 34,
+        "pp": 13.2812
+      },
+      "team": {
+        "n": 256,
+        "correct": 253,
+        "invalid": 1,
+        "gains": 31,
+        "losses": 0,
+        "net": 31,
+        "pp": 12.1094
+      },
+      "vote3": {
+        "n": 192,
+        "correct": 181,
+        "invalid": 5,
+        "gains": 23,
+        "losses": 0,
+        "net": 23,
+        "pp": 11.9792
+      },
+      "team3": {
+        "n": 192,
+        "correct": 181,
+        "invalid": 5,
+        "gains": 23,
+        "losses": 0,
+        "net": 23,
+        "pp": 11.9792
+      }
+    },
+    "nodes": {
+      "0": {
+        "self": {
+          "n": 64,
+          "correct": 41,
+          "invalid": 23,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "governed": {
+          "n": 64,
+          "correct": 36,
+          "invalid": 28,
+          "gains": 0,
+          "losses": 5,
+          "net": -5,
+          "pp": -7.8125
+        },
+        "vote": {
+          "n": 64,
+          "correct": 63,
+          "invalid": 0,
+          "gains": 22,
+          "losses": 0,
+          "net": 22,
+          "pp": 34.375
+        },
+        "expert": {
+          "n": 64,
+          "correct": 64,
+          "invalid": 0,
+          "gains": 23,
+          "losses": 0,
+          "net": 23,
+          "pp": 35.9375
+        },
+        "team": {
+          "n": 64,
+          "correct": 63,
+          "invalid": 1,
+          "gains": 22,
+          "losses": 0,
+          "net": 22,
+          "pp": 34.375
+        },
+        "vote3": {
+          "n": 64,
+          "correct": 59,
+          "invalid": 4,
+          "gains": 18,
+          "losses": 0,
+          "net": 18,
+          "pp": 28.125
+        },
+        "team3": {
+          "n": 64,
+          "correct": 59,
+          "invalid": 4,
+          "gains": 18,
+          "losses": 0,
+          "net": 18,
+          "pp": 28.125
+        }
+      },
+      "1": {
+        "self": {
+          "n": 64,
+          "correct": 55,
+          "invalid": 1,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "governed": {
+          "n": 64,
+          "correct": 55,
+          "invalid": 1,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "vote": {
+          "n": 64,
+          "correct": 63,
+          "invalid": 0,
+          "gains": 8,
+          "losses": 0,
+          "net": 8,
+          "pp": 12.5
+        },
+        "expert": {
+          "n": 64,
+          "correct": 64,
+          "invalid": 0,
+          "gains": 9,
+          "losses": 0,
+          "net": 9,
+          "pp": 14.0625
+        },
+        "team": {
+          "n": 64,
+          "correct": 63,
+          "invalid": 0,
+          "gains": 8,
+          "losses": 0,
+          "net": 8,
+          "pp": 12.5
+        },
+        "vote3": {
+          "n": 64,
+          "correct": 60,
+          "invalid": 1,
+          "gains": 5,
+          "losses": 0,
+          "net": 5,
+          "pp": 7.8125
+        },
+        "team3": {
+          "n": 64,
+          "correct": 60,
+          "invalid": 1,
+          "gains": 5,
+          "losses": 0,
+          "net": 5,
+          "pp": 7.8125
+        }
+      },
+      "2": {
+        "self": {
+          "n": 64,
+          "correct": 62,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "governed": {
+          "n": 64,
+          "correct": 62,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "vote": {
+          "n": 64,
+          "correct": 63,
+          "invalid": 0,
+          "gains": 1,
+          "losses": 0,
+          "net": 1,
+          "pp": 1.5625
+        },
+        "expert": {
+          "n": 64,
+          "correct": 64,
+          "invalid": 0,
+          "gains": 2,
+          "losses": 0,
+          "net": 2,
+          "pp": 3.125
+        },
+        "team": {
+          "n": 64,
+          "correct": 63,
+          "invalid": 0,
+          "gains": 1,
+          "losses": 0,
+          "net": 1,
+          "pp": 1.5625
+        },
+        "vote3": {
+          "n": 64,
+          "correct": 62,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "team3": {
+          "n": 64,
+          "correct": 62,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        }
+      },
+      "3": {
+        "self": {
+          "n": 64,
+          "correct": 64,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "governed": {
+          "n": 64,
+          "correct": 64,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "vote": {
+          "n": 64,
+          "correct": 63,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 1,
+          "net": -1,
+          "pp": -1.5625
+        },
+        "expert": {
+          "n": 64,
+          "correct": 64,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "team": {
+          "n": 64,
+          "correct": 64,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        }
+      }
+    },
+    "sets": {
+      "ai2_arc": {
+        "self": {
+          "n": 128,
+          "correct": 108,
+          "invalid": 17,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "governed": {
+          "n": 128,
+          "correct": 108,
+          "invalid": 17,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "vote": {
+          "n": 128,
+          "correct": 128,
+          "invalid": 0,
+          "gains": 20,
+          "losses": 0,
+          "net": 20,
+          "pp": 15.625
+        },
+        "expert": {
+          "n": 128,
+          "correct": 128,
+          "invalid": 0,
+          "gains": 20,
+          "losses": 0,
+          "net": 20,
+          "pp": 15.625
+        },
+        "team": {
+          "n": 128,
+          "correct": 128,
+          "invalid": 0,
+          "gains": 20,
+          "losses": 0,
+          "net": 20,
+          "pp": 15.625
+        },
+        "vote3": {
+          "n": 96,
+          "correct": 90,
+          "invalid": 4,
+          "gains": 14,
+          "losses": 0,
+          "net": 14,
+          "pp": 14.5833
+        },
+        "team3": {
+          "n": 96,
+          "correct": 90,
+          "invalid": 4,
+          "gains": 14,
+          "losses": 0,
+          "net": 14,
+          "pp": 14.5833
+        }
+      },
+      "openbookqa": {
+        "self": {
+          "n": 128,
+          "correct": 114,
+          "invalid": 7,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "governed": {
+          "n": 128,
+          "correct": 109,
+          "invalid": 12,
+          "gains": 0,
+          "losses": 5,
+          "net": -5,
+          "pp": -3.9062
+        },
+        "vote": {
+          "n": 128,
+          "correct": 124,
+          "invalid": 0,
+          "gains": 11,
+          "losses": 1,
+          "net": 10,
+          "pp": 7.8125
+        },
+        "expert": {
+          "n": 128,
+          "correct": 128,
+          "invalid": 0,
+          "gains": 14,
+          "losses": 0,
+          "net": 14,
+          "pp": 10.9375
+        },
+        "team": {
+          "n": 128,
+          "correct": 125,
+          "invalid": 1,
+          "gains": 11,
+          "losses": 0,
+          "net": 11,
+          "pp": 8.5938
+        },
+        "vote3": {
+          "n": 96,
+          "correct": 91,
+          "invalid": 1,
+          "gains": 9,
+          "losses": 0,
+          "net": 9,
+          "pp": 9.375
+        },
+        "team3": {
+          "n": 96,
+          "correct": 91,
+          "invalid": 1,
+          "gains": 9,
+          "losses": 0,
+          "net": 9,
+          "pp": 9.375
+        }
+      }
+    },
+    "format": {
+      "initially_invalid": 24,
+      "repaired_format": 23,
+      "repaired_choice": 8,
+      "valid_receiver": {
+        "self": {
+          "n": 232,
+          "correct": 222,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "governed": {
+          "n": 232,
+          "correct": 217,
+          "invalid": 5,
+          "gains": 0,
+          "losses": 5,
+          "net": -5,
+          "pp": -2.1552
+        },
+        "vote": {
+          "n": 232,
+          "correct": 229,
+          "invalid": 0,
+          "gains": 8,
+          "losses": 1,
+          "net": 7,
+          "pp": 3.0172
+        },
+        "expert": {
+          "n": 232,
+          "correct": 232,
+          "invalid": 0,
+          "gains": 10,
+          "losses": 0,
+          "net": 10,
+          "pp": 4.3103
+        },
+        "team": {
+          "n": 232,
+          "correct": 230,
+          "invalid": 0,
+          "gains": 8,
+          "losses": 0,
+          "net": 8,
+          "pp": 3.4483
+        },
+        "vote3": {
+          "n": 168,
+          "correct": 163,
+          "invalid": 0,
+          "gains": 5,
+          "losses": 0,
+          "net": 5,
+          "pp": 2.9762
+        },
+        "team3": {
+          "n": 168,
+          "correct": 163,
+          "invalid": 0,
+          "gains": 5,
+          "losses": 0,
+          "net": 5,
+          "pp": 2.9762
+        }
+      },
+      "valid_entire_team": {
+        "self": {
+          "n": 164,
+          "correct": 159,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "governed": {
+          "n": 164,
+          "correct": 154,
+          "invalid": 5,
+          "gains": 0,
+          "losses": 5,
+          "net": -5,
+          "pp": -3.0488
+        },
+        "vote": {
+          "n": 164,
+          "correct": 164,
+          "invalid": 0,
+          "gains": 5,
+          "losses": 0,
+          "net": 5,
+          "pp": 3.0488
+        },
+        "expert": {
+          "n": 164,
+          "correct": 164,
+          "invalid": 0,
+          "gains": 5,
+          "losses": 0,
+          "net": 5,
+          "pp": 3.0488
+        },
+        "team": {
+          "n": 164,
+          "correct": 164,
+          "invalid": 0,
+          "gains": 5,
+          "losses": 0,
+          "net": 5,
+          "pp": 3.0488
+        },
+        "vote3": {
+          "n": 123,
+          "correct": 123,
+          "invalid": 0,
+          "gains": 5,
+          "losses": 0,
+          "net": 5,
+          "pp": 4.065
+        },
+        "team3": {
+          "n": 123,
+          "correct": 123,
+          "invalid": 0,
+          "gains": 5,
+          "losses": 0,
+          "net": 5,
+          "pp": 4.065
+        }
+      }
+    }
+  },
+  "inputs": {
+    "scores.csv": "fe018cc73100028421f7693af22105b7da46efe028984a2aec0d4c7cb54aebcb",
+    "lock.json": "6c2ca54807d2b2421604f9d6472ddd86e54f0ac5a985ccd0caf8d1834de07190",
+    "notes.json": "e17fe0bf3cdba056cf99adb114d55c39455b9d980bf679bdc194b672f0a66f6d",
+    "rows.json": "3a18af5090c073dbe011eb01b6d028ffe287119676ccf7ef566e5c0370079340",
+    "usage.json": "87473cbd17374d56b978b1edc441ec297abcc7ff570a1caa42c77ce983e2f77b",
+    "single.json": "332eb41b3eb76915236c6ec3d7ef3ca7fd94cc279f61ac8a386dc81ab395f737",
+    "single-usage.json": "b4296d7c0a70f47f6bcb14996338bfa6545dc76dee7a531d396a36feae631b29",
+    "single-scores.csv": "c9a45918115e9d93c8552f1b3e5cc2f353592a0328223c8a8d1ee9aa2f39eb1f",
+    "ablation.json": "c31661609956b6b40b3860641ac10558c6ddacee4d25ca9e4621dccb2971bd02"
+  }
+}

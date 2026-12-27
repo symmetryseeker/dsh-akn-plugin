@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="446" viewBox="0 0 1160 446" role="img" aria-labelledby="title desc">
+<title id="title">三代经验修订在未见题上的正确率</title>
+<desc id="desc">左侧按来源和代次列出配对正确率，右侧展示第三代的组间差和按题重采样的百分位区间。</desc>
+<rect width="1160" height="446" rx="19" fill="#fbfcfe"/>
+<g font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="36" y="42" text-anchor="start" font-size="17" font-weight="700" fill="#00755e">AEN   /   04</text>
+<text x="36" y="82" text-anchor="start" font-size="27" font-weight="700" fill="#132e43">经验来源与未见题正确率</text>
+<text x="618" y="82" text-anchor="start" font-size="25" font-weight="700" fill="#132e43">第三代组间差</text>
+<text x="1124" y="81" text-anchor="end" font-size="16" font-weight="400" fill="#506478">百分点  ·  配对 95% 区间</text>
+<path d="M36 102L1124 102" stroke="#d4e0e7" stroke-width="1" stroke-linecap="round"/>
+<path d="M584 121L584 366" stroke="#d4e0e7" stroke-width="1" stroke-linecap="round"/>
+<text x="36" y="139" text-anchor="start" font-size="17" font-weight="400" fill="#506478">修订来源</text>
+<text x="279" y="139" text-anchor="middle" font-size="17" font-weight="400" fill="#506478">第1代</text>
+<text x="389" y="139" text-anchor="middle" font-size="17" font-weight="400" fill="#506478">第2代</text>
+<text x="499" y="139" text-anchor="middle" font-size="17" font-weight="400" fill="#506478">第3代</text>
+<text x="36" y="182" text-anchor="start" font-size="19" font-weight="600" fill="#506478">初始策略冻结</text>
+<text x="279" y="182" text-anchor="middle" font-size="19" font-weight="600" fill="#132e43">48.21%</text>
+<path d="M239 193L319 193" stroke="#edf3f8" stroke-width="5" stroke-linecap="round"/>
+<path d="M239 193L277.57142857142856 193" stroke="#506478" stroke-width="5" stroke-linecap="round"/>
+<text x="389" y="182" text-anchor="middle" font-size="19" font-weight="600" fill="#132e43">48.21%</text>
+<path d="M349 193L429 193" stroke="#edf3f8" stroke-width="5" stroke-linecap="round"/>
+<path d="M349 193L387.57142857142856 193" stroke="#506478" stroke-width="5" stroke-linecap="round"/>
+<text x="499" y="182" text-anchor="middle" font-size="19" font-weight="600" fill="#132e43">48.21%</text>
+<path d="M459 193L539 193" stroke="#edf3f8" stroke-width="5" stroke-linecap="round"/>
+<path d="M459 193L497.57142857142856 193" stroke="#506478" stroke-width="5" stroke-linecap="round"/>
+<text x="36" y="235" text-anchor="start" font-size="19" font-weight="600" fill="#a2540e">自身</text>
+<text x="279" y="235" text-anchor="middle" font-size="19" font-weight="600" fill="#132e43">51.04%</text>
+<path d="M239 246L319 246" stroke="#edf3f8" stroke-width="5" stroke-linecap="round"/>
+<path d="M239 246L279.8333333333333 246" stroke="#a2540e" stroke-width="5" stroke-linecap="round"/>
+<text x="389" y="235" text-anchor="middle" font-size="19" font-weight="600" fill="#132e43">50.45%</text>
+<path d="M349 246L429 246" stroke="#edf3f8" stroke-width="5" stroke-linecap="round"/>
+<path d="M349 246L389.3571428571429 246" stroke="#a2540e" stroke-width="5" stroke-linecap="round"/>
+<text x="499" y="235" text-anchor="middle" font-size="19" font-weight="600" fill="#132e43">54.91%</text>
+<path d="M459 246L539 246" stroke="#edf3f8" stroke-width="5" stroke-linecap="round"/>
+<path d="M459 246L502.92857142857144 246" stroke="#a2540e" stroke-width="5" stroke-linecap="round"/>
+<text x="36" y="288" text-anchor="start" font-size="19" font-weight="600" fill="#255eb0">其他 Qwen</text>
+<text x="279" y="288" text-anchor="middle" font-size="19" font-weight="600" fill="#132e43">55.36%</text>
+<path d="M239 299L319 299" stroke="#edf3f8" stroke-width="5" stroke-linecap="round"/>
+<path d="M239 299L283.2857142857143 299" stroke="#255eb0" stroke-width="5" stroke-linecap="round"/>
+<text x="389" y="288" text-anchor="middle" font-size="19" font-weight="600" fill="#132e43">60.71%</text>
+<path d="M349 299L429 299" stroke="#edf3f8" stroke-width="5" stroke-linecap="round"/>
+<path d="M349 299L397.57142857142856 299" stroke="#255eb0" stroke-width="5" stroke-linecap="round"/>
+<text x="499" y="288" text-anchor="middle" font-size="19" font-weight="600" fill="#132e43">61.46%</text>
+<path d="M459 299L539 299" stroke="#edf3f8" stroke-width="5" stroke-linecap="round"/>
+<path d="M459 299L508.1666666666667 299" stroke="#255eb0" stroke-width="5" stroke-linecap="round"/>
+<text x="36" y="341" text-anchor="start" font-size="19" font-weight="600" fill="#00755e">Codex · Sol</text>
+<text x="279" y="341" text-anchor="middle" font-size="19" font-weight="600" fill="#132e43">52.08%</text>
+<path d="M239 352L319 352" stroke="#edf3f8" stroke-width="5" stroke-linecap="round"/>
+<path d="M239 352L280.6666666666667 352" stroke="#00755e" stroke-width="5" stroke-linecap="round"/>
+<text x="389" y="341" text-anchor="middle" font-size="19" font-weight="600" fill="#132e43">54.02%</text>
+<path d="M349 352L429 352" stroke="#edf3f8" stroke-width="5" stroke-linecap="round"/>
+<path d="M349 352L392.2142857142857 352" stroke="#00755e" stroke-width="5" stroke-linecap="round"/>
+<text x="499" y="341" text-anchor="middle" font-size="19" font-weight="600" fill="#132e43">55.51%</text>
+<path d="M459 352L539 352" stroke="#edf3f8" stroke-width="5" stroke-linecap="round"/>
+<path d="M459 352L503.4047619047619 352" stroke="#00755e" stroke-width="5" stroke-linecap="round"/>
+<text x="629.0" y="139" text-anchor="middle" font-size="15" font-weight="400" fill="#506478">-12</text>
+<text x="871.0" y="139" text-anchor="middle" font-size="15" font-weight="400" fill="#506478">0</text>
+<text x="1113.0" y="139" text-anchor="middle" font-size="15" font-weight="400" fill="#506478">12</text>
+<text x="619" y="168" text-anchor="start" font-size="17" font-weight="500" fill="#132e43">Sol − 自身</text>
+<text x="1125" y="168" text-anchor="end" font-size="18" font-weight="600" fill="#00755e">+0.60   [-2.98, +4.17]</text>
+<path d="M629.0 189L1113.0 189" stroke="#d4e0e7" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M871.0 179L871.0 199" stroke="#506478" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M810.9 189L955.1 189" stroke="#00755e" stroke-width="4" stroke-linecap="round"/>
+<circle cx="883.1" cy="189" r="6" fill="#00755e" stroke="#fbfcfe" stroke-width="1.5"/>
+<text x="619" y="241" text-anchor="start" font-size="17" font-weight="500" fill="#132e43">其他 Qwen − 自身</text>
+<text x="1125" y="241" text-anchor="end" font-size="18" font-weight="600" fill="#255eb0">+6.55   [+2.68, +10.27]</text>
+<path d="M629.0 262L1113.0 262" stroke="#d4e0e7" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M871.0 252L871.0 272" stroke="#506478" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M925.05 262L1078.11 262" stroke="#255eb0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1003.09" cy="262" r="6" fill="#255eb0" stroke="#fbfcfe" stroke-width="1.5"/>
+<text x="619" y="314" text-anchor="start" font-size="17" font-weight="500" fill="#132e43">Sol − 其他 Qwen</text>
+<text x="1125" y="314" text-anchor="end" font-size="18" font-weight="600" fill="#00755e">-5.95   [-9.52, -2.53]</text>
+<path d="M629.0 335L1113.0 335" stroke="#d4e0e7" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M871.0 325L871.0 345" stroke="#506478" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M679.01 335L819.98 335" stroke="#00755e" stroke-width="4" stroke-linecap="round"/>
+<circle cx="751.01" cy="335" r="6" fill="#00755e" stroke="#fbfcfe" stroke-width="1.5"/>
+<path d="M36 380L1124 380" stroke="#d4e0e7" stroke-width="1" stroke-linecap="round"/>
+<text x="36" y="416" text-anchor="start" font-size="17" font-weight="400" fill="#506478">改编自 BIG-Bench Hard   ·   112 道题 × 3 个接收模型 × 2 次训练划分   ·   相同请求复用，区间按题目分层重采样</text>
+</g></svg>

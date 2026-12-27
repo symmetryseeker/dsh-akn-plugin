@@ -1,0 +1,85 @@
+[
+  {
+    "ds": "ai2_arc",
+    "owner": 0,
+    "id": "24421892ff4a1789df936ebb873c30790e0695ea448544f314261f5764e59c6f",
+    "experienceId": "urn:aen:note:f7d9176a612ba442eae024a583340925f71d90439206c5eb0ba8efbc1a4bb4c8",
+    "digest": "sha256:8397c434fb5bf2b4ea00e66fffa2cf75369fb39b04f66275939b581bf31f85bd",
+    "level": "H0",
+    "revision": 1,
+    "advice": "Identify the correct scientific principle or process among given options by understanding the underlying natural mechanisms or relationships.",
+    "recipeHash": "2f760530b496cf5ae29898db2665c4764a568df52ab29f7431b92a34337e25f0"
+  },
+  {
+    "ds": "ai2_arc",
+    "owner": 1,
+    "id": "a2daaa39846e673a7c6b4f23ab2096c6e102f78dc20647a55ef2b047efcb7f39",
+    "experienceId": "urn:aen:note:20df5e200de25f8287e448fcc7c1c0cd0a47df9322256677665933f31c9e9f56",
+    "digest": "sha256:f7e8cfe3c90a69cb1b6ddc05bbe11befba1c7ad08ad4fb075f96e598efb09c48",
+    "level": "H0",
+    "revision": 1,
+    "advice": "When a new predator is introduced, the trait that provides a survival advantage in the new environment will lead to a change in population dynamics.",
+    "recipeHash": "913fcab7696d7214d83f4097c760220572739e6910435528586199756d8a7a17"
+  },
+  {
+    "ds": "ai2_arc",
+    "owner": 2,
+    "id": "d3417b800fc0bba34b1b79cf35425679c6134abbad0d24bffbf20ab30089d432",
+    "experienceId": "urn:aen:note:c4178eded8bda4ab14a7dcbcffe8f6fa0277809a05778b6ee6d4750c263a1da8",
+    "digest": "sha256:daff168c10c8eaabb023e59c7fda4435ba7a8fa0cb2b53662ea7cd1a4a0a3a18",
+    "level": "H0",
+    "revision": 1,
+    "advice": "Identify the correct scientific concept by distinguishing between natural processes and human-induced changes.",
+    "recipeHash": "b7d196743079896c4fe3aa8b357db54ef6f8c94ef33fb25e762abf83b23df373"
+  },
+  {
+    "ds": "ai2_arc",
+    "owner": 3,
+    "id": "a692c363277fe653469da4a04797f33d5931e69eca79755aaf098b9a725145ad",
+    "advice": ""
+  },
+  {
+    "ds": "openbookqa",
+    "owner": 0,
+    "id": "27c2792f88ff6d22f8ca7109141d449381aa73b96e9eb61800006a0f73f19133",
+    "experienceId": "urn:aen:note:26cedd12d68048233b1e31e9e93a7b153a77438940efc77afe6878fb0b09e6e0",
+    "digest": "sha256:e9eee14ff620a451ae2d65e8afbe56d697e234cfd1ac338627949dcd4e386986",
+    "level": "H0",
+    "revision": 1,
+    "advice": "Identify the core function of each option to determine the most appropriate and logical answer.",
+    "recipeHash": "9c6c8dda67eb1ff76a0dd6982ec2c1aa1d001affe4eadf7ab8728c74f7a90961"
+  },
+  {
+    "ds": "openbookqa",
+    "owner": 1,
+    "id": "f4fae912a0e6ce6fd179bc166582c9b62be58f94a8ad945f2a97e074937d064f",
+    "experienceId": "urn:aen:note:179d29f89b1e547daa2d100db2b51952784ea30141b520d65ef099ee73839fa1",
+    "digest": "sha256:17965e31d023537e4d94da2b980f44dd6f1c331a33a1fa375dbd290645d37a47",
+    "level": "H0",
+    "revision": 1,
+    "advice": "Identify the correct scientific principle by analyzing the relationship between the given scenario and the most accurate answer choice.",
+    "recipeHash": "72cf854d60957dad725641e4fa09e2ddcbe4ceb14d357f0993aebb3881035dde"
+  },
+  {
+    "ds": "openbookqa",
+    "owner": 2,
+    "id": "7a2448231ad9e7090a6c052c69e68aa314d5381e9ffc1cc7ec0ce41be4071d9a",
+    "experienceId": "urn:aen:note:8d342f595a6b5885640a9fc714193e268ce5d783a55281a377b0d857d185b0eb",
+    "digest": "sha256:0ea0b55236a6f36da95ce8e77ec9aa243f209dc60712faa0d6d831485c49ef2a",
+    "level": "H0",
+    "revision": 1,
+    "advice": "Analyze the question for key clues and eliminate implausible choices using logical reasoning and general knowledge.",
+    "recipeHash": "1f3e5a881a1fa92634769d4fc442bb492e13c2614dee8809e41aaf117dfa1d9f"
+  },
+  {
+    "ds": "openbookqa",
+    "owner": 3,
+    "id": "9d9880f0fe648029474358907aa416d8a33b486bb8047a317fd282b136e42d9b",
+    "experienceId": "urn:aen:note:03bd90419d7895d5aed6a166c3a71512e2783d130ba31324a014e9c68797ff2c",
+    "digest": "sha256:fb416279eaba6e17f7c9d096213c8abbacf9e95b3523786412c6423b91ed1284",
+    "level": "H0",
+    "revision": 1,
+    "advice": "Identify the scientific principle being tested and distinguish directly relevant processes from other plausible but less relevant facts.",
+    "recipeHash": "fbed0c487b61338bdf1c2888eedbc04283a09af50b4d20aeb737300ec302e8fd"
+  }
+]

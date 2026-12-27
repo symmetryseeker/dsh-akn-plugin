@@ -1,0 +1,26 @@
+{
+  "local": {
+    "requests": 84,
+    "inputs": 301623,
+    "outputs": 2175,
+    "invalid_batches": 34
+  },
+  "hop": {
+    "requests": 84,
+    "inputs": 301762,
+    "outputs": 2072,
+    "invalid_batches": 46
+  },
+  "flood": {
+    "requests": 84,
+    "inputs": 301927,
+    "outputs": 1946,
+    "invalid_batches": 23
+  },
+  "verified": {
+    "requests": 84,
+    "inputs": 301927,
+    "outputs": 1900,
+    "invalid_batches": 21
+  }
+}

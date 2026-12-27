@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "If you use this reference implementation, please cite the software and identify the revision you tested."
+message: "If you use this standalone preview, please cite the software and identify the revision you tested."
 type: software
-title: "Agent Experience Network (AEN) and AEXP reference implementation for DeepSeek Harness"
+title: "Agent Experience Network (AEN) for Codex and MCP"
 authors:
   - name: "symmetryseeker"
     website: "https://github.com/symmetryseeker"

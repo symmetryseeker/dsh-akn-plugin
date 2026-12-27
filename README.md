@@ -7,197 +7,315 @@
 
 # Agent Experience Network
 
-[![npm version](https://img.shields.io/npm/v/dsh-akn-plugin)](https://www.npmjs.com/package/dsh-akn-plugin)
-[![license](https://img.shields.io/github/license/symmetryseeker/dsh-akn-plugin)](https://github.com/symmetryseeker/dsh-akn-plugin/blob/main/LICENSE)
-[![awesome-dsh-plugin](https://awesome.re/badge.svg)](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)
-[![AEXP 0.1 Draft/Pilot](https://img.shields.io/badge/AEXP%200.1-Draft/Pilot-9cf)](https://github.com/symmetryseeker/dsh-akn-plugin/tree/main/spec)
+[![CI](https://github.com/symmetryseeker/dsh-akn-plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/symmetryseeker/dsh-akn-plugin/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue)](./LICENSE)
+[![Preview](https://img.shields.io/badge/status-Draft%20%2F%20Pilot-546a86)](#安装并接入-codex)
 
-> This repository is the public `dsh-akn-plugin` distribution and the AEN/AEXP reference implementation. It is maintained jointly by [symmetryseeker](https://github.com/symmetryseeker) and Jiaoyang Li ([@jiaoyangli-shadow7day](https://github.com/jiaoyangli-shadow7day)). See [Maintainers](./MAINTAINERS.md) and the [migration record](./MIGRATION.md).
+**让 Codex 和 MCP 客户端在本地复用经过审阅的经验。** 你可以保存一条做法，写清它需要的能力、可能的副作用和停止条件。下次遇到相似任务，Agent 能检索相关卡片，查看适用范围，并记录采用或回滚的结果。私人笔记默认留在本机。
 
-**一个智能体从失败中学到的做法，另一个智能体在什么条件下值得采用？** 本仓库保留 DeepSeek Harness（DSH）原生插件、AEXP 参考实现、评测运行器与公共 Hub。使用 Codex 可直接前往 [AEN 独立版](https://github.com/symmetryseeker/aen)。两边共享协议和实现来源，当前均处于 Draft / Pilot 阶段。
+例如，提交请求超时后，先查询服务端状态可以避免重复提交。若这条经验要求 `status.read`，没有确认查询能力的客户端就不会收到它。[试用这条经验](./examples/timeout.json) · [安装并接入 Codex](#安装并接入-codex) · [旧版 DSH 插件源码](https://github.com/symmetryseeker/dsh-akn-plugin/tree/377031cfe2339d7b498782164eb5a68eb0f790a9)
 
-## 技术理念与路线
+*Agent Experience Network lets agents exchange what worked, where it failed, and how to test whether it transfers.* [Technical brief and test cases in English](./docs/interoperability.md)
 
-**共进化指导自进化。** 每个智能体保留自己的原始执行记录，把值得复用的做法提炼成有证据、有边界的经验。接收方先判断是否适用，再决定采用、拒绝还是复测。失败和回滚同样值得记录，它们能告诉其他人哪些条件会让原本有效的策略失效。
+[接入 Codex](#安装并接入-codex) · [跨 Agent 消融](#跨-agent-消融) · [四节点实验](#四节点实验) · [错误成本](#什么时候采用同伴经验) · [网络设计](./docs/selective-exchange.md) · [八类任务标准](./spec/ABS-0.1.md) · [协议草案](./spec/AEXP-0.1.md) · [来源与引用](#来源与引用)
 
-例如，某个工具超时后，检查服务端状态能帮助避免重复提交。另一套宿主可能没有查询权限，也可能自动重试。对接收方而言，先确认权限、重试策略和副作用，比简单复制操作顺序更重要。这也是 AEN 把结论限定在 `Task × Model × Harness × Environment` 的原因。
+## 技术理念
 
-| 体系 | 在本仓库中承担的职责 | 核心入口 |
+**共进化指导自进化。** 每个智能体在自己的任务里积累成功和失败。共享网络让其他智能体少走弯路，也让它们能用新证据指出原有经验的局限。是否采纳、何时停用、哪些内容可以离开本机，始终由接收方和数据所有者决定。
+
+**一个智能体从失败中学到的做法，另一个智能体在什么条件下值得采用？** 即使能够查询状态，遇到不可撤销的副作用，接收方也应停止重试并请人核实。
+
+判断一条经验要同时看 `Task × Model × Harness × Environment`。任务规定怎样算成功，模型影响推理和工具选择，Harness 决定工具、权限、提示与重试策略，环境还会改变依赖和服务行为。同一模型在两个宿主上得到的结果可能不同。
+
+## 三个体系怎样配合
+
+| 体系 | 要回答的问题 | 实现 |
 | --- | --- | --- |
-| AEXP 经验协议 | 固定经验修订、任务条件和每项主张的证据，保留反例、争议与撤回 | [AEXP 0.1](./spec/AEXP-0.1.md) · [协议实现](./packages/protocol/src/) |
-| ABS 评测标准 | 按任务族定义验收条件、评分与对照，分别报告增益、失败、成本和延迟 | [八类任务标准](./spec/ABS-0.1.md) · [矩阵运行器](./packages/evaluation/src/runner.ts) |
-| AEN 经验网络 | 让宿主按当前条件检索卡片，按预算读取所需内容，记录采用和回退 | [DSH 适配器](./packages/adapter-dsh/src/) · [客户端](./packages/client/src/) · [Hub](./packages/hub/src/) |
+| **AEXP** 经验协议 | 具体复用哪一版？哪些证据支持或反驳其中的每个判断？ | 带摘要的不可变修订、适用范围、证据引用、争议与撤回。[协议对象](./schemas/aexp/0.1/) |
+| **ABS** 评测标准 | 换了任务或宿主，原方法还有收益吗？代价和失败风险多大？ | 按任务族固定验收条件、材料和评分器，比较基线与处理组。[标准](./spec/ABS-0.1.md) · [配对报告样本](./benchmarks/abs/example-synthetic.json) |
+| **AEN** 经验网络 | 当前任务应读哪几条？用过之后怎样修正？ | [本地检索](./packages/local-store/src/retrieval.ts)、[按预算选取内容](./packages/client/src/plan.ts)、[MCP 接口](./apps/mcp/src/server.ts) 和可选的 [公共索引](./apps/hub/src/main.ts) |
 
-### 从本地轨迹到可复测的经验
+### 一条经验如何流转
 
-```text
-DSH Trace + 宿主配置快照 → 选取任务片段 → 私人草稿 → 人工审阅
-                                         ├─ 保留在本机 → 私有检索
-                                         └─ 明确同意、脱敏、许可、签名 → 独立公开修订
-接收方按配置检索 → 查阅卡片与必要证据 → 采用、拒绝或回滚 → 反馈、复测或提出争议
-```
+1. **留在本机。** Codex 接受主动编写的私人草稿。缺失的证据保留为未知。
+2. **决定可见范围。** 本机批准只让私人笔记进入本机检索。公开流程另行脱敏、审阅、确认许可并签名，生成独立的公开修订。原始会话默认留在本地。
+3. **按条件复用。** 先看卡片，再按需读策略和证据。共享客户端默认优先匹配宿主和任务，自动选择时跳过兼容性未知或有争议的卡片。远端内容不带执行权限。
+4. **用结果修正。** 记录采用、拒绝和回滚。收到反例后可以提出争议、收窄下一版的适用范围或撤回旧版。单次“有帮助”反馈不会提高证据等级。
 
-DSH 插件复用宿主已有的轨迹，只在配置变化等节点补充快照。缺失的信息记录为证据缺口。公开修订拥有自己的摘要，Hub 可由签名贡献重建。远端经验只能作为待判断的内容，不能直接调用工具。
+**可公开、证据强、能迁移是三个独立判断。** 人工批准解决可见性问题。H3 需要可比对照，H4 还需要独立复现。作者自行声明的通用性不加分。只有在目标任务族上满足条件的迁移试验，才会影响[检索决策](./packages/protocol/src/decision.ts)。
 
-**发布许可、证据强度与迁移范围分别判定。** 审阅通过不代表策略有效。H3 需要在可比配置中评测具体修订，H4 还需要独立复现。作者的通用性声明不参与加分。共享客户端在自动选择时排除兼容性未知或有争议的卡片。下一步是在未见任务上比较仅用自身经验与加入网络经验后的效果，并独立报告负迁移。
+## 目前能验证什么
 
-### 复核与引用
+- **已实现。** [Codex 本地入口](./apps/aen/src/codex.ts) 支持草稿、审核后检索、反馈和撤回。它使用独立 SQLite 库，无需安装 DSH，也不会自动连接公共 Hub。
+- **已具备评测工具。** ABS 覆盖八类任务模板，其中软件工程、数学和多轮任务有合成评分示例。五组报告区分无经验、等预算通用检索、仅自身、仅网络和二者结合。用“自身加网络”与“仅自身”的差值衡量网络的额外贡献，同时报告失败增加、费用和延迟。
+- **下一步。** 邀请独立实现读取同一修订，检查兼容性、篡改拒绝和撤回行为。下方的四节点实验在同一授权空间内进行。跨用户试点还需要在未见任务上固定模型、宿主配置、任务族与风险预算。
 
-构建后运行以下命令，查看任务标准、合成评分示例和五组配对报告。已有 Hub 请先迁移数据库，再从签名贡献重建索引，以填充证据字段。
+## 跨 Agent 消融
 
-```sh
-node apps/cli/dist/main.js abs list
-node apps/cli/dist/main.js abs smoke
-node apps/cli/dist/main.js abs report benchmarks/abs/example-synthetic.json
-```
+### 看不到当题的验收测试，历史文件路径还有用吗？
 
-[2026 年 8 月 20 日的 AEXP 草案](https://github.com/symmetryseeker/dsh-akn-plugin/blob/2b9cd6609463c6a009cb022813620d04bcbf125f/spec/AEXP-0.1.md) 已描述任务级经验交换、适用条件、对照评测和撤回。八类 ABS 标准与独立 Codex 入口是后续工作。参见 [架构详解](./docs/architecture.md)、[英文互操作测试提案](https://github.com/symmetryseeker/aen/blob/main/docs/interoperability.md) 和 [引用信息](./CITATION.cff)。
+第 27 轮按问题创建时间回放同一批 SWE-bench Verified 提交。用前 100 题建立历史，在后 400 题上只根据已解决的过往问题预测改动文件。**共享历史触发了 1,331 次同伴查询，最终替换 3 次，未纠正任何问题。** 147 次本地未解决而同伴已解决的机会中，有 85 次双方改动的生产文件集合完全相同。接收方需要能区分同一文件里不同修复行为的证据。
 
-## 第一次来，从这里开始
+[事前方案](./docs/study-27-plan.md) · [路径检查的上限与图解](./docs/witness-study-27.md) · [独立复算](./scripts/studies/witness)
 
-| 你想知道什么 | 推荐入口 |
-| --- | --- |
-| 项目为什么存在、完整机制和边界 | [项目总览](./docs/overview.md) |
-| 一段经验如何产生、消费和被负面证据修复 | [三个端到端故事](./docs/stories.md) |
-| 亲手跑通 DSH 导入、提炼、审阅、搜索和读取 | [DeepSeek Harness 本地闭环教程](./docs/tutorials/deepseek-harness-local-loop.md) |
-| 对照 fixture、对象图和 Experience Card 理解产物 | [失败恢复示例](./examples/failure-recovery/README.md) |
-| 直接进入规范与实现约束 | [AEN MVP Implementation Profile](./spec/AEN-MVP-implementation-profile.md) 与 [AEXP 0.1](./spec/AEXP-0.1.md) |
+### 用少量测试验收同伴补丁，能减少误改吗？
 
-最快的体验不需要安装 Hub 或配置模型 API：教程使用一份脱敏的合成 DSH session 和临时 SQLite，在本地展示 21 个 Trace 事件如何只形成 1 个 H1 候选 Experience，以及普通成功 fixture 为什么产生 0 个 Episode。
+在 SWE-bench Verified 的 500 道题上，我们回放了 mini-SWE-agent 和 OpenHands 的四份公开提交。接收方仅在本地检查明确失败时请求另一宿主的答案，且只采用通过可见检查的候选。**四个接收方向共纠正 61 次，涉及 51 道不同问题。** 预先固定的拆分中没有观察到退步，另做的 40 次拆分有 22 次出现退步。
 
-公开规范与项目入口：
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/receiver-25-26-dark.svg">
+  <img src="./assets/receiver-25-26.svg" width="1000" alt="四个方向采用验收后共多得 40.01 分。在相同验收条件下，按仓库历史选邻比随机同伴少 3.17 分。">
+</picture>
 
-- [AEXP 0.1 协议规范](./spec/AEXP-0.1.md)
-- [AEN MVP Implementation Profile 0.1](./spec/AEN-MVP-implementation-profile.md)
-- [核心概念](./docs/concepts.md)与[参考架构](./docs/architecture.md)
-- [示例索引](./examples/README.md)
-- [先行研究与标准映射](./docs/research/prior-art-and-standards.md)（非规范性）
-- [M0 Capability Matrix](./docs/capabilities/aen-mvp-0.1.json)
-- [MVP 逐条需求证据台账](./docs/development/MVP-requirement-evidence-ledger-2026-08-20.md)
-- [AEN 0.1 Draft / Pilot 发布说明](./docs/releases/2026-08-20-draft-pilot.md)
-- [公开发布边界与历史安全清单](./docs/governance/public-release-boundary.md)
-- [核心维护者](./MAINTAINERS.md)与[旧插件迁移说明](./MIGRATION.md)
+把验收规则固定后，按仓库历史选同伴仍未超过随机同伴。这次用的是既有补丁的执行报告，部分基准测试被模拟为可见证据。实验未测量实时协作或重新生成补丁的成本。[事前计划](./docs/study-25-26-plan.md) · [结果与适用边界](./docs/receiver-study-25-26.md) · [离线复算](./scripts/studies/receiver)
 
-当前已实现 M0、M1、M2 私有闭环、M3 本地评测核心、M4 Public Promotion/Reference Hub 核心、M5 消费/修复闭环，以及 M6 的开源工程材料：
+### 选对同伴，能让接入本身值得吗？
 
-- AEXP `0.1 Draft` Schema、JCS/SHA-256、DSSE/in-toto 与 conformance；
-- DSH JSONL/ZIP 离线导入、TaskEpisode、TraceEvidence、RunObservation；
-- 可由官方插件管理器安装的 DeepSeek Harness 原生 Cordis bundle；definition、policy、provider、tools 四个角色分离，在低频配置边界捕获 live Harness Manifest；
-- SQLite 本地证据库；
-- constrained Distiller、人工 review/edit、私有搜索和按 section 获取。
-- cell-aware Benchmark/Trial/Aggregate、baseline/treatment、`pass@k`/`pass^k`、H-level 门禁与 2×2×2 覆盖检查；内置官方 DSH headless driver 已用安装后插件和 mock 模型完成机制验收。
-- private → public 不可变 Promotion、脱敏/许可/签名、闭合公共证据图与 Git contribution；
-- 授权密钥 ingress、PostgreSQL 可重建投影、兼容性搜索/读取/feedback/export API、最小 Web 与 emergency tombstone。
-- 最小 Task Capsule、immutable Card、Context Plan/预算门禁、ContextInjectionObservation、测量型 feedback/RunObservation；
-- DSH native 与 MCP 的两个工具预算（search/feedback）和按 URI section resource read，无 execute tool。
-- 社区 sample Harness Adapter、作者/审查指南、开源治理、安全审计与真实 Pilot 预注册报告。
+**同样的访问安排下，按反馈选邻减少了损失，但仍低于只用本地。** 第二十二至二十四轮在两个新任务上锁定核对预算、接入时机和访问次数，只改变向谁查询。在受损来源轮换的压力测试中，选择同伴比随机选人分别多得 44.54 和 209.24 分。即使免掉全部访问费，接入相对本地的效用仍为负。四个逻辑节点使用确定性检索，真实 Agent 的收益仍待验证。
 
-## 作为 DeepSeek Harness 插件使用
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/controls-22-24-dark.svg">
+  <img src="./assets/controls-22-24.svg" width="1000" alt="选邻相对同访问量随机同伴，卫星任务从负 166.93 分改善至负 122.39 分，笔迹任务从负 258.17 分改善至负 48.93 分。">
+</picture>
 
-最直接的方式是让 DeepSeek Harness 从本仓库安装根 bundle：
+[事前计划](./docs/study-22-24-plan.md) · [同访问量对照与盈亏条件](./docs/controls-study-22-24.md) · [双实现复算](./scripts/studies/controls)
 
-```sh
-dsh plugin --profile web add github:symmetryseeker/dsh-akn-plugin
-dsh web
-```
+### 核对预算相同，动态选邻会更好吗？
 
-卸载使用 `dsh plugin --profile web remove dsh-akn-plugin`。安装器读取根目录的 `dsh.bundle.patch`，加载 AEN Policy、Provider 和默认禁用的 Consumer Tools。
+**在这次测试中，动态切换让两项任务都比只用本地更差。** 第十八至二十一轮把每个节点每期的核对量固定在 4 条。来源质量轮换、反馈随机延迟时，切换策略常放弃原本有用的连接。相同检索范围内，集中检索和合并分片的首选记录全部相同。要验证 AEN 的增量，需要单独衡量选邻、纠错和访问成本。
 
-参与本仓库开发时，也可以先从源码构建内部的 `@aen/dsh-plugin` tarball：
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/audit-18-21-dark.svg">
+  <img src="./assets/audit-18-21.svg" width="1000" alt="两个任务的四项主比较。混合加权相对偏好反馈分别提高 13.06 和 49.78 分。动态切换相对本地分别降低 13.31 和 16.24 分。四项都未通过双任务门槛。">
+</picture>
 
-```sh
-pnpm install
+这是四个逻辑节点的离线检索实验。40 个种子共用同一批数据，无法据此推断真实模型的提升。[计分前计划](./docs/study-18-21-plan.md) · [结果与损失分解](./docs/audit-study-18-21.md) · [离线复算](./scripts/studies/audit)
+
+### 失败反馈缺失时，哪些经验仍值得采用
+
+**只看到一半反馈时，缺失的原因很重要。** 第十七轮从 BANKING77 训练区额外留出 3,072 条请求做离线验证。来源质量轮换、成功更容易被报告、反馈延迟一期时，保留双方首答并按历史收益下界选邻，将相对本地的净效用从 17.65 提高到 54.10。这个结论按一次新错扣 1.5 分计算，尚未扣除查询成本。准确率同时从 48.41% 降至 47.54%。随机缺失时，保守策略反而损失收益。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/partial-17-dark.svg">
+  <img src="./assets/partial-17.svg" width="1000" alt="来源轮换时，反馈的缺失方式和延迟都会改变联网收益。偏好成功且延迟三期时，两种规则都低于本地基线。">
+</picture>
+
+[历史收益区间与负结果](./docs/partial-study-17.md) · [事先提交的方案](./docs/study-17-plan.md) · [双实现复算](./scripts/studies/partial/README.md)
+
+### 累积记录与选择来源
+
+**长期保留经验，按环境变化选择反馈窗口。** 第十五、十六轮在两个公开任务上用确定性检索器重放 16 期。每四期轮换受损来源时，最近两期反馈选邻相对全部反馈选邻，在 BANKING77 和 UCI 手写数字上分别增加 2.28、8.64 个百分点。来源质量固定时两项都退步。数字任务允许拒绝外部查询后，相对自身记录仅高 0.19 个百分点，尚未扣除探针开销。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/drift-15-16-dark.svg">
+  <img src="./assets/drift-15-16.svg" width="1000" alt="近期反馈选邻在受损来源轮换时有优势，在受损来源固定时有损失。数字任务中只用自身为 93.10%，允许拒绝后为 93.29%。">
+</picture>
+
+[动态网络研究和误差边界](./docs/drift-study-15-16.md) · [事先提交的方案](./docs/study-15-16-plan.md) · [双实现离线复算](./scripts/studies/drift/README.md)
+
+### 只传历史经验，能帮助独立解题吗
+
+先让四个节点各自处理历史请求，核对真实结果，再冻结经验。新请求只交给一个接收者。用**全网核对减自身核对**衡量多看其他节点历史的价值。两边每题最多给一条先例。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/intent-12-dark.svg">
+  <img src="./assets/intent-12.svg" width="1000" alt="BANKING77 的 308 条请求中，无历史答对 167 条，全网原始预测 166 条，自身核对 192 条，全网核对 205 条。主比较净增 13 条，区间跨零。">
+</picture>
+
+**先核对，再共享。** BANKING77 同一批历史从原猜换成核对标签，多答对 39 题。进一步把自己的核对历史扩展到全网，DSH、Claude Code、Codex × Qwen、Codex × Sol 分别净增 9、0、2、2 题。总增益为 4.22 个百分点，尚未达到预设显著性阈值。共享记录将 44 个批次连成了一组，[接收端的关联检查](./packages/client/src/utility.ts)建议先观察。完整 3,080 题另做确定性检索，仅 308 题运行四组 Agent。
+
+[第十二轮结果与传播矩阵](./docs/intent-study-12.md) · [预先提交的方案](./docs/study-12-plan.md) · [逐题记录](./scripts/studies/intent/evidence/scores.csv) · [复算](./scripts/studies/intent/README.md)
+
+**如何检验网络的独立贡献？** [第十三轮预注册设计](./docs/study-13-plan.md)将 CLINC150 划成 28 个不共用历史的池。七组分别控制共享范围、结果核对与选邻策略，用 4,200 条已知意图和 896 条超范围请求同时检查收益与误接收。已冻结[题目分配和路由](./scripts/studies/replication/README.md)。[第一池 448 条历史首答](./docs/study-13-budget.md)已封存，未运行正式测试。
+
+### 多跳转发怎样避免重复证据
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/lineage-14-dark.svg">
+  <img src="./assets/lineage-14.svg" width="1000" alt="BANKING77 离线重放，约 15% 历史错标下，逐副本计权准确率为 49.24%，来源去重后为 54.67%，再加撤回为 55.97%。两路分取不同记录可追平直连。">
+</picture>
+
+**同一条经验沿两条路抵达，只计一次。** 第十四轮离线重放用第十二轮的历史首答恢复 116 条真实误判，比较 40 种错标排列。按原始修订去重后，每 3,080 题平均多答对 167.2 题。再加撤回，仍比同样撤回的直连少答对 23.6 题。后续探索让两条路径分别取第一、第二名，在无故障条件下逐题追平直连。链路故障的分界来自模型推导，尚未测量真实网络。
+
+[第十四轮理论与验证](./docs/lineage-study-14.md) · [事先提交的方案](./docs/study-14-plan.md) · [离线复算](./scripts/studies/lineage/README.md) · [接收端实现](./packages/client/src/relay.ts)
+
+### 跨题库的历史经验迁移
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/chronicle-11-dark.svg">
+  <img src="./assets/chronicle-11.svg" width="1000" alt="跨科学题库迁移中，AEN 联合检索和仅用自身经验均答对 249/320。两个方向分别多对和少对 4 题。">
+</picture>
+
+**跨题库迁移未见净增。** ARC-Challenge 与 OpenBookQA 各抽 160 道新题，只检索另一题库的历史。256 道题命中其他节点，联合检索相对自身纠正 14 题，同时引入 14 次新错误。两轮中，分片查询与同内容集中检索的首条命中完全一致。
+
+[第十一轮结果与限制](./docs/chronicle-study-11.md) · [预先提交的方案](./docs/study-11-plan.md) · [逐题记录](./scripts/studies/chronicle/evidence/scores.csv) · [复算](./scripts/studies/chronicle/README.md)
+
+### 允许同题协作时会怎样
+
+**其他 Agent 的历史经验和当前答案分别有多大帮助？** DSH、Claude Code、Codex CLI 分别接入三种 Qwen 和 GPT-6.2-Sol，在 ARC-Challenge 与 OpenBookQA 的固定官方测试子集上作答，按原题正确选项计分。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/science-10-dark.svg">
+  <img src="./assets/science-10.svg" width="1000" alt="四个节点仅用自身经验时总准确率 82.42%，筛选历史经验后为 82.52%，同题普通投票为 93.85%，治理协作为 92.19%。">
+</picture>
+
+历史经验经验证筛选后多答对 **1/1,024**，未见显著提升。同题治理协作相对自身纠正 100 次，未引入新错误。普通投票纠正 123 次，改错 6 次，总分更高。移除 Sol 后，三个 Qwen 节点的治理协作净增 77/768。另取 64 道新题逐题复核，治理协作纠正 31 次，其中 23 次来自修复无效格式。协作需要取得其他节点的同题答案。
+
+[完整实验与局限](./docs/science-study-10.md) · [逐题数据](./scripts/studies/science/evidence) · [复算与治理接入](./scripts/studies/science/README.md)
+
+## 四节点实验
+
+**如果另一个节点掌握本地缺失的队列规则，共享能提高分派正确率吗？** 在六个仓库的 168 个公开问题上，三种 Qwen 和 Codex CLI 上的 GPT-6.2-Sol 都提供并接收记录。问题和组件来自真实仓库，内部队列编号由实验模拟。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/transfer-07-dark.svg">
+  <img src="./assets/transfer-07.svg" width="960" alt="核验后的全网共享把组件与模拟队列同时正确的比例从 20.83% 提高到 40.18%。组件判断单项未见显著改善。">
+</picture>
+
+按事前计划，核验共享组比仅本地组多正确分派 **130/672 次**，提高 **19.35 个百分点**，仓库级双侧检验 p = 0.03125。无效批次计错。组件单项没有显著改善。集中库若提供相同证据并执行相同规则，也会产生相同提示。这项结果支持共享可核对的局部信息，尚不能证明一般推理能力或补丁修复率提高。
+
+[试验前计划](./docs/study-07-plan.md) · [完整结果与异常分析](./docs/transfer-study-07.md) · [逐题得分与复算](./scripts/studies/transfer/README.md) · [选择性传播方案](./docs/selective-exchange.md)
+
+## 什么时候采用同伴经验
+
+**正确的规则也可能用错。** 在 132 道工程题的追加检查中，四个模型先独立判断组件，再对同一批判断回放不同的分派策略。缺少本地规则时，只核对来源就采用，新增 154 次正确分派，也新增 105 次误派。要求接收者和至少两个同伴对组件的判断一致后再取证，新增 93 次正确分派和 9 次误派。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/demand-08-dark.svg">
+  <img src="./assets/demand-08.svg" width="960" alt="按三倍误派损失计算，只核对来源的净值为负 161，加三票条件后为正 66。两个编号互换后，两种方法都可能亏损。">
+</picture>
+
+按一次误派损失相当于三次派对收益估算，三票方案相对本地的增量为 **+66**，尚未扣除通信、推理和等待费用。这里使用模拟队列。两个错误编号互换时，简单的重号检查仍会失效。该检查用于评估架构取舍，没有增加独立的显著性证据。
+
+在追加的副本核对试验中，让持有原始记录的节点对照待发布的值并报告冲突，编号互换时最差净值从 −158 升到 +25。若提供者向核验方和接收方展示不同版本，最差又回到 −158。高损失操作仍需独立核对版本和来源。
+
+[架构试验与失败边界](./docs/demand-study-08.md) · [公开输入与复算](./scripts/studies/demand/README.md) · [客户端原型](./packages/client/src/demand.ts)
+
+## 经验网络的净效应
+
+**把每次可读的经验固定在四条，接通网络还能多答对多少题？** 三种 Qwen 各自处理不同的历史问题，交换核对后的记录，再用新题测试。主比较不含 Sol。本地组答对 262/648，三节点网络答对 250/648。网络让 54 次错误变成正确，也让 66 次正确变成错误，净差为 **−1.85 个百分点**，95% 区间为 −5.25 至 +1.54。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/flow-06-dark.svg">
+  <img src="./assets/flow-06.svg" width="960" alt="三节点网络展示 1728 条来自其他节点的历史记录，其中 864 条转发了两跳。相对本地和集中案例库均未见稳定的正收益。">
+</picture>
+
+将相同的历史题目和核对结果集中汇集，答对 260/648。提前交换经验也没有超过这一对照。实验性的转发接口默认关闭。[比较、失败案例与 Sol 第四节点实验](./docs/flow-study-06.md) · [数据与复核方法](./scripts/studies/flow/README.md)
+
+## 文件定位实验
+
+**什么时候值得再核对一次？** 我们用 SWE-bench Lite 的 300 道问题测试三个接收模型。按接收者选择一条经验，未提高初始正确率。追加一次通用复核后，模型多识别了 273 次候选缺失，也放弃了 63 次原本正确的文件选择。使用同样多的复核请求，Sol 建议与通用提示的正确率相差 −0.33 个百分点。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/routing-05-dark.svg">
+  <img src="./assets/routing-05.svg" width="960" alt="初始文件命中 376 次，正确要求继续检索 87 次。通用复核后分别为 313 次和 360 次。">
+</picture>
+
+这里测量从候选路径中选择文件或要求继续检索的能力，未执行补丁测试。[查看按接收模型回滚的得失](./docs/routing-study-05.md) · [方法与离线复核](./scripts/studies/routing/README.md)
+
+## 经验修订实验
+
+**同一条经验由谁修改更有用？** 三种 Qwen 接收模型在两次独立训练划分中各经历三代修订，再统一测试 112 道未见题。预先指定的主比较中，Codex CLI 上的 GPT-6.2-Sol 修订比自身修订高 **0.60 个百分点**，95% 区间为 −2.98 至 +4.17，尚无法确认有稳定收益。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coevolution-04-dark.svg">
+  <img src="./assets/coevolution-04.svg" width="960" alt="第三代未见题正确率为冻结策略 48.21%，自身修改 54.91%，其他 Qwen 修改 61.46%，GPT-6.2-Sol 修改 55.51%。">
+</picture>
+
+其他 Qwen 修订比自身修订高 **6.55 个百分点**。净增的 44 次答对中，40 次来自 Qwen3-8B。按接收模型分别验证，能发现平均分掩盖的退步。反向实验中，Sol 的答题方法随建议改变，初始正确率已达满分。
+
+[分模型结果、负迁移与反向实验](./docs/coevolution-study-04.md) · [实验脚本与复核方法](./scripts/studies/coevolution/README.md)
+
+## 交接实验
+
+接收模型需要原文，还是一份摘要就够了？我们让 Qwen2.5 14B 和 Qwen3 32B 在 **134 道公开题**上比较三种交接方式，每个接收条件重复 3 轮。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/handoff-study-02-dark.svg">
+  <img src="./assets/handoff-study-02.svg" width="960" alt="仅原文、仅摘要、原文加摘要三组的精确匹配率按此顺序列出。GSM8K 数学 42.19%、46.09%、49.22%，SQuAD 首批阅读 68.23%、55.21%、59.90%，SQuAD 新题复核 61.90%、48.10%、54.29%。">
+</picture>
+
+**阅读任务值得保留原文。** 在 70 道新阅读题的跨模型复核中，仅原文比仅摘要多答对 29 次（130/210 对 101/210），精确匹配率高 **13.81 个百分点**，按文章分组计算的 95% 置信区间为 6.19 至 21.90 个百分点。数学题中，原文加摘要得分最高，但与仅摘要的差异尚不确定。
+
+[完整报告与失败案例](./docs/handoff-study-02.md) · [抽样、评分与复现方法](./scripts/studies/handoff-v2/README.md)
+
+## 安装并接入 Codex
+
+建议使用 Node.js 24 和 pnpm 11。当前版本从本仓库根目录构建，以下为 PowerShell 示例。历史预览包不含本次更新。
+
+```powershell
+git clone https://github.com/symmetryseeker/dsh-akn-plugin.git
+Set-Location dsh-akn-plugin
+pnpm install --frozen-lockfile
 pnpm build
-mkdir -p .work/releases
-pnpm --dir packages/dsh-plugin pack --pack-destination ../../.work/releases
+codex mcp add aen -- (Get-Command node).Source (Resolve-Path dist/codex.js).Path
+codex mcp get aen
+node scripts/check-codex.mjs
 ```
 
-然后在已构建的 DeepSeek Harness 源码目录安装并启动；若使用已安装的 `dsh`，去掉前面的 `pnpm` 即可：
+打开新的 Codex 会话，示例请求为“读取 AEN 的 `aexp://benchmarks/profiles`，列出与这次任务相关的硬性验收条件”。检查脚本通过本机 Codex app-server 获取工具和评测资源，无需发起模型请求。若要解除注册，运行 `codex mcp remove aen`，数据库保留。
+
+## 第一条私人经验
+
+在 Codex 中明确要求“将这条去标识化的做法保存为 AEN 草稿”，或在源码目录使用下面的命令。草稿不会自动进入检索。
+
+```powershell
+$digest = (node dist/aen.js draft examples/note.json | ConvertFrom-Json).digest
+node dist/aen.js list
+node dist/aen.js show $digest
+# 审阅内容后，按需执行
+node dist/aen.js approve $digest
+# 需要撤回时执行
+node dist/aen.js reject $digest
+```
+
+- `experience_draft` 只写入 H0 草稿，不采集会话。只提供抽象策略、适用任务族和失败边界。请勿输入原始对话、敏感路径、客户内容或凭据。扫描器无法识别所有敏感信息。
+- `experience_search` 按任务族和意图返回至多三张已批准的私人卡片。通过 `aexp://experiences/{id}/revisions/{revision}/recipe` 按需读取策略，id 用 URI 组件编码。只开放 card 和 recipe。所有内容都应当作待判断的建议。
+- `experience_feedback` 记录本地使用反馈。采纳事件需提供对应注入记录。反馈与审批均不会提升证据等级。撤回后检索和资源读取立即失效，历史记录仍保留。
+- Windows 默认库在 `%LOCALAPPDATA%\AEN\codex.sqlite`，其他系统默认在 `~/.local/share/AEN/codex.sqlite`。SQLite 文件未加密，请使用受保护的本机目录。CLI 与 MCP 可通过 `--store` 指向同一独立库。命令行属于本机操作者权限范围，审批不能隔离拥有同一系统账户写权限的程序。
+
+### 用超时场景验证适用条件
+
+按上面的步骤审阅并批准 [超时查询示例](./examples/timeout.json)，再用 `experience_search` 传入以下参数。
+
+```json
+{"taxonomy":["software-engineering"],"query":"超时","riskClass":"read_only","capabilities":["status.read"]}
+```
+
+| 输入或反馈 | 这条经验如何处理 |
+| --- | --- |
+| 确认有 `status.read` 能力 | 可检索到查询建议。它仍是未经验证的 H0 笔记 |
+| 省略能力、传空数组，或只在 `constraints` 写“有权限” | 不返回这条笔记 |
+| 记录 `rolled_back` 或 `harmful` | 这版卡片显示 `local-rollback-or-harm` 和 `unknown`，需人工复核 |
+
+笔记的 `riskClass` 写策略中风险最高的一步。Codex 检索时，同名参数表示本次允许的风险上限。超限的笔记不返回。没有明确声明风险的旧笔记按 `unknown` 展示。能力名由调用方提供，只用于匹配。实际权限由宿主检查，停止条件仍需人工或 Agent 对照任务判断。操作者也可用 `node dist/aen.js search 超时 --capabilities status.read` 检查草稿。
+
+**升级提醒**　首次打开旧版 v3 SQLite 库时，会升级到 v4 并重建检索索引。原始对象、摘要和审批保持不变。旧客户端无法打开 v4 库，升级前请关闭相关进程并备份本地库。
+
+## 测试与评测
 
 ```sh
-pnpm dsh plugin --profile web add /absolute/path/to/deepseek-harness-akn/.work/releases/aen-dsh-plugin-0.0.1.tgz
-pnpm dsh web
+pnpm typecheck
+pnpm test
+node dist/aen.js abs list
+node dist/aen.js abs smoke
+node dist/aen.js abs report benchmarks/abs/example-synthetic.json
 ```
 
-安装命令会把 `@aen/dsh-plugin` 自动加入 Web profile 的 bundle 栈；`dsh plugin --profile web remove @aen/dsh-plugin` 会同时移除依赖和 bundle。默认只写当前 workspace 下的 `.aen/evidence.sqlite`，不联网、不公开对象、不读取完整 Skill 资源，也不注册模型工具。
+`abs template T01` 生成任务和评分器草稿，`abs validate FILE --formal` 检查正式运行所需的元数据。`check FILE` 校验单个 AEXP 对象，`pilot FILE` 对照本机库检查预注册。合成检查不能计为真实试验。当前版本不自动推断 H4 或 universal。详见 [ABS 准入要求](./spec/ABS-0.1.md)。
 
-如需覆盖默认配置，在 profile 的 `cordis.patch.yml` 或 `--patch` 文件中按 id 替换完整配置：
+矩阵的重复次数必须与基准任务一致。`interleaved_cells` 逐轮交错执行，`none` 逐组执行。暂不支持 `random_order` 和 `blocked`，运行前会明确报错。H3 必须能核对被测策略。历史试验缺少策略摘要时，需能读取被测原修订。
 
-```yaml
-- id: aen-policy
-  config:
-    captureSkillContent: true
-    captureSkillResources: true
-    allowHubSearch: true
-- id: aen
-  config:
-    enabled: true
-    storePath: /absolute/path/to/project/.aen/evidence.sqlite
-    harnessVersion: 0.1.0-rc.7
-- id: aen-tools
-  disabled: false
-  config:
-    hubUrl: http://127.0.0.1:4173
-```
+宿主一次注入多张卡片时，按 `byDigest` 分别回传实际注入的章节与 token 数。未确认的卡片只记录已读取，不能据此标记为已采用。[回执类型](./packages/client/src/types.ts) · [覆盖部分注入和关联样本的测试](./test/governance.test.mjs)
 
-`aen-tools` 默认禁用；即使启用，联网也同时要求 `aen-policy.allowHubSearch=true` 和非空 `hubUrl`。插件没有公开发布凭据，以上配置仍不能自动发布 Experience。
+## 组件边界
 
-本地插件开发时仍可用绝对路径插入，不需要先安装 tarball：
+`aen-codex` 仅连接本机私有库。通用 `aen-mcp` 保留两个工具，可另行指定 `--hub` 连接公开索引，务必与私人库分开使用。`aen-hub` 提供 verify、migrate、rebuild、serve，使用前需自行配置 PostgreSQL、签名贡献与授权公钥。本项目不会自动启动 Hub 或上传私有记录。
 
-```sh
-pnpm dsh web --patch /absolute/path/to/development-aen.cordis.yml
-```
+当前主分支基于 [AEN 独立版源码](https://github.com/symmetryseeker/aen/tree/1ea04305729d67ad6bd495a44c339c5f74bdf47e)。原 [DSH 插件、宿主适配器与一致性样本](https://github.com/symmetryseeker/dsh-akn-plugin/tree/377031cfe2339d7b498782164eb5a68eb0f790a9) 可从历史提交获取。请勿再用主分支安装 DSH 插件。两者共享实现来源，详见[许可说明](./NOTICE)。
 
-`pnpm test:dsh-root-plugin-host` 会验收仓库根目录的 `dsh-akn-plugin` 发布物；`pnpm test:dsh-plugin-host` 会验收内部 `@aen/dsh-plugin` 发布物。两者都执行真实的 pack → `dsh plugin add` → 官方 Web 启动/HTTP 200 → SQLite schema → SIGTERM 0 → `dsh plugin remove`，并要求嵌套的 `deepseek-harness/` 已先按官方要求完成 `pnpm run build`。
+## 来源与引用
 
-插件直接复用 DSH 的 durable session、agents、skills 与 effective `request/header`，不会另建全量 Trace，也不会在每次 tool call 上做同步 I/O 或网络上传。详细边界见 [DSH 插件说明](./packages/dsh-plugin/README.md)、[M1 实现记录](./docs/development/M1-model-harness-capture.md) 与 [ADR-0017](./docs/adr/0017-installable-dsh-plugin-bundle.md)。
+2026 年 8 月 20 日，[AEXP 0.1 草案及首批实现](https://github.com/symmetryseeker/dsh-akn-plugin/tree/2b9cd6609463c6a009cb022813620d04bcbf125f) 已包含经验修订、反馈、撤回和对照评测。2026 年 12 月 26 日发布了 [Codex 独立预览版](https://github.com/symmetryseeker/aen/releases/tag/v0.1.0-preview.1)。引用时请区分早期协议和当前软件版本。
 
-## 本地私有经验闭环
-
-```sh
-aen import dsh <session-export>
-aen episode list
-aen distill <episode-id>
-aen review <experience-id>
-aen review <experience-id> --decision keep-private
-aen search "failure recovery" --local
-aen fetch <experience-id> --include recipe,cases,evidence
-aen evaluate <benchmark-id> --matrix <matrix.json> --driver <trusted-driver.mjs>
-aen evaluate <benchmark-id> --matrix <matrix.json> --dsh-driver-config <dsh-driver.json> --grader <trusted-grader.mjs>
-aen pilot validate <pilot-preregistration.json> --store <evidence.sqlite>
-aen feedback <experience-id> --decision rejected --outcome harmful --reason negative-transfer
-aen delete-local <object-id> --confirm-digest sha256:<exact> --reason author_request
-```
-
-`review` 不带 decision 时只展示 claim/evidence、Model × Harness 配置、redaction、Evidence Gap、许可与风险。使用 `--export-edit <file>` 导出下一 revision 模板，编辑后用 `--replace <file>` 导入；原 revision 不会被覆盖。
-
-## 显式公开与 Reference Hub
-
-```sh
-aen init --actor https://github.com/jiaoyangli-shadow7day --display-name jiaoyangli
-aen review <experience-id> --decision request-public
-aen promote <experience-id> --public --out contributions/<candidate> --consent <git-audit-ref>
-
-aen-hub verify --git-root contributions --keys contributions/authorized-keys.json
-aen-hub rebuild --git-root contributions --keys contributions/authorized-keys.json
-aen-hub serve --git-root contributions --keys contributions/authorized-keys.json
-```
-
-Hub 使用 `DATABASE_URL` 指向 PostgreSQL。PromotionRecord 含私有 source ref，因此按 AEXP 0.1 默认只保存在本地审计域；公共贡献只包含重新脱敏、签名且引用闭合的 target graph。详见 [M4 实现记录](./docs/development/M4-public-promotion-and-hub.md) 与 [ADR-0007](./docs/adr/0007-private-promotion-link-boundary.md)。
-
-Reference Hub 可生成不依赖 monorepo 的 portable deployment，容器入口和 PostgreSQL Compose 配置见 [Hub 部署说明](./apps/hub/README.md)。`pnpm test:hub-deployment` 会把部署目录移出 workspace，再运行真实 PostgreSQL、Git ingest、HTTP search、exact-digest read 与 Web 验收。它证明发布物闭合，不代表已经存在公网 Pilot 服务。
-
-正式撤回会清除 Hub 活跃正文并保留最小 tombstone；同一个 reviewed Git change 还必须从 Registry 当前树移除 `affectedDigests` 所在旧 contribution。`aen revoke` 会输出这一 required action，并可用 `--affected-digest` 声明 secret/evidence closure。Git 历史和别人已经取得的 clone 无法被召回，边界见 [ADR-0016](./docs/adr/0016-deletion-revocation-and-git-boundary.md)。
-
-通用 Harness 可启动 [AEN MCP Server](./apps/mcp/README.md)，只暴露 `experience_search` / `experience_feedback` 和 `aexp://` resources。DeepSeek Harness 用户可显式启用 `aen-tools`，并由独立的 `aen-policy` 决定是否允许 Hub 查询；原生搜索会从当前 DSH Agent 自动绑定 Model × Harness × Environment 上下文，不要求模型猜测任何 digest，关联失败时拒绝搜索。消费预算与 adopted 证据边界见 [M5 实现记录](./docs/development/M5-consumption-and-repair-loop.md) 与 [ADR-0021](./docs/adr/0021-authoritative-dsh-consumption-context.md)。
-
-## 社区扩展与 Pilot
-
-- [Harness Adapter 编写指南](./docs/guides/adapter-authoring.md) 与 [`@aen/adapter-sample`](./packages/adapter-sample/README.md) 证明新 Harness 无需修改 AEXP Schema；
-- [Experience 编写与审查指南](./docs/guides/experience-authoring-review.md) 覆盖 private draft、证据/H-level、Promotion 和反馈修复；
-- [真实 Pilot 预注册协议](./docs/pilot/AEN-MVP-pilot-preregistration.md) 与 [可重现 Pilot 报告](./docs/pilot/AEN-MVP-pilot-report.md) 将工程 dry run 与尚未执行的真实 2×2×2/cross-user 试点明确分开；
-- [M6 pre-public audit](./docs/security/M6-pre-public-audit.md)、[Security Policy](./SECURITY.md) 与 [Roadmap](./ROADMAP.md) 公开剩余门槛。
-
-评测 driver/grader 必须是内置发布入口或用户显式指定的本地可信 ESM 模块；它们不是从 Experience 下载的代码。内置 DSH driver 只使用官方 `headless` profile，并要求 AEN 插件已安装；非空 copy fixture 必须由 Benchmark Artifact 的 `treeDigest` 精确绑定。`synthetic_test` 与 mock-model host smoke 都不能满足真实试点或 H3。多任务计划必须分别绑定各 Benchmark 的 Experience revision 和 comparison；`aen pilot validate` 只证明冻结设计闭合，不会把空表变成产品证据。
-
-本仓库尚未达到 Stable 标准。插件和 CLI 仍不会自动公开对象、上传原始会话或执行远端 Experience；公开只能经过人工 review、独立 Promotion 和显式 Git PR。真实的 2×2×2 DSH 试点仍需要可用模型路由、预算、两个经验证任务族和独立参与者；当前测试证明的是评测器、Hub 与消费策略语义，不冒充真实模型结果。M6 的文档、sample adapter 和工程审计已具备，但真实 Pilot、非核心贡献者验收与独立安全审查仍是开放门槛。
+[推荐引用信息](./CITATION.cff) · [历史样本与互操作测试提案](./docs/interoperability.md) · [参与讨论](https://github.com/symmetryseeker/dsh-akn-plugin/issues)

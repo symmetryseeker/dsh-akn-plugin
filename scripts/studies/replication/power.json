@@ -1,0 +1,105 @@
+{
+  "simulationOnly": true,
+  "discordance": 0.21103896103896103,
+  "pools": 28,
+  "size": 150,
+  "repetitions": 10000,
+  "scenarios": [
+    {
+      "delta": 0.0,
+      "icc": 0.0,
+      "rejection": 0.0436,
+      "positive": 0.0218
+    },
+    {
+      "delta": 0.0,
+      "icc": 0.005,
+      "rejection": 0.05,
+      "positive": 0.024
+    },
+    {
+      "delta": 0.0,
+      "icc": 0.01,
+      "rejection": 0.0461,
+      "positive": 0.0243
+    },
+    {
+      "delta": 0.0,
+      "icc": 0.02,
+      "rejection": 0.049,
+      "positive": 0.0249
+    },
+    {
+      "delta": 0.02,
+      "icc": 0.0,
+      "rejection": 0.7663,
+      "positive": 0.7663
+    },
+    {
+      "delta": 0.02,
+      "icc": 0.005,
+      "rejection": 0.5283,
+      "positive": 0.5283
+    },
+    {
+      "delta": 0.02,
+      "icc": 0.01,
+      "rejection": 0.3903,
+      "positive": 0.3902
+    },
+    {
+      "delta": 0.02,
+      "icc": 0.02,
+      "rejection": 0.2532,
+      "positive": 0.2529
+    },
+    {
+      "delta": 0.04,
+      "icc": 0.0,
+      "rejection": 0.9999,
+      "positive": 0.9999
+    },
+    {
+      "delta": 0.04,
+      "icc": 0.005,
+      "rejection": 0.9852,
+      "positive": 0.9852
+    },
+    {
+      "delta": 0.04,
+      "icc": 0.01,
+      "rejection": 0.9327,
+      "positive": 0.9327
+    },
+    {
+      "delta": 0.04,
+      "icc": 0.02,
+      "rejection": 0.7691,
+      "positive": 0.7691
+    },
+    {
+      "delta": 0.06,
+      "icc": 0.0,
+      "rejection": 1.0,
+      "positive": 1.0
+    },
+    {
+      "delta": 0.06,
+      "icc": 0.005,
+      "rejection": 1.0,
+      "positive": 1.0
+    },
+    {
+      "delta": 0.06,
+      "icc": 0.01,
+      "rejection": 0.9995,
+      "positive": 0.9995
+    },
+    {
+      "delta": 0.06,
+      "icc": 0.02,
+      "rejection": 0.9885,
+      "positive": 0.9885
+    }
+  ]
+}

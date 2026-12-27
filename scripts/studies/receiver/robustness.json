@@ -1,0 +1,1670 @@
+{
+  "registered": {
+    "per": [
+      {
+        "n": "MQ",
+        "effect": 25.351,
+        "advantage": -2.3333333,
+        "chosenNet": 17.576
+      },
+      {
+        "n": "OQ",
+        "effect": 0.02,
+        "advantage": -0.3333333,
+        "chosenNet": 2.099
+      },
+      {
+        "n": "MC",
+        "effect": 9.723,
+        "advantage": 0.8333333,
+        "chosenNet": 6.838
+      },
+      {
+        "n": "OC",
+        "effect": 4.916,
+        "advantage": -1.3333333,
+        "chosenNet": 3.067
+      }
+    ],
+    "query": 311,
+    "reads": 17880,
+    "gains": 61,
+    "losses": 0,
+    "uniqueGained": 51,
+    "uniqueLost": 0,
+    "V": 40.01,
+    "increment": 3.5,
+    "extra": -3.1666667,
+    "pass25": true,
+    "pass26": false
+  },
+  "regressionOnly": {
+    "per": [
+      {
+        "n": "MQ",
+        "effect": 15.556,
+        "advantage": -0.3333333,
+        "chosenNet": 10.487
+      },
+      {
+        "n": "OQ",
+        "effect": -2.849,
+        "advantage": 0,
+        "chosenNet": -2.025
+      },
+      {
+        "n": "MC",
+        "effect": 3.864,
+        "advantage": 1.1666667,
+        "chosenNet": 3.705
+      },
+      {
+        "n": "OC",
+        "effect": 2.96,
+        "advantage": 0.6666667,
+        "chosenNet": 2.837
+      }
+    ],
+    "query": 97,
+    "reads": 15499,
+    "gains": 36,
+    "losses": 0,
+    "uniqueGained": 30,
+    "uniqueLost": 0,
+    "V": 19.531,
+    "increment": 0,
+    "extra": 1.5,
+    "pass25": false,
+    "pass26": false
+  },
+  "summary": {
+    "pass25": 27,
+    "pass26": 0,
+    "V": {
+      "min": 25.3,
+      "mean": 33.44475,
+      "max": 39.363,
+      "positive": 40
+    },
+    "extra": {
+      "min": -5.3333333,
+      "mean": -1.2333333,
+      "max": 3.1666667,
+      "positive": 8
+    },
+    "increment": {
+      "min": 0.5,
+      "mean": 2.875,
+      "max": 6,
+      "positive": 40
+    },
+    "losses": {
+      "min": 0,
+      "mean": 0.675,
+      "max": 2,
+      "positive": 22
+    }
+  },
+  "repeats": [
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 23.39,
+          "advantage": -2.3333333,
+          "chosenNet": 17.58
+        },
+        {
+          "n": "OQ",
+          "effect": 1.932,
+          "advantage": 0,
+          "chosenNet": 4.013
+        },
+        {
+          "n": "MC",
+          "effect": 7.907,
+          "advantage": 0.6666667,
+          "chosenNet": 5.987
+        },
+        {
+          "n": "OC",
+          "effect": 4.431,
+          "advantage": -1,
+          "chosenNet": 3.047
+        }
+      ],
+      "query": 303,
+      "reads": 17810,
+      "gains": 60,
+      "losses": 1,
+      "uniqueGained": 50,
+      "uniqueLost": 1,
+      "V": 37.66,
+      "increment": 4.5,
+      "extra": -2.6666667,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 22.44,
+          "advantage": -2.1666667,
+          "chosenNet": 15.648
+        },
+        {
+          "n": "OQ",
+          "effect": 0.149,
+          "advantage": 0,
+          "chosenNet": 3.154
+        },
+        {
+          "n": "MC",
+          "effect": 4.436,
+          "advantage": 1.3333333,
+          "chosenNet": 3.978
+        },
+        {
+          "n": "OC",
+          "effect": 3.1,
+          "advantage": -0.6666667,
+          "chosenNet": 2.159
+        }
+      ],
+      "query": 277,
+      "reads": 17605,
+      "gains": 52,
+      "losses": 1,
+      "uniqueGained": 45,
+      "uniqueLost": 1,
+      "V": 30.125,
+      "increment": 4.5,
+      "extra": -1.5,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 21.428,
+          "advantage": -2.3333333,
+          "chosenNet": 15.673
+        },
+        {
+          "n": "OQ",
+          "effect": 1.019,
+          "advantage": -0.3333333,
+          "chosenNet": 3.08
+        },
+        {
+          "n": "MC",
+          "effect": 4.914,
+          "advantage": 1,
+          "chosenNet": 4.993
+        },
+        {
+          "n": "OC",
+          "effect": 2.081,
+          "advantage": -1,
+          "chosenNet": 2.196
+        }
+      ],
+      "query": 288,
+      "reads": 17678,
+      "gains": 50,
+      "losses": 0,
+      "uniqueGained": 44,
+      "uniqueLost": 0,
+      "V": 29.442,
+      "increment": 2,
+      "extra": -2.6666667,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 22.377,
+          "advantage": -2.5,
+          "chosenNet": 15.676
+        },
+        {
+          "n": "OQ",
+          "effect": 0.057,
+          "advantage": 1,
+          "chosenNet": 4.136
+        },
+        {
+          "n": "MC",
+          "effect": 8.401,
+          "advantage": 0.5,
+          "chosenNet": 6.998
+        },
+        {
+          "n": "OC",
+          "effect": 2.981,
+          "advantage": -0.3333333,
+          "chosenNet": 3.132
+        }
+      ],
+      "query": 293,
+      "reads": 17754,
+      "gains": 56,
+      "losses": 1,
+      "uniqueGained": 48,
+      "uniqueLost": 1,
+      "V": 33.816,
+      "increment": 2.5,
+      "extra": -1.3333333,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 24.293,
+          "advantage": -2.5,
+          "chosenNet": 16.537
+        },
+        {
+          "n": "OQ",
+          "effect": 0.049,
+          "advantage": 0.6666667,
+          "chosenNet": 4.11
+        },
+        {
+          "n": "MC",
+          "effect": 5.419,
+          "advantage": 2.1666667,
+          "chosenNet": 6.035
+        },
+        {
+          "n": "OC",
+          "effect": 2.001,
+          "advantage": 0.6666667,
+          "chosenNet": 4.134
+        }
+      ],
+      "query": 296,
+      "reads": 17778,
+      "gains": 54,
+      "losses": 1,
+      "uniqueGained": 47,
+      "uniqueLost": 1,
+      "V": 31.762,
+      "increment": 4,
+      "extra": 1,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 23.413,
+          "advantage": -3,
+          "chosenNet": 16.677
+        },
+        {
+          "n": "OQ",
+          "effect": 0.075,
+          "advantage": 0.3333333,
+          "chosenNet": 4.136
+        },
+        {
+          "n": "MC",
+          "effect": 8.92,
+          "advantage": 0.5,
+          "chosenNet": 5.555
+        },
+        {
+          "n": "OC",
+          "effect": 1.036,
+          "advantage": 0.6666667,
+          "chosenNet": 3.17
+        }
+      ],
+      "query": 286,
+      "reads": 17696,
+      "gains": 54,
+      "losses": 0,
+      "uniqueGained": 47,
+      "uniqueLost": 0,
+      "V": 33.444,
+      "increment": 1.5,
+      "extra": -1.5,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 22.349,
+          "advantage": -2.3333333,
+          "chosenNet": 15.65
+        },
+        {
+          "n": "OQ",
+          "effect": 1.094,
+          "advantage": -1,
+          "chosenNet": 2.174
+        },
+        {
+          "n": "MC",
+          "effect": 9.773,
+          "advantage": 1.8333333,
+          "chosenNet": 8.926
+        },
+        {
+          "n": "OC",
+          "effect": 1.954,
+          "advantage": 0.3333333,
+          "chosenNet": 4.106
+        }
+      ],
+      "query": 302,
+      "reads": 17810,
+      "gains": 56,
+      "losses": 0,
+      "uniqueGained": 47,
+      "uniqueLost": 0,
+      "V": 35.17,
+      "increment": 0.5,
+      "extra": -1.1666667,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 24.29,
+          "advantage": -2.5,
+          "chosenNet": 17.553
+        },
+        {
+          "n": "OQ",
+          "effect": -0.055,
+          "advantage": 0.6666667,
+          "chosenNet": 4.043
+        },
+        {
+          "n": "MC",
+          "effect": 7.315,
+          "advantage": -0.1666667,
+          "chosenNet": 4.413
+        },
+        {
+          "n": "OC",
+          "effect": 1.964,
+          "advantage": -0.6666667,
+          "chosenNet": 2.078
+        }
+      ],
+      "query": 310,
+      "reads": 17886,
+      "gains": 56,
+      "losses": 1,
+      "uniqueGained": 49,
+      "uniqueLost": 1,
+      "V": 33.514,
+      "increment": 4,
+      "extra": -2.6666667,
+      "pass25": false,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 21.419,
+          "advantage": -2.6666667,
+          "chosenNet": 14.702
+        },
+        {
+          "n": "OQ",
+          "effect": 1.009,
+          "advantage": 0,
+          "chosenNet": 4.071
+        },
+        {
+          "n": "MC",
+          "effect": 7.892,
+          "advantage": 1.1666667,
+          "chosenNet": 6.009
+        },
+        {
+          "n": "OC",
+          "effect": 2.979,
+          "advantage": -0.6666667,
+          "chosenNet": 2.15
+        }
+      ],
+      "query": 293,
+      "reads": 17771,
+      "gains": 54,
+      "losses": 0,
+      "uniqueGained": 48,
+      "uniqueLost": 0,
+      "V": 33.299,
+      "increment": 1.5,
+      "extra": -2.1666667,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 23.351,
+          "advantage": -2,
+          "chosenNet": 16.652
+        },
+        {
+          "n": "OQ",
+          "effect": -1.021,
+          "advantage": 0.3333333,
+          "chosenNet": 3.116
+        },
+        {
+          "n": "MC",
+          "effect": 7.813,
+          "advantage": 1.3333333,
+          "chosenNet": 5.948
+        },
+        {
+          "n": "OC",
+          "effect": 3.931,
+          "advantage": -1,
+          "chosenNet": 2.065
+        }
+      ],
+      "query": 307,
+      "reads": 17856,
+      "gains": 55,
+      "losses": 0,
+      "uniqueGained": 48,
+      "uniqueLost": 0,
+      "V": 34.074,
+      "increment": 1.5,
+      "extra": -1.3333333,
+      "pass25": false,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 26.402,
+          "advantage": -2,
+          "chosenNet": 19.591
+        },
+        {
+          "n": "OQ",
+          "effect": -0.87,
+          "advantage": 1.3333333,
+          "chosenNet": 4.116
+        },
+        {
+          "n": "MC",
+          "effect": 9.91,
+          "advantage": 2.1666667,
+          "chosenNet": 7.951
+        },
+        {
+          "n": "OC",
+          "effect": 2.527,
+          "advantage": 1.6666667,
+          "chosenNet": 5.067
+        }
+      ],
+      "query": 286,
+      "reads": 17671,
+      "gains": 60,
+      "losses": 1,
+      "uniqueGained": 50,
+      "uniqueLost": 1,
+      "V": 37.969,
+      "increment": 4,
+      "extra": 3.1666667,
+      "pass25": false,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 20.457,
+          "advantage": -2,
+          "chosenNet": 14.703
+        },
+        {
+          "n": "OQ",
+          "effect": 1.049,
+          "advantage": -1,
+          "chosenNet": 2.073
+        },
+        {
+          "n": "MC",
+          "effect": 7.948,
+          "advantage": 0.8333333,
+          "chosenNet": 5.99
+        },
+        {
+          "n": "OC",
+          "effect": 3.074,
+          "advantage": -0.6666667,
+          "chosenNet": 3.152
+        }
+      ],
+      "query": 281,
+      "reads": 17662,
+      "gains": 53,
+      "losses": 0,
+      "uniqueGained": 46,
+      "uniqueLost": 0,
+      "V": 32.528,
+      "increment": 1,
+      "extra": -2.8333333,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 21.382,
+          "advantage": -2,
+          "chosenNet": 15.589
+        },
+        {
+          "n": "OQ",
+          "effect": 0.049,
+          "advantage": 0.6666667,
+          "chosenNet": 4.072
+        },
+        {
+          "n": "MC",
+          "effect": 7.917,
+          "advantage": 0.3333333,
+          "chosenNet": 5.496
+        },
+        {
+          "n": "OC",
+          "effect": 2.018,
+          "advantage": -0.3333333,
+          "chosenNet": 3.114
+        }
+      ],
+      "query": 290,
+      "reads": 17734,
+      "gains": 52,
+      "losses": 0,
+      "uniqueGained": 45,
+      "uniqueLost": 0,
+      "V": 31.366,
+      "increment": 4,
+      "extra": -1.3333333,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 23.41,
+          "advantage": -1.6666667,
+          "chosenNet": 17.637
+        },
+        {
+          "n": "OQ",
+          "effect": -0.831,
+          "advantage": 0,
+          "chosenNet": 2.212
+        },
+        {
+          "n": "MC",
+          "effect": 7.969,
+          "advantage": -0.3333333,
+          "chosenNet": 4.549
+        },
+        {
+          "n": "OC",
+          "effect": 1.564,
+          "advantage": 0.3333333,
+          "chosenNet": 2.18
+        }
+      ],
+      "query": 279,
+      "reads": 17598,
+      "gains": 54,
+      "losses": 1,
+      "uniqueGained": 46,
+      "uniqueLost": 1,
+      "V": 32.112,
+      "increment": 3,
+      "extra": -1.6666667,
+      "pass25": false,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 25.336,
+          "advantage": -3,
+          "chosenNet": 17.563
+        },
+        {
+          "n": "OQ",
+          "effect": 0.045,
+          "advantage": 0,
+          "chosenNet": 2.607
+        },
+        {
+          "n": "MC",
+          "effect": 9.862,
+          "advantage": 3,
+          "chosenNet": 10.961
+        },
+        {
+          "n": "OC",
+          "effect": 2.027,
+          "advantage": 2,
+          "chosenNet": 6.105
+        }
+      ],
+      "query": 297,
+      "reads": 17760,
+      "gains": 58,
+      "losses": 0,
+      "uniqueGained": 48,
+      "uniqueLost": 0,
+      "V": 37.27,
+      "increment": 6,
+      "extra": 2,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 24.434,
+          "advantage": -2.3333333,
+          "chosenNet": 17.641
+        },
+        {
+          "n": "OQ",
+          "effect": 0.124,
+          "advantage": 0.6666667,
+          "chosenNet": 4.11
+        },
+        {
+          "n": "MC",
+          "effect": 8.895,
+          "advantage": 1.6666667,
+          "chosenNet": 7.918
+        },
+        {
+          "n": "OC",
+          "effect": 3.501,
+          "advantage": 2,
+          "chosenNet": 6.079
+        }
+      ],
+      "query": 285,
+      "reads": 17696,
+      "gains": 59,
+      "losses": 1,
+      "uniqueGained": 49,
+      "uniqueLost": 1,
+      "V": 36.954,
+      "increment": 3,
+      "extra": 2,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 24.346,
+          "advantage": -2,
+          "chosenNet": 17.608
+        },
+        {
+          "n": "OQ",
+          "effect": 0.01,
+          "advantage": 0,
+          "chosenNet": 3.09
+        },
+        {
+          "n": "MC",
+          "effect": 7.836,
+          "advantage": 1.8333333,
+          "chosenNet": 6.971
+        },
+        {
+          "n": "OC",
+          "effect": 3.019,
+          "advantage": -0.6666667,
+          "chosenNet": 2.152
+        }
+      ],
+      "query": 298,
+      "reads": 17809,
+      "gains": 56,
+      "losses": 0,
+      "uniqueGained": 48,
+      "uniqueLost": 0,
+      "V": 35.211,
+      "increment": 2,
+      "extra": -0.8333333,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 21.527,
+          "advantage": -2.6666667,
+          "chosenNet": 14.716
+        },
+        {
+          "n": "OQ",
+          "effect": 0.123,
+          "advantage": 0.3333333,
+          "chosenNet": 3.109
+        },
+        {
+          "n": "MC",
+          "effect": 8.863,
+          "advantage": 0.6666667,
+          "chosenNet": 7.923
+        },
+        {
+          "n": "OC",
+          "effect": 0.61,
+          "advantage": -0.3333333,
+          "chosenNet": 1.15
+        }
+      ],
+      "query": 276,
+      "reads": 17617,
+      "gains": 53,
+      "losses": 1,
+      "uniqueGained": 47,
+      "uniqueLost": 1,
+      "V": 31.123,
+      "increment": 1.5,
+      "extra": -2,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 24.398,
+          "advantage": -2,
+          "chosenNet": 17.644
+        },
+        {
+          "n": "OQ",
+          "effect": 1.028,
+          "advantage": -1,
+          "chosenNet": 2.128
+        },
+        {
+          "n": "MC",
+          "effect": 8.842,
+          "advantage": 1.5,
+          "chosenNet": 6.978
+        },
+        {
+          "n": "OC",
+          "effect": 1.515,
+          "advantage": -0.6666667,
+          "chosenNet": 2.168
+        }
+      ],
+      "query": 294,
+      "reads": 17777,
+      "gains": 58,
+      "losses": 1,
+      "uniqueGained": 50,
+      "uniqueLost": 1,
+      "V": 35.783,
+      "increment": 3,
+      "extra": -2.1666667,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 21.358,
+          "advantage": -1,
+          "chosenNet": 16.604
+        },
+        {
+          "n": "OQ",
+          "effect": -0.938,
+          "advantage": 0.6666667,
+          "chosenNet": 3.086
+        },
+        {
+          "n": "MC",
+          "effect": 4.388,
+          "advantage": 1.5,
+          "chosenNet": 3.967
+        },
+        {
+          "n": "OC",
+          "effect": 0.492,
+          "advantage": 2,
+          "chosenNet": 5.089
+        }
+      ],
+      "query": 296,
+      "reads": 17740,
+      "gains": 49,
+      "losses": 2,
+      "uniqueGained": 43,
+      "uniqueLost": 2,
+      "V": 25.3,
+      "increment": 2,
+      "extra": 3.1666667,
+      "pass25": false,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 22.382,
+          "advantage": -1.6666667,
+          "chosenNet": 16.664
+        },
+        {
+          "n": "OQ",
+          "effect": 1.076,
+          "advantage": 1,
+          "chosenNet": 5.137
+        },
+        {
+          "n": "MC",
+          "effect": 11.812,
+          "advantage": 1,
+          "chosenNet": 9.91
+        },
+        {
+          "n": "OC",
+          "effect": 4.093,
+          "advantage": -1.3333333,
+          "chosenNet": 3.189
+        }
+      ],
+      "query": 291,
+      "reads": 17727,
+      "gains": 60,
+      "losses": 0,
+      "uniqueGained": 50,
+      "uniqueLost": 0,
+      "V": 39.363,
+      "increment": 1.5,
+      "extra": -1,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 23.365,
+          "advantage": -2.6666667,
+          "chosenNet": 16.573
+        },
+        {
+          "n": "OQ",
+          "effect": -0.951,
+          "advantage": 0,
+          "chosenNet": 2.11
+        },
+        {
+          "n": "MC",
+          "effect": 9.869,
+          "advantage": 1.3333333,
+          "chosenNet": 7.967
+        },
+        {
+          "n": "OC",
+          "effect": 4.944,
+          "advantage": -2,
+          "chosenNet": 2.077
+        }
+      ],
+      "query": 298,
+      "reads": 17793,
+      "gains": 58,
+      "losses": 0,
+      "uniqueGained": 48,
+      "uniqueLost": 0,
+      "V": 37.227,
+      "increment": 4,
+      "extra": -3.3333333,
+      "pass25": false,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 25.327,
+          "advantage": -2.6666667,
+          "chosenNet": 17.553
+        },
+        {
+          "n": "OQ",
+          "effect": 0.035,
+          "advantage": 0.6666667,
+          "chosenNet": 4.04
+        },
+        {
+          "n": "MC",
+          "effect": 9.843,
+          "advantage": 1.3333333,
+          "chosenNet": 8.904
+        },
+        {
+          "n": "OC",
+          "effect": 3.968,
+          "advantage": -0.3333333,
+          "chosenNet": 3.065
+        }
+      ],
+      "query": 301,
+      "reads": 17817,
+      "gains": 60,
+      "losses": 0,
+      "uniqueGained": 51,
+      "uniqueLost": 0,
+      "V": 39.173,
+      "increment": 2,
+      "extra": -1,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 24.335,
+          "advantage": -2.1666667,
+          "chosenNet": 16.58
+        },
+        {
+          "n": "OQ",
+          "effect": 0.98,
+          "advantage": -0.3333333,
+          "chosenNet": 3.023
+        },
+        {
+          "n": "MC",
+          "effect": 8.363,
+          "advantage": 1.6666667,
+          "chosenNet": 6.923
+        },
+        {
+          "n": "OC",
+          "effect": 0.47,
+          "advantage": 0.3333333,
+          "chosenNet": 4.085
+        }
+      ],
+      "query": 303,
+      "reads": 17822,
+      "gains": 58,
+      "losses": 2,
+      "uniqueGained": 50,
+      "uniqueLost": 2,
+      "V": 34.148,
+      "increment": 4,
+      "extra": -0.5,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 22.335,
+          "advantage": -1.6666667,
+          "chosenNet": 16.616
+        },
+        {
+          "n": "OQ",
+          "effect": 1.074,
+          "advantage": -0.3333333,
+          "chosenNet": 3.116
+        },
+        {
+          "n": "MC",
+          "effect": 8.851,
+          "advantage": 0.5,
+          "chosenNet": 6.911
+        },
+        {
+          "n": "OC",
+          "effect": 2.99,
+          "advantage": -1,
+          "chosenNet": 2.085
+        }
+      ],
+      "query": 298,
+      "reads": 17770,
+      "gains": 56,
+      "losses": 0,
+      "uniqueGained": 48,
+      "uniqueLost": 0,
+      "V": 35.25,
+      "increment": 3,
+      "extra": -2.5,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 19.493,
+          "advantage": -2.3333333,
+          "chosenNet": 14.702
+        },
+        {
+          "n": "OQ",
+          "effect": 0.048,
+          "advantage": 0.3333333,
+          "chosenNet": 4.148
+        },
+        {
+          "n": "MC",
+          "effect": 5.945,
+          "advantage": -0.3333333,
+          "chosenNet": 2.58
+        },
+        {
+          "n": "OC",
+          "effect": 3.036,
+          "advantage": -1.6666667,
+          "chosenNet": 2.17
+        }
+      ],
+      "query": 282,
+      "reads": 17658,
+      "gains": 49,
+      "losses": 0,
+      "uniqueGained": 43,
+      "uniqueLost": 0,
+      "V": 28.522,
+      "increment": 2.5,
+      "extra": -4,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 26.346,
+          "advantage": -1.8333333,
+          "chosenNet": 18.573
+        },
+        {
+          "n": "OQ",
+          "effect": 1.036,
+          "advantage": -1,
+          "chosenNet": 2.06
+        },
+        {
+          "n": "MC",
+          "effect": 6.379,
+          "advantage": 1.5,
+          "chosenNet": 5.939
+        },
+        {
+          "n": "OC",
+          "effect": 3.036,
+          "advantage": 0.6666667,
+          "chosenNet": 5.114
+        }
+      ],
+      "query": 294,
+      "reads": 17763,
+      "gains": 59,
+      "losses": 1,
+      "uniqueGained": 49,
+      "uniqueLost": 1,
+      "V": 36.797,
+      "increment": 4.5,
+      "extra": -0.6666667,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 18.443,
+          "advantage": -2.6666667,
+          "chosenNet": 12.689
+        },
+        {
+          "n": "OQ",
+          "effect": 1.094,
+          "advantage": 0.6666667,
+          "chosenNet": 4.118
+        },
+        {
+          "n": "MC",
+          "effect": 7.879,
+          "advantage": 0.6666667,
+          "chosenNet": 4.976
+        },
+        {
+          "n": "OC",
+          "effect": 3.046,
+          "advantage": -1.3333333,
+          "chosenNet": 3.123
+        }
+      ],
+      "query": 287,
+      "reads": 17668,
+      "gains": 51,
+      "losses": 0,
+      "uniqueGained": 44,
+      "uniqueLost": 0,
+      "V": 30.462,
+      "increment": 3.5,
+      "extra": -2.6666667,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 22.43,
+          "advantage": -2.6666667,
+          "chosenNet": 15.674
+        },
+        {
+          "n": "OQ",
+          "effect": 0.045,
+          "advantage": -0.6666667,
+          "chosenNet": 2.587
+        },
+        {
+          "n": "MC",
+          "effect": 6.9,
+          "advantage": 1.8333333,
+          "chosenNet": 5.998
+        },
+        {
+          "n": "OC",
+          "effect": -0.473,
+          "advantage": 1,
+          "chosenNet": 2.142
+        }
+      ],
+      "query": 290,
+      "reads": 17698,
+      "gains": 51,
+      "losses": 1,
+      "uniqueGained": 45,
+      "uniqueLost": 1,
+      "V": 28.902,
+      "increment": 3,
+      "extra": -0.5,
+      "pass25": false,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 23.303,
+          "advantage": -1.3333333,
+          "chosenNet": 17.568
+        },
+        {
+          "n": "OQ",
+          "effect": 0.063,
+          "advantage": 0,
+          "chosenNet": 3.106
+        },
+        {
+          "n": "MC",
+          "effect": 6.87,
+          "advantage": 1,
+          "chosenNet": 6.969
+        },
+        {
+          "n": "OC",
+          "effect": 1.978,
+          "advantage": 1.6666667,
+          "chosenNet": 6.075
+        }
+      ],
+      "query": 301,
+      "reads": 17776,
+      "gains": 53,
+      "losses": 0,
+      "uniqueGained": 47,
+      "uniqueLost": 0,
+      "V": 32.214,
+      "increment": 3,
+      "extra": 1.3333333,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 24.368,
+          "advantage": -3,
+          "chosenNet": 16.632
+        },
+        {
+          "n": "OQ",
+          "effect": -0.97,
+          "advantage": 0.3333333,
+          "chosenNet": 3.129
+        },
+        {
+          "n": "MC",
+          "effect": 6.917,
+          "advantage": 0.8333333,
+          "chosenNet": 4.515
+        },
+        {
+          "n": "OC",
+          "effect": 4.019,
+          "advantage": -1.6666667,
+          "chosenNet": 2.134
+        }
+      ],
+      "query": 292,
+      "reads": 17746,
+      "gains": 55,
+      "losses": 0,
+      "uniqueGained": 47,
+      "uniqueLost": 0,
+      "V": 34.334,
+      "increment": 4,
+      "extra": -3.5,
+      "pass25": false,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 21.446,
+          "advantage": -3,
+          "chosenNet": 14.691
+        },
+        {
+          "n": "OQ",
+          "effect": 0.112,
+          "advantage": -0.6666667,
+          "chosenNet": 2.173
+        },
+        {
+          "n": "MC",
+          "effect": 8.816,
+          "advantage": -0.8333333,
+          "chosenNet": 3.433
+        },
+        {
+          "n": "OC",
+          "effect": -0.9,
+          "advantage": 1.5,
+          "chosenNet": 3.196
+        }
+      ],
+      "query": 286,
+      "reads": 17666,
+      "gains": 53,
+      "losses": 2,
+      "uniqueGained": 44,
+      "uniqueLost": 2,
+      "V": 29.474,
+      "increment": 2,
+      "extra": -3,
+      "pass25": false,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 23.358,
+          "advantage": -1.6666667,
+          "chosenNet": 17.585
+        },
+        {
+          "n": "OQ",
+          "effect": -0.985,
+          "advantage": -0.3333333,
+          "chosenNet": 1.557
+        },
+        {
+          "n": "MC",
+          "effect": 8.824,
+          "advantage": 1.3333333,
+          "chosenNet": 6.883
+        },
+        {
+          "n": "OC",
+          "effect": 2.476,
+          "advantage": -0.6666667,
+          "chosenNet": 2.072
+        }
+      ],
+      "query": 304,
+      "reads": 17787,
+      "gains": 56,
+      "losses": 1,
+      "uniqueGained": 47,
+      "uniqueLost": 1,
+      "V": 33.673,
+      "increment": 3,
+      "extra": -1.3333333,
+      "pass25": false,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 23.367,
+          "advantage": -1.8333333,
+          "chosenNet": 16.628
+        },
+        {
+          "n": "OQ",
+          "effect": 1.076,
+          "advantage": 1,
+          "chosenNet": 4.599
+        },
+        {
+          "n": "MC",
+          "effect": 7.437,
+          "advantage": 2.3333333,
+          "chosenNet": 6.996
+        },
+        {
+          "n": "OC",
+          "effect": 4.077,
+          "advantage": -1,
+          "chosenNet": 3.172
+        }
+      ],
+      "query": 286,
+      "reads": 17683,
+      "gains": 58,
+      "losses": 1,
+      "uniqueGained": 47,
+      "uniqueLost": 1,
+      "V": 35.957,
+      "increment": 3,
+      "extra": 0.5,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 21.421,
+          "advantage": -4,
+          "chosenNet": 14.63
+        },
+        {
+          "n": "OQ",
+          "effect": 0.066,
+          "advantage": 0.6666667,
+          "chosenNet": 4.109
+        },
+        {
+          "n": "MC",
+          "effect": 8.858,
+          "advantage": -0.6666667,
+          "chosenNet": 5.438
+        },
+        {
+          "n": "OC",
+          "effect": 0.48,
+          "advantage": -1.3333333,
+          "chosenNet": 1.115
+        }
+      ],
+      "query": 293,
+      "reads": 17745,
+      "gains": 53,
+      "losses": 1,
+      "uniqueGained": 46,
+      "uniqueLost": 1,
+      "V": 30.825,
+      "increment": 3,
+      "extra": -5.3333333,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 22.417,
+          "advantage": -2.6666667,
+          "chosenNet": 15.625
+        },
+        {
+          "n": "OQ",
+          "effect": 0.998,
+          "advantage": 0.3333333,
+          "chosenNet": 3.541
+        },
+        {
+          "n": "MC",
+          "effect": 7.221,
+          "advantage": 2.8333333,
+          "chosenNet": 7.819
+        },
+        {
+          "n": "OC",
+          "effect": 3.017,
+          "advantage": -0.6666667,
+          "chosenNet": 3.095
+        }
+      ],
+      "query": 302,
+      "reads": 17827,
+      "gains": 56,
+      "losses": 1,
+      "uniqueGained": 48,
+      "uniqueLost": 1,
+      "V": 33.653,
+      "increment": 3.5,
+      "extra": -0.1666667,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 22.495,
+          "advantage": -1.3333333,
+          "chosenNet": 16.721
+        },
+        {
+          "n": "OQ",
+          "effect": -0.894,
+          "advantage": 0.6666667,
+          "chosenNet": 3.167
+        },
+        {
+          "n": "MC",
+          "effect": 8.933,
+          "advantage": 1.3333333,
+          "chosenNet": 8.03
+        },
+        {
+          "n": "OC",
+          "effect": 1.037,
+          "advantage": -1.6666667,
+          "chosenNet": 1.189
+        }
+      ],
+      "query": 279,
+      "reads": 17639,
+      "gains": 55,
+      "losses": 2,
+      "uniqueGained": 48,
+      "uniqueLost": 2,
+      "V": 31.571,
+      "increment": 0.5,
+      "extra": -1,
+      "pass25": false,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 23.279,
+          "advantage": -2.3333333,
+          "chosenNet": 16.524
+        },
+        {
+          "n": "OQ",
+          "effect": -1.02,
+          "advantage": 0.6666667,
+          "chosenNet": 3.041
+        },
+        {
+          "n": "MC",
+          "effect": 8.86,
+          "advantage": 1,
+          "chosenNet": 6.977
+        },
+        {
+          "n": "OC",
+          "effect": 1.875,
+          "advantage": 1.1666667,
+          "chosenNet": 4.009
+        }
+      ],
+      "query": 311,
+      "reads": 17896,
+      "gains": 57,
+      "losses": 2,
+      "uniqueGained": 49,
+      "uniqueLost": 2,
+      "V": 32.994,
+      "increment": 4.5,
+      "extra": 0.5,
+      "pass25": false,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 23.367,
+          "advantage": -2,
+          "chosenNet": 16.612
+        },
+        {
+          "n": "OQ",
+          "effect": 0.049,
+          "advantage": -0.6666667,
+          "chosenNet": 2.091
+        },
+        {
+          "n": "MC",
+          "effect": 7.931,
+          "advantage": 0.3333333,
+          "chosenNet": 5.01
+        },
+        {
+          "n": "OC",
+          "effect": 3.022,
+          "advantage": -0.6666667,
+          "chosenNet": 2.118
+        }
+      ],
+      "query": 290,
+      "reads": 17731,
+      "gains": 55,
+      "losses": 0,
+      "uniqueGained": 48,
+      "uniqueLost": 0,
+      "V": 34.369,
+      "increment": 3,
+      "extra": -3,
+      "pass25": true,
+      "pass26": false
+    },
+    {
+      "per": [
+        {
+          "n": "MQ",
+          "effect": 22.326,
+          "advantage": -2,
+          "chosenNet": 15.589
+        },
+        {
+          "n": "OQ",
+          "effect": 0.088,
+          "advantage": -0.6666667,
+          "chosenNet": 2.11
+        },
+        {
+          "n": "MC",
+          "effect": 8.972,
+          "advantage": 0.3333333,
+          "chosenNet": 6.032
+        },
+        {
+          "n": "OC",
+          "effect": -0.426,
+          "advantage": 0.6666667,
+          "chosenNet": 2.169
+        }
+      ],
+      "query": 285,
+      "reads": 17690,
+      "gains": 53,
+      "losses": 1,
+      "uniqueGained": 45,
+      "uniqueLost": 1,
+      "V": 30.96,
+      "increment": 1.5,
+      "extra": -1.6666667,
+      "pass25": false,
+      "pass26": false
+    }
+  ]
+}

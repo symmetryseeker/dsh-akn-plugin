@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="557" viewBox="0 0 1160 557" role="img" aria-labelledby="title desc">
+<title id="title">旧任务的经验能否帮助独立解决另一基准的新题？</title>
+<desc id="desc">每题只交给一个接收者，五组使用相同的 320 道新题。分数按原正确选项计算。</desc>
+<rect width="1160" height="557" rx="20" fill="#0f1e2c"/>
+<g font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="34" y="40" font-size="17" fill="#73dbc2" font-weight="700" text-anchor="start">AEN    /    11</text>
+<text x="34" y="85" font-size="29" fill="#f2f6fc" font-weight="700" text-anchor="start">换一套题，上一轮经验还有用吗？</text>
+<text x="1126" y="83" font-size="18" fill="#b5cadb" font-weight="400" text-anchor="end">320 道新题    ·    每题只有一位接收者</text>
+<rect x="34" y="109" width="1092.00" height="1" rx="0" fill="#314b5f"/>
+<text x="34" y="149" font-size="18" fill="#b5cadb" font-weight="600" text-anchor="start">历史信息</text>
+<text x="281" y="149" font-size="17" fill="#b5cadb" font-weight="600" text-anchor="middle">ARC 新题</text>
+<text x="456" y="149" font-size="17" fill="#b5cadb" font-weight="600" text-anchor="middle">OpenBookQA 新题</text>
+<text x="596" y="149" font-size="18" fill="#b5cadb" font-weight="600" text-anchor="start">合计正确率</text>
+<text x="1126" y="149" font-size="17" fill="#b5cadb" font-weight="600" text-anchor="end">相对自身</text>
+<text x="34" y="199" font-size="19" fill="#f2f6fc" font-weight="400" text-anchor="start">无历史</text>
+<text x="281" y="199" font-size="19" fill="#f2f6fc" font-weight="400" text-anchor="middle">128 / 160</text>
+<text x="456" y="199" font-size="19" fill="#f2f6fc" font-weight="400" text-anchor="middle">124 / 160</text>
+<rect x="596" y="185" width="233.00" height="12" rx="6" fill="#263b4d"/>
+<rect x="596" y="185" width="183.49" height="12" rx="6" fill="#7190ac"/>
+<text x="935" y="199" font-size="21" fill="#f2f6fc" font-weight="650" text-anchor="end">78.75%</text>
+<text x="1126" y="199" font-size="19" fill="#73dbc2" font-weight="600" text-anchor="end">+3 题</text>
+<text x="34" y="254" font-size="19" fill="#f2f6fc" font-weight="400" text-anchor="start">仅自身经验</text>
+<text x="281" y="254" font-size="19" fill="#f2f6fc" font-weight="400" text-anchor="middle">126 / 160</text>
+<text x="456" y="254" font-size="19" fill="#f2f6fc" font-weight="400" text-anchor="middle">123 / 160</text>
+<rect x="596" y="240" width="233.00" height="12" rx="6" fill="#263b4d"/>
+<rect x="596" y="240" width="181.30" height="12" rx="6" fill="#7190ac"/>
+<text x="935" y="254" font-size="21" fill="#f2f6fc" font-weight="650" text-anchor="end">77.81%</text>
+<text x="1126" y="254" font-size="19" fill="#b5cadb" font-weight="600" text-anchor="end">基线</text>
+<text x="34" y="309" font-size="19" fill="#91c7ff" font-weight="700" text-anchor="start">AEN 联合检索</text>
+<text x="281" y="309" font-size="19" fill="#91c7ff" font-weight="550" text-anchor="middle">130 / 160</text>
+<text x="456" y="309" font-size="19" fill="#91c7ff" font-weight="550" text-anchor="middle">119 / 160</text>
+<rect x="596" y="295" width="233.00" height="12" rx="6" fill="#263b4d"/>
+<rect x="596" y="295" width="181.30" height="12" rx="6" fill="#91c7ff"/>
+<text x="935" y="309" font-size="21" fill="#91c7ff" font-weight="650" text-anchor="end">77.81%</text>
+<text x="1126" y="309" font-size="19" fill="#b5cadb" font-weight="600" text-anchor="end">持平</text>
+<text x="34" y="364" font-size="19" fill="#f2f6fc" font-weight="400" text-anchor="start">错配经验</text>
+<text x="281" y="364" font-size="19" fill="#f2f6fc" font-weight="400" text-anchor="middle">135 / 160</text>
+<text x="456" y="364" font-size="19" fill="#f2f6fc" font-weight="400" text-anchor="middle">120 / 160</text>
+<rect x="596" y="350" width="233.00" height="12" rx="6" fill="#263b4d"/>
+<rect x="596" y="350" width="185.67" height="12" rx="6" fill="#7190ac"/>
+<text x="935" y="364" font-size="21" fill="#f2f6fc" font-weight="650" text-anchor="end">79.69%</text>
+<text x="1126" y="364" font-size="19" fill="#73dbc2" font-weight="600" text-anchor="end">+6 题</text>
+<text x="34" y="419" font-size="19" fill="#f2f6fc" font-weight="400" text-anchor="start">原始案例</text>
+<text x="281" y="419" font-size="19" fill="#f2f6fc" font-weight="400" text-anchor="middle">128 / 160</text>
+<text x="456" y="419" font-size="19" fill="#f2f6fc" font-weight="400" text-anchor="middle">120 / 160</text>
+<rect x="596" y="405" width="233.00" height="12" rx="6" fill="#263b4d"/>
+<rect x="596" y="405" width="180.57" height="12" rx="6" fill="#7190ac"/>
+<text x="935" y="419" font-size="21" fill="#f2f6fc" font-weight="650" text-anchor="end">77.50%</text>
+<text x="1126" y="419" font-size="19" fill="#ffae99" font-weight="600" text-anchor="end">-1 题</text>
+<rect x="34" y="448" width="1092.00" height="1" rx="0" fill="#314b5f"/>
+<text x="34" y="486" font-size="19" fill="#f2f6fc" font-weight="600" text-anchor="start">联合检索相对自身    ·    纠正 14 题    ·    改错 14 题    ·    差值 +0.00 个百分点    ·    双侧 p = 1</text>
+<text x="34" y="525" font-size="17" fill="#b5cadb" font-weight="400" text-anchor="start">ARC 新题只检索 OpenBookQA 的历史，反向亦然。每组均保留无效答复，未交换同题答案。</text>
+</g></svg>

@@ -1,0 +1,64 @@
+{
+  "phase": "history",
+  "pool": 0,
+  "blind": true,
+  "schedule": "a517f6e66a827c578cdb232b135e6388ebbe15c2aa982e29a8392351e1e495c1",
+  "nodes": [
+    {
+      "host": "dsh",
+      "model": "qwen2.5-14B",
+      "requests": 112,
+      "retries": 0,
+      "input": 132263,
+      "output": 448,
+      "elapsedSumMs": 584907,
+      "orderedLedger": "ed53474bf4a92ba80881e79dc60f5dfb477add8bb52f6ea8ce60c2a979ffaf39",
+      "testCalls": {
+        "min": 3706,
+        "max": 5781
+      }
+    },
+    {
+      "host": "claude",
+      "model": "qwen3-8b",
+      "requests": 112,
+      "retries": 0,
+      "input": 130264,
+      "output": 896,
+      "elapsedSumMs": 256692,
+      "orderedLedger": "d2ee0c146770fb2aae8232c3a8330929a278c87a75410bf3acffbaa2e6d17933",
+      "testCalls": {
+        "min": 3742,
+        "max": 5818
+      }
+    },
+    {
+      "host": "codex",
+      "model": "qwen3-32b",
+      "requests": 112,
+      "retries": 0,
+      "input": 130272,
+      "output": 911,
+      "elapsedSumMs": 195244,
+      "orderedLedger": "49f5e6a5b2fae5486b60c97d3ca0d2e30117e8828eefbf85354ef6e4f61da631",
+      "testCalls": {
+        "min": 3771,
+        "max": 5861
+      }
+    },
+    {
+      "host": "sol",
+      "model": "gpt-6.2-sol",
+      "requests": 112,
+      "retries": 0,
+      "input": 1329280,
+      "output": 560,
+      "elapsedSumMs": 1076426,
+      "orderedLedger": "e152f4ba878de1c78b64e35f1624a995653a7e3e47964283ce27859608023445",
+      "testCalls": {
+        "min": 3731,
+        "max": 5813
+      }
+    }
+  ]
+}

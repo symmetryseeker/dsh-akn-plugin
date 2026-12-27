@@ -64,14 +64,27 @@ export interface ContextPlanOptions {
   policyDigest?: Digest
 }
 
+export interface RevisionInjectionReceipt {
+  injectedSections: readonly string[]
+  /** Tokens delivered for this revision only. Omit if the host cannot measure them. */
+  actualTokens?: number
+}
+
+/** The legacy flat receipt is unambiguous only for a single selection.
+ * A missing digest in byDigest means fetched, with no confirmed injection. */
+export type InjectionResult = { effectiveSurfaceDigest?: Digest } & (
+  | (RevisionInjectionReceipt & { byDigest?: never })
+  | {
+      byDigest: Readonly<Record<Digest, RevisionInjectionReceipt>>
+      injectedSections?: never
+      actualTokens?: never
+    }
+)
+
 export interface InjectionInput {
   plan: ExperienceContextPlan
   source: ExperienceSource
-  inject(payload: Array<{ experienceRef: ExperienceRevisionRef; sections: JsonRecord }>): Promise<{
-    injectedSections: string[]
-    actualTokens?: number
-    effectiveSurfaceDigest?: Digest
-  }>
+  inject(payload: Array<{ experienceRef: ExperienceRevisionRef; sections: JsonRecord }>): Promise<InjectionResult>
   record(observation: ContextInjectionObservation): Promise<void> | void
   now?: string
 }

@@ -10,6 +10,7 @@ import {
 } from '@aen/protocol'
 import { LocalEvidenceStore } from '@aen/local-store'
 import {
+  assertBenchmarkSchedule,
   assertEvaluationMatrixPlanSemantics,
   comparisonsForBenchmark,
   parseEvaluationMatrixPlan,
@@ -259,6 +260,7 @@ export function validatePilotPreregistration(
     const benchmark = inspected.object as unknown as BenchmarkTask
     try {
       assertBenchmarkCriteria(benchmark)
+      assertBenchmarkSchedule(benchmark, matrix.repetitions)
       assertAbsIfDeclared(benchmark, digest => store.getByDigest(digest), true)
     } catch (error) {
       errors.push('BENCHMARK_POLICY: ' + (error as Error).message)

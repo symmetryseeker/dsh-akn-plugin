@@ -1,0 +1,1914 @@
+{
+  "primary": {
+    "n": 320,
+    "correct": 249,
+    "invalid": 4,
+    "gains": 14,
+    "losses": 14,
+    "net": 0,
+    "pp": 0.0,
+    "arm": "network",
+    "baseline": "local",
+    "intervalPP": [
+      -2.8125,
+      3.125
+    ],
+    "p": 1.0,
+    "componentCheck": {
+      "components": 2,
+      "largestBatches": 40,
+      "deltas": [
+        4,
+        -4
+      ],
+      "p": 1.0
+    },
+    "batchDifferences": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -2,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "all": {
+    "none": {
+      "n": 320,
+      "correct": 252,
+      "invalid": 4,
+      "gains": 19,
+      "losses": 16,
+      "net": 3,
+      "pp": 0.9375
+    },
+    "local": {
+      "n": 320,
+      "correct": 249,
+      "invalid": 4,
+      "gains": 0,
+      "losses": 0,
+      "net": 0,
+      "pp": 0.0
+    },
+    "network": {
+      "n": 320,
+      "correct": 249,
+      "invalid": 4,
+      "gains": 14,
+      "losses": 14,
+      "net": 0,
+      "pp": 0.0
+    },
+    "sham": {
+      "n": 320,
+      "correct": 255,
+      "invalid": 12,
+      "gains": 21,
+      "losses": 15,
+      "net": 6,
+      "pp": 1.875
+    },
+    "case": {
+      "n": 320,
+      "correct": 248,
+      "invalid": 8,
+      "gains": 19,
+      "losses": 20,
+      "net": -1,
+      "pp": -0.3125
+    }
+  },
+  "agents": {
+    "0": {
+      "none": {
+        "n": 80,
+        "correct": 51,
+        "invalid": 4,
+        "gains": 6,
+        "losses": 3,
+        "net": 3,
+        "pp": 3.75
+      },
+      "local": {
+        "n": 80,
+        "correct": 48,
+        "invalid": 4,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "network": {
+        "n": 80,
+        "correct": 50,
+        "invalid": 4,
+        "gains": 3,
+        "losses": 1,
+        "net": 2,
+        "pp": 2.5
+      },
+      "sham": {
+        "n": 80,
+        "correct": 49,
+        "invalid": 12,
+        "gains": 6,
+        "losses": 5,
+        "net": 1,
+        "pp": 1.25
+      },
+      "case": {
+        "n": 80,
+        "correct": 53,
+        "invalid": 0,
+        "gains": 8,
+        "losses": 3,
+        "net": 5,
+        "pp": 6.25
+      }
+    },
+    "1": {
+      "none": {
+        "n": 80,
+        "correct": 52,
+        "invalid": 0,
+        "gains": 7,
+        "losses": 6,
+        "net": 1,
+        "pp": 1.25
+      },
+      "local": {
+        "n": 80,
+        "correct": 51,
+        "invalid": 0,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "network": {
+        "n": 80,
+        "correct": 51,
+        "invalid": 0,
+        "gains": 6,
+        "losses": 6,
+        "net": 0,
+        "pp": 0.0
+      },
+      "sham": {
+        "n": 80,
+        "correct": 56,
+        "invalid": 0,
+        "gains": 10,
+        "losses": 5,
+        "net": 5,
+        "pp": 6.25
+      },
+      "case": {
+        "n": 80,
+        "correct": 49,
+        "invalid": 4,
+        "gains": 6,
+        "losses": 8,
+        "net": -2,
+        "pp": -2.5
+      }
+    },
+    "2": {
+      "none": {
+        "n": 80,
+        "correct": 69,
+        "invalid": 0,
+        "gains": 6,
+        "losses": 7,
+        "net": -1,
+        "pp": -1.25
+      },
+      "local": {
+        "n": 80,
+        "correct": 70,
+        "invalid": 0,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "network": {
+        "n": 80,
+        "correct": 68,
+        "invalid": 0,
+        "gains": 5,
+        "losses": 7,
+        "net": -2,
+        "pp": -2.5
+      },
+      "sham": {
+        "n": 80,
+        "correct": 70,
+        "invalid": 0,
+        "gains": 5,
+        "losses": 5,
+        "net": 0,
+        "pp": 0.0
+      },
+      "case": {
+        "n": 80,
+        "correct": 66,
+        "invalid": 4,
+        "gains": 5,
+        "losses": 9,
+        "net": -4,
+        "pp": -5.0
+      }
+    },
+    "3": {
+      "none": {
+        "n": 80,
+        "correct": 80,
+        "invalid": 0,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "local": {
+        "n": 80,
+        "correct": 80,
+        "invalid": 0,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "network": {
+        "n": 80,
+        "correct": 80,
+        "invalid": 0,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "sham": {
+        "n": 80,
+        "correct": 80,
+        "invalid": 0,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "case": {
+        "n": 80,
+        "correct": 80,
+        "invalid": 0,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      }
+    }
+  },
+  "targets": {
+    "ai2_arc": {
+      "none": {
+        "n": 160,
+        "correct": 128,
+        "invalid": 0,
+        "gains": 7,
+        "losses": 5,
+        "net": 2,
+        "pp": 1.25
+      },
+      "local": {
+        "n": 160,
+        "correct": 126,
+        "invalid": 0,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "network": {
+        "n": 160,
+        "correct": 130,
+        "invalid": 0,
+        "gains": 8,
+        "losses": 4,
+        "net": 4,
+        "pp": 2.5
+      },
+      "sham": {
+        "n": 160,
+        "correct": 135,
+        "invalid": 0,
+        "gains": 13,
+        "losses": 4,
+        "net": 9,
+        "pp": 5.625
+      },
+      "case": {
+        "n": 160,
+        "correct": 128,
+        "invalid": 0,
+        "gains": 8,
+        "losses": 6,
+        "net": 2,
+        "pp": 1.25
+      }
+    },
+    "openbookqa": {
+      "none": {
+        "n": 160,
+        "correct": 124,
+        "invalid": 4,
+        "gains": 12,
+        "losses": 11,
+        "net": 1,
+        "pp": 0.625
+      },
+      "local": {
+        "n": 160,
+        "correct": 123,
+        "invalid": 4,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "network": {
+        "n": 160,
+        "correct": 119,
+        "invalid": 4,
+        "gains": 6,
+        "losses": 10,
+        "net": -4,
+        "pp": -2.5
+      },
+      "sham": {
+        "n": 160,
+        "correct": 120,
+        "invalid": 12,
+        "gains": 8,
+        "losses": 11,
+        "net": -3,
+        "pp": -1.875
+      },
+      "case": {
+        "n": 160,
+        "correct": 120,
+        "invalid": 8,
+        "gains": 11,
+        "losses": 14,
+        "net": -3,
+        "pp": -1.875
+      }
+    }
+  },
+  "directional": {
+    "ai2_arc": {
+      "0": {
+        "none": {
+          "n": 40,
+          "correct": 27,
+          "invalid": 0,
+          "gains": 1,
+          "losses": 0,
+          "net": 1,
+          "pp": 2.5
+        },
+        "local": {
+          "n": 40,
+          "correct": 26,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "network": {
+          "n": 40,
+          "correct": 27,
+          "invalid": 0,
+          "gains": 1,
+          "losses": 0,
+          "net": 1,
+          "pp": 2.5
+        },
+        "sham": {
+          "n": 40,
+          "correct": 28,
+          "invalid": 0,
+          "gains": 4,
+          "losses": 2,
+          "net": 2,
+          "pp": 5.0
+        },
+        "case": {
+          "n": 40,
+          "correct": 26,
+          "invalid": 0,
+          "gains": 1,
+          "losses": 1,
+          "net": 0,
+          "pp": 0.0
+        }
+      },
+      "1": {
+        "none": {
+          "n": 40,
+          "correct": 24,
+          "invalid": 0,
+          "gains": 2,
+          "losses": 3,
+          "net": -1,
+          "pp": -2.5
+        },
+        "local": {
+          "n": 40,
+          "correct": 25,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "network": {
+          "n": 40,
+          "correct": 27,
+          "invalid": 0,
+          "gains": 4,
+          "losses": 2,
+          "net": 2,
+          "pp": 5.0
+        },
+        "sham": {
+          "n": 40,
+          "correct": 30,
+          "invalid": 0,
+          "gains": 6,
+          "losses": 1,
+          "net": 5,
+          "pp": 12.5
+        },
+        "case": {
+          "n": 40,
+          "correct": 25,
+          "invalid": 0,
+          "gains": 4,
+          "losses": 4,
+          "net": 0,
+          "pp": 0.0
+        }
+      },
+      "2": {
+        "none": {
+          "n": 40,
+          "correct": 37,
+          "invalid": 0,
+          "gains": 4,
+          "losses": 2,
+          "net": 2,
+          "pp": 5.0
+        },
+        "local": {
+          "n": 40,
+          "correct": 35,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "network": {
+          "n": 40,
+          "correct": 36,
+          "invalid": 0,
+          "gains": 3,
+          "losses": 2,
+          "net": 1,
+          "pp": 2.5
+        },
+        "sham": {
+          "n": 40,
+          "correct": 37,
+          "invalid": 0,
+          "gains": 3,
+          "losses": 1,
+          "net": 2,
+          "pp": 5.0
+        },
+        "case": {
+          "n": 40,
+          "correct": 37,
+          "invalid": 0,
+          "gains": 3,
+          "losses": 1,
+          "net": 2,
+          "pp": 5.0
+        }
+      },
+      "3": {
+        "none": {
+          "n": 40,
+          "correct": 40,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "local": {
+          "n": 40,
+          "correct": 40,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "network": {
+          "n": 40,
+          "correct": 40,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "sham": {
+          "n": 40,
+          "correct": 40,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "case": {
+          "n": 40,
+          "correct": 40,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        }
+      }
+    },
+    "openbookqa": {
+      "0": {
+        "none": {
+          "n": 40,
+          "correct": 24,
+          "invalid": 4,
+          "gains": 5,
+          "losses": 3,
+          "net": 2,
+          "pp": 5.0
+        },
+        "local": {
+          "n": 40,
+          "correct": 22,
+          "invalid": 4,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "network": {
+          "n": 40,
+          "correct": 23,
+          "invalid": 4,
+          "gains": 2,
+          "losses": 1,
+          "net": 1,
+          "pp": 2.5
+        },
+        "sham": {
+          "n": 40,
+          "correct": 21,
+          "invalid": 12,
+          "gains": 2,
+          "losses": 3,
+          "net": -1,
+          "pp": -2.5
+        },
+        "case": {
+          "n": 40,
+          "correct": 27,
+          "invalid": 0,
+          "gains": 7,
+          "losses": 2,
+          "net": 5,
+          "pp": 12.5
+        }
+      },
+      "1": {
+        "none": {
+          "n": 40,
+          "correct": 28,
+          "invalid": 0,
+          "gains": 5,
+          "losses": 3,
+          "net": 2,
+          "pp": 5.0
+        },
+        "local": {
+          "n": 40,
+          "correct": 26,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "network": {
+          "n": 40,
+          "correct": 24,
+          "invalid": 0,
+          "gains": 2,
+          "losses": 4,
+          "net": -2,
+          "pp": -5.0
+        },
+        "sham": {
+          "n": 40,
+          "correct": 26,
+          "invalid": 0,
+          "gains": 4,
+          "losses": 4,
+          "net": 0,
+          "pp": 0.0
+        },
+        "case": {
+          "n": 40,
+          "correct": 24,
+          "invalid": 4,
+          "gains": 2,
+          "losses": 4,
+          "net": -2,
+          "pp": -5.0
+        }
+      },
+      "2": {
+        "none": {
+          "n": 40,
+          "correct": 32,
+          "invalid": 0,
+          "gains": 2,
+          "losses": 5,
+          "net": -3,
+          "pp": -7.5
+        },
+        "local": {
+          "n": 40,
+          "correct": 35,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "network": {
+          "n": 40,
+          "correct": 32,
+          "invalid": 0,
+          "gains": 2,
+          "losses": 5,
+          "net": -3,
+          "pp": -7.5
+        },
+        "sham": {
+          "n": 40,
+          "correct": 33,
+          "invalid": 0,
+          "gains": 2,
+          "losses": 4,
+          "net": -2,
+          "pp": -5.0
+        },
+        "case": {
+          "n": 40,
+          "correct": 29,
+          "invalid": 4,
+          "gains": 2,
+          "losses": 8,
+          "net": -6,
+          "pp": -15.0
+        }
+      },
+      "3": {
+        "none": {
+          "n": 40,
+          "correct": 40,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "local": {
+          "n": 40,
+          "correct": 40,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "network": {
+          "n": 40,
+          "correct": 40,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "sham": {
+          "n": 40,
+          "correct": 40,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        },
+        "case": {
+          "n": 40,
+          "correct": 40,
+          "invalid": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "pp": 0.0
+        }
+      }
+    }
+  },
+  "origin": {
+    "0": {
+      "none": {
+        "n": 64,
+        "correct": 53,
+        "invalid": 0,
+        "gains": 2,
+        "losses": 2,
+        "net": 0,
+        "pp": 0.0
+      },
+      "local": {
+        "n": 64,
+        "correct": 53,
+        "invalid": 0,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "network": {
+        "n": 64,
+        "correct": 55,
+        "invalid": 0,
+        "gains": 3,
+        "losses": 1,
+        "net": 2,
+        "pp": 3.125
+      },
+      "sham": {
+        "n": 64,
+        "correct": 54,
+        "invalid": 0,
+        "gains": 2,
+        "losses": 1,
+        "net": 1,
+        "pp": 1.5625
+      },
+      "case": {
+        "n": 64,
+        "correct": 54,
+        "invalid": 0,
+        "gains": 2,
+        "losses": 1,
+        "net": 1,
+        "pp": 1.5625
+      }
+    },
+    "1": {
+      "none": {
+        "n": 53,
+        "correct": 46,
+        "invalid": 0,
+        "gains": 2,
+        "losses": 2,
+        "net": 0,
+        "pp": 0.0
+      },
+      "local": {
+        "n": 53,
+        "correct": 46,
+        "invalid": 3,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "network": {
+        "n": 53,
+        "correct": 44,
+        "invalid": 3,
+        "gains": 0,
+        "losses": 2,
+        "net": -2,
+        "pp": -3.7736
+      },
+      "sham": {
+        "n": 53,
+        "correct": 44,
+        "invalid": 4,
+        "gains": 0,
+        "losses": 2,
+        "net": -2,
+        "pp": -3.7736
+      },
+      "case": {
+        "n": 53,
+        "correct": 46,
+        "invalid": 0,
+        "gains": 2,
+        "losses": 2,
+        "net": 0,
+        "pp": 0.0
+      }
+    },
+    "2": {
+      "none": {
+        "n": 71,
+        "correct": 55,
+        "invalid": 3,
+        "gains": 4,
+        "losses": 2,
+        "net": 2,
+        "pp": 2.8169
+      },
+      "local": {
+        "n": 71,
+        "correct": 53,
+        "invalid": 1,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "network": {
+        "n": 71,
+        "correct": 52,
+        "invalid": 1,
+        "gains": 2,
+        "losses": 3,
+        "net": -1,
+        "pp": -1.4085
+      },
+      "sham": {
+        "n": 71,
+        "correct": 54,
+        "invalid": 5,
+        "gains": 4,
+        "losses": 3,
+        "net": 1,
+        "pp": 1.4085
+      },
+      "case": {
+        "n": 71,
+        "correct": 55,
+        "invalid": 2,
+        "gains": 4,
+        "losses": 2,
+        "net": 2,
+        "pp": 2.8169
+      }
+    },
+    "3": {
+      "none": {
+        "n": 68,
+        "correct": 48,
+        "invalid": 0,
+        "gains": 7,
+        "losses": 5,
+        "net": 2,
+        "pp": 2.9412
+      },
+      "local": {
+        "n": 68,
+        "correct": 46,
+        "invalid": 0,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "network": {
+        "n": 68,
+        "correct": 48,
+        "invalid": 0,
+        "gains": 6,
+        "losses": 4,
+        "net": 2,
+        "pp": 2.9412
+      },
+      "sham": {
+        "n": 68,
+        "correct": 52,
+        "invalid": 0,
+        "gains": 11,
+        "losses": 5,
+        "net": 6,
+        "pp": 8.8235
+      },
+      "case": {
+        "n": 68,
+        "correct": 47,
+        "invalid": 1,
+        "gains": 9,
+        "losses": 8,
+        "net": 1,
+        "pp": 1.4706
+      }
+    }
+  },
+  "diagnostics": {
+    "foreign": {
+      "none": {
+        "n": 256,
+        "correct": 202,
+        "invalid": 3,
+        "gains": 15,
+        "losses": 11,
+        "net": 4,
+        "pp": 1.5625
+      },
+      "local": {
+        "n": 256,
+        "correct": 198,
+        "invalid": 4,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "network": {
+        "n": 256,
+        "correct": 199,
+        "invalid": 4,
+        "gains": 11,
+        "losses": 10,
+        "net": 1,
+        "pp": 0.3906
+      },
+      "sham": {
+        "n": 256,
+        "correct": 204,
+        "invalid": 9,
+        "gains": 17,
+        "losses": 11,
+        "net": 6,
+        "pp": 2.3438
+      },
+      "case": {
+        "n": 256,
+        "correct": 202,
+        "invalid": 3,
+        "gains": 17,
+        "losses": 13,
+        "net": 4,
+        "pp": 1.5625
+      }
+    },
+    "sameRecord": {
+      "none": {
+        "n": 64,
+        "correct": 50,
+        "invalid": 1,
+        "gains": 4,
+        "losses": 5,
+        "net": -1,
+        "pp": -1.5625
+      },
+      "local": {
+        "n": 64,
+        "correct": 51,
+        "invalid": 0,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "network": {
+        "n": 64,
+        "correct": 50,
+        "invalid": 0,
+        "gains": 3,
+        "losses": 4,
+        "net": -1,
+        "pp": -1.5625
+      },
+      "sham": {
+        "n": 64,
+        "correct": 51,
+        "invalid": 3,
+        "gains": 4,
+        "losses": 4,
+        "net": 0,
+        "pp": 0.0
+      },
+      "case": {
+        "n": 64,
+        "correct": 46,
+        "invalid": 5,
+        "gains": 2,
+        "losses": 7,
+        "net": -5,
+        "pp": -7.8125
+      }
+    },
+    "bothValid": {
+      "none": {
+        "n": 316,
+        "correct": 249,
+        "invalid": 4,
+        "gains": 16,
+        "losses": 16,
+        "net": 0,
+        "pp": 0.0
+      },
+      "local": {
+        "n": 316,
+        "correct": 249,
+        "invalid": 0,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "network": {
+        "n": 316,
+        "correct": 249,
+        "invalid": 0,
+        "gains": 14,
+        "losses": 14,
+        "net": 0,
+        "pp": 0.0
+      },
+      "sham": {
+        "n": 316,
+        "correct": 255,
+        "invalid": 8,
+        "gains": 21,
+        "losses": 15,
+        "net": 6,
+        "pp": 1.8987
+      },
+      "case": {
+        "n": 316,
+        "correct": 246,
+        "invalid": 8,
+        "gains": 17,
+        "losses": 20,
+        "net": -3,
+        "pp": -0.9494
+      }
+    },
+    "allValid": {
+      "none": {
+        "n": 300,
+        "correct": 242,
+        "invalid": 0,
+        "gains": 14,
+        "losses": 14,
+        "net": 0,
+        "pp": 0.0
+      },
+      "local": {
+        "n": 300,
+        "correct": 242,
+        "invalid": 0,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "network": {
+        "n": 300,
+        "correct": 241,
+        "invalid": 0,
+        "gains": 13,
+        "losses": 14,
+        "net": -1,
+        "pp": -0.3333
+      },
+      "sham": {
+        "n": 300,
+        "correct": 250,
+        "invalid": 0,
+        "gains": 20,
+        "losses": 12,
+        "net": 8,
+        "pp": 2.6667
+      },
+      "case": {
+        "n": 300,
+        "correct": 241,
+        "invalid": 0,
+        "gains": 14,
+        "losses": 15,
+        "net": -1,
+        "pp": -0.3333
+      }
+    },
+    "bothNonempty": {
+      "none": {
+        "n": 304,
+        "correct": 239,
+        "invalid": 4,
+        "gains": 18,
+        "losses": 15,
+        "net": 3,
+        "pp": 0.9868
+      },
+      "local": {
+        "n": 304,
+        "correct": 236,
+        "invalid": 4,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "network": {
+        "n": 304,
+        "correct": 236,
+        "invalid": 4,
+        "gains": 14,
+        "losses": 14,
+        "net": 0,
+        "pp": 0.0
+      },
+      "sham": {
+        "n": 304,
+        "correct": 243,
+        "invalid": 12,
+        "gains": 20,
+        "losses": 13,
+        "net": 7,
+        "pp": 2.3026
+      },
+      "case": {
+        "n": 304,
+        "correct": 234,
+        "invalid": 8,
+        "gains": 18,
+        "losses": 20,
+        "net": -2,
+        "pp": -0.6579
+      }
+    },
+    "noSolEndpoint": {
+      "none": {
+        "n": 126,
+        "correct": 92,
+        "invalid": 3,
+        "gains": 8,
+        "losses": 6,
+        "net": 2,
+        "pp": 1.5873
+      },
+      "local": {
+        "n": 126,
+        "correct": 90,
+        "invalid": 4,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "network": {
+        "n": 126,
+        "correct": 89,
+        "invalid": 4,
+        "gains": 5,
+        "losses": 6,
+        "net": -1,
+        "pp": -0.7937
+      },
+      "sham": {
+        "n": 126,
+        "correct": 90,
+        "invalid": 9,
+        "gains": 6,
+        "losses": 6,
+        "net": 0,
+        "pp": 0.0
+      },
+      "case": {
+        "n": 126,
+        "correct": 93,
+        "invalid": 2,
+        "gains": 8,
+        "losses": 5,
+        "net": 3,
+        "pp": 2.381
+      }
+    },
+    "priorWrong": {
+      "none": {
+        "n": 31,
+        "correct": 27,
+        "invalid": 0,
+        "gains": 2,
+        "losses": 1,
+        "net": 1,
+        "pp": 3.2258
+      },
+      "local": {
+        "n": 31,
+        "correct": 26,
+        "invalid": 1,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "network": {
+        "n": 31,
+        "correct": 25,
+        "invalid": 1,
+        "gains": 1,
+        "losses": 2,
+        "net": -1,
+        "pp": -3.2258
+      },
+      "sham": {
+        "n": 31,
+        "correct": 27,
+        "invalid": 2,
+        "gains": 2,
+        "losses": 1,
+        "net": 1,
+        "pp": 3.2258
+      },
+      "case": {
+        "n": 31,
+        "correct": 25,
+        "invalid": 2,
+        "gains": 2,
+        "losses": 3,
+        "net": -1,
+        "pp": -3.2258
+      }
+    },
+    "priorInvalid": {
+      "none": {
+        "n": 13,
+        "correct": 9,
+        "invalid": 2,
+        "gains": 0,
+        "losses": 1,
+        "net": -1,
+        "pp": -7.6923
+      },
+      "local": {
+        "n": 13,
+        "correct": 10,
+        "invalid": 0,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "network": {
+        "n": 13,
+        "correct": 9,
+        "invalid": 0,
+        "gains": 0,
+        "losses": 1,
+        "net": -1,
+        "pp": -7.6923
+      },
+      "sham": {
+        "n": 13,
+        "correct": 9,
+        "invalid": 2,
+        "gains": 0,
+        "losses": 1,
+        "net": -1,
+        "pp": -7.6923
+      },
+      "case": {
+        "n": 13,
+        "correct": 9,
+        "invalid": 0,
+        "gains": 0,
+        "losses": 1,
+        "net": -1,
+        "pp": -7.6923
+      }
+    },
+    "priorCorrect": {
+      "none": {
+        "n": 276,
+        "correct": 216,
+        "invalid": 2,
+        "gains": 17,
+        "losses": 14,
+        "net": 3,
+        "pp": 1.087
+      },
+      "local": {
+        "n": 276,
+        "correct": 213,
+        "invalid": 3,
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "pp": 0.0
+      },
+      "network": {
+        "n": 276,
+        "correct": 215,
+        "invalid": 3,
+        "gains": 13,
+        "losses": 11,
+        "net": 2,
+        "pp": 0.7246
+      },
+      "sham": {
+        "n": 276,
+        "correct": 219,
+        "invalid": 8,
+        "gains": 19,
+        "losses": 13,
+        "net": 6,
+        "pp": 2.1739
+      },
+      "case": {
+        "n": 276,
+        "correct": 214,
+        "invalid": 6,
+        "gains": 17,
+        "losses": 16,
+        "net": 1,
+        "pp": 0.3623
+      }
+    }
+  },
+  "flow": {
+    "0": [
+      16,
+      20,
+      24,
+      20
+    ],
+    "1": [
+      21,
+      13,
+      26,
+      20
+    ],
+    "2": [
+      24,
+      11,
+      17,
+      28
+    ],
+    "3": [
+      19,
+      22,
+      21,
+      18
+    ]
+  },
+  "distinct": {
+    "localID": 191,
+    "networkID": 190,
+    "shamID": 242
+  },
+  "other": [
+    {
+      "n": 320,
+      "correct": 249,
+      "invalid": 4,
+      "gains": 12,
+      "losses": 15,
+      "net": -3,
+      "pp": -0.9375,
+      "arm": "network",
+      "baseline": "none",
+      "intervalPP": [
+        -4.375,
+        2.5
+      ],
+      "p": 0.750457763671875,
+      "componentCheck": {
+        "components": 3,
+        "largestBatches": 40,
+        "deltas": [
+          2,
+          -5,
+          0
+        ],
+        "p": 1.0
+      },
+      "batchDifferences": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -3,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "n": 320,
+      "correct": 249,
+      "invalid": 4,
+      "gains": 14,
+      "losses": 20,
+      "net": -6,
+      "pp": -1.875,
+      "arm": "network",
+      "baseline": "sham",
+      "intervalPP": [
+        -5.625,
+        1.5625
+      ],
+      "p": 0.4095573425292969,
+      "componentCheck": {
+        "components": 2,
+        "largestBatches": 40,
+        "deltas": [
+          -5,
+          -1
+        ],
+        "p": 0.5
+      },
+      "batchDifferences": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          -2,
+          -1,
+          0,
+          0,
+          1
+        ],
+        [
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          -1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          -2,
+          0,
+          0,
+          0,
+          -2,
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "n": 320,
+      "correct": 249,
+      "invalid": 4,
+      "gains": 17,
+      "losses": 16,
+      "net": 1,
+      "pp": 0.3125,
+      "arm": "network",
+      "baseline": "case",
+      "intervalPP": [
+        -3.4375,
+        4.375
+      ],
+      "p": 1.0,
+      "componentCheck": {
+        "components": 3,
+        "largestBatches": 40,
+        "deltas": [
+          2,
+          0,
+          -1
+        ],
+        "p": 1.0
+      },
+      "batchDifferences": [
+        [
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -2,
+          0,
+          -1,
+          0,
+          -2,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          -1
+        ],
+        [
+          -1,
+          0,
+          4,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "costs": {
+    "none": {
+      "requests": 80,
+      "input": 241824,
+      "output": 569,
+      "ms": 378275
+    },
+    "local": {
+      "requests": 80,
+      "input": 247703,
+      "output": 583,
+      "ms": 390904
+    },
+    "network": {
+      "requests": 80,
+      "input": 247793,
+      "output": 577,
+      "ms": 389763
+    },
+    "sham": {
+      "requests": 80,
+      "input": 247804,
+      "output": 597,
+      "ms": 365300
+    },
+    "case": {
+      "requests": 80,
+      "input": 253788,
+      "output": 581,
+      "ms": 394793
+    },
+    "actual": {
+      "requests": 399,
+      "input": 1238611,
+      "output": 2898,
+      "ms": 1917976
+    },
+    "archive": {
+      "requests": 104,
+      "input": 321996,
+      "output": 4439,
+      "ms": 713450
+    }
+  },
+  "files": {
+    "attempts.json": "5eae28ffc46614ab1d89d591e639854556bdb861ecfd6284d2dec55c5c90d16b",
+    "errors.json": "ca254070244cc4c9ef023dc1e71b94940b48573b469f7a880d835ef56ee4f8c9",
+    "plan.json": "6885a73ce469ccb952360c2c0877561882e6d5e5f49ff2c3a510d6291039ea64",
+    "publicNotes.json": "e8ac47154a005f8039435603947e2c0164b1d6fe1801dea4ffa20ab6846c7628",
+    "questionMeta.json": "0b9b630f67dafdb7688eaa44c2f84efa19632201cff98fe41c39b7201548b20f",
+    "receipts.json": "9b5469096795ca67fa8ca38fee84664f36b55a81966eac573a4b93952d7697b1",
+    "scores.csv": "23c1ecfc516a71e2b1cd659e9d4bbba7ba99f45a2d3e0365e1326c1d81055df2",
+    "selection.json": "93d2083364147ee20c742e6fa560d470e8bbcaedeb4a49bd129fc53b8de5b9f3",
+    "source.json": "74191eaf74bfbbdd32eef4ce7581a50210aeaabdf1b81001fac7f5b8e258ccb2"
+  }
+}

@@ -1,0 +1,2818 @@
+{
+  "results": {
+    "25": {
+      "stats": {
+        "MQ": {
+          "local": {
+            "count": 500,
+            "before": 283,
+            "correct": 283,
+            "accuracy": 0.566,
+            "gains": 0,
+            "losses": 0,
+            "switches": 0,
+            "queries": 0,
+            "reads": 0,
+            "U": 0,
+            "V": 0,
+            "officialBefore": 277,
+            "officialCorrect": 277
+          },
+          "blind": {
+            "count": 500,
+            "before": 283,
+            "correct": 354,
+            "accuracy": 0.708,
+            "gains": 92,
+            "losses": 21,
+            "switches": 500,
+            "queries": 500,
+            "reads": 0,
+            "U": 60.5,
+            "V": 55.5,
+            "officialBefore": 277,
+            "officialCorrect": 348
+          },
+          "localFail": {
+            "count": 500,
+            "before": 283,
+            "correct": 314,
+            "accuracy": 0.628,
+            "gains": 32,
+            "losses": 1,
+            "switches": 100,
+            "queries": 100,
+            "reads": 4649,
+            "U": 30.5,
+            "V": 24.851,
+            "officialBefore": 277,
+            "officialCorrect": 308
+          },
+          "permuted": {
+            "count": 500,
+            "before": 283,
+            "correct": 290.470316986,
+            "accuracy": 0.580940634,
+            "gains": 9.07684105,
+            "losses": 1.606524064,
+            "switches": 43,
+            "queries": 100,
+            "reads": 4649,
+            "U": 6.667054954,
+            "V": 1.018054954,
+            "officialBefore": 277,
+            "officialCorrect": 284.521226077
+          },
+          "gate": {
+            "count": 500,
+            "before": 283,
+            "correct": 314,
+            "accuracy": 0.628,
+            "gains": 31,
+            "losses": 0,
+            "switches": 43,
+            "queries": 100,
+            "reads": 4649,
+            "U": 31,
+            "V": 25.351,
+            "officialBefore": 277,
+            "officialCorrect": 308
+          }
+        },
+        "OQ": {
+          "local": {
+            "count": 500,
+            "before": 354,
+            "correct": 354,
+            "accuracy": 0.708,
+            "gains": 0,
+            "losses": 0,
+            "switches": 0,
+            "queries": 0,
+            "reads": 0,
+            "U": 0,
+            "V": 0,
+            "officialBefore": 348,
+            "officialCorrect": 348
+          },
+          "blind": {
+            "count": 500,
+            "before": 354,
+            "correct": 283,
+            "accuracy": 0.566,
+            "gains": 21,
+            "losses": 92,
+            "switches": 500,
+            "queries": 500,
+            "reads": 0,
+            "U": -117,
+            "V": -122,
+            "officialBefore": 348,
+            "officialCorrect": 277
+          },
+          "localFail": {
+            "count": 500,
+            "before": 354,
+            "correct": 359,
+            "accuracy": 0.718,
+            "gains": 6,
+            "losses": 1,
+            "switches": 63,
+            "queries": 63,
+            "reads": 4350,
+            "U": 4.5,
+            "V": -0.48,
+            "officialBefore": 348,
+            "officialCorrect": 354
+          },
+          "permuted": {
+            "count": 500,
+            "before": 354,
+            "correct": 353.463203463,
+            "accuracy": 0.706926407,
+            "gains": 0.289533995,
+            "losses": 0.826330532,
+            "switches": 6,
+            "queries": 63,
+            "reads": 4350,
+            "U": -0.949961803,
+            "V": -5.929961803,
+            "officialBefore": 348,
+            "officialCorrect": 347.463203463
+          },
+          "gate": {
+            "count": 500,
+            "before": 354,
+            "correct": 359,
+            "accuracy": 0.718,
+            "gains": 5,
+            "losses": 0,
+            "switches": 6,
+            "queries": 63,
+            "reads": 4350,
+            "U": 5,
+            "V": 0.02,
+            "officialBefore": 348,
+            "officialCorrect": 354
+          }
+        },
+        "MC": {
+          "local": {
+            "count": 500,
+            "before": 336,
+            "correct": 336,
+            "accuracy": 0.672,
+            "gains": 0,
+            "losses": 0,
+            "switches": 0,
+            "queries": 0,
+            "reads": 0,
+            "U": 0,
+            "V": 0,
+            "officialBefore": 324,
+            "officialCorrect": 324
+          },
+          "blind": {
+            "count": 500,
+            "before": 336,
+            "correct": 360,
+            "accuracy": 0.72,
+            "gains": 48,
+            "losses": 24,
+            "switches": 500,
+            "queries": 500,
+            "reads": 0,
+            "U": 12,
+            "V": 7,
+            "officialBefore": 324,
+            "officialCorrect": 352
+          },
+          "localFail": {
+            "count": 500,
+            "before": 336,
+            "correct": 349,
+            "accuracy": 0.698,
+            "gains": 15,
+            "losses": 2,
+            "switches": 79,
+            "queries": 79,
+            "reads": 4487,
+            "U": 12,
+            "V": 6.723,
+            "officialBefore": 324,
+            "officialCorrect": 341
+          },
+          "permuted": {
+            "count": 500,
+            "before": 336,
+            "correct": 338.154950109,
+            "accuracy": 0.6763099,
+            "gains": 3.248015141,
+            "losses": 1.093065032,
+            "switches": 24,
+            "queries": 79,
+            "reads": 4487,
+            "U": 1.608417593,
+            "V": -3.668582407,
+            "officialBefore": 324,
+            "officialCorrect": 326.330188204
+          },
+          "gate": {
+            "count": 500,
+            "before": 336,
+            "correct": 351,
+            "accuracy": 0.702,
+            "gains": 15,
+            "losses": 0,
+            "switches": 24,
+            "queries": 79,
+            "reads": 4487,
+            "U": 15,
+            "V": 9.723,
+            "officialBefore": 324,
+            "officialCorrect": 341
+          }
+        },
+        "OC": {
+          "local": {
+            "count": 500,
+            "before": 360,
+            "correct": 360,
+            "accuracy": 0.72,
+            "gains": 0,
+            "losses": 0,
+            "switches": 0,
+            "queries": 0,
+            "reads": 0,
+            "U": 0,
+            "V": 0,
+            "officialBefore": 352,
+            "officialCorrect": 352
+          },
+          "blind": {
+            "count": 500,
+            "before": 360,
+            "correct": 336,
+            "accuracy": 0.672,
+            "gains": 24,
+            "losses": 48,
+            "switches": 500,
+            "queries": 500,
+            "reads": 0,
+            "U": -48,
+            "V": -53,
+            "officialBefore": 352,
+            "officialCorrect": 324
+          },
+          "localFail": {
+            "count": 500,
+            "before": 360,
+            "correct": 371,
+            "accuracy": 0.742,
+            "gains": 12,
+            "losses": 1,
+            "switches": 69,
+            "queries": 69,
+            "reads": 4394,
+            "U": 10.5,
+            "V": 5.416,
+            "officialBefore": 352,
+            "officialCorrect": 362
+          },
+          "permuted": {
+            "count": 500,
+            "before": 360,
+            "correct": 359.835716665,
+            "accuracy": 0.719671433,
+            "gains": 0.925009935,
+            "losses": 1.08929327,
+            "switches": 13,
+            "queries": 69,
+            "reads": 4394,
+            "U": -0.70892997,
+            "V": -5.79292997,
+            "officialBefore": 352,
+            "officialCorrect": 351.757101946
+          },
+          "gate": {
+            "count": 500,
+            "before": 360,
+            "correct": 370,
+            "accuracy": 0.74,
+            "gains": 10,
+            "losses": 0,
+            "switches": 13,
+            "queries": 69,
+            "reads": 4394,
+            "U": 10,
+            "V": 4.916,
+            "officialBefore": 352,
+            "officialCorrect": 362
+          }
+        }
+      },
+      "effects": {
+        "MQ": 25.351,
+        "OQ": 0.02,
+        "MC": 9.723,
+        "OC": 4.916
+      },
+      "delta": 40.01,
+      "byRepo": {
+        "astropy/astropy": {
+          "tasks": 22,
+          "pairs": {
+            "MQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.264,
+              "contrast": -0.264
+            },
+            "OQ": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.736,
+              "contrast": 0.736
+            },
+            "MC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.264,
+              "contrast": -0.264
+            },
+            "OC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.246,
+              "contrast": -0.246
+            }
+          },
+          "total": -0.038,
+          "without": 40.048
+        },
+        "django/django": {
+          "tasks": 231,
+          "pairs": {
+            "MQ": {
+              "gains": 16,
+              "losses": 0,
+              "V": 13.242,
+              "contrast": 13.242
+            },
+            "OQ": {
+              "gains": 3,
+              "losses": 0,
+              "V": 0.55,
+              "contrast": 0.55
+            },
+            "MC": {
+              "gains": 8,
+              "losses": 0,
+              "V": 5.4,
+              "contrast": 5.4
+            },
+            "OC": {
+              "gains": 5,
+              "losses": 0,
+              "V": 2.498,
+              "contrast": 2.498
+            }
+          },
+          "total": 21.69,
+          "without": 18.32
+        },
+        "matplotlib/matplotlib": {
+          "tasks": 34,
+          "pairs": {
+            "MQ": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.605,
+              "contrast": 0.605
+            },
+            "OQ": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.642,
+              "contrast": 0.642
+            },
+            "MC": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.642,
+              "contrast": 0.642
+            },
+            "OC": {
+              "gains": 2,
+              "losses": 0,
+              "V": 1.624,
+              "contrast": 1.624
+            }
+          },
+          "total": 3.513,
+          "without": 36.497
+        },
+        "mwaskom/seaborn": {
+          "tasks": 2,
+          "pairs": {
+            "MQ": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.944,
+              "contrast": 0.944
+            },
+            "OQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.018,
+              "contrast": -0.018
+            },
+            "MC": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.963,
+              "contrast": 0.963
+            },
+            "OC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.018,
+              "contrast": -0.018
+            }
+          },
+          "total": 1.871,
+          "without": 38.139
+        },
+        "pallets/flask": {
+          "tasks": 1,
+          "pairs": {
+            "MQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.008,
+              "contrast": -0.008
+            },
+            "OQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.008,
+              "contrast": -0.008
+            },
+            "MC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.008,
+              "contrast": -0.008
+            },
+            "OC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.008,
+              "contrast": -0.008
+            }
+          },
+          "total": -0.032,
+          "without": 40.042
+        },
+        "psf/requests": {
+          "tasks": 8,
+          "pairs": {
+            "MQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.084,
+              "contrast": -0.084
+            },
+            "OQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.084,
+              "contrast": -0.084
+            },
+            "MC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.103,
+              "contrast": -0.103
+            },
+            "OC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.084,
+              "contrast": -0.084
+            }
+          },
+          "total": -0.355,
+          "without": 40.365
+        },
+        "pydata/xarray": {
+          "tasks": 22,
+          "pairs": {
+            "MQ": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.761,
+              "contrast": 0.761
+            },
+            "OQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.22,
+              "contrast": -0.22
+            },
+            "MC": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.761,
+              "contrast": 0.761
+            },
+            "OC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.22,
+              "contrast": -0.22
+            }
+          },
+          "total": 1.082,
+          "without": 38.928
+        },
+        "pylint-dev/pylint": {
+          "tasks": 10,
+          "pairs": {
+            "MQ": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.869,
+              "contrast": 0.869
+            },
+            "OQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.078,
+              "contrast": -0.078
+            },
+            "MC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.096,
+              "contrast": -0.096
+            },
+            "OC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.078,
+              "contrast": -0.078
+            }
+          },
+          "total": 0.617,
+          "without": 39.393
+        },
+        "pytest-dev/pytest": {
+          "tasks": 19,
+          "pairs": {
+            "MQ": {
+              "gains": 4,
+              "losses": 0,
+              "V": 3.734,
+              "contrast": 3.734
+            },
+            "OQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.191,
+              "contrast": -0.191
+            },
+            "MC": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.809,
+              "contrast": 0.809
+            },
+            "OC": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.791,
+              "contrast": 0.791
+            }
+          },
+          "total": 5.143,
+          "without": 34.867
+        },
+        "scikit-learn/scikit-learn": {
+          "tasks": 32,
+          "pairs": {
+            "MQ": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.673,
+              "contrast": 0.673
+            },
+            "OQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.308,
+              "contrast": -0.308
+            },
+            "MC": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.711,
+              "contrast": 0.711
+            },
+            "OC": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.712,
+              "contrast": 0.712
+            }
+          },
+          "total": 1.788,
+          "without": 38.222
+        },
+        "sphinx-doc/sphinx": {
+          "tasks": 44,
+          "pairs": {
+            "MQ": {
+              "gains": 3,
+              "losses": 0,
+              "V": 2.553,
+              "contrast": 2.553
+            },
+            "OQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.382,
+              "contrast": -0.382
+            },
+            "MC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.401,
+              "contrast": -0.401
+            },
+            "OC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.4,
+              "contrast": -0.4
+            }
+          },
+          "total": 1.37,
+          "without": 38.64
+        },
+        "sympy/sympy": {
+          "tasks": 75,
+          "pairs": {
+            "MQ": {
+              "gains": 3,
+              "losses": 0,
+              "V": 2.326,
+              "contrast": 2.326
+            },
+            "OQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.619,
+              "contrast": -0.619
+            },
+            "MC": {
+              "gains": 2,
+              "losses": 0,
+              "V": 1.309,
+              "contrast": 1.309
+            },
+            "OC": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.345,
+              "contrast": 0.345
+            }
+          },
+          "total": 3.361,
+          "without": 36.649
+        }
+      },
+      "worst": 18.32,
+      "pass": true
+    },
+    "26": {
+      "stats": {
+        "MQ": {
+          "local": {
+            "count": 400,
+            "before": 236,
+            "correct": 236,
+            "accuracy": 0.59,
+            "gains": 0,
+            "losses": 0,
+            "switches": 0,
+            "queries": 0,
+            "reads": 0,
+            "U": 0,
+            "V": 0,
+            "officialBefore": 232,
+            "officialCorrect": 232
+          },
+          "crossHost": {
+            "count": 400,
+            "before": 236,
+            "correct": 260,
+            "accuracy": 0.65,
+            "gains": 24,
+            "losses": 0,
+            "switches": 35,
+            "queries": 77,
+            "reads": 3654,
+            "U": 24,
+            "V": 19.576,
+            "officialBefore": 232,
+            "officialCorrect": 256
+          },
+          "crossModel": {
+            "count": 400,
+            "before": 236,
+            "correct": 256,
+            "accuracy": 0.64,
+            "gains": 20,
+            "losses": 0,
+            "switches": 28,
+            "queries": 77,
+            "reads": 3654,
+            "U": 20,
+            "V": 15.576,
+            "officialBefore": 232,
+            "officialCorrect": 252
+          },
+          "both": {
+            "count": 400,
+            "before": 236,
+            "correct": 265,
+            "accuracy": 0.6625,
+            "gains": 29,
+            "losses": 0,
+            "switches": 37,
+            "queries": 77,
+            "reads": 3654,
+            "U": 29,
+            "V": 24.576,
+            "officialBefore": 232,
+            "officialCorrect": 261
+          },
+          "global": {
+            "count": 400,
+            "before": 236,
+            "correct": 260,
+            "accuracy": 0.65,
+            "gains": 24,
+            "losses": 0,
+            "switches": 35,
+            "queries": 77,
+            "reads": 3654,
+            "U": 24,
+            "V": 19.576,
+            "officialBefore": 232,
+            "officialCorrect": 256
+          },
+          "random": {
+            "count": 400,
+            "before": 236,
+            "correct": 260.333333333,
+            "accuracy": 0.650833333,
+            "gains": 24.333333333,
+            "losses": 0,
+            "switches": 33.333333333,
+            "queries": 77,
+            "reads": 3654,
+            "U": 24.333333333,
+            "V": 19.909333333,
+            "officialBefore": 232,
+            "officialCorrect": 256.333333333
+          },
+          "repo": {
+            "count": 400,
+            "before": 236,
+            "correct": 258,
+            "accuracy": 0.645,
+            "gains": 22,
+            "losses": 0,
+            "switches": 30,
+            "queries": 77,
+            "reads": 3654,
+            "U": 22,
+            "V": 17.576,
+            "officialBefore": 232,
+            "officialCorrect": 254
+          }
+        },
+        "OQ": {
+          "local": {
+            "count": 400,
+            "before": 284,
+            "correct": 284,
+            "accuracy": 0.71,
+            "gains": 0,
+            "losses": 0,
+            "switches": 0,
+            "queries": 0,
+            "reads": 0,
+            "U": 0,
+            "V": 0,
+            "officialBefore": 281,
+            "officialCorrect": 281
+          },
+          "crossHost": {
+            "count": 400,
+            "before": 284,
+            "correct": 289,
+            "accuracy": 0.7225,
+            "gains": 5,
+            "losses": 0,
+            "switches": 6,
+            "queries": 48,
+            "reads": 3421,
+            "U": 5,
+            "V": 1.099,
+            "officialBefore": 281,
+            "officialCorrect": 287
+          },
+          "crossModel": {
+            "count": 400,
+            "before": 284,
+            "correct": 292,
+            "accuracy": 0.73,
+            "gains": 8,
+            "losses": 0,
+            "switches": 10,
+            "queries": 48,
+            "reads": 3421,
+            "U": 8,
+            "V": 4.099,
+            "officialBefore": 281,
+            "officialCorrect": 289
+          },
+          "both": {
+            "count": 400,
+            "before": 284,
+            "correct": 290,
+            "accuracy": 0.725,
+            "gains": 6,
+            "losses": 0,
+            "switches": 6,
+            "queries": 48,
+            "reads": 3421,
+            "U": 6,
+            "V": 2.099,
+            "officialBefore": 281,
+            "officialCorrect": 287
+          },
+          "global": {
+            "count": 400,
+            "before": 284,
+            "correct": 290,
+            "accuracy": 0.725,
+            "gains": 6,
+            "losses": 0,
+            "switches": 6,
+            "queries": 48,
+            "reads": 3421,
+            "U": 6,
+            "V": 2.099,
+            "officialBefore": 281,
+            "officialCorrect": 287
+          },
+          "random": {
+            "count": 400,
+            "before": 284,
+            "correct": 290.333333333,
+            "accuracy": 0.725833333,
+            "gains": 6.333333333,
+            "losses": 0,
+            "switches": 7.333333333,
+            "queries": 48,
+            "reads": 3421,
+            "U": 6.333333333,
+            "V": 2.432333333,
+            "officialBefore": 281,
+            "officialCorrect": 287.666666667
+          },
+          "repo": {
+            "count": 400,
+            "before": 284,
+            "correct": 290,
+            "accuracy": 0.725,
+            "gains": 6,
+            "losses": 0,
+            "switches": 6,
+            "queries": 48,
+            "reads": 3421,
+            "U": 6,
+            "V": 2.099,
+            "officialBefore": 281,
+            "officialCorrect": 287
+          }
+        },
+        "MC": {
+          "local": {
+            "count": 400,
+            "before": 271,
+            "correct": 271,
+            "accuracy": 0.6775,
+            "gains": 0,
+            "losses": 0,
+            "switches": 0,
+            "queries": 0,
+            "reads": 0,
+            "U": 0,
+            "V": 0,
+            "officialBefore": 263,
+            "officialCorrect": 263
+          },
+          "crossHost": {
+            "count": 400,
+            "before": 271,
+            "correct": 285,
+            "accuracy": 0.7125,
+            "gains": 14,
+            "losses": 0,
+            "switches": 22,
+            "queries": 62,
+            "reads": 3542,
+            "U": 14,
+            "V": 9.838,
+            "officialBefore": 263,
+            "officialCorrect": 279
+          },
+          "crossModel": {
+            "count": 400,
+            "before": 271,
+            "correct": 277,
+            "accuracy": 0.6925,
+            "gains": 7,
+            "losses": 1,
+            "switches": 14,
+            "queries": 62,
+            "reads": 3542,
+            "U": 5.5,
+            "V": 1.338,
+            "officialBefore": 263,
+            "officialCorrect": 273
+          },
+          "both": {
+            "count": 400,
+            "before": 271,
+            "correct": 282,
+            "accuracy": 0.705,
+            "gains": 11,
+            "losses": 0,
+            "switches": 21,
+            "queries": 62,
+            "reads": 3542,
+            "U": 11,
+            "V": 6.838,
+            "officialBefore": 263,
+            "officialCorrect": 277
+          },
+          "global": {
+            "count": 400,
+            "before": 271,
+            "correct": 282,
+            "accuracy": 0.705,
+            "gains": 11,
+            "losses": 0,
+            "switches": 21,
+            "queries": 62,
+            "reads": 3542,
+            "U": 11,
+            "V": 6.838,
+            "officialBefore": 263,
+            "officialCorrect": 277
+          },
+          "random": {
+            "count": 400,
+            "before": 271,
+            "correct": 281.333333333,
+            "accuracy": 0.703333333,
+            "gains": 10.666666667,
+            "losses": 0.333333333,
+            "switches": 19,
+            "queries": 62,
+            "reads": 3542,
+            "U": 10.166666667,
+            "V": 6.004666667,
+            "officialBefore": 263,
+            "officialCorrect": 276.333333333
+          },
+          "repo": {
+            "count": 400,
+            "before": 271,
+            "correct": 282,
+            "accuracy": 0.705,
+            "gains": 11,
+            "losses": 0,
+            "switches": 21,
+            "queries": 62,
+            "reads": 3542,
+            "U": 11,
+            "V": 6.838,
+            "officialBefore": 263,
+            "officialCorrect": 277
+          }
+        },
+        "OC": {
+          "local": {
+            "count": 400,
+            "before": 291,
+            "correct": 291,
+            "accuracy": 0.7275,
+            "gains": 0,
+            "losses": 0,
+            "switches": 0,
+            "queries": 0,
+            "reads": 0,
+            "U": 0,
+            "V": 0,
+            "officialBefore": 286,
+            "officialCorrect": 286
+          },
+          "crossHost": {
+            "count": 400,
+            "before": 291,
+            "correct": 299,
+            "accuracy": 0.7475,
+            "gains": 8,
+            "losses": 0,
+            "switches": 9,
+            "queries": 50,
+            "reads": 3433,
+            "U": 8,
+            "V": 4.067,
+            "officialBefore": 286,
+            "officialCorrect": 294
+          },
+          "crossModel": {
+            "count": 400,
+            "before": 291,
+            "correct": 300,
+            "accuracy": 0.75,
+            "gains": 9,
+            "losses": 0,
+            "switches": 12,
+            "queries": 50,
+            "reads": 3433,
+            "U": 9,
+            "V": 5.067,
+            "officialBefore": 286,
+            "officialCorrect": 295
+          },
+          "both": {
+            "count": 400,
+            "before": 291,
+            "correct": 299,
+            "accuracy": 0.7475,
+            "gains": 8,
+            "losses": 0,
+            "switches": 10,
+            "queries": 50,
+            "reads": 3433,
+            "U": 8,
+            "V": 4.067,
+            "officialBefore": 286,
+            "officialCorrect": 295
+          },
+          "global": {
+            "count": 400,
+            "before": 291,
+            "correct": 300,
+            "accuracy": 0.75,
+            "gains": 9,
+            "losses": 0,
+            "switches": 12,
+            "queries": 50,
+            "reads": 3433,
+            "U": 9,
+            "V": 5.067,
+            "officialBefore": 286,
+            "officialCorrect": 295
+          },
+          "random": {
+            "count": 400,
+            "before": 291,
+            "correct": 299.333333333,
+            "accuracy": 0.748333333,
+            "gains": 8.333333333,
+            "losses": 0,
+            "switches": 10.333333333,
+            "queries": 50,
+            "reads": 3433,
+            "U": 8.333333333,
+            "V": 4.400333333,
+            "officialBefore": 286,
+            "officialCorrect": 294.666666667
+          },
+          "repo": {
+            "count": 400,
+            "before": 291,
+            "correct": 298,
+            "accuracy": 0.745,
+            "gains": 7,
+            "losses": 0,
+            "switches": 9,
+            "queries": 50,
+            "reads": 3433,
+            "U": 7,
+            "V": 3.067,
+            "officialBefore": 286,
+            "officialCorrect": 293
+          }
+        }
+      },
+      "effects": {
+        "MQ": -2.333333333,
+        "OQ": -0.333333333,
+        "MC": 0.833333333,
+        "OC": -1.333333333
+      },
+      "delta": -3.166666666,
+      "byRepo": {
+        "astropy/astropy": {
+          "tasks": 17,
+          "pairs": {
+            "MQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.226,
+              "contrast": 0
+            },
+            "OQ": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.774,
+              "contrast": 0
+            },
+            "MC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.226,
+              "contrast": 0
+            },
+            "OC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.208,
+              "contrast": 0
+            }
+          },
+          "total": 0,
+          "without": -3.166666666
+        },
+        "django/django": {
+          "tasks": 177,
+          "pairs": {
+            "MQ": {
+              "gains": 11,
+              "losses": 0,
+              "V": 8.984,
+              "contrast": -2
+            },
+            "OQ": {
+              "gains": 3,
+              "losses": 0,
+              "V": 1.219,
+              "contrast": -0.333333333
+            },
+            "MC": {
+              "gains": 7,
+              "losses": 0,
+              "V": 5.069,
+              "contrast": 0.666666667
+            },
+            "OC": {
+              "gains": 3,
+              "losses": 0,
+              "V": 1.204,
+              "contrast": -1
+            }
+          },
+          "total": -2.666666666,
+          "without": -0.5
+        },
+        "matplotlib/matplotlib": {
+          "tasks": 29,
+          "pairs": {
+            "MQ": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.645,
+              "contrast": -0.666666667
+            },
+            "OQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.318,
+              "contrast": -0.666666667
+            },
+            "MC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.318,
+              "contrast": -0.666666667
+            },
+            "OC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.336,
+              "contrast": -1.333333333
+            }
+          },
+          "total": -3.333333334,
+          "without": 0.166666668
+        },
+        "mwaskom/seaborn": {
+          "tasks": 1,
+          "pairs": {
+            "MQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.028,
+              "contrast": -0.333333333
+            },
+            "OQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.009,
+              "contrast": 0
+            },
+            "MC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.009,
+              "contrast": 0
+            },
+            "OC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.009,
+              "contrast": 0
+            }
+          },
+          "total": -0.333333333,
+          "without": -2.833333333
+        },
+        "pallets/flask": {
+          "tasks": 1,
+          "pairs": {
+            "MQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.008,
+              "contrast": 0
+            },
+            "OQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.008,
+              "contrast": 0
+            },
+            "MC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.008,
+              "contrast": 0
+            },
+            "OC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.008,
+              "contrast": 0
+            }
+          },
+          "total": 0,
+          "without": -3.166666666
+        },
+        "psf/requests": {
+          "tasks": 6,
+          "pairs": {
+            "MQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.067,
+              "contrast": 0
+            },
+            "OQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.067,
+              "contrast": 0
+            },
+            "MC": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.914,
+              "contrast": 0.333333333
+            },
+            "OC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.067,
+              "contrast": 0
+            }
+          },
+          "total": 0.333333333,
+          "without": -3.499999999
+        },
+        "pydata/xarray": {
+          "tasks": 19,
+          "pairs": {
+            "MQ": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.785,
+              "contrast": 0.333333333
+            },
+            "OQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.196,
+              "contrast": 0
+            },
+            "MC": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.785,
+              "contrast": 0.333333333
+            },
+            "OC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.196,
+              "contrast": 0
+            }
+          },
+          "total": 0.666666666,
+          "without": -3.833333332
+        },
+        "pylint-dev/pylint": {
+          "tasks": 9,
+          "pairs": {
+            "MQ": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.877,
+              "contrast": 0
+            },
+            "OQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.07,
+              "contrast": 0
+            },
+            "MC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.088,
+              "contrast": 0
+            },
+            "OC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.07,
+              "contrast": 0
+            }
+          },
+          "total": 0,
+          "without": -3.166666666
+        },
+        "pytest-dev/pytest": {
+          "tasks": 17,
+          "pairs": {
+            "MQ": {
+              "gains": 4,
+              "losses": 0,
+              "V": 3.75,
+              "contrast": 1
+            },
+            "OQ": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.825,
+              "contrast": 0.666666667
+            },
+            "MC": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.825,
+              "contrast": 0.333333333
+            },
+            "OC": {
+              "gains": 2,
+              "losses": 0,
+              "V": 1.807,
+              "contrast": 1
+            }
+          },
+          "total": 3,
+          "without": -6.166666666
+        },
+        "scikit-learn/scikit-learn": {
+          "tasks": 29,
+          "pairs": {
+            "MQ": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.713,
+              "contrast": -1
+            },
+            "OQ": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.732,
+              "contrast": 0
+            },
+            "MC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.249,
+              "contrast": -0.333333333
+            },
+            "OC": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.752,
+              "contrast": 0
+            }
+          },
+          "total": -1.333333333,
+          "without": -1.833333333
+        },
+        "sphinx-doc/sphinx": {
+          "tasks": 39,
+          "pairs": {
+            "MQ": {
+              "gains": 2,
+              "losses": 0,
+              "V": 1.611,
+              "contrast": 0
+            },
+            "OQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.342,
+              "contrast": 0
+            },
+            "MC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.361,
+              "contrast": 0.166666667
+            },
+            "OC": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.342,
+              "contrast": 0
+            }
+          },
+          "total": 0.166666667,
+          "without": -3.333333333
+        },
+        "sympy/sympy": {
+          "tasks": 56,
+          "pairs": {
+            "MQ": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.54,
+              "contrast": 0.333333333
+            },
+            "OQ": {
+              "gains": 0,
+              "losses": 0,
+              "V": -0.441,
+              "contrast": 0
+            },
+            "MC": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.504,
+              "contrast": 0
+            },
+            "OC": {
+              "gains": 1,
+              "losses": 0,
+              "V": 0.54,
+              "contrast": 0
+            }
+          },
+          "total": 0.333333333,
+          "without": -3.499999999
+        }
+      },
+      "worst": -6.166666666,
+      "pass": false
+    }
+  },
+  "layers": {
+    "extra": {
+      "MQ": {
+        "local": {
+          "count": 155,
+          "before": 66,
+          "correct": 66,
+          "accuracy": 0.425806452,
+          "gains": 0,
+          "losses": 0,
+          "switches": 0,
+          "queries": 0,
+          "reads": 0,
+          "U": 0,
+          "V": 0,
+          "officialBefore": 62,
+          "officialCorrect": 62
+        },
+        "gate": {
+          "count": 155,
+          "before": 66,
+          "correct": 85,
+          "accuracy": 0.548387097,
+          "gains": 19,
+          "losses": 0,
+          "switches": 24,
+          "queries": 75,
+          "reads": 1922,
+          "U": 19,
+          "V": 16.328,
+          "officialBefore": 62,
+          "officialCorrect": 81
+        }
+      },
+      "OQ": {
+        "local": {
+          "count": 155,
+          "before": 85,
+          "correct": 85,
+          "accuracy": 0.548387097,
+          "gains": 0,
+          "losses": 0,
+          "switches": 0,
+          "queries": 0,
+          "reads": 0,
+          "U": 0,
+          "V": 0,
+          "officialBefore": 81,
+          "officialCorrect": 81
+        },
+        "gate": {
+          "count": 155,
+          "before": 85,
+          "correct": 89,
+          "accuracy": 0.574193548,
+          "gains": 4,
+          "losses": 0,
+          "switches": 5,
+          "queries": 56,
+          "reads": 1758,
+          "U": 4,
+          "V": 1.682,
+          "officialBefore": 81,
+          "officialCorrect": 86
+        }
+      },
+      "MC": {
+        "local": {
+          "count": 155,
+          "before": 82,
+          "correct": 82,
+          "accuracy": 0.529032258,
+          "gains": 0,
+          "losses": 0,
+          "switches": 0,
+          "queries": 0,
+          "reads": 0,
+          "U": 0,
+          "V": 0,
+          "officialBefore": 75,
+          "officialCorrect": 75
+        },
+        "gate": {
+          "count": 155,
+          "before": 82,
+          "correct": 93,
+          "accuracy": 0.6,
+          "gains": 11,
+          "losses": 0,
+          "switches": 14,
+          "queries": 62,
+          "reads": 1816,
+          "U": 11,
+          "V": 8.564,
+          "officialBefore": 75,
+          "officialCorrect": 86
+        }
+      },
+      "OC": {
+        "local": {
+          "count": 155,
+          "before": 90,
+          "correct": 90,
+          "accuracy": 0.580645161,
+          "gains": 0,
+          "losses": 0,
+          "switches": 0,
+          "queries": 0,
+          "reads": 0,
+          "U": 0,
+          "V": 0,
+          "officialBefore": 85,
+          "officialCorrect": 85
+        },
+        "gate": {
+          "count": 155,
+          "before": 90,
+          "correct": 94,
+          "accuracy": 0.606451613,
+          "gains": 4,
+          "losses": 0,
+          "switches": 5,
+          "queries": 54,
+          "reads": 1745,
+          "U": 4,
+          "V": 1.715,
+          "officialBefore": 85,
+          "officialCorrect": 89
+        }
+      }
+    },
+    "single": {
+      "MQ": {
+        "local": {
+          "count": 345,
+          "before": 217,
+          "correct": 217,
+          "accuracy": 0.628985507,
+          "gains": 0,
+          "losses": 0,
+          "switches": 0,
+          "queries": 0,
+          "reads": 0,
+          "U": 0,
+          "V": 0,
+          "officialBefore": 215,
+          "officialCorrect": 215
+        },
+        "gate": {
+          "count": 345,
+          "before": 217,
+          "correct": 229,
+          "accuracy": 0.663768116,
+          "gains": 12,
+          "losses": 0,
+          "switches": 19,
+          "queries": 25,
+          "reads": 2727,
+          "U": 12,
+          "V": 9.023,
+          "officialBefore": 215,
+          "officialCorrect": 227
+        }
+      },
+      "OQ": {
+        "local": {
+          "count": 345,
+          "before": 269,
+          "correct": 269,
+          "accuracy": 0.779710145,
+          "gains": 0,
+          "losses": 0,
+          "switches": 0,
+          "queries": 0,
+          "reads": 0,
+          "U": 0,
+          "V": 0,
+          "officialBefore": 267,
+          "officialCorrect": 267
+        },
+        "gate": {
+          "count": 345,
+          "before": 269,
+          "correct": 270,
+          "accuracy": 0.782608696,
+          "gains": 1,
+          "losses": 0,
+          "switches": 1,
+          "queries": 7,
+          "reads": 2592,
+          "U": 1,
+          "V": -1.662,
+          "officialBefore": 267,
+          "officialCorrect": 268
+        }
+      },
+      "MC": {
+        "local": {
+          "count": 345,
+          "before": 254,
+          "correct": 254,
+          "accuracy": 0.736231884,
+          "gains": 0,
+          "losses": 0,
+          "switches": 0,
+          "queries": 0,
+          "reads": 0,
+          "U": 0,
+          "V": 0,
+          "officialBefore": 249,
+          "officialCorrect": 249
+        },
+        "gate": {
+          "count": 345,
+          "before": 254,
+          "correct": 258,
+          "accuracy": 0.747826087,
+          "gains": 4,
+          "losses": 0,
+          "switches": 10,
+          "queries": 17,
+          "reads": 2671,
+          "U": 4,
+          "V": 1.159,
+          "officialBefore": 249,
+          "officialCorrect": 255
+        }
+      },
+      "OC": {
+        "local": {
+          "count": 345,
+          "before": 270,
+          "correct": 270,
+          "accuracy": 0.782608696,
+          "gains": 0,
+          "losses": 0,
+          "switches": 0,
+          "queries": 0,
+          "reads": 0,
+          "U": 0,
+          "V": 0,
+          "officialBefore": 267,
+          "officialCorrect": 267
+        },
+        "gate": {
+          "count": 345,
+          "before": 270,
+          "correct": 276,
+          "accuracy": 0.8,
+          "gains": 6,
+          "losses": 0,
+          "switches": 8,
+          "queries": 15,
+          "reads": 2649,
+          "U": 6,
+          "V": 3.201,
+          "officialBefore": 267,
+          "officialCorrect": 273
+        }
+      }
+    },
+    "present": {
+      "MQ": {
+        "local": {
+          "count": 498,
+          "before": 283,
+          "correct": 283,
+          "accuracy": 0.568273092,
+          "gains": 0,
+          "losses": 0,
+          "switches": 0,
+          "queries": 0,
+          "reads": 0,
+          "U": 0,
+          "V": 0,
+          "officialBefore": 277,
+          "officialCorrect": 277
+        },
+        "gate": {
+          "count": 498,
+          "before": 283,
+          "correct": 314,
+          "accuracy": 0.630522088,
+          "gains": 31,
+          "losses": 0,
+          "switches": 43,
+          "queries": 100,
+          "reads": 4637,
+          "U": 31,
+          "V": 25.363,
+          "officialBefore": 277,
+          "officialCorrect": 308
+        }
+      },
+      "OQ": {
+        "local": {
+          "count": 498,
+          "before": 354,
+          "correct": 354,
+          "accuracy": 0.710843373,
+          "gains": 0,
+          "losses": 0,
+          "switches": 0,
+          "queries": 0,
+          "reads": 0,
+          "U": 0,
+          "V": 0,
+          "officialBefore": 348,
+          "officialCorrect": 348
+        },
+        "gate": {
+          "count": 498,
+          "before": 354,
+          "correct": 359,
+          "accuracy": 0.720883534,
+          "gains": 5,
+          "losses": 0,
+          "switches": 6,
+          "queries": 63,
+          "reads": 4338,
+          "U": 5,
+          "V": 0.032,
+          "officialBefore": 348,
+          "officialCorrect": 354
+        }
+      },
+      "MC": {
+        "local": {
+          "count": 498,
+          "before": 335,
+          "correct": 335,
+          "accuracy": 0.672690763,
+          "gains": 0,
+          "losses": 0,
+          "switches": 0,
+          "queries": 0,
+          "reads": 0,
+          "U": 0,
+          "V": 0,
+          "officialBefore": 323,
+          "officialCorrect": 323
+        },
+        "gate": {
+          "count": 498,
+          "before": 335,
+          "correct": 350,
+          "accuracy": 0.702811245,
+          "gains": 15,
+          "losses": 0,
+          "switches": 24,
+          "queries": 79,
+          "reads": 4476,
+          "U": 15,
+          "V": 9.734,
+          "officialBefore": 323,
+          "officialCorrect": 340
+        }
+      },
+      "OC": {
+        "local": {
+          "count": 498,
+          "before": 359,
+          "correct": 359,
+          "accuracy": 0.720883534,
+          "gains": 0,
+          "losses": 0,
+          "switches": 0,
+          "queries": 0,
+          "reads": 0,
+          "U": 0,
+          "V": 0,
+          "officialBefore": 352,
+          "officialCorrect": 352
+        },
+        "gate": {
+          "count": 498,
+          "before": 359,
+          "correct": 369,
+          "accuracy": 0.740963855,
+          "gains": 10,
+          "losses": 0,
+          "switches": 13,
+          "queries": 68,
+          "reads": 4376,
+          "U": 10,
+          "V": 4.944,
+          "officialBefore": 352,
+          "officialCorrect": 362
+        }
+      }
+    },
+    "applied": {
+      "MQ": {
+        "local": {
+          "count": 497,
+          "before": 283,
+          "correct": 283,
+          "accuracy": 0.569416499,
+          "gains": 0,
+          "losses": 0,
+          "switches": 0,
+          "queries": 0,
+          "reads": 0,
+          "U": 0,
+          "V": 0,
+          "officialBefore": 277,
+          "officialCorrect": 277
+        },
+        "gate": {
+          "count": 497,
+          "before": 283,
+          "correct": 314,
+          "accuracy": 0.631790744,
+          "gains": 31,
+          "losses": 0,
+          "switches": 43,
+          "queries": 99,
+          "reads": 4635,
+          "U": 31,
+          "V": 25.375,
+          "officialBefore": 277,
+          "officialCorrect": 308
+        }
+      },
+      "OQ": {
+        "local": {
+          "count": 497,
+          "before": 354,
+          "correct": 354,
+          "accuracy": 0.712273642,
+          "gains": 0,
+          "losses": 0,
+          "switches": 0,
+          "queries": 0,
+          "reads": 0,
+          "U": 0,
+          "V": 0,
+          "officialBefore": 348,
+          "officialCorrect": 348
+        },
+        "gate": {
+          "count": 497,
+          "before": 354,
+          "correct": 359,
+          "accuracy": 0.722334004,
+          "gains": 5,
+          "losses": 0,
+          "switches": 6,
+          "queries": 62,
+          "reads": 4336,
+          "U": 5,
+          "V": 0.044,
+          "officialBefore": 348,
+          "officialCorrect": 354
+        }
+      },
+      "MC": {
+        "local": {
+          "count": 498,
+          "before": 335,
+          "correct": 335,
+          "accuracy": 0.672690763,
+          "gains": 0,
+          "losses": 0,
+          "switches": 0,
+          "queries": 0,
+          "reads": 0,
+          "U": 0,
+          "V": 0,
+          "officialBefore": 323,
+          "officialCorrect": 323
+        },
+        "gate": {
+          "count": 498,
+          "before": 335,
+          "correct": 350,
+          "accuracy": 0.702811245,
+          "gains": 15,
+          "losses": 0,
+          "switches": 24,
+          "queries": 79,
+          "reads": 4476,
+          "U": 15,
+          "V": 9.734,
+          "officialBefore": 323,
+          "officialCorrect": 340
+        }
+      },
+      "OC": {
+        "local": {
+          "count": 498,
+          "before": 359,
+          "correct": 359,
+          "accuracy": 0.720883534,
+          "gains": 0,
+          "losses": 0,
+          "switches": 0,
+          "queries": 0,
+          "reads": 0,
+          "U": 0,
+          "V": 0,
+          "officialBefore": 352,
+          "officialCorrect": 352
+        },
+        "gate": {
+          "count": 498,
+          "before": 359,
+          "correct": 369,
+          "accuracy": 0.740963855,
+          "gains": 10,
+          "losses": 0,
+          "switches": 13,
+          "queries": 68,
+          "reads": 4376,
+          "U": 10,
+          "V": 4.944,
+          "officialBefore": 352,
+          "officialCorrect": 362
+        }
+      }
+    }
+  },
+  "reliability": {
+    "MQ": {
+      "extra": 6,
+      "conflict": 0,
+      "missing": 18,
+      "present": 499,
+      "applied": 498
+    },
+    "OQ": {
+      "extra": 6,
+      "conflict": 0,
+      "missing": 6,
+      "present": 499,
+      "applied": 499
+    },
+    "MC": {
+      "extra": 6,
+      "conflict": 0,
+      "missing": 9,
+      "present": 499,
+      "applied": 499
+    },
+    "OC": {
+      "extra": 6,
+      "conflict": 0,
+      "missing": 6,
+      "present": 499,
+      "applied": 499
+    }
+  },
+  "sensitivity": {
+    "historyCost": 34.908,
+    "pooledAfterCost": -5.328,
+    "extraAfterCost": -38.074666666
+  },
+  "history": {
+    "MQ-OQ": {
+      "all": {
+        "total": 100,
+        "gains": 7,
+        "losses": 0
+      },
+      "astropy/astropy": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pydata/xarray": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "django/django": {
+        "total": 54,
+        "gains": 3,
+        "losses": 0
+      },
+      "sympy/sympy": {
+        "total": 19,
+        "gains": 2,
+        "losses": 0
+      },
+      "scikit-learn/scikit-learn": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "matplotlib/matplotlib": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "mwaskom/seaborn": {
+        "total": 1,
+        "gains": 1,
+        "losses": 0
+      },
+      "psf/requests": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "pytest-dev/pytest": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "sphinx-doc/sphinx": {
+        "total": 5,
+        "gains": 1,
+        "losses": 0
+      },
+      "pylint-dev/pylint": {
+        "total": 1,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "MQ-MC": {
+      "all": {
+        "total": 100,
+        "gains": 7,
+        "losses": 0
+      },
+      "astropy/astropy": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pydata/xarray": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "django/django": {
+        "total": 54,
+        "gains": 5,
+        "losses": 0
+      },
+      "sympy/sympy": {
+        "total": 19,
+        "gains": 1,
+        "losses": 0
+      },
+      "scikit-learn/scikit-learn": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "matplotlib/matplotlib": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "mwaskom/seaborn": {
+        "total": 1,
+        "gains": 0,
+        "losses": 0
+      },
+      "psf/requests": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "pytest-dev/pytest": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "sphinx-doc/sphinx": {
+        "total": 5,
+        "gains": 1,
+        "losses": 0
+      },
+      "pylint-dev/pylint": {
+        "total": 1,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "MQ-OC": {
+      "all": {
+        "total": 100,
+        "gains": 7,
+        "losses": 0
+      },
+      "astropy/astropy": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pydata/xarray": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "django/django": {
+        "total": 54,
+        "gains": 4,
+        "losses": 0
+      },
+      "sympy/sympy": {
+        "total": 19,
+        "gains": 1,
+        "losses": 0
+      },
+      "scikit-learn/scikit-learn": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "matplotlib/matplotlib": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "mwaskom/seaborn": {
+        "total": 1,
+        "gains": 1,
+        "losses": 0
+      },
+      "psf/requests": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "pytest-dev/pytest": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "sphinx-doc/sphinx": {
+        "total": 5,
+        "gains": 1,
+        "losses": 0
+      },
+      "pylint-dev/pylint": {
+        "total": 1,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "OQ-MQ": {
+      "all": {
+        "total": 100,
+        "gains": 0,
+        "losses": 0
+      },
+      "astropy/astropy": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pydata/xarray": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "django/django": {
+        "total": 54,
+        "gains": 0,
+        "losses": 0
+      },
+      "sympy/sympy": {
+        "total": 19,
+        "gains": 0,
+        "losses": 0
+      },
+      "scikit-learn/scikit-learn": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "matplotlib/matplotlib": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "mwaskom/seaborn": {
+        "total": 1,
+        "gains": 0,
+        "losses": 0
+      },
+      "psf/requests": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "pytest-dev/pytest": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "sphinx-doc/sphinx": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pylint-dev/pylint": {
+        "total": 1,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "OQ-MC": {
+      "all": {
+        "total": 100,
+        "gains": 3,
+        "losses": 0
+      },
+      "astropy/astropy": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pydata/xarray": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "django/django": {
+        "total": 54,
+        "gains": 3,
+        "losses": 0
+      },
+      "sympy/sympy": {
+        "total": 19,
+        "gains": 0,
+        "losses": 0
+      },
+      "scikit-learn/scikit-learn": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "matplotlib/matplotlib": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "mwaskom/seaborn": {
+        "total": 1,
+        "gains": 0,
+        "losses": 0
+      },
+      "psf/requests": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "pytest-dev/pytest": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "sphinx-doc/sphinx": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pylint-dev/pylint": {
+        "total": 1,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "OQ-OC": {
+      "all": {
+        "total": 100,
+        "gains": 1,
+        "losses": 0
+      },
+      "astropy/astropy": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pydata/xarray": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "django/django": {
+        "total": 54,
+        "gains": 1,
+        "losses": 0
+      },
+      "sympy/sympy": {
+        "total": 19,
+        "gains": 0,
+        "losses": 0
+      },
+      "scikit-learn/scikit-learn": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "matplotlib/matplotlib": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "mwaskom/seaborn": {
+        "total": 1,
+        "gains": 0,
+        "losses": 0
+      },
+      "psf/requests": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "pytest-dev/pytest": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "sphinx-doc/sphinx": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pylint-dev/pylint": {
+        "total": 1,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "MC-MQ": {
+      "all": {
+        "total": 100,
+        "gains": 1,
+        "losses": 0
+      },
+      "astropy/astropy": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pydata/xarray": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "django/django": {
+        "total": 54,
+        "gains": 1,
+        "losses": 0
+      },
+      "sympy/sympy": {
+        "total": 19,
+        "gains": 0,
+        "losses": 0
+      },
+      "scikit-learn/scikit-learn": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "matplotlib/matplotlib": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "mwaskom/seaborn": {
+        "total": 1,
+        "gains": 0,
+        "losses": 0
+      },
+      "psf/requests": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "pytest-dev/pytest": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "sphinx-doc/sphinx": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pylint-dev/pylint": {
+        "total": 1,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "MC-OQ": {
+      "all": {
+        "total": 100,
+        "gains": 3,
+        "losses": 0
+      },
+      "astropy/astropy": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pydata/xarray": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "django/django": {
+        "total": 54,
+        "gains": 1,
+        "losses": 0
+      },
+      "sympy/sympy": {
+        "total": 19,
+        "gains": 1,
+        "losses": 0
+      },
+      "scikit-learn/scikit-learn": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "matplotlib/matplotlib": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "mwaskom/seaborn": {
+        "total": 1,
+        "gains": 1,
+        "losses": 0
+      },
+      "psf/requests": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "pytest-dev/pytest": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "sphinx-doc/sphinx": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pylint-dev/pylint": {
+        "total": 1,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "MC-OC": {
+      "all": {
+        "total": 100,
+        "gains": 1,
+        "losses": 0
+      },
+      "astropy/astropy": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pydata/xarray": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "django/django": {
+        "total": 54,
+        "gains": 0,
+        "losses": 0
+      },
+      "sympy/sympy": {
+        "total": 19,
+        "gains": 0,
+        "losses": 0
+      },
+      "scikit-learn/scikit-learn": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "matplotlib/matplotlib": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "mwaskom/seaborn": {
+        "total": 1,
+        "gains": 1,
+        "losses": 0
+      },
+      "psf/requests": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "pytest-dev/pytest": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "sphinx-doc/sphinx": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pylint-dev/pylint": {
+        "total": 1,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "OC-MQ": {
+      "all": {
+        "total": 100,
+        "gains": 1,
+        "losses": 0
+      },
+      "astropy/astropy": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pydata/xarray": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "django/django": {
+        "total": 54,
+        "gains": 1,
+        "losses": 0
+      },
+      "sympy/sympy": {
+        "total": 19,
+        "gains": 0,
+        "losses": 0
+      },
+      "scikit-learn/scikit-learn": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "matplotlib/matplotlib": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "mwaskom/seaborn": {
+        "total": 1,
+        "gains": 0,
+        "losses": 0
+      },
+      "psf/requests": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "pytest-dev/pytest": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "sphinx-doc/sphinx": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pylint-dev/pylint": {
+        "total": 1,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "OC-OQ": {
+      "all": {
+        "total": 100,
+        "gains": 2,
+        "losses": 0
+      },
+      "astropy/astropy": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pydata/xarray": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "django/django": {
+        "total": 54,
+        "gains": 1,
+        "losses": 0
+      },
+      "sympy/sympy": {
+        "total": 19,
+        "gains": 1,
+        "losses": 0
+      },
+      "scikit-learn/scikit-learn": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "matplotlib/matplotlib": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "mwaskom/seaborn": {
+        "total": 1,
+        "gains": 0,
+        "losses": 0
+      },
+      "psf/requests": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "pytest-dev/pytest": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "sphinx-doc/sphinx": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pylint-dev/pylint": {
+        "total": 1,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "OC-MC": {
+      "all": {
+        "total": 100,
+        "gains": 2,
+        "losses": 0
+      },
+      "astropy/astropy": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pydata/xarray": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "django/django": {
+        "total": 54,
+        "gains": 2,
+        "losses": 0
+      },
+      "sympy/sympy": {
+        "total": 19,
+        "gains": 0,
+        "losses": 0
+      },
+      "scikit-learn/scikit-learn": {
+        "total": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "matplotlib/matplotlib": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "mwaskom/seaborn": {
+        "total": 1,
+        "gains": 0,
+        "losses": 0
+      },
+      "psf/requests": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "pytest-dev/pytest": {
+        "total": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "sphinx-doc/sphinx": {
+        "total": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "pylint-dev/pylint": {
+        "total": 1,
+        "gains": 0,
+        "losses": 0
+      }
+    }
+  },
+  "trace": "87ed7f96c9c2bf06c8be2652b0edb2679e67ba7d4303a023cd748090a9cd8ff8"
+}

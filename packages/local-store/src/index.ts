@@ -10,7 +10,7 @@ import {
   type ObjectRef,
 } from '@aen/protocol'
 
-const SCHEMA_VERSION = 3
+const SCHEMA_VERSION = 4
 
 export type ExperienceReviewState =
   | 'draft'
@@ -216,10 +216,42 @@ function searchableExperience(object: JsonRecord): {
   }
 }
 
-function ftsQuery(value: string): string | undefined {
-  const tokens = value.normalize('NFC').match(/[\p{L}\p{N}_-]+/gu) ?? []
-  if (tokens.length === 0) return undefined
-  return tokens.slice(0, 16).map((token) => `"${token.replaceAll('"', '""')}"*`).join(' AND ')
+// unicode61 treats a whole Han sentence as one token. Index overlapping pairs
+// and query them as a phrase so a substring can match without an OR over words.
+function ftsText(value: string): string {
+  return value.normalize('NFC').replace(/\p{Script=Han}{2,}/gu, (run) => {
+    const chars = Array.from(run)
+    return ' ' + chars.slice(1).map((c, i) => chars[i]! + c).join(' ') + ' '
+  })
+}
+
+const REQUEST_PREFIX = new Set(['please', 'how', 'to', 'fix', 'debug', 'repair', 'resolve', 'troubleshoot'])
+
+function ftsQuery(value: string): { match: string; prefer?: string } | undefined {
+  const tokens = (value.normalize('NFC').match(/[\p{L}\p{N}_-]+/gu) ?? [])
+    .filter(token => /[\p{L}\p{N}]/u.test(token)).slice(0, 16)
+  if (!tokens.length) return undefined
+  const quoted = tokens.map(token => `"${ftsText(token).replaceAll('"', '""')}"*`)
+  const strict = quoted.join(' AND ')
+  // Keep every subject term. Only relax introductory words when at least
+  // two distinct substantive terms remain, e.g. "fix range checks".
+  const start = tokens.findIndex(token => !REQUEST_PREFIX.has(token.toLowerCase()))
+  if (start < 0) return { match: strict }
+  const subjects = tokens.slice(start)
+  const substantive = subjects.filter(t => /^[a-z]{3,}$/i.test(t) && !/^(the|and|for|with|this|that)$/i.test(t))
+  if (new Set(substantive.map(t => t.toLowerCase())).size < 2) return { match: strict }
+  const relaxed = subjects.map((token, i) => {
+    const literal = quoted[i + start]!
+    // unicode61 has no English stemming. Keep this inflection explicit and
+    // bounded rather than shortening every word to a broad root.
+    return /^[a-z]{3,}[^aeiou]y$/i.test(token)
+      ? `(${literal} OR "${token.slice(0, -1)}ies")`
+      : literal
+  }).join(' AND ')
+  // Only expand against prose. Keys such as "strategy" and "constraints"
+  // in the structured JSON columns would otherwise match nearly every note.
+  if (relaxed === strict) return { match: strict }
+  return { match: `(${strict}) OR {title summary} : (${relaxed})`, prefer: strict }
 }
 
 function scalarDigestLinks(value: JsonRecord): ObjectLink[] {
@@ -385,6 +417,23 @@ export class LocalEvidenceStore {
 
         PRAGMA user_version = 3;
       `)
+      version = 3
+    }
+    if (version === 3) {
+      // Rewrite only the derived index. Keep immutable objects, reviews and
+      // digests intact, including when opening a store from the first preview.
+      this.#db.function('aen_fts_text', value => ftsText(String(value)))
+      this.#transaction(() => {
+        if (this.#db.prepare('PRAGMA user_version').get()?.user_version !== 3) return
+        this.#db.exec(`
+          UPDATE experience_fts SET title = aen_fts_text(title), summary = aen_fts_text(summary),
+            task = aen_fts_text(task), recipe = aen_fts_text(recipe), cases = aen_fts_text(cases);
+          CREATE INDEX IF NOT EXISTS feedback_experience_idx
+            ON objects(json_extract(canonical_json, '$.experienceRef.digest'))
+            WHERE object_type = 'feedback';
+          PRAGMA user_version = 4;
+        `)
+      })
     }
   }
 
@@ -460,7 +509,7 @@ export class LocalEvidenceStore {
         const search = searchableExperience(entry.object)
         if (search !== undefined) {
           deleteSearch.run(ref.digest)
-          insertSearch.run(ref.digest, search.title, search.summary, search.task, search.recipe, search.cases)
+          insertSearch.run(ref.digest, ...[search.title, search.summary, search.task, search.recipe, search.cases].map(ftsText))
         }
         stored.push({
           digest: ref.digest,
@@ -626,6 +675,19 @@ export class LocalEvidenceStore {
     }
   }
 
+  hasAdverseLocalFeedback(ref: { digest: Digest; experienceId: string; revision: number }): boolean {
+    return this.#db.prepare(`
+      SELECT 1 FROM objects WHERE object_type = 'feedback'
+        AND json_extract(canonical_json, '$.experienceRef.digest') = ?
+        AND json_extract(canonical_json, '$.experienceRef.experienceId') = ?
+        AND json_extract(canonical_json, '$.experienceRef.revision') = ?
+        AND json_extract(canonical_json, '$.sharingScope') = 'local'
+        AND (json_extract(canonical_json, '$.decision') = 'rolled_back'
+          OR json_extract(canonical_json, '$.outcome') = 'harmful')
+      LIMIT 1
+    `).get(ref.digest, ref.experienceId, ref.revision) !== undefined
+  }
+
   getExperienceReview(selector: string): ExperienceReviewRecord | undefined {
     const inspected = this.inspect(selector)
     if (inspected === undefined || inspected.summary.objectType !== 'experience_revision') return undefined
@@ -666,6 +728,7 @@ export class LocalEvidenceStore {
       throw new Error('experience search limit must be an integer between 1 and 100')
     }
     const match = ftsQuery(query)
+    if (!match && query.trim()) return []
     const rows = (match === undefined
       ? this.#db.prepare(`
           SELECT o.digest, o.ref_id, o.revision, o.canonical_json,
@@ -694,8 +757,9 @@ export class LocalEvidenceStore {
           LEFT JOIN experience_reviews r ON r.object_digest = o.digest
           WHERE experience_fts MATCH ?
             AND COALESCE(r.state, 'draft') <> 'rejected'
-          ORDER BY score, o.revision DESC, o.digest LIMIT ? OFFSET ?
-        `).all(match, limit, offset)) as unknown as ExperienceSearchRow[]
+          ORDER BY ${match.prefer ? 'experience_fts.rowid IN (SELECT rowid FROM experience_fts WHERE experience_fts MATCH ?) DESC,' : ''}
+                   score, o.revision DESC, o.digest LIMIT ? OFFSET ?
+        `).all(match.match, ...(match.prefer ? [match.prefer] : []), limit, offset)) as unknown as ExperienceSearchRow[]
     return rows.map((row) => {
       const object = JSON.parse(row.canonical_json) as JsonRecord
       return {

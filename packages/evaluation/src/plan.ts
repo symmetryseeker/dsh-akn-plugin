@@ -1,4 +1,4 @@
-import { canonicalJson, type JsonRecord } from '@aen/protocol'
+import { canonicalJson, type BenchmarkTask, type JsonRecord } from '@aen/protocol'
 import type {
   ComparisonKind,
   ComparisonPlan,
@@ -123,6 +123,17 @@ function assertComparisonSet(
         baseline.harnessConfigurationDigest !== treatment.harnessConfigurationDigest
       ) throw new Error(`${label}.${comparison.comparisonId} changes Model or Harness in an experience uplift comparison`)
     }
+  }
+}
+
+/** Validate every benchmark before the first driver call, including multi-benchmark plans. */
+export function assertBenchmarkSchedule(task: BenchmarkTask, repetitions: number): void {
+  const schedule = task.trialPlan
+  if (schedule.repetitions !== repetitions) {
+    throw new Error(`Matrix repetitions (${repetitions}) disagree with ${task.benchmarkId} trialPlan (${schedule.repetitions})`)
+  }
+  if (schedule.randomization !== 'none' && schedule.randomization !== 'interleaved_cells') {
+    throw new Error(`Unsupported trial randomization: ${schedule.randomization} for ${task.benchmarkId}`)
   }
 }
 

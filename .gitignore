@@ -1,31 +1,12 @@
 node_modules/
 dist/
-lib/
-coverage/
-*.tsbuildinfo
-.DS_Store
-.aen/
 .work/
-.backups/
-
-# Local upstream/UI checkouts used for compatibility testing are not AEN sources.
-deepseek-harness/
-dsh-web-ui/
-
-# Local evidence and generated runtime state must never be committed.
-*.sqlite
-*.sqlite-shm
-*.sqlite-wal
-*.docx
-local-data/
-
-# Credentials and secrets must never be committed (contributor-side guard).
-.env
-.env.*
-*.env
-secrets.*
-credentials.json
+.aen/
+*.sqlite*
+*.tgz
+*.zip
+*.log
+.env*
 *.pem
 *.key
-*.p12
-*.pfx
+.DS_Store

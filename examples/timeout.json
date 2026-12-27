@@ -1,0 +1,9 @@
+{
+  "family": "software-engineering",
+  "title": "提交请求超时后先查状态",
+  "strategy": "先查询服务端是否已处理本次请求。若已成功，记录结果并结束。若状态未知，交由人工核实。",
+  "avoid": "没有查询权限、状态不明或存在不可撤销的副作用时，停止操作。不要自动重试。",
+  "riskClass": "read_only",
+  "requiredCapabilities": ["status.read"],
+  "tags": ["timeout"]
+}

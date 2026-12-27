@@ -1,0 +1,19 @@
+{
+  "opportunities": 147,
+  "partition": {
+    "equal": 85,
+    "absentFromHistory": 19,
+    "unknown": 16,
+    "possible": 16,
+    "subset": 11
+  },
+  "decisions": {
+    "own1peer1": 738,
+    "own0peer1": 120,
+    "own1peer0": 127,
+    "own0peer0": 346,
+    "swapped00": 3
+  },
+  "price": 17.733,
+  "ceilingAtThisPrice": -1.733
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="490" viewBox="0 0 1140 490" role="img" aria-labelledby="t d">
+<title id="t">文件路径能识别多少次可纠正的错误？</title>
+<desc id="d">仅考虑本地未解决且同伴已解决的 147 个位置。需有同伴独有文件且历史出现过。最多 16 个位置满足必要条件。实际纠正零次。</desc>
+<g font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,sans-serif" style="font-variant-numeric:tabular-nums">
+<rect x="0" y="0" width="1140" height="490" rx="17" fill="#0d1d2b"/>
+<text x="34" y="53" fill="#f0f5fa" font-size="29" font-weight="700" text-anchor="start">两份补丁改了相同文件，接收方怎么选？</text>
+<text x="34" y="92" fill="#b7cddd" font-size="19" font-weight="400" text-anchor="start">本地未解决、同伴已解决的情况共有 147 次。其中有多少次能靠历史文件路径识别？</text>
+<rect x="34" y="122" width="617.8639455782313" height="56" rx="4" fill="#557aa3"/>
+<text x="343.93197278911566" y="158" fill="white" font-size="22" font-weight="650" text-anchor="middle">85</text>
+<rect x="36" y="202" width="15" height="15" rx="3" fill="#557aa3"/>
+<text x="64" y="216" fill="#f0f5fa" font-size="18" font-weight="400" text-anchor="start">双方改动文件相同</text>
+<text x="516" y="216" fill="#f0f5fa" font-size="19" font-weight="600" text-anchor="end">85</text>
+<rect x="653.8639455782313" y="122" width="78.21768707482993" height="56" rx="4" fill="#7185a8"/>
+<text x="693.9727891156463" y="158" fill="white" font-size="22" font-weight="650" text-anchor="middle">11</text>
+<rect x="572" y="202" width="15" height="15" rx="3" fill="#7185a8"/>
+<text x="600" y="216" fill="#f0f5fa" font-size="18" font-weight="400" text-anchor="start">同伴的改动文件是本地的真子集</text>
+<text x="1052" y="216" fill="#f0f5fa" font-size="19" font-weight="600" text-anchor="end">11</text>
+<rect x="734.0816326530612" y="122" width="114.68027210884354" height="56" rx="4" fill="#796fa1"/>
+<text x="792.421768707483" y="158" fill="white" font-size="22" font-weight="650" text-anchor="middle">16</text>
+<rect x="36" y="240" width="15" height="15" rx="3" fill="#796fa1"/>
+<text x="64" y="254" fill="#f0f5fa" font-size="18" font-weight="400" text-anchor="start">至少一方缺少可用文件</text>
+<text x="516" y="254" fill="#f0f5fa" font-size="19" font-weight="600" text-anchor="end">16</text>
+<rect x="850.7619047619047" y="122" width="136.5578231292517" height="56" rx="4" fill="#aa745a"/>
+<text x="920.0408163265306" y="158" fill="white" font-size="22" font-weight="650" text-anchor="middle">19</text>
+<rect x="572" y="240" width="15" height="15" rx="3" fill="#aa745a"/>
+<text x="600" y="254" fill="#f0f5fa" font-size="18" font-weight="400" text-anchor="start">独有文件未在已解决历史中出现</text>
+<text x="1052" y="254" fill="#f0f5fa" font-size="19" font-weight="600" text-anchor="end">19</text>
+<rect x="989.3197278911564" y="122" width="114.68027210884354" height="56" rx="4" fill="#18816e"/>
+<text x="1047.659863945578" y="158" fill="white" font-size="22" font-weight="650" text-anchor="middle">16</text>
+<rect x="36" y="278" width="15" height="15" rx="3" fill="#18816e"/>
+<text x="64" y="292" fill="#64ddbe" font-size="18" font-weight="650" text-anchor="start">尚有机会区分，属于理论上限</text>
+<text x="516" y="292" fill="#f0f5fa" font-size="19" font-weight="600" text-anchor="end">16</text>
+<rect x="26" y="318" width="1088" height="80" rx="10" fill="#1b3447"/>
+<text x="159" y="345" fill="#b7cddd" font-size="16" font-weight="500" text-anchor="middle">同伴查询</text>
+<text x="159" y="380" fill="#f0f5fa" font-size="24" font-weight="700" text-anchor="middle">1,331</text>
+<text x="432" y="345" fill="#b7cddd" font-size="16" font-weight="500" text-anchor="middle">实际替换</text>
+<text x="432" y="380" fill="#f0f5fa" font-size="24" font-weight="700" text-anchor="middle">3</text>
+<text x="705" y="345" fill="#b7cddd" font-size="16" font-weight="500" text-anchor="middle">实际纠正</text>
+<text x="705" y="380" fill="#f0f5fa" font-size="24" font-weight="700" text-anchor="middle">0</text>
+<text x="978" y="345" fill="#b7cddd" font-size="16" font-weight="500" text-anchor="middle">相对私人历史</text>
+<text x="978" y="380" fill="#f0f5fa" font-size="24" font-weight="700" text-anchor="middle">-0.722 分</text>
+<text x="34" y="436" fill="#f0f5fa" font-size="17" font-weight="600" text-anchor="start">事后上界只适用于依赖已解决历史、要求同伴命中而本地未命中的文件检查。</text>
+<text x="34" y="467" fill="#b7cddd" font-size="16" font-weight="400" text-anchor="start">SWE-bench Verified 历史重放  /  400 道评测题  /  四个接收方向  /  未读取当题验收测试来决策</text>
+</g></svg>
