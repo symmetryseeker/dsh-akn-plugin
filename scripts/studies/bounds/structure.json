@@ -1,0 +1,656 @@
+{
+  "names": [
+    "claude-4-5-haiku",
+    "claude-4-5-opus",
+    "claude-4-5-sonnet",
+    "claude-4-6-opus",
+    "deepseek-3-2",
+    "gemini-3-flash",
+    "gemini-3-pro",
+    "glm-5",
+    "gpt-5-2-high",
+    "gpt-5-mini",
+    "kimi-k2-5"
+  ],
+  "historicalSubpanels": 24432,
+  "syntheticPanels": 4096,
+  "priceGrid": [
+    {
+      "penalty": 1.0,
+      "fee": 0.0,
+      "paired": {
+        "actions": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "nonterminal": [],
+        "cycles": []
+      },
+      "private": {
+        "actions": [
+          2,
+          0,
+          3,
+          6,
+          5,
+          5,
+          3,
+          8,
+          3,
+          6,
+          0
+        ],
+        "nonterminal": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "cycles": [
+          [
+            3,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "penalty": 1.0,
+      "fee": 0.01,
+      "paired": {
+        "actions": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "nonterminal": [],
+        "cycles": []
+      },
+      "private": {
+        "actions": [
+          2,
+          0,
+          3,
+          6,
+          5,
+          5,
+          3,
+          8,
+          3,
+          6,
+          0
+        ],
+        "nonterminal": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "cycles": [
+          [
+            3,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "penalty": 1.0,
+      "fee": 0.05,
+      "paired": {
+        "actions": [
+          5,
+          1,
+          5,
+          3,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5,
+          10
+        ],
+        "nonterminal": [],
+        "cycles": []
+      },
+      "private": {
+        "actions": [
+          2,
+          0,
+          3,
+          6,
+          5,
+          5,
+          3,
+          8,
+          3,
+          6,
+          0
+        ],
+        "nonterminal": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "cycles": [
+          [
+            3,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "penalty": 1.5,
+      "fee": 0.0,
+      "paired": {
+        "actions": [
+          5,
+          5,
+          5,
+          3,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5,
+          5
+        ],
+        "nonterminal": [],
+        "cycles": []
+      },
+      "private": {
+        "actions": [
+          2,
+          0,
+          3,
+          6,
+          7,
+          5,
+          3,
+          8,
+          3,
+          6,
+          0
+        ],
+        "nonterminal": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "cycles": [
+          [
+            3,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "penalty": 1.5,
+      "fee": 0.01,
+      "paired": {
+        "actions": [
+          5,
+          5,
+          5,
+          3,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5,
+          10
+        ],
+        "nonterminal": [],
+        "cycles": []
+      },
+      "private": {
+        "actions": [
+          2,
+          0,
+          3,
+          6,
+          7,
+          5,
+          3,
+          8,
+          3,
+          6,
+          0
+        ],
+        "nonterminal": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "cycles": [
+          [
+            3,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "penalty": 1.5,
+      "fee": 0.05,
+      "paired": {
+        "actions": [
+          5,
+          1,
+          5,
+          3,
+          5,
+          5,
+          6,
+          7,
+          8,
+          5,
+          10
+        ],
+        "nonterminal": [],
+        "cycles": []
+      },
+      "private": {
+        "actions": [
+          2,
+          0,
+          3,
+          6,
+          7,
+          5,
+          6,
+          8,
+          3,
+          6,
+          0
+        ],
+        "nonterminal": [
+          0,
+          1,
+          2,
+          4,
+          7,
+          8,
+          10
+        ],
+        "cycles": []
+      }
+    },
+    {
+      "penalty": 2.0,
+      "fee": 0.0,
+      "paired": {
+        "actions": [
+          5,
+          1,
+          5,
+          3,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5,
+          10
+        ],
+        "nonterminal": [],
+        "cycles": []
+      },
+      "private": {
+        "actions": [
+          2,
+          0,
+          0,
+          6,
+          7,
+          5,
+          6,
+          8,
+          7,
+          6,
+          10
+        ],
+        "nonterminal": [
+          0,
+          1,
+          2,
+          4,
+          7,
+          8
+        ],
+        "cycles": [
+          [
+            0,
+            2
+          ],
+          [
+            7,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "penalty": 2.0,
+      "fee": 0.01,
+      "paired": {
+        "actions": [
+          5,
+          1,
+          5,
+          3,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5,
+          10
+        ],
+        "nonterminal": [],
+        "cycles": []
+      },
+      "private": {
+        "actions": [
+          2,
+          0,
+          0,
+          6,
+          7,
+          5,
+          6,
+          8,
+          7,
+          6,
+          10
+        ],
+        "nonterminal": [
+          0,
+          1,
+          2,
+          4,
+          7,
+          8
+        ],
+        "cycles": [
+          [
+            0,
+            2
+          ],
+          [
+            7,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "penalty": 2.0,
+      "fee": 0.05,
+      "paired": {
+        "actions": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          5,
+          6,
+          7,
+          8,
+          5,
+          10
+        ],
+        "nonterminal": [],
+        "cycles": []
+      },
+      "private": {
+        "actions": [
+          2,
+          0,
+          0,
+          6,
+          7,
+          5,
+          6,
+          8,
+          7,
+          6,
+          10
+        ],
+        "nonterminal": [
+          0,
+          1,
+          2,
+          4,
+          7,
+          8
+        ],
+        "cycles": [
+          [
+            0,
+            2
+          ],
+          [
+            7,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "penalty": 3.0,
+      "fee": 0.0,
+      "paired": {
+        "actions": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          5,
+          6,
+          7,
+          5,
+          5,
+          10
+        ],
+        "nonterminal": [],
+        "cycles": []
+      },
+      "private": {
+        "actions": [
+          2,
+          0,
+          0,
+          6,
+          7,
+          5,
+          6,
+          8,
+          7,
+          5,
+          10
+        ],
+        "nonterminal": [
+          0,
+          1,
+          2,
+          4,
+          7,
+          8
+        ],
+        "cycles": [
+          [
+            0,
+            2
+          ],
+          [
+            7,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "penalty": 3.0,
+      "fee": 0.01,
+      "paired": {
+        "actions": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          5,
+          6,
+          7,
+          8,
+          5,
+          10
+        ],
+        "nonterminal": [],
+        "cycles": []
+      },
+      "private": {
+        "actions": [
+          2,
+          0,
+          0,
+          6,
+          7,
+          5,
+          6,
+          8,
+          7,
+          5,
+          10
+        ],
+        "nonterminal": [
+          0,
+          1,
+          2,
+          4,
+          7,
+          8
+        ],
+        "cycles": [
+          [
+            0,
+            2
+          ],
+          [
+            7,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "penalty": 3.0,
+      "fee": 0.05,
+      "paired": {
+        "actions": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          5,
+          6,
+          7,
+          8,
+          5,
+          10
+        ],
+        "nonterminal": [],
+        "cycles": []
+      },
+      "private": {
+        "actions": [
+          2,
+          0,
+          0,
+          6,
+          7,
+          5,
+          6,
+          8,
+          7,
+          5,
+          10
+        ],
+        "nonterminal": [
+          0,
+          1,
+          2,
+          4,
+          7,
+          8
+        ],
+        "cycles": [
+          [
+            0,
+            2
+          ],
+          [
+            7,
+            8
+          ]
+        ]
+      }
+    }
+  ]
+}
