@@ -41,5 +41,5 @@ preflight 只检查检索。另两次分别请求 36 和 60 个独立会话，�
 ## 核对版本
 
 - `protocol.mjs` 的 hash 是对 JSON.stringify(value) 的 UTF-8 字节取 SHA-256，字符串也包括 JSON 引号和转义。cases 顺序是 data、ops、code，agent 是 CLI 固定参数数组。dist 和 candidate 依次组合 aen、client、codex 三个 JS 构建文件的文本。script 依次组合 protocol、agent、context、run 四个 mjs 文件的文本。
-- 诊断和留出的题库、提示、判分规则、CLI、模型设置和原始构建相同。留出执行器加入候选展示选项和基线校验，脚本哈希随之变化。需要核验诊断脚本时，可在本次提交的临时副本根目录运行 `git apply scripts/studies/live/results/discovery.patch` 恢复当时的两个文件。正常复跑使用当前脚本即可。
+- 诊断和留出的题库、提示、判分规则、CLI、模型设置和原始构建相同。留出执行器加入候选展示选项和基线校验，脚本哈希随之变化。新版同伴按需触发后，C 组显式传入 `peerNeed: true`。复核历史脚本哈希时，请先在临时副本根目录运行 `git show 0d32a68:scripts/studies/live/context.mjs > scripts/studies/live/context.mjs` 恢复留出阶段的文件。需要核验诊断脚本时再运行 `git apply scripts/studies/live/results/discovery.patch` 恢复当时的两个文件。正常复跑使用当前脚本即可。
 - 文件仅保存最终结构化答案、统计、提示摘要和配置。没有登录信息、原始执行流或链式推理。哈希能检查本地一致性，不提供外部时间证明。已公开题目不能再用作未见测试集。

@@ -1,0 +1,22 @@
+{
+  "cases": "4663d04fd16a7dfe66ed90bb58ef0b6f9b11fd26d7ced840e2be06faff3d8bc8",
+  "cards": "c847d302862ae6356713f8d58e9a49c76107881c3526ce53f3309a3d469cf17f",
+  "train": "53078945aa042836f0c330332dc2de894923fe68ba52f1bc18066477376ffd2b",
+  "review": "f7fcce41f4a7df0d4f3b7f98c565842c1d2a05d42746ac9b17fb16ecd2558002",
+  "config": {
+    "model": "gpt-6.3-astra",
+    "effort": "low",
+    "maxCommands": 2,
+    "timeoutMs": 150000,
+    "concurrency": 5,
+    "seed": "aen-hard-01",
+    "minFailures": 2,
+    "screenSize": 4
+  },
+  "agent": "3d780527d0106a85005c19ea9e020accbcc4170e4f6bffb32aba6e2eca9efe1b",
+  "cli": "codex-cli 0.180.0-alpha.5.1",
+  "script": "ed44ed997fc196c56734eb6d640c5fe854a930023a72f97f1b63bddbab64955e",
+  "dist": "4924456ddccc77d8f08cb55e25805866941b6593dbaa6a45a42d011664fd2f5a",
+  "tasks": 64,
+  "calls": 160
+}

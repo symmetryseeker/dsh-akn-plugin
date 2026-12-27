@@ -1,7 +1,8 @@
 import { z } from 'zod'
 import { ABS_PROFILES } from '@aen/evaluation'
-import { canonicalJson, digestContent, finalizeProtocolObject, sha256, toObjectRef, type ExperienceRevision, type JsonRecord } from '@aen/protocol'
-import { hasDeclaredCapabilities, LOCAL_NOTES, noteKeyForRevision, noteStrategyKey, type LocalEvidenceStore } from '@aen/local-store'
+import { canonicalJson, digestContent, finalizeProtocolObject, sha256, toObjectRef, type Digest, type ExperienceRevision, type JsonRecord } from '@aen/protocol'
+import { hasDeclaredCapabilities, LOCAL_NOTES, noteKeyForRevision, noteStrategyKey,
+  type LocalEvidenceStore, type LocalLearningSource } from '@aen/local-store'
 import { assertNoHazardousInstructions, assertNoRestrictedContent } from '@aen/promotion'
 import { capabilityNames, capabilitySelectors, riskClass } from '../../mcp/src/note-input.js'
 
@@ -25,12 +26,7 @@ const metadataEdit = draftInput.pick({ supersedes: true, title: true, tags: true
 const draft = z.union([note, metadataEdit])
 const editor = { actorId: 'urn:aen:actor:local-editor', type: 'human' }
 
-export interface LearningOrigin {
-  sourceDigest: string
-  trigger: 'repeated_failure' | 'rework' | 'breakthrough'
-  fromSeq: number
-  correctionSeq: number
-  verificationSeq: number
+export interface LearningOrigin extends LocalLearningSource {
   signal: string
   checkpoint: string
 }
@@ -40,11 +36,15 @@ export function recordNote(store: LocalEvidenceStore, value: unknown) {
 }
 
 export function recordLearnedNote(store: LocalEvidenceStore, value: unknown, origin: LearningOrigin) {
-  return writeNote(store, value, origin)
+  const result = writeNote(store, value, origin)
+  const experience = store.getByDigest(result.digest) as ExperienceRevision
+  return { ...result, sourceAdded: result.created || !!result.sourceAdded,
+    reportedCorrections: store.localLearningSupport(experience) }
 }
 
 // Both paths author private guidance. A reported check is not a measured trial.
-function writeNote(store: LocalEvidenceStore, value: unknown, origin?: LearningOrigin) {
+function writeNote(store: LocalEvidenceStore, value: unknown, origin?: LearningOrigin):
+    { created: boolean, digest: Digest, sourceAdded?: boolean } {
   const { supersedes, ...n } = draft.parse(value)
   const partial = !('family' in n)
   if (!partial && !ABS_PROFILES.some(p => p[1] === n.family)) throw new Error('Use a family from aen abs list')
@@ -55,7 +55,8 @@ function writeNote(store: LocalEvidenceStore, value: unknown, origin?: LearningO
   const key = partial ? undefined : noteStrategyKey(n)
   const prior = supersedes ? store.inspect(supersedes)?.object as ExperienceRevision | undefined
     : key ? store.latestLocalNote(key) : undefined
-  if (origin && prior) return { created: false, digest: prior.digest }
+  if (origin && prior) return { created: false, digest: prior.digest,
+    sourceAdded: store.recordLocalLearningSource(prior, origin) }
   if (supersedes && (!prior || prior.objectType !== 'experience_revision' || prior.namespace !== LOCAL_NOTES ||
       prior.governance.visibility !== 'private' || (!partial && prior.task.taxonomy[0] !== n.family))) {
     throw new Error('Expected the exact digest of a private local note in the same family')
@@ -143,6 +144,10 @@ function writeNote(store: LocalEvidenceStore, value: unknown, origin?: LearningO
       safetyLabels: ['unverified','no-automatic-execution', n.riskClass ? 'declared-risk:' + risk : 'risk-unspecified',
         n.requiredCapabilities === undefined ? 'capabilities-unspecified' : 'capabilities-declared'] },
   })
-  store.putBatch({ objects: [gap,episode,trace,experience].map(object => ({ object, role: 'local_authoring' })) })
-  return { created: true, digest: experience.digest as string }
+  const inserted = store.putBatch({
+    objects: [gap,episode,trace,experience].map(object => ({ object, role: 'local_authoring' })),
+  }, origin && key ? () => !store.latestLocalNote(key) : undefined)
+  // Another importer won the first write. Attach to its immutable graph.
+  if (!inserted.length) return writeNote(store, value, origin)
+  return { created: true, digest: experience.digest as Digest }
 }

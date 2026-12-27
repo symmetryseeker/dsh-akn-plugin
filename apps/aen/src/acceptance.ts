@@ -69,6 +69,20 @@ export class LocalAttempt {
     const strategies = new Map<string, Digest>()
     return {
       budget, failed, passed, maxCards,
+      // A miss alone says nothing about the need for help. Keep permission,
+      // task-local demand and the remaining budget independent and observable.
+      peerDecision(hasLocal: boolean, allowed: boolean, need?: boolean) {
+        if (passed.size) return { lookup: false, reason: 'local_passed' } as const
+        if (hasLocal) return { lookup: false, reason: 'local_match' } as const
+        if (!allowed) return { lookup: false, reason: 'not_allowed' } as const
+        if (!budget) return { lookup: false, reason: 'no_budget' } as const
+        if (!request.query) return { lookup: false, reason: 'missing_query' } as const
+        if (need === false) return { lookup: false, reason: 'suppressed' } as const
+        if (need) return { lookup: true, reason: 'requested' } as const
+        if (failed.size) return { lookup: true, reason: 'failed_check' } as const
+        if (request.task?.outputTraits?.length) return { lookup: true, reason: 'unmet_checks' } as const
+        return { lookup: false, reason: 'no_need' } as const
+      },
       eligible(note: ExperienceRevision) {
         const key = noteKeyForRevision(note)
         if (failed.has(key) || !coversAcceptance(request.task?.outputTraits,

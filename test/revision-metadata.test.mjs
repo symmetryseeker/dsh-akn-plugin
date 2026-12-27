@@ -47,7 +47,7 @@ function workspace(t) {
     const client = await connect(join(dir, 'receiver.sqlite'), '--peer', invite)
     const result = await client.callTool({ name: 'experience_search', arguments: {
       taxonomy: ['software-engineering'], query: '提交超时', capabilities: ['status.read'],
-      riskClass: 'read_only', allowPeer: true,
+      riskClass: 'read_only', allowPeer: true, peerNeed: true,
     } })
     const { cards: [ref], route } = JSON.parse(result.content[0].text)
     assert.equal(route, 'peer')

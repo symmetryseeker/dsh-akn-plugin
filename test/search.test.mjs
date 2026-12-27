@@ -104,7 +104,7 @@ for (const version of [3, 4]) test(`v${version} migration rebuilds only affirmat
     db.prepare('UPDATE experience_fts SET title=?,summary=?,task=?,recipe=?,cases=? WHERE digest=?')
       .run(oldText(before.title), oldText(before.summary), oldText(JSON.stringify(before.task)),
         oldText(JSON.stringify(before.recipe)), '[]', digest)
-    db.exec(`DROP TABLE local_peer_reads; DROP INDEX feedback_peer_strategy_idx; PRAGMA user_version = ${version}`)
+    db.exec(`DROP TABLE local_learning_sources; DROP TABLE local_peer_reads; DROP INDEX feedback_peer_strategy_idx; PRAGMA user_version = ${version}`)
     const count = db.prepare('SELECT count(*) AS n FROM experience_fts WHERE experience_fts MATCH ?')
     assert.equal(count.get('超时').n, version === 3 ? 0 : 1)
     assert.equal(count.get('stopConditions').n, 1)
@@ -120,7 +120,7 @@ for (const version of [3, 4]) test(`v${version} migration rebuilds only affirmat
   } finally { await close() }
   const upgraded = new DatabaseSync(store, { readOnly: true })
   try {
-    assert.equal(upgraded.prepare('PRAGMA user_version').get().user_version, 6)
+    assert.equal(upgraded.prepare('PRAGMA user_version').get().user_version, 7)
     assert.equal(upgraded.prepare('SELECT count(*) AS n FROM experience_fts WHERE digest=?').get(digest).n, 1)
   } finally { upgraded.close() }
 })

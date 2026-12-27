@@ -54,6 +54,14 @@
 
 ## 跨 Agent 消融
 
+### 已经有通用方法，私人经验还能多解决几题？
+
+12 次真实 Codex 训练会话中，按答题结果和内容审阅选出 6 张私人卡。随后在 64 道新题上运行 160 次独立会话。**通用建议通过 57/64，追加私人卡通过 63/64，挽回 7 题、退步 1 题。** 净增的 6 题中有 5 题来自发布依赖排障。
+
+两类高失败率任务还设置了同格式通用卡对照。32 题中基础建议通过 25 题，加通用卡通过 30 题，加私人卡通过 31 题。**相比额外通用卡，私人卡只净增 1 题。** 其余四类两组都满分。当前不足以确认跨任务的稳定优势。宿主可用 [assessPrivateIncrement](./packages/client/src/recovery.ts) 同时比较两种对照，评估是否值得增加私人卡展示。
+
+[分任务结果、失败和成本](./docs/private-agent-study.md) · [实验方案](./scripts/studies/private/plan.md) · [原始记录和离线复算](./scripts/studies/private)
+
 ### 复杂任务失败后，经验比独立重试多救回几题？
 
 124 次真实 Codex 会话中，先用 36 次筛出退货档案对账和发布依赖排查，再用 16 道新题对照。首答通过 7 题，失败后各给一次等预算机会。独立重试累计通过 11 题，私人经验通过 14 题，私人加同伴通过 12 题。**私人相对独立重试多 3 题，追加同伴相对私人少 2 题。**
@@ -289,6 +297,7 @@ node dist/aen.js reject $digest
 
 - `experience_draft` 只写入 H0 草稿，不采集会话。只提供抽象策略、适用任务族和失败边界。请勿输入原始对话、敏感路径、客户内容或凭据。扫描器无法识别所有敏感信息。
 - `experience_search` 默认按任务族和意图返回至多三张已批准的私人卡片。通过 `aexp://experiences/{id}/revisions/{revision}/recipe` 按需读取策略，id 用 URI 组件编码。只开放 card 和 recipe。所有内容都应当作待判断的建议。
+- 在相邻且可比的本机候选中，优先展示有对应注入回执、采纳后从失败转为通过且未回滚的确切版本，其次是有结构化纠正来源的卡。标题须匹配同一主题，任务族、风险、能力、适用范围与匹配层级须一致。仅标签或正文命中不会获得优先。测量冲突或已知采纳失败会取消优先，次数不叠加分数，排序依据可查看 `scoreExplanation`。
 - `experience_feedback` 记录本地使用反馈。采纳事件需提供对应注入记录。反馈与审批均不会提升证据等级。撤回后检索和资源读取立即失效，历史记录仍保留。
 - Windows 默认库在 `%LOCALAPPDATA%\AEN\codex.sqlite`，其他系统默认在 `~/.local/share/AEN/codex.sqlite`。SQLite 文件未加密，请使用受保护的本机目录。CLI 与 MCP 可通过 `--store` 指向同一独立库。命令行属于本机操作者权限范围，审批不能隔离拥有同一系统账户写权限的程序。
 
@@ -347,7 +356,7 @@ node dist/aen.js approve $next
 
 接收方自己的回滚和有害反馈对私人笔记与同伴分享双向生效。相同策略不能靠重新批准、改标题或改标签解除告警。他人发回的团队反馈只单独计数。若关联的策略或适用条件确有变更，`list` 可能显示 `local-retest-required`。操作者实际复测通过后可用 `node dist/aen.js approve $next --retested` 确认。该标记仅记录本地人工确认，不运行测试，也不提高 H0 证据等级。新反馈仍会触发复核。
 
-**升级提醒**　升级前请关闭相关进程并备份本地 SQLite 库。新版首次打开 v3 至 v5 库时会自动升级至 v6，建立同伴负反馈索引和读取记录表。原始对象、摘要和审批记录保持不变。旧客户端无法打开 v6 库。
+**升级提醒**　升级前请关闭相关进程并备份本地 SQLite 库。新版首次打开 v3 至 v6 库时会自动升级至 v7，补齐同伴负反馈索引、读取记录和本地学习来源表。原始对象、摘要和审批记录保持不变。旧客户端无法打开 v7 库。
 
 ## 两个 Agent 复用同一条经验
 
@@ -362,9 +371,14 @@ $a = ".aen/author.sqlite"
 $draft = node dist/aen.js --store $a learn examples/learning.json | ConvertFrom-Json
 $digest = $draft.digest
 node dist/aen.js --store $a show $digest
+node dist/aen.js --store $a show $digest --sources
 ```
 
 自动接入可在宿主任务结束时将一份最多 64 KiB 的脱敏 JSON 送入 `node dist/aen.js --store .aen/author.sqlite learn -`，或以 `--learn` 启动 `aen-codex`，调用 `experience_learn` 提交同样的对象。只提交抽象动作、失败信号和验收结果。系统不监听会话，也不会执行验证器。它依据上报事件提炼前提、策略、核验项和停止条件，在本机保留来源摘要和事件序号，生成的经验仍是待审 H0。
+
+同一策略再次被纠正并通过上报检查时，`learn` 和 `experience_learn` 会保留不同结构化报告的摘要、触发类型、事件序号与记录时间。合格结果的 `created` 表示是否新建草稿，`sourceAdded` 表示是否新增来源。`list` 的 `reportedCorrections` 按规范化报告摘要去重，同一报告重放不会增加次数。报告内容不同仍可能来自同一次任务，独立实测效果要看带回执的实际采纳记录。
+
+改标题或标签保留原来源，改策略后不沿用。旧库原有的首条来源可以直接查看，旧版已丢弃的补报需要重新导入。附加来源仅保留在本机，不写入分享预览，不改变审批和证据等级。
 
 带 `action` 的事件可把重试序号放在 `attempt`，把操作设置放在 `parameters`。参数名应在各次尝试之间保持一致，值可为数字或布尔值。数字可以附单位。例如下面的事件将超时值设为 10 秒。
 
@@ -393,15 +407,17 @@ node dist/aen.js --store $a share $digest --consent --invite .aen/peer.json --tt
 
 ### 让 B 先查自己的库
 
-给 B 的 MCP 客户端配置命令 `node dist/codex.js --store .aen/receiver.sqlite --peer .aen/peer.json`，工作目录指向同一源码目录。调用 `experience_search` 时明确允许本次查询使用邀请。
+给 B 的 MCP 客户端配置命令 `node dist/codex.js --store .aen/receiver.sqlite --peer .aen/peer.json`，工作目录指向同一源码目录。调用 `experience_search` 时，`allowPeer` 表示授权，`peerNeed` 表示本地不足时是否需要求助。下面的调用主动请求一次帮助。
 
 ```json
-{"query":"提交超时","taxonomy":["software-engineering"],"riskClass":"read_only","capabilities":["status.read"],"allowPeer":true,"maxCards":1}
+{"query":"提交超时","taxonomy":["software-engineering"],"riskClass":"read_only","capabilities":["status.read"],"allowPeer":true,"peerNeed":true,"maxCards":1}
 ```
 
-本地已有满足要求的经验时不访问 A。可在 Codex 搜索中加入 `"acceptanceTraits":["服务端成功记录数 = 1"]`，要求本地或同伴经验的必选核验项覆盖全部指定条件。匹配时允许省略提炼模板中的“核验”或 “Verify” 前缀，忽略等号两边的空白，保留数值和单位。只记录超时时间的笔记无法满足这一条件。开放式搜索可省略这个字段。核验项匹配并不表示任务已经通过。
+本地已有满足要求的经验时不访问 A。**升级已有接入时请注意**，只传 `allowPeer: true` 和正预算，普通空结果会留在本机。省略 `peerNeed` 时，仅在本地无法覆盖指定验收项，或同一任务的一次性重查报告本地核验失败且没有可用替代时才会求助。传 `peerNeed: false` 可禁止这次求助。以上情形均需有效邀请和非空查询，每次都要授权且有剩余预算。
 
-本地不足且已启用邀请时，B 才会获取单条授权内容，在临时内存索引里核验任务条件。查询内容、验收要求和宿主能力不发给 A。返回的 `route` 说明所查来源，`decisions` 给出建议及原因。B 按卡片引用读取 `card` 或 `recipe`，每次都重新检查授权。作者撤回、本次授权失效或离线时，不会读取旧缓存。已交付的内容无法从接收方记忆或其他副本中收回。
+可在 Codex 搜索中加入 `"acceptanceTraits":["服务端成功记录数 = 1"]`，要求本地或同伴经验的必选核验项覆盖全部指定条件。匹配时允许省略提炼模板中的“核验”或 “Verify” 前缀，忽略等号两边的空白，保留数值和单位。只记录超时时间的笔记无法满足这一条件。开放式搜索可省略这个字段。核验项匹配并不表示任务已经通过。
+
+触发求助时，B 获取单条授权内容，在临时内存索引里核验任务条件。查询内容、验收要求和宿主能力不发给 A。配置同伴后，返回的 `peerDecision` 说明是否发起求助和原因。比如 `no_need` 表示没有求助需求，`failed_check` 表示正在响应本地核验失败。实际是否取到可用卡要看 `route`、`cards` 和 `decisions`。B 按卡片引用读取 `card` 或 `recipe`，每次都重新检查授权。作者撤回、本次授权失效或离线时，不会读取旧缓存。已交付的内容无法从接收方记忆或其他副本中收回。
 
 ### 本地核验失败后如何再查一次
 

@@ -109,7 +109,7 @@ function learn(store: LocalEvidenceStore, run: Run) {
 }
 
 export function registerLearnCommand(program: Command, withStore: (fn: (store: LocalEvidenceStore) => unknown) => void) {
-  program.command('learn <file>').description('Derive a private H0 draft from one structured run, or - for a host completion hook')
+  program.command('learn <file>').description('Add a private reported correction or create an H0 draft. Use - for stdin.')
     .action(async (file: string) => {
       let data: Buffer
       if (file === '-') {
@@ -138,7 +138,7 @@ export function registerLearnCommand(program: Command, withStore: (fn: (store: L
 export function registerLearnTool(server: McpServer, store: LocalEvidenceStore) {
   server.registerTool('experience_learn', {
     title: 'Derive a private draft from a completed run',
-    description: 'Submit one authorized, de-identified completed run. No raw text, prompts, identifiers, paths or credentials. Include consecutive same-signal failures, rework or a blocked attempt, a changed correction, then its verification against the original check. Creates at most one private H0 draft for human review. No approval or sharing.',
+    description: 'Submit one authorized, de-identified completed run. No raw text, prompts, identifiers, paths or credentials. Include consecutive same-signal failures, rework or a blocked attempt, a changed correction, then its verification against the original check. Records one local source per distinct report. Creates at most one private H0 draft for human review. No approval or sharing.',
     inputSchema: runInput,
   }, async input => ({ content: [{ type: 'text', text: JSON.stringify(learn(store, input)) }] }))
 }

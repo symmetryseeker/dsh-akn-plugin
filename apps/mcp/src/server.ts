@@ -24,6 +24,7 @@ import { assertNoRestrictedContent } from '@aen/promotion'
 export interface TaskSearchOptions {
   abstractIntent?: string
   allowPeer: boolean
+  peerNeed?: boolean
   peerBudget: number
   retry?: z.infer<typeof retrySchema>
 }
@@ -31,6 +32,9 @@ export interface TaskSearchOptions {
 export interface TaskSearchResult {
   cards: ExperienceCard[]
   retryToken?: string
+  peerDecision?:
+    | { lookup: true, reason: 'requested' | 'failed_check' | 'unmet_checks' }
+    | { lookup: false, reason: 'local_passed' | 'local_match' | 'not_allowed' | 'no_budget' | 'missing_query' | 'suppressed' | 'no_need' }
   route: 'local' | 'peer' | 'hub' | 'unavailable' | 'withdrawn' | 'blocked'
 }
 
@@ -63,8 +67,9 @@ export function createAenMcpServer(backend: McpExperienceBackend, options: { loc
       taxonomy: z.array(z.string().min(1)).min(1).max(20),
       abstractIntent: z.string().trim().min(1).max(2_000).optional(),
       ...(options.peer && {
-        allowPeer: z.boolean().optional().describe('Allow one lookup after a local miss or failed check. Required again on retry. No task text leaves this client.'),
-        peerBudget: z.int().min(0).max(1).optional().describe('Remaining peer lookups for this task. Defaults to 1.'),
+        allowPeer: z.boolean().optional().describe('Permit a peer lookup if needed. Required again on retry. Permission alone never triggers a lookup. No task text leaves this client.'),
+        peerNeed: z.boolean().optional().describe('Set true to request help after a local miss, false to suppress it. Otherwise require an unmet acceptance check or a scoped retry reporting a local failure.'),
+        peerBudget: z.int().min(0).max(1).optional().describe('Remaining peer lookups for this task. Defaults to 1. Zero blocks lookup. A positive budget does not request help.'),
       }),
       ...(options.localNotes && { retry: retrySchema.optional().describe('Use the last retryToken as token with checksByDigest for the same task. Failed revisions are excluded. Single use.') }),
       constraints: z.array(z.string()).max(30).default([]),
@@ -125,9 +130,10 @@ export function createAenMcpServer(backend: McpExperienceBackend, options: { loc
       responseBudget: { maxCards: args.maxCards },
       limit: args.maxCards,
     }
-    const { cards, route, retryToken }: TaskSearchResult = backend.searchTask
+    const { cards, route, retryToken, peerDecision }: TaskSearchResult = backend.searchTask
       ? await backend.searchTask(request, {
           ...(args.abstractIntent && { abstractIntent: args.abstractIntent }), allowPeer: args.allowPeer === true,
+          ...(args.peerNeed !== undefined && { peerNeed: args.peerNeed }),
           peerBudget: args.peerBudget ?? 1, ...(args.retry && { retry: args.retry }),
         })
       : { cards: await backend.search(request), route: 'local' }
@@ -135,7 +141,7 @@ export function createAenMcpServer(backend: McpExperienceBackend, options: { loc
       digest: card.digest, ...decideReuse(card, args.retry?.checksByDigest[card.digest]),
     })) : [decideReuse(undefined)]
     return {
-      content: [{ type: 'text', text: canonicalJson({ capsuleDigest: capsule.digest, cards, route, decisions, retryToken }) }],
+      content: [{ type: 'text', text: canonicalJson({ capsuleDigest: capsule.digest, cards, route, decisions, retryToken, peerDecision }) }],
       _meta: {
         untrusted: true,
         provenance: 'aen.experience_source',

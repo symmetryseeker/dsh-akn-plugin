@@ -1,0 +1,24 @@
+{
+  "types": [
+    "archive",
+    "releases",
+    "reserve",
+    "ledger",
+    "dispatch",
+    "trace"
+  ],
+  "tasks": "4e376f4985dee0795dbf53ecea703677d4804f9c0ef8bb7f50b96d7ee74f44d8",
+  "view": "fac7e3b91f526495699600fb3a76b07cfb6ce144451c8b32fc30db9b6d8aa196",
+  "config": {
+    "model": "gpt-6.3-astra",
+    "effort": "low",
+    "maxCommands": 2,
+    "timeoutMs": 150000,
+    "concurrency": 5,
+    "seed": "aen-hard-01",
+    "minFailures": 2,
+    "screenSize": 4
+  },
+  "agent": "3d780527d0106a85005c19ea9e020accbcc4170e4f6bffb32aba6e2eca9efe1b",
+  "cli": "codex-cli 0.180.0-alpha.5.1"
+}

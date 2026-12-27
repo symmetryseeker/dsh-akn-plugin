@@ -16,7 +16,7 @@ import { hasPriorInjection, saveFeedback } from './outcomes.js'
 // No network or automatic learning unless configured by the operator.
 const options = new Command().name('aen-codex').option('--store <file>', 'Private SQLite store',defaultStore)
   .option('--learn', 'Allow drafting from structured completion events')
-  .option('--peer <invitation>', 'Allow one-hop lookup on explicit request after a local miss')
+  .option('--peer <invitation>', 'Allow authorized one-hop help on request, unmet checks or a failed local retry')
   .parse().opts()
 const store = new LocalEvidenceStore(options.store)
 process.once('exit', () => store.close())
@@ -38,7 +38,7 @@ async function validateLocal(event: FeedbackEvent) {
 }
 const server = createAenMcpServer({
   search: async request => localCards(request),
-  async searchTask(request, { abstractIntent, allowPeer, peerBudget, retry }) {
+  async searchTask(request, { abstractIntent, allowPeer, peerNeed, peerBudget, retry }) {
     peer?.beginTask()
     const task = attempt.start(request, abstractIntent, peerBudget, retry)
     const usableCard = (card: ExperienceCard) => !['reject', 'abstain'].includes(
@@ -51,12 +51,13 @@ const server = createAenMcpServer({
       ...passed, ...localCards(request, abstractIntent, e => !task.passed.has(e.digest) && task.eligible(e)),
     ].slice(0, task.maxCards)
     const usable = cards.filter(usableCard)
-    if (usable.length || !peer || !allowPeer || !task.budget || !request.query) {
-      return { route: 'local', cards, ...task.remember(usable.map(card => card.digest)) }
+    const peerDecision = peer && task.peerDecision(usable.length > 0, allowPeer, peerNeed)
+    if (!peer || !peerDecision?.lookup) {
+      return { route: 'local', cards, ...(peerDecision && { peerDecision }), ...task.remember(usable.map(card => card.digest)) }
     }
     const result = await peer.search({ ...request, policy: { ...request.policy, visibility: ['private'] } },
       abstractIntent, task.failed)
-    return { route: result.route, cards: [...result.cards, ...cards].slice(0, task.maxCards) }
+    return { route: result.route, peerDecision, cards: [...result.cards, ...cards].slice(0, task.maxCards) }
   },
   async resolveRevision(id, revision) {
     if (peer && id.startsWith('urn:aen:peer:')) return peer.resolve(id, revision)

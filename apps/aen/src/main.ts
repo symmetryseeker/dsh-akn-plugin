@@ -58,9 +58,19 @@ program.command('list').description('Inspect titles and decisions for local note
     const experience = store.getByDigest(row.digest) as ExperienceRevision
     return { title:experience.title, experienceId:row.refId, revision:row.revision, digest:row.digest,
       state:store.getExperienceReview(row.digest)?.state ?? 'draft', superseded:store.isSupersededNote(experience),
+      reportedCorrections:store.localLearningSupport(experience),
       warnings:store.localNoteWarnings(experience) }
   })))
-program.command('show <digest>').action(digest => local(store => store.inspect(digest)?.object))
+program.command('show <digest>')
+  .option('--sources', 'Inspect local reported corrections, deduplicated by structured run digest')
+  .action((digest, options) => local(store => {
+    const object = store.inspect(digest)?.object
+    if (!options.sources) return object
+    if (object?.objectType !== 'experience_revision' || object.namespace !== LOCAL_NOTES ||
+        (object as ExperienceRevision).governance.visibility !== 'private' || object.digest !== digest) throw new Error('Expected an exact private note digest')
+    const sources = store.localLearningSources(object as ExperienceRevision)
+    return { digest, reportedCorrections: sources.length, sources }
+  }))
 for (const [command, state] of [['approve','approved_private'],['reject','rejected']] as const) {
   const decision = program.command(command + ' <digest>').description('Record a local decision for one exact note digest')
   if (command === 'approve') decision.option('--retested', 'Confirm you retested the changed strategy after an earlier rollback')
