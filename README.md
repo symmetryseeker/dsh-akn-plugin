@@ -301,9 +301,9 @@ node dist/aen.js search "提交超时" --capabilities status.read
 node dist/aen.js search "超时" --intent "如何避免重复提交" --capabilities status.read
 ```
 
-MCP 用 `query` 和可选的 `abstractIntent`。两路分别查找原词、分词组合和有限的中英同义表达，按修订去重后再取前几条。两路都有明确命中的卡优先，`scoreExplanation` 说明命中方式。显式排除条件对两路都生效。能力、任务族和风险上限依旧独立检查。
+MCP 用 `query` 和可选的 `abstractIntent`。两路分别查找原词、分词组合和有限的中英同义表达，按修订去重后再取前几条。优先保留命中主查询的经验，其中两路都有命中的排在前面。只有“检查”“状态”或 `check` 这类泛化意图时，辅助查询不能单独带入候选。例如“检查提交状态”加 `check` 不会把范围检查卡排在提交超时卡之前。普通辅助意图超出词数预算时只跳过辅助召回，`scoreExplanation` 说明命中方式。显式排除条件对两路都生效。能力、任务族和风险上限依旧独立检查。
 
-在[超时回归用例](./test/hybrid-search.test.mjs)中，“查询状态”“超时后怎么避免重复提交”和 “request timed out” 都能找到适用的提示。“重试”“支付失败”不会命中。当前实现使用本地词法规则，未接入外部 Embedding 服务，未覆盖的同义表达仍可能漏召。
+在[超时回归用例](./test/hybrid-search.test.mjs)中，“查询状态”“超时后怎么避免重复提交”“超时后如何避免再次提交”和 “request timed out” 都能找到适用的提示。“超时后如何再次提交”“重试”“支付失败”不会命中这条经验。当前实现使用本地词法规则，未接入外部 Embedding 服务，未覆盖的表达仍可能漏召。
 
 ### 怎样避免推荐错误的经验
 
@@ -348,6 +348,14 @@ node dist/aen.js --store $a show $digest
 
 自动接入可在宿主任务结束时将一份最多 64 KiB 的脱敏 JSON 送入 `node dist/aen.js --store .aen/author.sqlite learn -`，或以 `--learn` 启动 `aen-codex`，调用 `experience_learn` 提交同样的对象。只提交抽象动作、失败信号和验收结果。系统不监听会话，也不会执行验证器。它依据上报事件提炼前提、策略、核验项和停止条件，在本机保留来源摘要和事件序号，生成的经验仍是待审 H0。
 
+带 `action` 的事件可把重试序号放在 `attempt`，把操作设置放在 `parameters`。参数名应在各次尝试之间保持一致，值可为数字或布尔值。数字可以附单位。例如下面的事件将超时值设为 10 秒。
+
+```json
+{"type":"correction","action":"读取状态","attempt":3,"parameters":[{"name":"timeout","value":10,"unit":"s"}],"riskClass":"read_only","requiredCapabilities":["status.read"]}
+```
+
+同一动作从 1.0 秒调到 10 秒属于实质变化。从 1 秒改写成 1000 毫秒、调整参数顺序或仅增加重试次数都不算改变。只有一边提供某个参数时，系统不凭该参数推断变化。旧事件可继续使用动作文本，系统按有限规则识别中英文尝试序号与常见时间单位。提炼仍要求最终修正通过原验收项。
+
 ### 分开批准本机使用和分享
 
 以下步骤只适用于已审阅、可披露的内容。请在受保护的目录中操作。先批准 A 本机使用，再检查准备给 B 的字段。
@@ -373,22 +381,51 @@ node dist/aen.js --store $a share $digest --consent --invite .aen/peer.json --tt
 {"query":"提交超时","taxonomy":["software-engineering"],"riskClass":"read_only","capabilities":["status.read"],"allowPeer":true,"maxCards":1}
 ```
 
-本地已有兼容且无争议的经验时不访问 A。只有本地不足且已启用邀请时，B 才会获取该条授权内容，在临时内存索引里核验任务条件。查询内容和宿主能力不发给 A。返回的 `route` 说明所查来源，`decisions` 给出建议及原因。B 按卡片引用读取 `card` 或 `recipe`，每次都重新检查授权。作者撤回、本次授权失效或离线时，不会读取旧缓存。已交付的内容无法从接收方记忆或其他副本中收回。
+本地已有满足要求的经验时不访问 A。可在 Codex 搜索中加入 `"acceptanceTraits":["服务端成功记录数 = 1"]`，要求本地或同伴经验的必选核验项覆盖全部指定条件。匹配时允许省略提炼模板中的“核验”或 “Verify” 前缀，忽略等号两边的空白，保留数值和单位。只记录超时时间的笔记无法满足这一条件。开放式搜索可省略这个字段。核验项匹配并不表示任务已经通过。
+
+本地不足且已启用邀请时，B 才会获取单条授权内容，在临时内存索引里核验任务条件。查询内容、验收要求和宿主能力不发给 A。返回的 `route` 说明所查来源，`decisions` 给出建议及原因。B 按卡片引用读取 `card` 或 `recipe`，每次都重新检查授权。作者撤回、本次授权失效或离线时，不会读取旧缓存。已交付的内容无法从接收方记忆或其他副本中收回。
+
+### 本地核验失败后如何再查一次
+
+本地返回可核验的卡片时，宿主可在下一次 `experience_search` 中沿用原搜索参数，带上一次性的 `retryToken` 和按修订摘要记录的检查结果。下面的 `request` 是首次查询的参数，`local` 是首次返回的 JSON。可选的 `failedTraits` 只能填写原请求中未通过的验收项。
+
+```js
+const checksByDigest = { [local.cards[0].digest]: { localChecks: 'failed' } }
+const retryRequest = {
+  ...request,
+  allowPeer: true,
+  peerBudget: 1,
+  retry: { token: local.retryToken, checksByDigest },
+}
+```
+
+只接受上次返回的本地候选。失败的策略在本次任务内跳过，优先查找其他合适的本地经验。仍未找到时，须本次明确允许访问同伴，且剩余查询预算为 1，才会再求助一次。初次或重查时指定 `peerBudget: 0` 都会阻止求助。重查不能更改任务范围、能力或风险上限，不能反复使用同一令牌。一次未通过不自动写入长期回滚记录。
 
 [SDK 的复用建议](./packages/client/src/reuse.ts)区分 `verify`、`adapt`、`reject`、`abstain`、`adopt`。H0 须先核验，存在冲突或本地已回滚时拒绝，条件未知时保留原方案。建议不授予执行权限。分享不会把 B 收到的内容变成本机已批准的笔记。
+
+SDK 的 `createContextPlan(capsule, cards, { estimatedMaxTokens: 4096, checksByDigest })` 使用同一份检查结果，分配卡位前排除拒绝或弃用的候选。默认计划只供核验，标记 `VERIFICATION_ONLY`。要生成采用计划，传入 `purpose: 'adopt'`，只保留明确通过本地检查且建议为 `adopt` 的卡片。H0 即使通过本地检查也只能用于核验。SDK 不保存上次调用的检查结果，宿主须显式传入。
 
 ### 区分读取、采用和结果
 
 `experience_feedback` 的 `adopted` 要求宿主提供相同修订的 `injectionObservation`。只读资源不计采用。可选的 `measurement` 记录每次任务的随机 UUID `runId`、独立基线验收 `before`、复用后验收 `after`、同一单位的额外成本 `extraCost` 和 `rolledBack`。缺失项保持未知。明确回滚用 `decision=rolled_back`。
 
 - 同一任务后续回滚时，沿用原始 `experienceId`、`revision`、`digest` 和 `measurement.runId`，填写最终验收 `after`。缺少最终验收时结果为未知。若补报 `extraCost`，请填该任务的累计成本，省略则保留先前的数值。不能改写原基线。
-- 每次任务可记录一次初报和一次最终回滚。重复提交相同测量会返回原 `feedbackDigest` 和 `duplicate=true`，不会再次向同伴发送。报告按任务去重，`summary` 反映最终结果，有后续回滚时另给出 `initialSummary` 供对照。未带 `measurement` 的回滚会触发本地警告，仅计入反馈事件，无法归到某次测量。
+- 每次任务可记录一次初报和一次最终回滚。重复提交相同测量会返回原 `feedbackDigest` 和 `duplicate=true`，不会再次向同伴发送。未带 `measurement` 的回滚会触发本地警告，仅计入反馈事件，无法归到某次测量。
 - 成功读取同伴内容时，本机只为这次读取保存修订引用的摘要，不保存分享正文、查询或邀请凭据。重启或离线时可据此补报本地回滚或有害结果，无需重新搜索或配置 `--peer`。从旧库升级时也可使用已有的有效注入回执。历史记录不授予读取或回传权限。
 
 ```powershell
 node dist/aen.js --store .aen/receiver.sqlite outcomes
 node dist/aen.js --store .aen/author.sqlite outcomes $digest
 ```
+
+报告按 `runId` 去重。**原先读取 `summary.corrected` 统计所有任务改善的调用方，请改读 `taskSummary.corrected`。** 一条被拒绝的经验对应的任务即使后来通过，也只计入任务改善。
+
+| 字段 | 统计范围 |
+| --- | --- |
+| `taskSummary` | 宿主上报的全部有效测量，按最终验收结果统计。存在后续回滚时，`initialSummary` 另保留初次结果 |
+| `summary` | 验收前后对比只计有有效注入回执、明确采用且未记录回滚的任务。其余记入 `unobserved`。总任务数、成本和回滚数仍覆盖全部有效测量 |
+| `withoutAdoptionSummary` | 无有效采用记录的任务，包括仅查看、拒绝和缺少有效采用凭证的任务 |
+| `stages` | 分别统计测量、可核对的读取、实际注入、采用、保留采用、回滚的任务数。缺少读取回执时不推断已读取 |
 
 B 默认只在本机反馈。读过同伴经验并获准回传时，可单次设置 `shareOutcome=true`，仅返回结果类别和回滚标志。用户侧通过 `delivery` 检查是否送达。A 收到的同伴反馈与自己的验收、成本及采用记录分开计数，不提升证据等级。报告只描述宿主上报的变化，不能据此推断因果收益。
 

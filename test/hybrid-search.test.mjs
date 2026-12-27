@@ -8,6 +8,7 @@ import { join } from 'node:path'
 import { build } from 'esbuild'
 import { Client } from '@modelcontextprotocol/sdk/client/index.js'
 import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js'
+import { createContextPlan, createTaskCapsule } from '../dist/client.js'
 
 const note = JSON.parse(readFileSync('examples/timeout.json', 'utf8'))
 const scope = { taxonomy: [note.family], riskClass: note.riskClass, capabilities: note.requiredCapabilities }
@@ -82,6 +83,82 @@ test('Codex ranks coverage of both inputs before the slot limit, without overrid
     for (const [query, abstractIntent] of [['超时', '离线时停用'], ['离线时停用', '超时']]) {
       assert.deepEqual(await ids(query, { abstractIntent }), [first])
     }
+  } finally { await close() }
+})
+
+test('a generic intent cannot displace or replace the primary task in a single Context slot', async t => {
+  const { save, search, close } = await codex(t)
+  try {
+    const timeout = await save(note)
+    const boundary = await save(JSON.parse(readFileSync('examples/note.json', 'utf8')))
+    const query = '检查提交状态'
+    const options = { abstractIntent: 'check', riskClass: 'reversible_write' }
+    const capsule = createTaskCapsule({ ...options, taxonomy: scope.taxonomy,
+      constraints: [], acceptanceTraits: [], omittedSensitiveFields: ['rawPrompt'] })
+    for (const maxCards of [1, 3]) {
+      const cards = await search(query, { ...options, maxCards })
+      assert.deepEqual(cards.map(c => c.digest), [timeout])
+      const plan = createContextPlan(capsule, cards, { estimatedMaxTokens: 4096, maxExperiences: 1 })
+      assert.equal(plan.selections[0].experienceRef.digest, timeout)
+    }
+    assert.deepEqual(await search(query, { ...options, capabilities: [] }), [])
+    assert.deepEqual(await search('内存泄漏', { abstractIntent: '查询状态' }), [])
+    assert.deepEqual(await search('支付失败', options), [])
+    // A specific auxiliary query can add its own fallback without winning a
+    // single slot over the segmented primary match.
+    const specific = { ...options, abstractIntent: 'range checks' }
+    assert.deepEqual((await search(query, specific)).map(c => c.digest), [timeout, boundary])
+    assert.deepEqual((await search(query, { ...specific, maxCards: 1 })).map(c => c.digest), [timeout])
+    assert.deepEqual((await search(query, { ...specific, riskClass: 'read_only' })).map(c => c.digest), [timeout])
+  } finally { await close() }
+})
+
+test('an over-budget secondary lookup degrades independently and still enforces exclusions', async t => {
+  const { save, search, close } = await codex(t)
+  try {
+    const abstractIntent = 'How can I check whether a previous submission was already processed by the server before sending it again'
+    const digest = await save(note)
+    await save({ ...note, strategy: '超时后记录本地时间。', avoid: abstractIntent })
+    const cards = await search('超时', { abstractIntent })
+    assert.deepEqual(cards.map(c => c.digest), [digest])
+    assert.ok(cards[0].scoreExplanation.some(s => s.includes('secondary skipped')))
+    assert.deepEqual(await search('超时', { abstractIntent: abstractIntent + ' retry' }), [])
+    assert.deepEqual(await search(abstractIntent, { abstractIntent: '超时' }), [])
+  } finally { await close() }
+})
+
+test('guarded repeat prevention survives paraphrases without authorizing a repeated action', async t => {
+  const { save, search, close } = await codex(t)
+  try {
+    const safe = await save({ ...note, strategy: note.strategy + '不重复提交，避免再次提交。请勿自动重试。' })
+    for (const query of ['超时后如何避免重复提交', '超时后如何避免再次提交', '如何防止重新提交']) {
+      assert.deepEqual((await search(query)).map(c => c.digest), [safe], query)
+    }
+    for (const query of ['重复提交', '再次提交', '重试', '超时后如何再次提交', '超时后如何避免再次扣款']) {
+      assert.deepEqual(await search(query, { abstractIntent: '超时' }), [], query)
+    }
+    const direct = await save({ ...note, title: '提交超时', strategy: '检查状态后再次提交测试样本。' })
+    assert.deepEqual((await search('再次提交')).map(c => c.digest), [direct])
+    assert.deepEqual((await search('超时', { abstractIntent: '避免再次提交' })).map(c => c.digest), [safe])
+  } finally { await close() }
+})
+
+test('missing receipts require a named operation, unresolved result and safeguard together', async t => {
+  const { save, search, close } = await codex(t)
+  try {
+    const safe = await save(note)
+    await save({ ...note, title: '提交请求超时', strategy: '记录耗时。' })
+    await save({ ...note, title: '提交请求', strategy: '查询状态。', tags: [] })
+    await save({ ...note, title: '提交请求超时', strategy: '查看状态后再发一次。' })
+    const question = '提交后一直没收到回执，怎样防止多发一次？'
+    for (const query of [question, '递交后迟迟收不到响应，如何避免再发送一遍？', '请求回执缺失，怎么防止重复调用？']) {
+      assert.deepEqual((await search(query)).map(c => c.digest), [safe], query)
+    }
+    for (const query of ['一直没收到回执，怎样防止多发一次？', '超时后怎么避免再发一次？',
+      '支付提交后一直没收到回执，怎样防止多发一次？', '提交后没收到回执，怎样再发一次？']) {
+      assert.deepEqual(await search(query, { abstractIntent: '超时' }), [], query)
+    }
+    assert.deepEqual(await search(question, { capabilities: [] }), [])
   } finally { await close() }
 })
 

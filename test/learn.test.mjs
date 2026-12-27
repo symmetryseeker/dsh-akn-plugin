@@ -106,6 +106,82 @@ test('rework and blocked attempts can qualify once, isolated retries and partial
   assert.equal(breakthrough.trigger, 'breakthrough')
 })
 
+function recovery(before, after, previous = before) {
+  return { ...example, events: [
+    { ...first, ...previous }, { ...second, ...before }, { ...correction, ...after },
+    { ...verification, target: 3 },
+  ] }
+}
+
+test('legacy actions distinguish settings from attempt labels and equivalent durations', async t => {
+  const { store, cli } = workspace(t)
+  const client = await codex(t, store, '--learn')
+  async function compare(before, after) {
+    const response = await client.callTool({
+      name: 'experience_learn', arguments: recovery({ action: before }, { action: after }),
+    })
+    assert.ok(!response.isError, response.content[0].text)
+    return JSON.parse(response.content[0].text)
+  }
+  for (const [before, after] of [
+    ['第 2 次读取状态', '第 3 次读取状态'],
+    ['读取状态第2次', '读取状态第３次'],
+    ['第一次读取状态', '读取状态（第三次重试）'],
+    ['Attempt #2: Read status', 'Read status (retry #3)'],
+    ['read status 1.001 s', 'READ STATUS 1001ms.'],
+    ['读取状态超时阈值 １．０ 秒', '读取状态超时阈值 1000 毫秒'],
+    ['等待 1 分钟', '等待60秒。'],
+    ['wait .5 seconds', 'wait 5e2 ms'],
+    ['读取状态', '第 3 次重试'],
+  ]) assert.equal((await compare(before, after)).reason, 'unchanged_action', after)
+  assert.deepEqual(cli('list'), [])
+  for (const [before, after] of [
+    ['超时阈值 1.0 秒读取状态', '超时阈值 10 秒读取状态'],
+    ['read status after 10 s', 'read status after 10 ms'],
+    ['调整偏移 -0.5', '调整偏移 0.5'],
+    ['最多重试 2 次', '最多重试 3 次'],
+    ['retry 2 times', 'retry 3 times'],
+    ['第 2 次读取缓存', '第 3 次读取服务端状态'],
+  ]) assert.equal((await compare(before, after)).created, true, after)
+  const instruction = '第 3 次失败后停止'
+  const { digest } = await compare('继续查询', instruction)
+  assert.ok(cli('show', digest).recipe.strategy.includes(instruction))
+})
+
+test('structured actions require a comparable change and preserve only the successful settings', async t => {
+  const { store, cli, learn } = workspace(t)
+  const client = await codex(t, store, '--learn')
+  const flag = { name: 'cached', value: false }
+  const timeout = { name: 'timeout', value: 1, unit: 's' }
+  const prior = { action: '读取状态', attempt: 2, parameters: [timeout, flag] }
+  const next = { action: prior.action, attempt: 3, parameters: [{ ...timeout, value: 10 }, flag] }
+  const send = input => client.callTool({ name: 'experience_learn', arguments: input })
+  for (const run of [
+    recovery(prior, { ...prior, attempt: 3 }),
+    recovery(prior, { ...next, parameters: [flag, { ...timeout, value: 1000, unit: 'ms' }] }),
+    recovery({ action: prior.action }, next),
+    recovery(prior, next, { ...next, attempt: 1 }),
+  ]) {
+    const response = await send(run)
+    assert.equal(JSON.parse(response.content[0].text).reason, 'unchanged_action')
+  }
+  for (const patch of [
+    { attempt: 0 }, { parameters: [flag, flag] }, { parameters: [{ ...flag, unit: 's' }] },
+    { parameters: [{ name: 'attempt', value: 3 }] },
+    { parameters: [{ ...timeout, unit: '/tmp' }] }, { parameters: [{ ...timeout, raw: 'transcript' }] },
+    { parameters: [{ ...flag, value: 'free text' }] },
+  ]) assert.ok((await send(recovery({ ...prior, ...patch }, next))).isError)
+  assert.deepEqual(cli('list'), [])
+  const changed = learn(recovery(prior, next))
+  assert.equal(changed.created, true)
+  assert.equal(changed.state, 'draft')
+  const saved = cli('show', changed.digest)
+  assert.ok(saved.recipe.strategy.includes('读取状态 (cached=false, timeout=10s)'))
+  assert.ok(!saved.recipe.strategy.includes('attempt'))
+  const replay = await send(recovery(prior, { ...next, attempt: 4, parameters: [...next.parameters].reverse() }))
+  assert.equal(JSON.parse(replay.content[0].text).digest, changed.digest)
+})
+
 test('Codex learning is opt-in and rejects raw content, unauthorized edits and mismatched verification', async t => {
   const { store, cli, learn } = workspace(t)
   const normal = await codex(t, store)

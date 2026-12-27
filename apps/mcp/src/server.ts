@@ -2,6 +2,7 @@ import { McpServer, ResourceTemplate } from '@modelcontextprotocol/sdk/server/mc
 import { z } from 'zod'
 import { capabilityNames, capabilitySelectors, riskClass } from './note-input.js'
 import { measurementSchema, withMeasurement } from '../../aen/src/outcomes.js'
+import { retrySchema } from '../../aen/src/acceptance.js'
 import {
   createFeedbackEvent,
   createTaskCapsule,
@@ -23,10 +24,13 @@ import { assertNoRestrictedContent } from '@aen/promotion'
 export interface TaskSearchOptions {
   abstractIntent?: string
   allowPeer: boolean
+  peerBudget: number
+  retry?: z.infer<typeof retrySchema>
 }
 
 export interface TaskSearchResult {
   cards: ExperienceCard[]
+  retryToken?: string
   route: 'local' | 'peer' | 'hub' | 'unavailable' | 'withdrawn' | 'blocked'
 }
 
@@ -58,9 +62,14 @@ export function createAenMcpServer(backend: McpExperienceBackend, options: { loc
       query: z.string().max(2_000).optional(),
       taxonomy: z.array(z.string().min(1)).min(1).max(20),
       abstractIntent: z.string().trim().min(1).max(2_000).optional(),
-      ...(options.peer && { allowPeer: z.boolean().optional().describe('Permit checking the configured one-hop invitation on a local miss. No task text leaves this client.') }),
+      ...(options.peer && {
+        allowPeer: z.boolean().optional().describe('Allow one lookup after a local miss or failed check. Required again on retry. No task text leaves this client.'),
+        peerBudget: z.int().min(0).max(1).optional().describe('Remaining peer lookups for this task. Defaults to 1.'),
+      }),
+      ...(options.localNotes && { retry: retrySchema.optional().describe('Use the last retryToken as token with checksByDigest for the same task. Failed revisions are excluded. Single use.') }),
       constraints: z.array(z.string()).max(30).default([]),
-      acceptanceTraits: z.array(z.string()).max(30).default([]),
+      acceptanceTraits: z.array(z.string().trim().min(1)).max(30).default([])
+        .describe(options.localNotes ? 'Required checkpoint descriptions. All must match. Omit for open-ended searches.' : 'Expected output traits.'),
       riskClass,
       ...(options.localNotes && { capabilities: capabilityNames.optional().describe('Confirmed capability names, e.g. status.read.') }),
       modelProvider: z.string().optional(),
@@ -116,14 +125,17 @@ export function createAenMcpServer(backend: McpExperienceBackend, options: { loc
       responseBudget: { maxCards: args.maxCards },
       limit: args.maxCards,
     }
-    const { cards, route } = backend.searchTask
+    const { cards, route, retryToken }: TaskSearchResult = backend.searchTask
       ? await backend.searchTask(request, {
           ...(args.abstractIntent && { abstractIntent: args.abstractIntent }), allowPeer: args.allowPeer === true,
+          peerBudget: args.peerBudget ?? 1, ...(args.retry && { retry: args.retry }),
         })
       : { cards: await backend.search(request), route: 'local' }
-    const decisions = cards.length ? cards.map(card => ({ digest: card.digest, ...decideReuse(card) })) : [decideReuse(undefined)]
+    const decisions = cards.length ? cards.map(card => ({
+      digest: card.digest, ...decideReuse(card, args.retry?.checksByDigest[card.digest]),
+    })) : [decideReuse(undefined)]
     return {
-      content: [{ type: 'text', text: canonicalJson({ capsuleDigest: capsule.digest, cards, route, decisions }) }],
+      content: [{ type: 'text', text: canonicalJson({ capsuleDigest: capsule.digest, cards, route, decisions, retryToken }) }],
       _meta: {
         untrusted: true,
         provenance: 'aen.experience_source',

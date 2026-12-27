@@ -131,20 +131,20 @@ export function saveFeedback(store: LocalEvidenceStore, event: FeedbackEvent, in
   return { feedbackDigest: prior ?? event.digest, ...(prior && { duplicate: true }) }
 }
 
-function injectedReceipt(store: LocalEvidenceStore, event: FeedbackEvent) {
+function verifiedReceipt(store: LocalEvidenceStore, event: FeedbackEvent) {
   const links = markers(event)
   if (links.length !== 1) return
   const digest = links[0]!.slice(injectionPrefix.length)
   if (!exactDigest.test(digest)) return
   const receipt = store.getByDigest(digest as Digest) as ContextInjectionObservation | undefined
-  if (receipt && receipt.digest === digest && matches(event, receipt) && receipt.injectedSections.length) return digest
+  if (receipt && receipt.digest === digest && matches(event, receipt)) return receipt
 }
 
 // Stores upgraded from v5 have no read fingerprints. A verified historical
 // injection for this exact revision is sufficient for a local adverse report.
 export function hasPriorInjection(store: LocalEvidenceStore, event: FeedbackEvent) {
   return store.localFeedbackFor(event.experienceRef.digest).some(previous =>
-    sameRevision(event, previous) && injectedReceipt(store, previous))
+    sameRevision(event, previous) && verifiedReceipt(store, previous)?.injectedSections.length)
 }
 
 function readMeasurement(event: FeedbackEvent) {
@@ -160,8 +160,65 @@ function readMeasurement(event: FeedbackEvent) {
   }
 }
 
-/** Local host reports are descriptive. Peer signals never enter the paired
- * measurements, local receipt counts, or evidence levels. */
+type ReportEvent = MeasuredEvent & { fetched: boolean, injected: boolean }
+
+function summarizeRuns(runs: Iterable<ReportEvent[]>, digest?: string) {
+  const initial: Measurement[] = []
+  const tasks: Measurement[] = []
+  const reuse: Measurement[] = []
+  const withoutAdoption: Measurement[] = []
+  const stages = { measured: 0, fetched: 0, injected: 0, adopted: 0, retained: 0, rolledBack: 0 }
+  let duplicateRuns = 0
+  let amended = false
+  for (const history of runs) {
+    if (digest && !history.some(item => item.event.experienceRef.digest === digest)) continue
+    // A standalone rollback has no initial adoption to infer.
+    const first = history.find(item => !item.row.rolledBack) ?? history[0]!
+    let final = first.row
+    if (history.length > 1) {
+      const last = history.find(item => item.row.rolledBack)
+      if (history.length !== 2 || !last || !follows(first, last)) {
+        duplicateRuns++
+        continue
+      }
+      amended = true
+      // Missing final acceptance stays unknown. Costs are cumulative host totals.
+      const { after, ...baseline } = first.row
+      final = { ...baseline, ...last.row }
+    }
+    initial.push(first.row)
+    tasks.push(final)
+
+    // Each stage counts runs, never feedback events. A receipt on a later
+    // rollback cannot retroactively validate an unverified adoption.
+    stages.measured++
+    if (history.some(item => item.fetched)) stages.fetched++
+    if (history.some(item => item.injected)) stages.injected++
+    if (final.rolledBack) stages.rolledBack++
+    const adopted = first.event.decision === 'adopted' && first.injected
+    if (adopted) stages.adopted++
+    else withoutAdoption.push(final)
+    if (adopted && !final.rolledBack) {
+      stages.retained++
+      reuse.push(final)
+    } else {
+      // Preserve the full denominator, cost and rollback coverage. Only a
+      // retained adoption supplies an acceptance pair to the reuse summary.
+      const { before, after, ...coverage } = final
+      reuse.push(coverage)
+    }
+  }
+  return {
+    measuredRuns: tasks.length, duplicateRuns, stages,
+    ...(amended && { initialSummary: summarizeReuseOutcomes(initial) }),
+    taskSummary: summarizeReuseOutcomes(tasks),
+    withoutAdoptionSummary: summarizeReuseOutcomes(withoutAdoption),
+    summary: summarizeReuseOutcomes(reuse),
+  }
+}
+
+/** Descriptive host outcomes only. Peer signals never enter local measurements,
+ * receipt counts or evidence levels. Even retained adoption cannot prove causality. */
 export function reuseReport(store: LocalEvidenceStore, digest?: string) {
   if (digest !== undefined && !exactDigest.test(digest)) throw new Error('Expected an exact experience digest')
   const counts = {
@@ -169,16 +226,18 @@ export function reuseReport(store: LocalEvidenceStore, digest?: string) {
     peerFeedback: 0, peerHelpful: 0, peerHarmful: 0, peerRolledBack: 0,
   }
   const receipts = new Set<string>()
-  const runs = new Map<string, MeasuredEvent[]>()
+  const runs = new Map<string, ReportEvent[]>()
   for (const ref of store.listObjects('feedback')) {
     const event = store.getByDigest(ref.digest) as FeedbackEvent
     const included = digest === undefined || event.experienceRef.digest === digest
+    const receipt = included && event.sharingScope === 'local' ? verifiedReceipt(store, event) : undefined
+    const injection = receipt?.injectedSections.length ? receipt.digest : undefined
     // Group before filtering so an imported conflict on another revision cannot
     // silently turn into a valid measurement in a digest-scoped report.
     const row = readMeasurement(event)
     if (row) {
       const history = runs.get(row.runId) ?? []
-      history.push({ event, row })
+      history.push({ event, row, fetched: !!receipt, injected: !!injection })
       runs.set(row.runId, history)
     }
     if (!included) continue
@@ -193,40 +252,11 @@ export function reuseReport(store: LocalEvidenceStore, digest?: string) {
     counts.feedback++
     if (event.outcome === 'harmful') counts.harmful++
     if (event.decision === 'rolled_back') counts.rolledBack++
-    const receipt = injectedReceipt(store, event)
-    if (receipt) receipts.add(receipt)
+    if (injection) receipts.add(injection)
     if (event.decision === 'adopted') {
       counts.adopted++
-      if (receipt) counts.adoptedWithInjection++
+      if (injection) counts.adoptedWithInjection++
     }
   }
-  const initial: Measurement[] = []
-  const final: Measurement[] = []
-  let duplicateRuns = 0
-  let amended = false
-  for (const history of runs.values()) {
-    if (digest && !history.some(item => item.event.experienceRef.digest === digest)) continue
-    if (history.length === 1) {
-      initial.push(history[0]!.row)
-      final.push(history[0]!.row)
-      continue
-    }
-    const first = history.find(item => !item.row.rolledBack)
-    const last = history.find(item => item.row.rolledBack)
-    if (history.length !== 2 || !first || !last || !follows(first, last)) {
-      duplicateRuns++
-      continue
-    }
-    amended = true
-    initial.push(first.row)
-    // A rollback supersedes the original result. Missing final acceptance stays
-    // unknown. Costs are cumulative host totals, never charged once per event.
-    const { after, ...baseline } = first.row
-    final.push({ ...baseline, ...last.row })
-  }
-  return {
-    ...counts, injected: receipts.size, measuredRuns: final.length, duplicateRuns,
-    ...(amended && { initialSummary: summarizeReuseOutcomes(initial) }),
-    summary: summarizeReuseOutcomes(final),
-  }
+  return { ...counts, injected: receipts.size, ...summarizeRuns(runs.values(), digest) }
 }

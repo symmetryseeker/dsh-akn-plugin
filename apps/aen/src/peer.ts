@@ -10,6 +10,7 @@ import type { TaskSearchResult } from '../../mcp/src/server.js'
 import { checkedLesson, invitation, peerRef, type Lesson } from './peer-wire.js'
 import { recordNote } from './notes.js'
 import { saveFeedback } from './outcomes.js'
+import { coversAcceptance } from './acceptance.js'
 
 class Withdrawn extends Error {}
 class Blocked extends Error {}
@@ -51,6 +52,7 @@ function failure(error: unknown) {
 // Use exactly the local eligibility and retrieval code. The disposable index
 // and its temporary authoring records never enter the receiver's private store.
 function match(lesson: Lesson, request: SearchRequest, intent?: string) {
+  if (!coversAcceptance(request.task?.outputTraits, lesson.checks)) return
   const scratch = new LocalEvidenceStore(':memory:')
   try {
     const { checks, conditions, ...input } = lesson
@@ -86,12 +88,13 @@ export class PeerReader {
   // Its receipt can still be used for delayed feedback or a rollback.
   beginTask() { this.#task++ }
 
-  private async current(request: SearchRequest, intent?: string, expected?: string) {
+  private async current(request: SearchRequest, intent?: string, expected?: string, failed?: ReadonlySet<string>) {
     const { value, digest } = await exchange(this.file, '/lesson', '', expected)
     const lesson = checkedLesson(value)
     const ref = peerRef(lesson)
     if (digest !== ref.digest) throw new Blocked()
     const key = noteStrategyKey(lesson)
+    if (failed?.has(key)) throw new Blocked()
     const local = this.store.latestLocalNote(key)
     if (this.store.hasAdversePeerFeedback(key) || (local && (this.store.localNoteWarnings(local).length ||
         this.store.getExperienceReview(local.digest)?.state === 'rejected' || this.store.isSupersededNote(local)))) {
@@ -100,10 +103,10 @@ export class PeerReader {
     return match(lesson, request, intent)
   }
 
-  async search(request: SearchRequest, intent?: string): Promise<TaskSearchResult> {
+  async search(request: SearchRequest, intent?: string, failed?: ReadonlySet<string>): Promise<TaskSearchResult> {
     const task = this.#task
     try {
-      const result = await this.current(request, intent)
+      const result = await this.current(request, intent, undefined, failed)
       if (task !== this.#task) throw new Blocked()
       if (!result) return { cards: [], route: 'peer' }
       const { experienceId, revision, digest } = result.card

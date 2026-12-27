@@ -10,6 +10,7 @@ import type {
   TaskCapsule,
   RunObservation,
 } from '@aen/protocol'
+import type { ReuseChecks } from './reuse.js'
 
 export interface TaskCapsuleInput {
   taxonomy: string[]
@@ -57,6 +58,9 @@ export interface FetchedExperienceSections {
 }
 
 export interface ContextPlanOptions {
+  /** Inspection is the default. An adoption plan requires a positive reuse decision. */
+  purpose?: 'verify' | 'adopt'
+  checksByDigest?: Readonly<Record<Digest, ReuseChecks>>
   estimatedMaxTokens: number
   maxBytes?: number
   maxExperiences?: number
