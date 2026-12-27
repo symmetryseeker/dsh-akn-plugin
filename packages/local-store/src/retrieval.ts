@@ -6,7 +6,8 @@ import {
   type JsonRecord,
   type SearchRequest,
 } from '@aen/protocol'
-import type { LocalEvidenceStore } from './index.js'
+import type { LocalEvidenceStore, LocalExperienceSearchHit } from './index.js'
+import { preferPrivateReuse } from './private-reuse.js'
 import { LOCAL_NOTES } from './note-history.js'
 import { repeatConflict } from './query.js'
 
@@ -166,7 +167,7 @@ export function searchLocalExperiences(
   const accepted: MvpRankCandidate[] = []
   const conflicts = repeatConflict(request.query ?? '', secondaryQuery)
   const state = localState(store)
-  const reasons = new Map<string, string>()
+  const hits = new Map<string, LocalExperienceSearchHit>()
   const budget = Math.max(limit * 20, 20)
   for (let offset = 0; accepted.length < budget; offset += 100) {
     const page = store.searchExperiences(request.query ?? '', 100, offset, secondaryQuery)
@@ -202,15 +203,17 @@ export function searchLocalExperiences(
           experience.metricSummary.latencyMs.p95 > request.policy.maxP95LatencyMs)
       ) continue
       accepted.push({ experience, ...match, recallRank: accepted.length })
-      if (candidate.lexicalMatch) reasons.set(experience.digest, candidate.lexicalMatch)
+      hits.set(experience.digest, candidate)
       if (accepted.length >= budget) break
     }
     if (page.length < 100) break
   }
+  const preferences = preferPrivateReuse(store, accepted, hits, request.query ?? '')
   return {
     cards: selectMvpExperienceCandidates(accepted, limit, now)
       .map((ranked) => card(store, ranked, [
-        reasons.get(ranked.experience.digest) ?? 'Local browsing without a text query.',
+        hits.get(ranked.experience.digest)?.lexicalMatch ?? 'Local browsing without a text query.',
+        ...(preferences.has(ranked.experience.digest) ? [preferences.get(ranked.experience.digest)!] : []),
         ...ranked.scoreExplanation,
       ], state.warnings.get(ranked.experience.digest))),
   }

@@ -43,7 +43,7 @@ export async function prepare(item, dist, optimized = false) {
       await client.connect(new StdioClientTransport({command:process.execPath, stderr:'pipe',
         args:[join(dist,'codex.js'),'--store',join(root,'receiver'), ...(arm==='C' ? ['--peer',invite] : [])]}))
       const query = { query:item.query, taxonomy:[item.family], capabilities:[], riskClass:'read_only',
-        maxCards:config.maxCards, ...(arm==='C' ? { allowPeer:true, peerBudget:1 } : {}) }
+        maxCards:config.maxCards, ...(arm==='C' ? { allowPeer:true, peerNeed:true, peerBudget:1 } : {}) }
       const start = performance.now()
       const response = await client.callTool({name:'experience_search',arguments:query})
       if (response.isError) throw Error('Search failed: ' + item.id + ' ' + response.content[0].text)

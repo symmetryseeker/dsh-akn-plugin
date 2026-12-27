@@ -13,13 +13,17 @@ import {
 } from '@aen/protocol'
 
 import { ftsText, localQuery } from './query.js'
+import { addLearningSource, initLearningSources, localLearningSources, localLearningSupport,
+  type LocalLearningSource } from './learning.js'
+export type { LocalLearningSource } from './learning.js'
+export * from './measurement.js'
 import {
   hasAdversePeerFeedback, initNoteIndex, initPeerFeedbackIndex, latestNote,
   noteIndexer, noteWarnings, supersededNote, RETESTED,
 } from './note-history.js'
 export { noteStrategyKey, noteKeyForRevision, hasDeclaredCapabilities, LOCAL_NOTES, RETESTED } from './note-history.js'
 
-const SCHEMA_VERSION = 6
+const SCHEMA_VERSION = 7
 
 export type ExperienceReviewState =
   | 'draft'
@@ -273,8 +277,18 @@ export class LocalEvidenceStore {
     this.path = path === ':memory:' ? path : resolve(path)
     if (path !== ':memory:') mkdirSync(dirname(this.path), { recursive: true })
     this.#db = new DatabaseSync(this.path)
+    // Give simultaneous completion hooks time to finish their short write transactions.
+    this.#db.exec('PRAGMA busy_timeout = 1000')
     this.#db.exec('PRAGMA foreign_keys = ON')
-    this.#db.exec('PRAGMA journal_mode = WAL')
+    try {
+      this.#db.exec('PRAGMA journal_mode = WAL')
+    } catch (error) {
+      // Two first opens can race while upgrading a shared journal lock.
+      // SQLITE_BUSY skips the busy handler here. Wait for the writer before retrying.
+      if ((error as { errcode?: number }).errcode !== 5) throw error
+      this.#db.exec('BEGIN IMMEDIATE; COMMIT')
+      this.#db.exec('PRAGMA journal_mode = WAL')
+    }
     this.#db.exec('PRAGMA secure_delete = ON')
     this.#migrate()
   }
@@ -292,6 +306,13 @@ export class LocalEvidenceStore {
   }
 
   #migrate(): void {
+    // A normal open is read-only here. Serialize the entire upgrade on older
+    // or empty stores, and recheck the version after acquiring the writer lock.
+    if (this.#db.prepare('PRAGMA user_version').get()?.user_version === SCHEMA_VERSION) return
+    this.#transaction(() => this.#migrateLocked())
+  }
+
+  #migrateLocked(): void {
     const versionRow = this.#db.prepare('PRAGMA user_version').get() as
       | { user_version: number }
       | undefined
@@ -398,37 +419,31 @@ export class LocalEvidenceStore {
     if (version === 3 || version === 4) {
       // v3 stored raw JSON and v4 tokenized that JSON. Rebuild both from the
       // original validated objects once, atomically, using the live write path.
-      this.#transaction(() => {
-        const current = this.#db.prepare('PRAGMA user_version').get()?.user_version
-        if (current === 5 || current === 6) return
-        if (current !== 3 && current !== 4) throw new Error('unexpected schema version during search migration')
-        this.#db.exec(`
-          CREATE INDEX IF NOT EXISTS feedback_experience_idx
-            ON objects(json_extract(canonical_json, '$.experienceRef.digest'))
-            WHERE object_type = 'feedback';
-          DELETE FROM experience_fts;
-        `)
-        initNoteIndex(this.#db)
-        const indexNote = noteIndexer(this.#db)
-        const revisions = this.#db.prepare("SELECT digest, canonical_json FROM objects WHERE object_type = 'experience_revision'")
-        const insert = this.#db.prepare(INSERT_EXPERIENCE_FTS)
-        for (const row of revisions.iterate() as Iterable<{ digest: string; canonical_json: string }>) {
-          const experience = JSON.parse(row.canonical_json) as ExperienceRevision
-          indexNote(experience)
-          insert.run(row.digest, ...searchableExperience(experience))
-        }
-        this.#db.exec('PRAGMA user_version = 5')
-      })
+      this.#db.exec(`
+        CREATE INDEX IF NOT EXISTS feedback_experience_idx
+          ON objects(json_extract(canonical_json, '$.experienceRef.digest'))
+          WHERE object_type = 'feedback';
+        DELETE FROM experience_fts;
+      `)
+      initNoteIndex(this.#db)
+      const indexNote = noteIndexer(this.#db)
+      const revisions = this.#db.prepare("SELECT digest, canonical_json FROM objects WHERE object_type = 'experience_revision'")
+      const insert = this.#db.prepare(INSERT_EXPERIENCE_FTS)
+      for (const row of revisions.iterate() as Iterable<{ digest: string; canonical_json: string }>) {
+        const experience = JSON.parse(row.canonical_json) as ExperienceRevision
+        indexNote(experience)
+        insert.run(row.digest, ...searchableExperience(experience))
+      }
       version = 5
     }
     if (version === 5) {
-      this.#transaction(() => {
-        initPeerFeedbackIndex(this.#db)
-        this.#db.exec(`
-          CREATE TABLE IF NOT EXISTS local_peer_reads (ref_hash TEXT PRIMARY KEY);
-          PRAGMA user_version = 6;
-        `)
-      })
+      initPeerFeedbackIndex(this.#db)
+      this.#db.exec('CREATE TABLE IF NOT EXISTS local_peer_reads (ref_hash TEXT PRIMARY KEY)')
+      version = 6
+    }
+    if (version === 6) {
+      initLearningSources(this.#db)
+      this.#db.exec('PRAGMA user_version = 7')
     }
   }
 
@@ -723,6 +738,30 @@ export class LocalEvidenceStore {
     `).all(digest).map(row => JSON.parse(String(row.canonical_json)))
   }
 
+  // Metadata-only revisions share their learning trace. Probe the note identity
+  // and then each feedback digest, never the full feedback history. Unary +
+  // removes TEXT affinity so SQLite can use the json_extract expression index.
+  localNoteFeedback(experience: ExperienceRevision): FeedbackEvent[] {
+    const trace = experience.evidenceRefs[0]
+    if (experience.revision === 1 || trace?.objectType !== 'trace_evidence') {
+      return this.localFeedbackFor(experience.digest).filter(({ experienceRef: ref }) =>
+        ref.experienceId === experience.experienceId && ref.revision === experience.revision)
+    }
+    return this.#db.prepare(`
+      SELECT f.canonical_json FROM objects n CROSS JOIN local_note_keys k CROSS JOIN objects f
+      WHERE n.ref_id = ? AND n.object_type = 'experience_revision' AND n.revision <= ?
+        AND k.digest = n.digest AND k.strategy_key = (SELECT strategy_key FROM local_note_keys WHERE digest = ?)
+        AND json_extract(n.canonical_json, '$.evidenceRefs[0].objectType') = 'trace_evidence'
+        AND json_extract(n.canonical_json, '$.evidenceRefs[0].digest') = ?
+        AND json_extract(n.canonical_json, '$.evidenceRefs[0].refId') = ?
+        AND f.object_type = 'feedback' AND json_extract(f.canonical_json, '$.experienceRef.digest') = +n.digest
+        AND json_extract(f.canonical_json, '$.experienceRef.experienceId') = n.ref_id
+        AND json_extract(f.canonical_json, '$.experienceRef.revision') = n.revision
+        AND json_extract(f.canonical_json, '$.sharingScope') = 'local'
+    `).all(experience.experienceId, experience.revision, experience.digest, trace.digest, trace.refId)
+      .map(row => JSON.parse(String(row.canonical_json)))
+  }
+
   /** Exact-revision lookup for existing callers. For revision history use localNoteWarnings. */
   hasAdverseLocalFeedback(ref: { digest: Digest; experienceId: string; revision: number }): boolean {
     return this.#db.prepare(`
@@ -739,6 +778,18 @@ export class LocalEvidenceStore {
 
   latestLocalNote(strategyKey: string, options?: { preferReviewed?: boolean }) {
     return latestNote(this.#db, strategyKey, options?.preferReviewed)
+  }
+
+  localLearningSupport(experience: ExperienceRevision) {
+    return localLearningSupport(this.#db, experience)
+  }
+
+  localLearningSources(experience: ExperienceRevision) {
+    return localLearningSources(this.#db, experience)
+  }
+
+  recordLocalLearningSource(experience: ExperienceRevision, source: LocalLearningSource) {
+    return this.#transaction(() => addLearningSource(this.#db, experience, source))
   }
 
   // A receiver's own rollback survives a fresh invitation or a title change.

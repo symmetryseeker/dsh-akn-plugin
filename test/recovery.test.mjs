@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { assessReadOnlyRecovery, planReadOnlyInspection } from '../dist/client.js'
+import { assessPrivateIncrement, assessReadOnlyRecovery, planReadOnlyInspection } from '../dist/client.js'
 
 const costs = { correction: 1, regression: 1 }
 function row(id, changes = {}) {
@@ -58,4 +58,27 @@ test('two-command inspection reserves one computation and bounds the sample', ()
     {guideBytes:-1}, {remainingCommands:2.5}, {dataBytes:NaN},
     {dataBytes:Number.MAX_SAFE_INTEGER}, {previewBytes:0},
   ]) assert.throws(()=>planReadOnlyInspection({...budget,...bad}))
+})
+
+test('private guidance must beat both generic advice and a format-matched method card', () => {
+  const win = taskId => ({ taskId, exposures:[taskId], hardFailure:false,
+    genericPassed:false, methodCardPassed:false, privatePassed:true,
+    extraCostOverGeneric:0, extraCostOverMethodCard:0 })
+  const assess = rows => assessPrivateIncrement(rows,{correction:1,regression:1})
+  const wins = [win('a'),win('b')]
+  assert.equal(assess([]).decision,'shadow')
+  assert.equal(assess(wins).decision,'eligible')
+  const tie = assess(wins.map(r=>({...r,methodCardPassed:true})))
+  assert.equal(tie.generic.decision,'eligible')
+  assert.equal(tie.methodCard.grouped.net,0)
+  assert.equal(tie.decision,'shadow')
+  assert.equal(assess(wins.map(r=>({...r,genericPassed:true}))).decision,'shadow')
+  assert.equal(assess(wins.map(r=>({...r,exposures:['same']}))).decision,'shadow')
+  assert.equal(assess(wins.map(r=>({...r,extraCostOverMethodCard:1}))).decision,'shadow')
+  assert.equal(assess(wins.map(r=>({...r,extraCostOverGeneric:2}))).decision,'rollback')
+  assert.equal(assess(wins.map(r=>({...r,hardFailure:true}))).decision,'rollback')
+  assert.throws(()=>assess([win('a'),win('a')]))
+  for (const patch of [{taskId:' '},{privatePassed:1},{methodCardPassed:undefined},{genericPassed:null},
+    {exposures:['']},{hardFailure:0},{extraCostOverGeneric:-1},{extraCostOverMethodCard:NaN}])
+    assert.throws(()=>assess([{...win('a'),...patch}]))
 })

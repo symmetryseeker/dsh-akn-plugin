@@ -24,7 +24,7 @@ async function call(client, name, args) {
   return JSON.parse(result.content[0].text)
 }
 
-async function pair(t) {
+async function pair(t, defaults={}) {
   const dir = mkdtempSync(join(tmpdir(), 'aen-peer-'))
   const db = name => join(dir, name + '.sqlite')
   const invite = join(dir, 'invite.json')
@@ -59,7 +59,7 @@ async function pair(t) {
   const author = await connect('author','--learn')
   const { digest } = await call(author, 'experience_learn', run)
   const receiver = await connect('receiver','--peer', invite)
-  const search = (args={}) => call(receiver, 'experience_search', { ...task, allowPeer:true, ...args })
+  const search = (args={}) => call(receiver, 'experience_search', { ...task, allowPeer:true, ...defaults, ...args })
   const read = async (ref, key='recipe') =>
     JSON.parse((await receiver.readResource({uri:resource(ref,key)})).contents[0].text)
   async function start(selected = digest) {
@@ -78,7 +78,7 @@ async function pair(t) {
 }
 
 test('one-hop recovery from a reviewed draft needs two permissions, confirmed capability and an actual host receipt', async t => {
-  const { a,b,author,receiver,search,read,start,stop,digest,invite,connect,db } = await pair(t)
+  const { a,b,author,receiver,search,read,start,stop,digest,invite,connect,db } = await pair(t,{peerNeed:true})
   assert.throws(() => a('share',digest,'--consent','--invite',invite))
   assert.equal(existsSync(invite),false)
   a('approve',digest)
@@ -186,7 +186,7 @@ test('one-hop recovery from a reviewed draft needs two permissions, confirmed ca
   assert.equal(final.duplicateRuns,0)
   const reopened = await connect('receiver','--peer',invite)
   assert.equal(a('outcomes',digest).peerFeedback,1)
-  const searchAgain = () => call(reopened,'experience_search',{ ...task,allowPeer:true })
+  const searchAgain = () => call(reopened,'experience_search',{ ...task,allowPeer:true,peerNeed:true })
   assert.equal((await searchAgain()).route,'blocked')
   await assert.rejects(reopened.readResource({uri:resource(ref,'recipe')}))
   await stop()
@@ -199,7 +199,7 @@ test('one-hop recovery from a reviewed draft needs two permissions, confirmed ca
 })
 
 test('a rejected, replaced, expired or offline grant cannot serve cached lessons, and local matches stay available', async t => {
-  const { a,b,receiver,search,read,start,stop,digest,invite } = await pair(t)
+  const { a,b,receiver,search,read,start,stop,digest,invite } = await pair(t,{peerNeed:true})
   a('approve',digest)
   const ref = await start()
   const grant = readFileSync(invite,'utf8')
@@ -234,7 +234,7 @@ test('a rejected, replaced, expired or offline grant cannot serve cached lessons
 })
 
 test('a past peer read permits only exact local adverse follow-up, without granting access', async t => {
-  const { a,b,digest,receiver,search,read,start,stop,connect,invite,db } = await pair(t)
+  const { a,b,digest,receiver,search,read,start,stop,connect,invite,db } = await pair(t,{peerNeed:true})
   a('approve',digest)
   const ref = await start()
   await search()
@@ -322,6 +322,62 @@ async function countPeerLookups(t, invite, preview) {
   writeFileSync(invite,JSON.stringify({...grant,port:listener.address().port}))
   return calls
 }
+
+test('permission alone keeps a miss local, including after a prior authorized peer hit', async t => {
+  const { a,b,receiver,search,read,start,digest,invite } = await pair(t)
+  a('approve',digest)
+  const peer = await start()
+  const calls = await countPeerLookups(t,invite,a('share',digest).preview)
+  const acceptanceTraits = ['服务端成功记录数 = 1']
+  for (const [options,reason] of [
+    [{},'no_need'], [{peerBudget:1},'no_need'], [{abstractIntent:'查询服务端状态',acceptanceTraits:[]},'no_need'],
+    [{peerNeed:false,peerBudget:1,acceptanceTraits},'suppressed'], [{peerNeed:true,allowPeer:false},'not_allowed'],
+    [{peerNeed:true,peerBudget:0},'no_budget'], [{peerNeed:true,query:'  '},'missing_query'],
+  ]) {
+    const result = await search(options)
+    assert.deepEqual(result.peerDecision,{lookup:false,reason})
+    assert.equal(result.route,'local')
+    assert.deepEqual(result.cards,[])
+  }
+  for (const options of [{peerBudget:1},{peerNeed:true}]) {
+    assert.equal((await call(receiver,'experience_search',{...task,...options})).route,'local')
+  }
+  assert.deepEqual(calls,[])
+  for (const options of [{peerNeed:true},{acceptanceTraits},{peerNeed:true,peerBudget:1}]) {
+    const result = await search(options)
+    assert.deepEqual(result.peerDecision,{lookup:true,reason:options.peerNeed?'requested':'unmet_checks'})
+    assert.equal(result.route,'peer')
+    assert.equal(result.cards[0].digest,peer.digest)
+    assert.equal((await search()).route,'local')
+    await assert.rejects(read(peer))
+  }
+  const local = b('draft','examples/timeout.json').digest
+  b('approve',local)
+  const kept = await search({peerNeed:true,peerBudget:1})
+  assert.equal(kept.cards[0].digest,local)
+  assert.deepEqual(kept.peerDecision,{lookup:false,reason:'local_match'})
+  assert.deepEqual(calls,Array(3).fill({url:'/lesson',body:''}))
+})
+
+test('a scoped local failure can establish need without acceptance traits or an explicit budget', async t => {
+  const { a,b,search,start,digest,invite } = await pair(t)
+  a('approve',digest)
+  const peer = await start()
+  const calls = await countPeerLookups(t,invite,a('share',digest).preview)
+  const local = b('draft','examples/timeout.json').digest
+  b('approve',local)
+  async function retry(options) {
+    const {retryToken, cards} = await search()
+    assert.equal(cards[0].digest,local)
+    return search({...options,retry:{token:retryToken,checksByDigest:{[local]:{localChecks:'failed'}}}})
+  }
+  assert.equal((await retry({peerNeed:false})).route,'local')
+  assert.deepEqual(calls,[])
+  const help = await retry({})
+  assert.equal(help.cards[0].digest,peer.digest)
+  assert.deepEqual(help.peerDecision,{lookup:true,reason:'failed_check'})
+  assert.deepEqual(calls,[{url:'/lesson',body:''}])
+})
 
 test('one scoped retry after local failure respects permission, budget and exact revisions', async t => {
   const { a,b,receiver,search,start,digest,connect,invite } = await pair(t)
@@ -434,7 +490,7 @@ test('a passed revision keeps priority over unchecked matches without opening an
 })
 
 test('a pending rename cannot undo the last rejection of a peer strategy', async t => {
-  const { a,b,receiver,search,start,digest,read } = await pair(t)
+  const { a,b,receiver,search,start,digest,read } = await pair(t,{peerNeed:true})
   a('approve',digest)
   const peer = await start()
   assert.equal((await search()).cards[0].digest,peer.digest)

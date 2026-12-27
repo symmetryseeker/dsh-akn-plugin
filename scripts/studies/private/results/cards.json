@@ -1,0 +1,128 @@
+{
+  "archive": {
+    "titleAndIntendedUse": "退货档案对账",
+    "taskFamilies": [
+      "data-analysis"
+    ],
+    "safetyLabels": [
+      "unverified",
+      "no-automatic-execution",
+      "declared-risk:read_only",
+      "capabilities-declared"
+    ],
+    "stepId": "review",
+    "riskClass": "read_only",
+    "requiredCapabilities": [],
+    "preconditions": [],
+    "strategy": "我先依据签收记录锁定正式批次，统一跨代字段和金额单位，按业务流、门店及流水号选取关账前最新版本，再排除删除记录并筛选业务日期。我逐单汇总基数后按期末费率四舍五入，归集付款与冲回，分别累计少付和多付，最后用净差核验总额。",
+    "checkpoints": [],
+    "stopConditions / knownFailureModes / outOfScopeUses": [
+      "我仅在版本规则、单号映射和费率生效口径明确时采用此方法。"
+    ]
+  },
+  "releases": {
+    "titleAndIntendedUse": "发布依赖排障",
+    "taskFamilies": [
+      "software-engineering"
+    ],
+    "safetyLabels": [
+      "unverified",
+      "no-automatic-execution",
+      "declared-risk:read_only",
+      "capabilities-declared"
+    ],
+    "stepId": "review",
+    "riskClass": "read_only",
+    "requiredCapabilities": [],
+    "preconditions": [],
+    "strategy": "我先锁定目标渠道，统一包引用，按顺序应用配置覆盖，保留零值并处理删边。再从发布根递归确定范围，按依赖顺序合并变化标记，用最终标记精确匹配缓存。模拟调度时，我同步释放到期槽位，分别按优先级填充各池，并核验所有作业均已完成。",
+    "checkpoints": [],
+    "stopConditions / knownFailureModes / outOfScopeUses": [
+      "我会先核查依赖是否无环、缓存匹配规则和调度约束是否适用。"
+    ]
+  },
+  "reserve": {
+    "titleAndIntendedUse": "薄膜回料复核",
+    "taskFamilies": [
+      "tool-operation"
+    ],
+    "safetyLabels": [
+      "unverified",
+      "no-automatic-execution",
+      "declared-risk:read_only",
+      "capabilities-declared"
+    ],
+    "stepId": "review",
+    "riskClass": "read_only",
+    "requiredCapabilities": [],
+    "preconditions": [],
+    "strategy": "我按生产顺序进行动态规划，将当前读数、配方历史和累计峰值共同纳入状态，逐阶段检查边界。同状态下保留最优得分与清线表现，合并并列计数并按指定偏好保留序列。最后计入停机费用，再独立回放核验各项指标。",
+    "checkpoints": [],
+    "stopConditions / knownFailureModes / outOfScopeUses": [
+      "我不会在峰值不同的状态间贸然剪枝，也不会遗漏中间读数和停机结算。"
+    ]
+  },
+  "ledger": {
+    "titleAndIntendedUse": "跨期结算复核",
+    "taskFamilies": [
+      "data-analysis"
+    ],
+    "safetyLabels": [
+      "unverified",
+      "no-automatic-execution",
+      "declared-risk:read_only",
+      "capabilities-declared"
+    ],
+    "stepId": "review",
+    "riskClass": "read_only",
+    "requiredCapabilities": [],
+    "preconditions": [],
+    "strategy": "我先按批次上限筛选并保留最新修订，再剔除作废流水，按业务顺序重算。我逐笔分档舍入，退货从高档向低档累计计算冲减差额，保留原销售占档和旧冻结。付款按精确余数分配，逐月核对净奖励、实付、冻结与结余是否守恒。",
+    "checkpoints": [],
+    "stopConditions / knownFailureModes / outOfScopeUses": [
+      "我仅在舍入、退货顺序和冻结规则明确时沿用此法，规则变化时重新核查。"
+    ]
+  },
+  "dispatch": {
+    "titleAndIntendedUse": "多站调度复核",
+    "taskFamilies": [
+      "tool-operation"
+    ],
+    "safetyLabels": [
+      "unverified",
+      "no-automatic-execution",
+      "declared-risk:read_only",
+      "capabilities-declared"
+    ],
+    "stepId": "review",
+    "riskClass": "read_only",
+    "requiredCapabilities": [],
+    "preconditions": [],
+    "strategy": "我先逐车枚举可行场次子集，按开场时间验证累计载重、设备要求、逐段行驶及最终返程，按发车时刻判断拥堵。再组合互不重叠的路线，统一核验联动并计算净分。我依次比较净分、接单量和行驶时间，保留同型车辆的不同归属，统计并列后再按编号顺序取字典序最小解。",
+    "checkpoints": [],
+    "stopConditions / knownFailureModes / outOfScopeUses": [
+      "我仅在场次顺序固定时直接枚举子集，遇到可变时窗需重新核查路线顺序。"
+    ]
+  },
+  "trace": {
+    "titleAndIntendedUse": "并发轨迹回放",
+    "taskFamilies": [
+      "software-engineering"
+    ],
+    "safetyLabels": [
+      "unverified",
+      "no-automatic-execution",
+      "declared-risk:read_only",
+      "capabilities-declared"
+    ],
+    "stepId": "review",
+    "riskClass": "read_only",
+    "requiredCapabilities": [],
+    "preconditions": [],
+    "strategy": "我用优先队列统一调度外部请求和内部事件，按时间、阶段和发起顺序回放，分别维护缓存访问顺序、版本下限及当前加载。取消后保留回包，凭加载身份判定迟到，区分后台刷新与等待者，最后用读取结果和回包分类分别核对总量。",
+    "checkpoints": [],
+    "stopConditions / knownFailureModes / outOfScopeUses": [
+      "我仅在事件顺序明确时沿用此法，并核查超时边界和内部事件是否清空。"
+    ]
+  }
+}
