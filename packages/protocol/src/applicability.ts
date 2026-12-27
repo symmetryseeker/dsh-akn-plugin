@@ -2,6 +2,7 @@ import type { ExperienceCard, ExperienceRevision, SearchRequest } from './schema
 import type { Applicability } from './components.js'
 
 export interface MatchContext {
+  query?: string
   modelProvider?: string
   modelId?: string
   modelMutability?: string
@@ -11,6 +12,17 @@ export interface MatchContext {
   taskFamilies?: string[]
 }
 
+// Compare whole conditions only. A topic mentioned in a warning can still be a valid search.
+function conditionText(value: string): string {
+  return value.normalize('NFKC').toLowerCase().trim().replace(/\s+/gu, ' ').replace(/[.。!?]$/u, '').trimEnd()
+}
+
+function excluded(query: string | undefined, conditions: readonly string[] | undefined): boolean {
+  if (!query || !conditions?.length) return false
+  const key = conditionText(query)
+  return key !== '' && conditions.some(condition => conditionText(condition) === key)
+}
+
 export function expired(experience: ExperienceRevision, now: Date): boolean {
   return [experience.applicability.expiresAt, experience.governance.retention?.expiresAt]
     .some(date => date !== undefined && Date.parse(date) <= now.getTime())
@@ -18,6 +30,7 @@ export function expired(experience: ExperienceRevision, now: Date): boolean {
 
 // A snapshot is provenance unless the publisher explicitly selects it.
 export function matchScope(scope: Applicability, input: MatchContext): ExperienceCard['compatibility'] {
+  if (excluded(input.query, scope.excludedConditions)) return 'incompatible'
   if (input.taskFamilies?.length && !input.taskFamilies.some(f => scope.taskFamilies.includes(f))) return 'incompatible'
   const { model, environment, capabilities } = input.context ?? {}
   const values: Record<string, string | undefined> = {
@@ -58,6 +71,9 @@ export function matchScope(scope: Applicability, input: MatchContext): Experienc
 
 export function matchExperience(experience: ExperienceRevision, input: MatchContext, now: Date) {
   if (expired(experience, now)) return undefined
+  if (excluded(input.query, experience.outOfScopeUses) || excluded(input.query, experience.recipe?.stopConditions)) {
+    return undefined
+  }
   const compatibility = matchScope(experience.applicability, input)
   if (compatibility === 'incompatible') return undefined
   const claims = experience.claims.filter(c => (!c.scope.expiresAt || Date.parse(c.scope.expiresAt) > now.getTime())

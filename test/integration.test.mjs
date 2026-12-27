@@ -104,7 +104,7 @@ test('Codex keeps undeclared risk and adverse local feedback visible for manual 
   const client = await connect(t,'codex',store)
   try {
     const {riskClass,...legacy} = example
-    const drafts = [legacy,example,{...example,title:'Review the boundary assumptions'}]
+    const drafts = [legacy,example,{...example,title:'Review the boundary assumptions',strategy:'Confirm inclusivity with the specification.'}]
     const refs = []
     for (const note of drafts) {
       const {digest} = await call(client,'experience_draft',note)
@@ -168,4 +168,120 @@ test('AEXP reads the August 2026 revision and rejects its mismatched digest', t 
   assert.equal(good.value.digest,'sha256:f3e64b35f3b625cbcb4fbfa6f519e186e19449b5258dd80b6585594fef9a21d3')
   assert.throws(() => run('check',folder+'experience_revision-digest-mismatch.json'), error =>
     error.status === 1 && JSON.parse(error.stdout).issues.some(x => x.code === 'digest.mismatch'))
+})
+
+test('metadata revisions retain rollback warnings until a changed strategy is reviewed and retested',async t => {
+  const {dir,store,run} = workspace(t)
+  const client = await connect(t,'codex',store)
+  try {
+    const original = JSON.parse(readFileSync('examples/timeout.json','utf8'))
+    const draft = async note => (await call(client,'experience_draft',note)).digest
+    const search = async () => (await call(client,'experience_search',{
+      taxonomy:[original.family],riskClass:'read_only',capabilities:['status.read'],query:'超时',
+    })).cards
+    const first = await draft(original)
+    run('approve', first)
+    const [initial] = await search()
+    const ref = {experienceId:initial.experienceId,revision:1,digest:first}
+    const read = async (revision,section) => {
+      const uri = 'aexp://experiences/'+encodeURIComponent(ref.experienceId)+'/revisions/'+revision+'/'+section
+      return JSON.parse((await client.readResource({uri})).contents[0].text)
+    }
+    await call(client,'experience_feedback',{...ref,decision:'rolled_back',outcome:'harmful'})
+    const edited = {...original, title:'超时后核实提交结果', tags:['timeout','status']}
+    const second = await draft(edited)
+    assert.notEqual(first,second)
+    assert.deepEqual(run('show',second).supersedes,ref)
+    assert.equal(run('show',second).revision,2)
+    assert.equal(await draft(edited),second)
+    assert.deepEqual((await search()).map(c=>c.digest),[first])
+    await assert.rejects(read(2,'card'))
+    run('approve',second)
+    const cards = await search()
+    assert.deepEqual(cards.map(c=>c.digest),[second])
+    assert.equal(cards[0].experienceId,ref.experienceId)
+    assert.equal(cards[0].compatibility,'unknown')
+    assert.ok(cards[0].safetyLabels.includes('local-rollback-or-harm'))
+    assert.ok((await read(2,'card')).content.safetyLabels.includes('local-rollback-or-harm'))
+    assert.ok((await read(2,'recipe'))._meta.localWarnings.includes('local-rollback-or-harm'))
+    assert.equal(run('show',second).governance.safetyLabels.includes('local-rollback-or-harm'),false)
+    await assert.rejects(read(1,'recipe'))
+    assert.throws(()=>run('approve',second,'--retested'))
+    assert.throws(()=>run('approve',first))
+    const path = join(dir,'changed.json')
+    writeFileSync(path, JSON.stringify({...edited,strategy:'只核对服务端回执，交给值班人员决定下一步。'}))
+    assert.throws(()=>run('draft',path,'--supersedes',first))
+    const third = run('draft',path,'--supersedes',second).digest
+    const changed = run('show',third)
+    assert.equal(changed.experienceId,ref.experienceId)
+    assert.equal(changed.revision,3)
+    assert.equal(changed.supersedes.digest,second)
+    run('approve',third)
+    const [pending] = await search()
+    assert.equal(pending.compatibility,'unknown')
+    assert.ok(pending.safetyLabels.includes('local-retest-required'))
+    run('approve',third,'--retested')
+    const [verified] = await search()
+    assert.equal(verified.compatibility,'compatible')
+    assert.equal(verified.maxEvidenceLevel,'H0')
+    assert.equal(verified.digest,third)
+    await call(client,'experience_feedback',{...ref,revision:3,digest:third,decision:'viewed',outcome:'harmful'})
+    assert.equal((await search())[0].compatibility,'unknown')
+    run('reject',third)
+    assert.deepEqual(await search(),[])
+  } finally { await client.close() }
+})
+
+test('omitted requirements are unknown and explicitly empty requirements permit a match',async t => {
+  const {store,run} = workspace(t)
+  const client = await connect(t,'codex',store)
+  try {
+    const {requiredCapabilities,...omitted} = JSON.parse(readFileSync('examples/timeout.json','utf8'))
+    const search = async () => (await call(client,'experience_search',{
+      taxonomy:[omitted.family],riskClass:'read_only',query:'超时',capabilities:[],constraints:['没有查询权限'],
+    })).cards
+    const one = await call(client,'experience_draft',omitted)
+    run('approve',one.digest)
+    const [unknown] = await search()
+    assert.equal(unknown.compatibility,'unknown')
+    assert.ok(unknown.safetyLabels.includes('capabilities-unspecified'))
+    const two = await call(client,'experience_draft',{...omitted,requiredCapabilities:[]})
+    run('approve',two.digest)
+    assert.equal((await search())[0].compatibility,'compatible')
+  } finally { await client.close() }
+})
+
+test('MCP recall and a single SDK slot agree across positive hits and exclusions', async t => {
+  const {createTaskCapsule,createContextPlan} = await import('../dist/client.js')
+  const {store,run} = workspace(t)
+  const client = await connect(t,'codex',store)
+  const topics = ['网络超时','内存泄漏','缓存失效']
+  const common = {taxonomy:[example.family],riskClass:'read_only',capabilities:[]}
+  const search = async query => (await call(client,'experience_search',{...common,query})).cards
+  try {
+    for (const topic of topics) {
+      const {digest} = await call(client,'experience_draft',{
+        family:example.family,title:topic,strategy:'排查'+topic+'，对比出现前后的指标。',
+        avoid:'不适用于'+topics.filter(x=>x!==topic).join('或')+'。',riskClass:'read_only',requiredCapabilities:[],
+      })
+      run('approve',digest)
+      if (topic===topics[0]) assert.deepEqual(await search('内存泄漏'),[])
+    }
+    for (const query of [...topics,'指标']) {
+      const cards = await search(query)
+      if (query==='指标') assert.equal(cards.length,3)
+      else assert.deepEqual(cards.map(c=>c.title),[query])
+      const capsule = createTaskCapsule({taxonomy:common.taxonomy,riskClass:common.riskClass,abstractIntent:query,
+        constraints:[],acceptanceTraits:[],omittedSensitiveFields:['rawPrompt']})
+      const plan = createContextPlan(capsule,cards,{estimatedMaxTokens:4096,maxExperiences:1})
+      assert.equal(plan.selections[0].experienceRef.digest,cards[0].digest)
+    }
+    const {digest} = await call(client,'experience_draft',{
+      family:example.family,title:'只核对订单',strategy:'遇到归档订单时停止操作。',avoid:'归档订单。',
+      riskClass:'read_only',requiredCapabilities:[],
+    })
+    run('approve',digest)
+    assert.deepEqual(await search('归档订单'),[])
+    assert.equal((await search('核对订单'))[0].digest,digest)
+  } finally { await client.close() }
 })

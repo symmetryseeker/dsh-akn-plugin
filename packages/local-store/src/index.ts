@@ -6,11 +6,15 @@ import {
   toObjectRef,
   validateProtocolObject,
   type Digest,
+  type ExperienceRevision,
   type JsonRecord,
   type ObjectRef,
 } from '@aen/protocol'
 
-const SCHEMA_VERSION = 4
+import { initNoteIndex, latestNote, noteIndexer, noteWarnings, supersededNote, RETESTED } from './note-history.js'
+export { noteStrategyKey, hasDeclaredCapabilities, LOCAL_NOTES, RETESTED } from './note-history.js'
+
+const SCHEMA_VERSION = 5
 
 export type ExperienceReviewState =
   | 'draft'
@@ -198,22 +202,37 @@ function objectRefs(value: JsonRecord): Array<{ relation: string; ref: ObjectRef
   return refs
 }
 
-function searchableExperience(object: JsonRecord): {
-  title: string
-  summary: string
-  task: string
-  recipe: string
-  cases: string
-} | undefined {
-  if (object.objectType !== 'experience_revision') return undefined
-  if (typeof object.title !== 'string' || typeof object.summary !== 'string') return undefined
-  return {
-    title: object.title,
-    summary: object.summary,
-    task: canonicalJson(object.task ?? {}),
-    recipe: canonicalJson(object.recipe ?? {}),
-    cases: canonicalJson(object.cases ?? []),
-  }
+const INSERT_EXPERIENCE_FTS = `
+  INSERT INTO experience_fts(digest, title, summary, task, recipe, cases)
+  VALUES (?, ?, ?, ?, ?, ?)
+`
+
+// Operators can inspect the latest draft. Also keep the last approved local note
+// eligible while later edits are pending. A withdrawn successor still retires it.
+const SEARCHABLE_REVISION = `
+  (o.revision = (SELECT MAX(v.revision) FROM objects v
+    WHERE v.object_type = 'experience_revision' AND v.ref_id = o.ref_id)
+  OR (r.state = 'approved_private' AND EXISTS (SELECT 1 FROM local_note_keys k WHERE k.digest = o.digest)
+    AND NOT EXISTS (
+      SELECT 1 FROM objects v JOIN experience_review_events a ON a.object_digest = v.digest
+      WHERE v.object_type = 'experience_revision' AND v.ref_id = o.ref_id AND v.revision > o.revision
+        AND a.state = 'approved_private'
+    )))`
+
+// Only affirmative fields can supply search terms. Keep exclusions, stop
+// conditions and counterexamples on the immutable object for readers.
+function searchableExperience(experience: ExperienceRevision): string[] {
+  const { task, recipe, cases } = experience
+  const taskText = [task.intent, ...task.taxonomy, ...experience.intendedUses]
+  const instructions = recipe ? [recipe.strategy, ...recipe.steps.map(step => step.instruction)] : []
+  const positiveCases = (cases ?? []).flatMap(({ positive }) =>
+    [positive.contextSummary, positive.actionSummary, positive.outcomeSummary])
+  return [
+    experience.title, experience.summary,
+    [...new Set(taskText)].join('\n'),
+    [...new Set(instructions)].join('\n'),
+    positiveCases.join('\n'),
+  ].map(ftsText)
 }
 
 // unicode61 treats a whole Han sentence as one token. Index overlapping pairs
@@ -248,8 +267,7 @@ function ftsQuery(value: string): { match: string; prefer?: string } | undefined
       ? `(${literal} OR "${token.slice(0, -1)}ies")`
       : literal
   }).join(' AND ')
-  // Only expand against prose. Keys such as "strategy" and "constraints"
-  // in the structured JSON columns would otherwise match nearly every note.
+  // Only relax queries against the main prose, not tags or examples.
   if (relaxed === strict) return { match: strict }
   return { match: `(${strict}) OR {title summary} : (${relaxed})`, prefer: strict }
 }
@@ -387,19 +405,6 @@ export class LocalEvidenceStore {
 
         PRAGMA user_version = 2;
       `)
-      const existing = this.#db
-        .prepare("SELECT digest, canonical_json FROM objects WHERE object_type = 'experience_revision'")
-        .all() as Array<{ digest: string; canonical_json: string }>
-      const insert = this.#db.prepare(`
-        INSERT INTO experience_fts(digest, title, summary, task, recipe, cases)
-        VALUES (?, ?, ?, ?, ?, ?)
-      `)
-      for (const row of existing) {
-        const fields = searchableExperience(JSON.parse(row.canonical_json) as JsonRecord)
-        if (fields !== undefined) {
-          insert.run(row.digest, fields.title, fields.summary, fields.task, fields.recipe, fields.cases)
-        }
-      }
       version = 2
     }
     if (version === 2) {
@@ -419,20 +424,29 @@ export class LocalEvidenceStore {
       `)
       version = 3
     }
-    if (version === 3) {
-      // Rewrite only the derived index. Keep immutable objects, reviews and
-      // digests intact, including when opening a store from the first preview.
-      this.#db.function('aen_fts_text', value => ftsText(String(value)))
+    if (version === 3 || version === 4) {
+      // v3 stored raw JSON and v4 tokenized that JSON. Rebuild both from the
+      // original validated objects once, atomically, using the live write path.
       this.#transaction(() => {
-        if (this.#db.prepare('PRAGMA user_version').get()?.user_version !== 3) return
+        const current = this.#db.prepare('PRAGMA user_version').get()?.user_version
+        if (current === 5) return
+        if (current !== 3 && current !== 4) throw new Error('unexpected schema version during search migration')
         this.#db.exec(`
-          UPDATE experience_fts SET title = aen_fts_text(title), summary = aen_fts_text(summary),
-            task = aen_fts_text(task), recipe = aen_fts_text(recipe), cases = aen_fts_text(cases);
           CREATE INDEX IF NOT EXISTS feedback_experience_idx
             ON objects(json_extract(canonical_json, '$.experienceRef.digest'))
             WHERE object_type = 'feedback';
-          PRAGMA user_version = 4;
+          DELETE FROM experience_fts;
         `)
+        initNoteIndex(this.#db)
+        const indexNote = noteIndexer(this.#db)
+        const revisions = this.#db.prepare("SELECT digest, canonical_json FROM objects WHERE object_type = 'experience_revision'")
+        const insert = this.#db.prepare(INSERT_EXPERIENCE_FTS)
+        for (const row of revisions.iterate() as Iterable<{ digest: string; canonical_json: string }>) {
+          const experience = JSON.parse(row.canonical_json) as ExperienceRevision
+          indexNote(experience)
+          insert.run(row.digest, ...searchableExperience(experience))
+        }
+        this.#db.exec('PRAGMA user_version = 5')
       })
     }
   }
@@ -465,10 +479,8 @@ export class LocalEvidenceStore {
       INSERT OR IGNORE INTO session_objects(session_digest, object_digest, role) VALUES (?, ?, ?)
     `)
     const deleteSearch = this.#db.prepare('DELETE FROM experience_fts WHERE digest = ?')
-    const insertSearch = this.#db.prepare(`
-      INSERT INTO experience_fts(digest, title, summary, task, recipe, cases)
-      VALUES (?, ?, ?, ?, ?, ?)
-    `)
+    const insertSearch = this.#db.prepare(INSERT_EXPERIENCE_FTS)
+    const indexNote = noteIndexer(this.#db)
 
     return this.#transaction(() => {
       if (batch.session !== undefined) {
@@ -506,10 +518,11 @@ export class LocalEvidenceStore {
         if (batch.session !== undefined) {
           linkSession.run(batch.session.sessionDigest, ref.digest, entry.role ?? ref.objectType)
         }
-        const search = searchableExperience(entry.object)
-        if (search !== undefined) {
+        if (entry.object.objectType === 'experience_revision') {
           deleteSearch.run(ref.digest)
-          insertSearch.run(ref.digest, ...[search.title, search.summary, search.task, search.recipe, search.cases].map(ftsText))
+          const experience = entry.object as unknown as ExperienceRevision
+          indexNote(experience)
+          insertSearch.run(ref.digest, ...searchableExperience(experience))
         }
         stored.push({
           digest: ref.digest,
@@ -640,6 +653,13 @@ export class LocalEvidenceStore {
     if (input.reviewerActorId.length === 0) throw new Error('reviewerActorId must not be empty')
     const updatedAt = input.updatedAt ?? new Date().toISOString()
     this.#transaction(() => {
+      if (input.state === 'approved_private') {
+        const experience = inspected.object as unknown as ExperienceRevision
+        if (this.isSupersededNote(experience)) throw new Error('A newer note revision was already approved')
+        if (input.note === RETESTED && !this.localNoteWarnings(experience).includes('local-retest-required')) {
+          throw new Error('Retest applies only to a changed strategy with an earlier adverse report')
+        }
+      }
       this.#db.prepare(`
         INSERT INTO experience_review_events(object_digest, state, reviewer_actor_id, note, updated_at)
         VALUES (?, ?, ?, ?, ?)
@@ -675,6 +695,7 @@ export class LocalEvidenceStore {
     }
   }
 
+  /** Exact-revision lookup for existing callers. For revision history use localNoteWarnings. */
   hasAdverseLocalFeedback(ref: { digest: Digest; experienceId: string; revision: number }): boolean {
     return this.#db.prepare(`
       SELECT 1 FROM objects WHERE object_type = 'feedback'
@@ -686,6 +707,18 @@ export class LocalEvidenceStore {
           OR json_extract(canonical_json, '$.outcome') = 'harmful')
       LIMIT 1
     `).get(ref.digest, ref.experienceId, ref.revision) !== undefined
+  }
+
+  latestLocalNote(strategyKey: string) {
+    return latestNote(this.#db, strategyKey)
+  }
+
+  isSupersededNote(experience: ExperienceRevision) {
+    return supersededNote(this.#db, experience)
+  }
+
+  localNoteWarnings(experience: ExperienceRevision) {
+    return noteWarnings(this.#db, experience)
   }
 
   getExperienceReview(selector: string): ExperienceReviewRecord | undefined {
@@ -734,13 +767,9 @@ export class LocalEvidenceStore {
           SELECT o.digest, o.ref_id, o.revision, o.canonical_json,
                  r.state, 0 AS score
           FROM objects o
-          JOIN (
-            SELECT ref_id, MAX(revision) AS revision
-            FROM objects WHERE object_type = 'experience_revision'
-            GROUP BY ref_id
-          ) latest ON latest.ref_id = o.ref_id AND latest.revision = o.revision
           LEFT JOIN experience_reviews r ON r.object_digest = o.digest
           WHERE o.object_type = 'experience_revision'
+            AND ${SEARCHABLE_REVISION}
             AND COALESCE(r.state, 'draft') <> 'rejected'
           ORDER BY o.stored_at DESC, o.digest LIMIT ? OFFSET ?
         `).all(limit, offset)
@@ -749,13 +778,9 @@ export class LocalEvidenceStore {
                  r.state, bm25(experience_fts) AS score
           FROM experience_fts
           JOIN objects o ON o.digest = experience_fts.digest
-          JOIN (
-            SELECT ref_id, MAX(revision) AS revision
-            FROM objects WHERE object_type = 'experience_revision'
-            GROUP BY ref_id
-          ) latest ON latest.ref_id = o.ref_id AND latest.revision = o.revision
           LEFT JOIN experience_reviews r ON r.object_digest = o.digest
           WHERE experience_fts MATCH ?
+            AND ${SEARCHABLE_REVISION}
             AND COALESCE(r.state, 'draft') <> 'rejected'
           ORDER BY ${match.prefer ? 'experience_fts.rowid IN (SELECT rowid FROM experience_fts WHERE experience_fts MATCH ?) DESC,' : ''}
                    score, o.revision DESC, o.digest LIMIT ? OFFSET ?

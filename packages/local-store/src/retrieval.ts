@@ -7,6 +7,7 @@ import {
   type SearchRequest,
 } from '@aen/protocol'
 import type { LocalEvidenceStore } from './index.js'
+import { LOCAL_NOTES } from './note-history.js'
 
 const LEVEL = { H0: 0, H1: 1, H2: 2, H3: 3, H4: 4 } as const
 const RISK = { read_only: 0, reversible_write: 1, external_write: 2, destructive: 3 } as const
@@ -47,16 +48,18 @@ function localState(store: LocalEvidenceStore) {
 }
 
 function eligible(store: LocalEvidenceStore, state: ReturnType<typeof localState>, experience: ExperienceRevision,
-  request: SearchRequest, now: Date) {
+  request: SearchRequest, now: Date, query?: string) {
+  if (store.isSupersededNote(experience)) return undefined
   if (state.revoked.has(experience.digest) || experience.evidenceRefs.some(ref => state.revoked.has(ref.digest))) return undefined
   const evidence = claimSupport(experience, digest => state.revoked.has(digest as Revocation['digest'])
     ? undefined : store.getByDigest(digest as Revocation['digest']))
   const match = evaluateCandidate(experience, {
+    ...(query && { query }),
     ...(request.context && { context: request.context }),
     ...(request.task?.taxonomy && { taskFamilies: request.task.taxonomy }),
   }, now, assessment(evidence), state.disputes.filter(c => c.claimRef.experienceRef.digest === experience.digest)
     .map(c => c.claimRef.claimId), request.policy?.minGenerality)
-  if (!match || experience.namespace !== 'local.aen.notes') return match
+  if (!match || experience.namespace !== LOCAL_NOTES) return match
 
   // Older notes included tags as families and unconditionally claimed read_only.
   // Keep them discoverable, but never treat either default as a verified match.
@@ -70,7 +73,7 @@ function eligible(store: LocalEvidenceStore, state: ReturnType<typeof localState
   if (!request.task?.taxonomy) warnings.push('family-unspecified')
   if (!declared) warnings.push('risk-unspecified')
   if (!ceiling) warnings.push('risk-ceiling-unspecified')
-  if (store.hasAdverseLocalFeedback(experience)) warnings.push('local-rollback-or-harm')
+  warnings.push(...store.localNoteWarnings(experience))
   if (!warnings.length) return match
   state.warnings.set(experience.digest, warnings)
   return { ...match, compatibility: 'unknown' as const }
@@ -112,7 +115,7 @@ function card(store: LocalEvidenceStore, candidate: MvpRankCandidate, rankingExp
       sectionTokens(section, values[section]),
     ])),
     scoreExplanation: [
-      'Local SQLite FTS match over title, summary, task, recipe, and cases.',
+      'Local index covers titles, summaries, task intents, tags, instructions and positive cases.',
       `Model × Harness compatibility: ${compatibilityValue}.`,
       `Applicable claim evidence: ${evidence}.`,
       ...warnings.map(reason => `Manual review required (${reason}).`),
@@ -160,7 +163,7 @@ export function searchLocalExperiences(
       const experience = asExperience(object)
       if (allow && !allow(experience)) continue
       if (request.policy?.visibility && !request.policy.visibility.includes(experience.governance.visibility)) continue
-      const match = eligible(store, state, experience, request, now)
+      const match = eligible(store, state, experience, request, now, request.query)
       if (!match) continue
       if (
         request.policy?.maxRiskClass !== undefined &&
@@ -217,6 +220,7 @@ export function fetchExperienceSections(
     throw new Error(`experience revision not found: ${selector}`)
   }
   const experience = asExperience(inspected.object)
+  if (store.isSupersededNote(experience)) throw new Error('This note was superseded by an approved revision')
   if (store.getExperienceReview(experience.digest)?.state === 'rejected' || expired(experience, new Date()) ||
     localState(store).revoked.has(experience.digest)) throw new Error('Experience is rejected, revoked or expired')
   return {
@@ -230,7 +234,9 @@ function projectSections(store: LocalEvidenceStore, experience: ExperienceRevisi
   for (const name of include) {
     if (!SECTION_NAMES.has(name)) throw new Error(`unsupported Experience section: ${name}`)
     if (name === 'card') {
-      sections.card = cardSection(experience)
+      const section = cardSection(experience)
+      section.safetyLabels = [...new Set([...section.safetyLabels, ...store.localNoteWarnings(experience)])]
+      sections.card = section
     } else if (name === 'evidence') {
       sections.evidence = experience.evidenceRefs.map((ref) => ({
         ref,

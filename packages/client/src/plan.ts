@@ -20,16 +20,13 @@ function tokenEstimate(card: ExperienceCard, section: string): number {
 }
 
 function ordered(cards: readonly ExperienceCard[], ordering: ExperienceContextPlan['ordering']): ExperienceCard[] {
-  return [...cards]
+  return cards
     .filter((card) => card.compatibility !== 'incompatible' && card.compatibility !== 'unknown' && !card.contestedClaimIds?.length)
     .sort((left, right) => {
-      if (ordering === 'evidence_first') {
-        const evidence = (EVIDENCE[right.maxEvidenceLevel] ?? -1) - (EVIDENCE[left.maxEvidenceLevel] ?? -1)
-        if (evidence !== 0) return evidence
-      }
       const compatibility = (COMPATIBILITY[right.compatibility] ?? -1) - (COMPATIBILITY[left.compatibility] ?? -1)
-      if (compatibility !== 0) return compatibility
-      return (EVIDENCE[right.maxEvidenceLevel] ?? -1) - (EVIDENCE[left.maxEvidenceLevel] ?? -1) || left.digest.localeCompare(right.digest)
+      const evidence = (EVIDENCE[right.maxEvidenceLevel] ?? -1) - (EVIDENCE[left.maxEvidenceLevel] ?? -1)
+      // A zero comparator keeps the retriever's ranking through the stable sort.
+      return ordering === 'evidence_first' ? evidence || compatibility : compatibility || evidence
     })
 }
 
@@ -87,6 +84,7 @@ export function createContextPlan(
     maxExperiences,
     estimatedMaxTokens: options.estimatedMaxTokens,
     ordering,
+    tieBreak: 'retrieval_order',
     neverInject: ['repro', 'artifacts'],
   }))
   return finalizeProtocolObject<ExperienceContextPlan>({

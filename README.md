@@ -290,7 +290,31 @@ node dist/aen.js reject $digest
 
 笔记的 `riskClass` 写策略中风险最高的一步。Codex 检索时，同名参数表示本次允许的风险上限。超限的笔记不返回。没有明确声明风险的旧笔记按 `unknown` 展示。能力名由调用方提供，只用于匹配。实际权限由宿主检查，停止条件仍需人工或 Agent 对照任务判断。操作者也可用 `node dist/aen.js search 超时 --capabilities status.read` 检查草稿。
 
-**升级提醒**　首次打开旧版 v3 SQLite 库时，会升级到 v4 并重建检索索引。原始对象、摘要和审批保持不变。旧客户端无法打开 v4 库，升级前请关闭相关进程并备份本地库。
+写笔记时，`requiredCapabilities` 填实际需要的能力。确认不需要任何能力时填 `[]`。漏填会标记 `capabilities-unspecified` 并保留给人工复核。旧笔记里空数组的来源无法确认时也按未知处理。
+
+### 怎样避免推荐错误的经验
+
+- 只在停止条件、反例或失败描述里出现的词不会触发本地推荐。例如笔记写着“网络超时，不适用于内存泄漏”，只搜“内存泄漏”时不会推荐它。检索“网络超时”时仍会展示完整限制条件。
+- 本地与 Hub 在召回后过滤与明确排除条件整句相同的查询。判断依据是结构化字段和规范化后的文本匹配，无法识别正文中所有隐含否定。
+- SDK 生成 Context Plan 时，同等兼容性和证据等级按检索顺序选取。未知、有争议或放不下必要反例的卡片仍会被跳过。
+
+### 修改和复测本地经验
+
+只改标题或标签会产生同一经验的下一修订，保留历史回滚或有害反馈。自动关联时要求任务族、策略、停止条件、风险和能力集合一致。实质修改时请通过 CLI 的 `--supersedes` 或 `experience_draft` 的 `supersedes` 字段明确给出当前最新修订摘要。系统不会根据文本相似度猜测跨策略关系。
+
+```powershell
+# 从 list 复制最新摘要，编辑本地副本后创建待审修订
+node dist/aen.js list
+$next = (node dist/aen.js draft updated.json --supersedes $digest | ConvertFrom-Json).digest
+node dist/aen.js show $next
+node dist/aen.js approve $next
+```
+
+新版获批前，Codex 继续使用此前获批的版本。批准新版后，旧版停止推荐和资源读取，历史仍可通过 CLI 查看。撤回新版不会恢复旧版。
+
+同策略的回滚告警不能靠重新批准、改标题或改标签解除。若关联的策略或适用条件确有变更，`list` 可能显示 `local-retest-required`。操作者实际复测通过后可用 `node dist/aen.js approve $next --retested` 确认。该标记仅记录本地人工确认，不运行测试，也不提高 H0 证据等级。新反馈仍会触发复核。
+
+**升级提醒**　首次打开 v3 或 v4 SQLite 库时会自动升级至 v5，重建检索索引和策略关联索引。原始对象、摘要和审批记录保持不变。旧客户端无法打开 v5 库，升级前请关闭相关进程并备份本地库。
 
 ## 测试与评测
 
