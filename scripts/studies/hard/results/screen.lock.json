@@ -1,0 +1,27 @@
+{
+  "phase": "screen",
+  "types": [
+    "ledger",
+    "dispatch",
+    "trace"
+  ],
+  "arms": [
+    "A"
+  ],
+  "config": {
+    "model": "gpt-6.3-astra",
+    "effort": "low",
+    "maxCommands": 2,
+    "timeoutMs": 150000,
+    "concurrency": 5,
+    "seed": "aen-hard-01",
+    "minFailures": 2,
+    "screenSize": 4
+  },
+  "agent": "3d780527d0106a85005c19ea9e020accbcc4170e4f6bffb32aba6e2eca9efe1b",
+  "tasks": "3128690f67fbf7d35d8312ff4cb18d5fca31d3137fb2c0450c43da44b6a97db6",
+  "views": "19c9833f10c69f2b93f4aa739db9743df2ef456ab41c541d53868d485dd17c64",
+  "builds": [],
+  "cli": "codex-cli 0.180.0-alpha.5.1",
+  "script": "847f6a0df40fa7b8033a3a75e096d25bed4bb0454742ae877e881f49a4af1cb5"
+}

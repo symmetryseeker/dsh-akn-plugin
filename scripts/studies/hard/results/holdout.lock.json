@@ -1,0 +1,35 @@
+{
+  "phase": "holdout",
+  "types": [
+    "releases",
+    "archive"
+  ],
+  "arms": [
+    "A",
+    "R",
+    "B",
+    "C",
+    "G",
+    "X",
+    "Y"
+  ],
+  "config": {
+    "model": "gpt-6.3-astra",
+    "effort": "low",
+    "maxCommands": 2,
+    "timeoutMs": 150000,
+    "concurrency": 5,
+    "seed": "aen-hard-01",
+    "minFailures": 2,
+    "screenSize": 4
+  },
+  "agent": "3d780527d0106a85005c19ea9e020accbcc4170e4f6bffb32aba6e2eca9efe1b",
+  "tasks": "27d610354044ce35a19f2b05b928f1b3cc45abf5483e5a2e3e0cf8b9cd55e917",
+  "views": "a5a47ee686200c39bbd20d1c3e9ca25cac420c16de92995a27e055ee9514af9e",
+  "builds": [
+    "52c49a594a5e54bd9a4766a2ac22033eed11c0c8035f7d660dca92e2648ff6be",
+    "4924456ddccc77d8f08cb55e25805866941b6593dbaa6a45a42d011664fd2f5a"
+  ],
+  "cli": "codex-cli 0.180.0-alpha.5.1",
+  "script": "000065268a7f07dea9355e9f4f99ef863b4718accdd0483a682524025d795964"
+}
