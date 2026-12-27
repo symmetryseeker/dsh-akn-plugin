@@ -1,0 +1,1238 @@
+{
+  "trace": "f3d9d4761183d6e4a2e5282bdc7d3159b063b8bfa5bc9c8054ce2870dbe1b98b",
+  "results": {
+    "next": {
+      "byNode": {
+        "MQ": {
+          "local": {
+            "tasks": 400,
+            "before": 218,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 0,
+            "checks": 0,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 218,
+            "accuracy": 0.545,
+            "U": 0,
+            "V": 0
+          },
+          "blind": {
+            "tasks": 400,
+            "before": 218,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 400,
+            "checks": 0,
+            "swaps": 400,
+            "gains": 71,
+            "losses": 17,
+            "correct": 272,
+            "accuracy": 0.68,
+            "U": 45.5,
+            "V": 41.5
+          },
+          "private": {
+            "tasks": 400,
+            "before": 218,
+            "proposed": 378,
+            "confirmed": 369,
+            "queries": 295,
+            "checks": 1042,
+            "swaps": 1,
+            "gains": 0,
+            "losses": 0,
+            "correct": 218,
+            "accuracy": 0.545,
+            "U": 0,
+            "V": -3.992
+          },
+          "shared": {
+            "tasks": 400,
+            "before": 218,
+            "proposed": 389,
+            "confirmed": 384,
+            "queries": 325,
+            "checks": 1098,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 218,
+            "accuracy": 0.545,
+            "U": 0,
+            "V": -4.348
+          },
+          "matched": {
+            "tasks": 400,
+            "before": 218,
+            "proposed": 389,
+            "confirmed": 384,
+            "queries": 325,
+            "checks": 1098,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 218,
+            "accuracy": 0.545,
+            "U": 0,
+            "V": -4.348
+          }
+        },
+        "OQ": {
+          "local": {
+            "tasks": 400,
+            "before": 272,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 0,
+            "checks": 0,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 272,
+            "accuracy": 0.68,
+            "U": 0,
+            "V": 0
+          },
+          "blind": {
+            "tasks": 400,
+            "before": 272,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 400,
+            "checks": 0,
+            "swaps": 400,
+            "gains": 17,
+            "losses": 71,
+            "correct": 218,
+            "accuracy": 0.545,
+            "U": -89.5,
+            "V": -93.5
+          },
+          "private": {
+            "tasks": 400,
+            "before": 272,
+            "proposed": 388,
+            "confirmed": 382,
+            "queries": 336,
+            "checks": 1106,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 272,
+            "accuracy": 0.68,
+            "U": 0,
+            "V": -4.466
+          },
+          "shared": {
+            "tasks": 400,
+            "before": 272,
+            "proposed": 389,
+            "confirmed": 384,
+            "queries": 337,
+            "checks": 1110,
+            "swaps": 1,
+            "gains": 0,
+            "losses": 0,
+            "correct": 272,
+            "accuracy": 0.68,
+            "U": 0,
+            "V": -4.48
+          },
+          "matched": {
+            "tasks": 400,
+            "before": 272,
+            "proposed": 389,
+            "confirmed": 384,
+            "queries": 337,
+            "checks": 1110,
+            "swaps": 1,
+            "gains": 0.048780488,
+            "losses": 0.12195122,
+            "correct": 271.926829268,
+            "accuracy": 0.679817073,
+            "U": -0.134146341,
+            "V": -4.614146341
+          }
+        },
+        "MC": {
+          "local": {
+            "tasks": 400,
+            "before": 257,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 0,
+            "checks": 0,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 257,
+            "accuracy": 0.6425,
+            "U": 0,
+            "V": 0
+          },
+          "blind": {
+            "tasks": 400,
+            "before": 257,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 400,
+            "checks": 0,
+            "swaps": 400,
+            "gains": 40,
+            "losses": 19,
+            "correct": 278,
+            "accuracy": 0.695,
+            "U": 11.5,
+            "V": 7.5
+          },
+          "private": {
+            "tasks": 400,
+            "before": 257,
+            "proposed": 386,
+            "confirmed": 379,
+            "queries": 304,
+            "checks": 1069,
+            "swaps": 1,
+            "gains": 0,
+            "losses": 0,
+            "correct": 257,
+            "accuracy": 0.6425,
+            "U": 0,
+            "V": -4.109
+          },
+          "shared": {
+            "tasks": 400,
+            "before": 257,
+            "proposed": 389,
+            "confirmed": 384,
+            "queries": 334,
+            "checks": 1107,
+            "swaps": 2,
+            "gains": 0,
+            "losses": 0,
+            "correct": 257,
+            "accuracy": 0.6425,
+            "U": 0,
+            "V": -4.447
+          },
+          "matched": {
+            "tasks": 400,
+            "before": 257,
+            "proposed": 389,
+            "confirmed": 384,
+            "queries": 334,
+            "checks": 1107,
+            "swaps": 2,
+            "gains": 0.182988111,
+            "losses": 0.078931242,
+            "correct": 257.10405687,
+            "accuracy": 0.642760142,
+            "U": 0.064591249,
+            "V": -4.382408751
+          }
+        },
+        "OC": {
+          "local": {
+            "tasks": 400,
+            "before": 278,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 0,
+            "checks": 0,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 278,
+            "accuracy": 0.695,
+            "U": 0,
+            "V": 0
+          },
+          "blind": {
+            "tasks": 400,
+            "before": 278,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 400,
+            "checks": 0,
+            "swaps": 400,
+            "gains": 19,
+            "losses": 40,
+            "correct": 257,
+            "accuracy": 0.6425,
+            "U": -41,
+            "V": -45
+          },
+          "private": {
+            "tasks": 400,
+            "before": 278,
+            "proposed": 388,
+            "confirmed": 382,
+            "queries": 334,
+            "checks": 1104,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 278,
+            "accuracy": 0.695,
+            "U": 0,
+            "V": -4.444
+          },
+          "shared": {
+            "tasks": 400,
+            "before": 278,
+            "proposed": 389,
+            "confirmed": 384,
+            "queries": 335,
+            "checks": 1108,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 278,
+            "accuracy": 0.695,
+            "U": 0,
+            "V": -4.458
+          },
+          "matched": {
+            "tasks": 400,
+            "before": 278,
+            "proposed": 389,
+            "confirmed": 384,
+            "queries": 335,
+            "checks": 1108,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 278,
+            "accuracy": 0.695,
+            "U": 0,
+            "V": -4.458
+          }
+        }
+      },
+      "effects": {
+        "MQ": {
+          "V": -0.356,
+          "U": 0,
+          "otherFile": 143,
+          "differentQuery": 50,
+          "sharedOnly": 0,
+          "privateOnly": 1
+        },
+        "OQ": {
+          "V": -0.014,
+          "U": 0,
+          "otherFile": 31,
+          "differentQuery": 9,
+          "sharedOnly": 1,
+          "privateOnly": 0
+        },
+        "MC": {
+          "V": -0.338,
+          "U": 0,
+          "otherFile": 90,
+          "differentQuery": 42,
+          "sharedOnly": 1,
+          "privateOnly": 0
+        },
+        "OC": {
+          "V": -0.014,
+          "U": 0,
+          "otherFile": 39,
+          "differentQuery": 9,
+          "sharedOnly": 0,
+          "privateOnly": 0
+        }
+      },
+      "total": -0.722,
+      "groups": {
+        "astropy/astropy": {
+          "tasks": 16,
+          "V": 0,
+          "without": -0.722
+        },
+        "django/django": {
+          "tasks": 199,
+          "V": 0.011,
+          "without": -0.733
+        },
+        "matplotlib/matplotlib": {
+          "tasks": 33,
+          "V": 0,
+          "without": -0.722
+        },
+        "mwaskom/seaborn": {
+          "tasks": 2,
+          "V": -0.026,
+          "without": -0.696
+        },
+        "pallets/flask": {
+          "tasks": 1,
+          "V": 0,
+          "without": -0.722
+        },
+        "psf/requests": {
+          "tasks": 2,
+          "V": 0.009,
+          "without": -0.731
+        },
+        "pydata/xarray": {
+          "tasks": 21,
+          "V": -0.002,
+          "without": -0.72
+        },
+        "pylint-dev/pylint": {
+          "tasks": 10,
+          "V": -0.043,
+          "without": -0.679
+        },
+        "pytest-dev/pytest": {
+          "tasks": 18,
+          "V": -0.022,
+          "without": -0.7
+        },
+        "scikit-learn/scikit-learn": {
+          "tasks": 13,
+          "V": -0.036,
+          "without": -0.686
+        },
+        "sphinx-doc/sphinx": {
+          "tasks": 44,
+          "V": -0.644,
+          "without": -0.078
+        },
+        "sympy/sympy": {
+          "tasks": 41,
+          "V": 0.031,
+          "without": -0.753
+        }
+      },
+      "worst": -0.753,
+      "pass": false
+    },
+    "lag21": {
+      "byNode": {
+        "MQ": {
+          "local": {
+            "tasks": 400,
+            "before": 218,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 0,
+            "checks": 0,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 218,
+            "accuracy": 0.545,
+            "U": 0,
+            "V": 0
+          },
+          "blind": {
+            "tasks": 400,
+            "before": 218,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 400,
+            "checks": 0,
+            "swaps": 400,
+            "gains": 71,
+            "losses": 17,
+            "correct": 272,
+            "accuracy": 0.68,
+            "U": 45.5,
+            "V": 41.5
+          },
+          "private": {
+            "tasks": 400,
+            "before": 218,
+            "proposed": 369,
+            "confirmed": 360,
+            "queries": 291,
+            "checks": 1020,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 218,
+            "accuracy": 0.545,
+            "U": 0,
+            "V": -3.93
+          },
+          "shared": {
+            "tasks": 400,
+            "before": 218,
+            "proposed": 381,
+            "confirmed": 374,
+            "queries": 318,
+            "checks": 1073,
+            "swaps": 1,
+            "gains": 0,
+            "losses": 0,
+            "correct": 218,
+            "accuracy": 0.545,
+            "U": 0,
+            "V": -4.253
+          },
+          "matched": {
+            "tasks": 400,
+            "before": 218,
+            "proposed": 381,
+            "confirmed": 374,
+            "queries": 318,
+            "checks": 1073,
+            "swaps": 1,
+            "gains": 0.095238095,
+            "losses": 0.047619048,
+            "correct": 218.047619048,
+            "accuracy": 0.545119048,
+            "U": 0.023809524,
+            "V": -4.229190476
+          }
+        },
+        "OQ": {
+          "local": {
+            "tasks": 400,
+            "before": 272,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 0,
+            "checks": 0,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 272,
+            "accuracy": 0.68,
+            "U": 0,
+            "V": 0
+          },
+          "blind": {
+            "tasks": 400,
+            "before": 272,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 400,
+            "checks": 0,
+            "swaps": 400,
+            "gains": 17,
+            "losses": 71,
+            "correct": 218,
+            "accuracy": 0.545,
+            "U": -89.5,
+            "V": -93.5
+          },
+          "private": {
+            "tasks": 400,
+            "before": 272,
+            "proposed": 380,
+            "confirmed": 373,
+            "queries": 329,
+            "checks": 1082,
+            "swaps": 1,
+            "gains": 0,
+            "losses": 1,
+            "correct": 271,
+            "accuracy": 0.6775,
+            "U": -1.5,
+            "V": -5.872
+          },
+          "shared": {
+            "tasks": 400,
+            "before": 272,
+            "proposed": 381,
+            "confirmed": 374,
+            "queries": 330,
+            "checks": 1085,
+            "swaps": 2,
+            "gains": 0,
+            "losses": 1,
+            "correct": 271,
+            "accuracy": 0.6775,
+            "U": -1.5,
+            "V": -5.885
+          },
+          "matched": {
+            "tasks": 400,
+            "before": 272,
+            "proposed": 381,
+            "confirmed": 374,
+            "queries": 330,
+            "checks": 1085,
+            "swaps": 2,
+            "gains": 0.094235033,
+            "losses": 0.485587583,
+            "correct": 271.60864745,
+            "accuracy": 0.679021619,
+            "U": -0.634146341,
+            "V": -5.019146341
+          }
+        },
+        "MC": {
+          "local": {
+            "tasks": 400,
+            "before": 257,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 0,
+            "checks": 0,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 257,
+            "accuracy": 0.6425,
+            "U": 0,
+            "V": 0
+          },
+          "blind": {
+            "tasks": 400,
+            "before": 257,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 400,
+            "checks": 0,
+            "swaps": 400,
+            "gains": 40,
+            "losses": 19,
+            "correct": 278,
+            "accuracy": 0.695,
+            "U": 11.5,
+            "V": 7.5
+          },
+          "private": {
+            "tasks": 400,
+            "before": 257,
+            "proposed": 379,
+            "confirmed": 370,
+            "queries": 298,
+            "checks": 1047,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 257,
+            "accuracy": 0.6425,
+            "U": 0,
+            "V": -4.027
+          },
+          "shared": {
+            "tasks": 400,
+            "before": 257,
+            "proposed": 381,
+            "confirmed": 374,
+            "queries": 326,
+            "checks": 1081,
+            "swaps": 2,
+            "gains": 0,
+            "losses": 0,
+            "correct": 257,
+            "accuracy": 0.6425,
+            "U": 0,
+            "V": -4.341
+          },
+          "matched": {
+            "tasks": 400,
+            "before": 257,
+            "proposed": 381,
+            "confirmed": 374,
+            "queries": 326,
+            "checks": 1081,
+            "swaps": 2,
+            "gains": 0.182988111,
+            "losses": 0.078931242,
+            "correct": 257.10405687,
+            "accuracy": 0.642760142,
+            "U": 0.064591249,
+            "V": -4.276408751
+          }
+        },
+        "OC": {
+          "local": {
+            "tasks": 400,
+            "before": 278,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 0,
+            "checks": 0,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 278,
+            "accuracy": 0.695,
+            "U": 0,
+            "V": 0
+          },
+          "blind": {
+            "tasks": 400,
+            "before": 278,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 400,
+            "checks": 0,
+            "swaps": 400,
+            "gains": 19,
+            "losses": 40,
+            "correct": 257,
+            "accuracy": 0.6425,
+            "U": -41,
+            "V": -45
+          },
+          "private": {
+            "tasks": 400,
+            "before": 278,
+            "proposed": 380,
+            "confirmed": 373,
+            "queries": 326,
+            "checks": 1079,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 278,
+            "accuracy": 0.695,
+            "U": 0,
+            "V": -4.339
+          },
+          "shared": {
+            "tasks": 400,
+            "before": 278,
+            "proposed": 381,
+            "confirmed": 374,
+            "queries": 327,
+            "checks": 1082,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 278,
+            "accuracy": 0.695,
+            "U": 0,
+            "V": -4.352
+          },
+          "matched": {
+            "tasks": 400,
+            "before": 278,
+            "proposed": 381,
+            "confirmed": 374,
+            "queries": 327,
+            "checks": 1082,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 278,
+            "accuracy": 0.695,
+            "U": 0,
+            "V": -4.352
+          }
+        }
+      },
+      "effects": {
+        "MQ": {
+          "V": -0.323,
+          "U": 0,
+          "otherFile": 141,
+          "differentQuery": 43,
+          "sharedOnly": 1,
+          "privateOnly": 0
+        },
+        "OQ": {
+          "V": -0.013,
+          "U": 0,
+          "otherFile": 23,
+          "differentQuery": 5,
+          "sharedOnly": 1,
+          "privateOnly": 0
+        },
+        "MC": {
+          "V": -0.314,
+          "U": 0,
+          "otherFile": 85,
+          "differentQuery": 38,
+          "sharedOnly": 2,
+          "privateOnly": 0
+        },
+        "OC": {
+          "V": -0.013,
+          "U": 0,
+          "otherFile": 37,
+          "differentQuery": 7,
+          "sharedOnly": 0,
+          "privateOnly": 0
+        }
+      },
+      "total": -0.663,
+      "groups": {
+        "astropy/astropy": {
+          "tasks": 16,
+          "V": 0,
+          "without": -0.663
+        },
+        "django/django": {
+          "tasks": 199,
+          "V": -0.055,
+          "without": -0.608
+        },
+        "matplotlib/matplotlib": {
+          "tasks": 33,
+          "V": 0,
+          "without": -0.663
+        },
+        "mwaskom/seaborn": {
+          "tasks": 2,
+          "V": 0,
+          "without": -0.663
+        },
+        "pallets/flask": {
+          "tasks": 1,
+          "V": 0,
+          "without": -0.663
+        },
+        "psf/requests": {
+          "tasks": 2,
+          "V": 0.009,
+          "without": -0.672
+        },
+        "pydata/xarray": {
+          "tasks": 21,
+          "V": 0.016,
+          "without": -0.679
+        },
+        "pylint-dev/pylint": {
+          "tasks": 10,
+          "V": -0.065,
+          "without": -0.598
+        },
+        "pytest-dev/pytest": {
+          "tasks": 18,
+          "V": -0.022,
+          "without": -0.641
+        },
+        "scikit-learn/scikit-learn": {
+          "tasks": 13,
+          "V": 0.012,
+          "without": -0.675
+        },
+        "sphinx-doc/sphinx": {
+          "tasks": 44,
+          "V": -0.589,
+          "without": -0.074
+        },
+        "sympy/sympy": {
+          "tasks": 41,
+          "V": 0.031,
+          "without": -0.694
+        }
+      },
+      "worst": -0.694,
+      "pass": false
+    },
+    "frozen": {
+      "byNode": {
+        "MQ": {
+          "local": {
+            "tasks": 400,
+            "before": 218,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 0,
+            "checks": 0,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 218,
+            "accuracy": 0.545,
+            "U": 0,
+            "V": 0
+          },
+          "blind": {
+            "tasks": 400,
+            "before": 218,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 400,
+            "checks": 0,
+            "swaps": 400,
+            "gains": 71,
+            "losses": 17,
+            "correct": 272,
+            "accuracy": 0.68,
+            "U": 45.5,
+            "V": 41.5
+          },
+          "private": {
+            "tasks": 400,
+            "before": 218,
+            "proposed": 319,
+            "confirmed": 314,
+            "queries": 274,
+            "checks": 907,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 218,
+            "accuracy": 0.545,
+            "U": 0,
+            "V": -3.647
+          },
+          "shared": {
+            "tasks": 400,
+            "before": 218,
+            "proposed": 341,
+            "confirmed": 334,
+            "queries": 290,
+            "checks": 965,
+            "swaps": 3,
+            "gains": 0,
+            "losses": 1,
+            "correct": 217,
+            "accuracy": 0.5425,
+            "U": -1.5,
+            "V": -5.365
+          },
+          "matched": {
+            "tasks": 400,
+            "before": 218,
+            "proposed": 341,
+            "confirmed": 334,
+            "queries": 290,
+            "checks": 965,
+            "swaps": 3,
+            "gains": 0.361330462,
+            "losses": 0.1354391,
+            "correct": 218.225891362,
+            "accuracy": 0.545564728,
+            "U": 0.158171811,
+            "V": -3.706828189
+          }
+        },
+        "OQ": {
+          "local": {
+            "tasks": 400,
+            "before": 272,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 0,
+            "checks": 0,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 272,
+            "accuracy": 0.68,
+            "U": 0,
+            "V": 0
+          },
+          "blind": {
+            "tasks": 400,
+            "before": 272,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 400,
+            "checks": 0,
+            "swaps": 400,
+            "gains": 17,
+            "losses": 71,
+            "correct": 218,
+            "accuracy": 0.545,
+            "U": -89.5,
+            "V": -93.5
+          },
+          "private": {
+            "tasks": 400,
+            "before": 272,
+            "proposed": 341,
+            "confirmed": 334,
+            "queries": 297,
+            "checks": 972,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 272,
+            "accuracy": 0.68,
+            "U": 0,
+            "V": -3.942
+          },
+          "shared": {
+            "tasks": 400,
+            "before": 272,
+            "proposed": 341,
+            "confirmed": 334,
+            "queries": 296,
+            "checks": 971,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 272,
+            "accuracy": 0.68,
+            "U": 0,
+            "V": -3.931
+          },
+          "matched": {
+            "tasks": 400,
+            "before": 272,
+            "proposed": 341,
+            "confirmed": 334,
+            "queries": 296,
+            "checks": 971,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 272,
+            "accuracy": 0.68,
+            "U": 0,
+            "V": -3.931
+          }
+        },
+        "MC": {
+          "local": {
+            "tasks": 400,
+            "before": 257,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 0,
+            "checks": 0,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 257,
+            "accuracy": 0.6425,
+            "U": 0,
+            "V": 0
+          },
+          "blind": {
+            "tasks": 400,
+            "before": 257,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 400,
+            "checks": 0,
+            "swaps": 400,
+            "gains": 40,
+            "losses": 19,
+            "correct": 278,
+            "accuracy": 0.695,
+            "U": 11.5,
+            "V": 7.5
+          },
+          "private": {
+            "tasks": 400,
+            "before": 257,
+            "proposed": 341,
+            "confirmed": 334,
+            "queries": 295,
+            "checks": 970,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 257,
+            "accuracy": 0.6425,
+            "U": 0,
+            "V": -3.92
+          },
+          "shared": {
+            "tasks": 400,
+            "before": 257,
+            "proposed": 341,
+            "confirmed": 334,
+            "queries": 292,
+            "checks": 967,
+            "swaps": 1,
+            "gains": 0,
+            "losses": 0,
+            "correct": 257,
+            "accuracy": 0.6425,
+            "U": 0,
+            "V": -3.887
+          },
+          "matched": {
+            "tasks": 400,
+            "before": 257,
+            "proposed": 341,
+            "confirmed": 334,
+            "queries": 292,
+            "checks": 967,
+            "swaps": 1,
+            "gains": 0.085427136,
+            "losses": 0.030150754,
+            "correct": 257.055276382,
+            "accuracy": 0.642638191,
+            "U": 0.040201005,
+            "V": -3.846798995
+          }
+        },
+        "OC": {
+          "local": {
+            "tasks": 400,
+            "before": 278,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 0,
+            "checks": 0,
+            "swaps": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 278,
+            "accuracy": 0.695,
+            "U": 0,
+            "V": 0
+          },
+          "blind": {
+            "tasks": 400,
+            "before": 278,
+            "proposed": 0,
+            "confirmed": 0,
+            "queries": 400,
+            "checks": 0,
+            "swaps": 400,
+            "gains": 19,
+            "losses": 40,
+            "correct": 257,
+            "accuracy": 0.6425,
+            "U": -41,
+            "V": -45
+          },
+          "private": {
+            "tasks": 400,
+            "before": 278,
+            "proposed": 339,
+            "confirmed": 332,
+            "queries": 294,
+            "checks": 965,
+            "swaps": 2,
+            "gains": 2,
+            "losses": 0,
+            "correct": 280,
+            "accuracy": 0.7,
+            "U": 2,
+            "V": -1.905
+          },
+          "shared": {
+            "tasks": 400,
+            "before": 278,
+            "proposed": 341,
+            "confirmed": 334,
+            "queries": 295,
+            "checks": 970,
+            "swaps": 2,
+            "gains": 2,
+            "losses": 0,
+            "correct": 280,
+            "accuracy": 0.7,
+            "U": 2,
+            "V": -1.92
+          },
+          "matched": {
+            "tasks": 400,
+            "before": 278,
+            "proposed": 341,
+            "confirmed": 334,
+            "queries": 295,
+            "checks": 970,
+            "swaps": 2,
+            "gains": 0.077769801,
+            "losses": 0.180665231,
+            "correct": 277.89710457,
+            "accuracy": 0.694742761,
+            "U": -0.193228045,
+            "V": -4.113228045
+          }
+        }
+      },
+      "effects": {
+        "MQ": {
+          "V": -1.718,
+          "U": -1.5,
+          "otherFile": 92,
+          "differentQuery": 24,
+          "sharedOnly": 3,
+          "privateOnly": 0
+        },
+        "OQ": {
+          "V": 0.011,
+          "U": 0,
+          "otherFile": 12,
+          "differentQuery": 1,
+          "sharedOnly": 0,
+          "privateOnly": 0
+        },
+        "MC": {
+          "V": 0.033,
+          "U": 0,
+          "otherFile": 41,
+          "differentQuery": 5,
+          "sharedOnly": 1,
+          "privateOnly": 0
+        },
+        "OC": {
+          "V": -0.015,
+          "U": 0,
+          "otherFile": 18,
+          "differentQuery": 3,
+          "sharedOnly": 0,
+          "privateOnly": 0
+        }
+      },
+      "total": -1.689,
+      "groups": {
+        "astropy/astropy": {
+          "tasks": 16,
+          "V": 0,
+          "without": -1.689
+        },
+        "django/django": {
+          "tasks": 199,
+          "V": 0.033,
+          "without": -1.722
+        },
+        "matplotlib/matplotlib": {
+          "tasks": 33,
+          "V": 0,
+          "without": -1.689
+        },
+        "mwaskom/seaborn": {
+          "tasks": 2,
+          "V": 0,
+          "without": -1.689
+        },
+        "pallets/flask": {
+          "tasks": 1,
+          "V": 0,
+          "without": -1.689
+        },
+        "psf/requests": {
+          "tasks": 2,
+          "V": -0.004,
+          "without": -1.685
+        },
+        "pydata/xarray": {
+          "tasks": 21,
+          "V": -1.751,
+          "without": 0.062
+        },
+        "pylint-dev/pylint": {
+          "tasks": 10,
+          "V": 0,
+          "without": -1.689
+        },
+        "pytest-dev/pytest": {
+          "tasks": 18,
+          "V": 0,
+          "without": -1.689
+        },
+        "scikit-learn/scikit-learn": {
+          "tasks": 13,
+          "V": 0.024,
+          "without": -1.713
+        },
+        "sphinx-doc/sphinx": {
+          "tasks": 44,
+          "V": 0,
+          "without": -1.689
+        },
+        "sympy/sympy": {
+          "tasks": 41,
+          "V": 0.009,
+          "without": -1.698
+        }
+      },
+      "worst": -1.722,
+      "pass": false
+    }
+  }
+}
