@@ -48,6 +48,9 @@ jobs:
       - run: node scripts/studies/audit/diagnose.mjs
       - run: node scripts/studies/controls/replay.mjs
       - run: python3 -B scripts/studies/controls/audit.py
+      - run: node scripts/studies/receiver/replay.mjs
+      - run: python3 -B scripts/studies/receiver/audit.py
+      - run: node scripts/studies/receiver/robustness.mjs
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

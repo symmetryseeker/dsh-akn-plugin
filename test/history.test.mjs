@@ -1,4 +1,5 @@
 import {test} from 'node:test'
+import {inspectCandidate,reviewCandidate,transferScore} from '../packages/client/src/receiver.ts'
 import {estimateAuditTotal,deliveredPeriods} from '../packages/client/src/audit.ts'
 import assert from 'node:assert/strict'
 import {createEpisodeIndex,compareHits} from '../packages/client/src/history.ts'
@@ -25,6 +26,30 @@ test('reordered, tied and late deliveries obey the as-of boundary',()=>{
   assert.deepEqual(deliveredPeriods(times,2,'ttl'),[1])
   for(const args of [[[0],1,'recent'],[[2],2,'bad'],[[2],1,'prefix',0]])
     assert.throws(()=>deliveredPeriods(...args))
+})
+
+test('receiver consults a peer only on confirmed local failure',()=>{
+  const unexpected=()=>assert.fail('no peer access expected')
+  for(const own of ['unknown','pass'])
+    assert.deepEqual(reviewCandidate(own,unexpected),{requested:false,replace:false})
+  for(const remote of ['unknown','pass','fail'])
+    assert.deepEqual(reviewCandidate('fail',()=>remote),{requested:true,replace:remote==='pass'})
+  assert.equal(inspectCandidate(null,['fail']),'unknown')
+  assert.equal(inspectCandidate(false,[]),'fail')
+  assert.equal(inspectCandidate(true,[]),'unknown')
+  assert.equal(inspectCandidate(true,['pass','unknown']),'unknown')
+  assert.equal(inspectCandidate(true,['pass','fail','unknown']),'fail')
+  assert.equal(inspectCandidate(true,['pass','pass']),'pass')
+})
+
+test('a sparse group uses only a consistent, finite paired history',()=>{
+  const none={total:0,gains:0,losses:0},all={total:10,gains:4,losses:2}
+  assert.equal(transferScore(none,all,10,1.5),.1)
+  assert.equal(transferScore({total:2,gains:1,losses:1},all,10,1.5),.5/12)
+  for(const group of [{...all,total:11},{...all,gains:6},{...all,total:4},{...none,total:-1}])
+    assert.throws(()=>transferScore(group,all,10,1.5))
+  assert.throws(()=>transferScore(none,none,10,1.5))
+  assert.throws(()=>transferScore(none,all,Infinity,1.5))
 })
 
 const rows=[

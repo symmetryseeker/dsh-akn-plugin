@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="572" viewBox="0 0 1140 572" role="img" aria-labelledby="t d">
+<title id="t">接收方验收有收益，按仓库历史选邻未超过随机</title>
+<desc id="d">在 SWE-bench Verified 执行记录中，验收对本地的四向净增合计 40.01 分，历史选邻对相同验收的随机同伴合计少 3.17 分。</desc>
+<rect width="1140" height="572" fill="#f7fafd" rx="20"/>
+<g font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="32" y="49" font-size="30" fill="#102e47" font-weight="700" text-anchor="start">验收能减少误改，历史能帮我们选对同伴吗？</text>
+<text x="33" y="85" font-size="18" fill="#496379" font-weight="400" text-anchor="start">SWE-bench Verified  /  500 个问题  /  4 份公开提交的执行记录回放  /  两项比较共用同一批题</text>
+<rect x="23" y="110" width="1094" height="73" fill="#e9f0f6" rx="10"/>
+<text x="41" y="141" font-size="19" fill="#102e47" font-weight="650" text-anchor="start">本地接收方</text>
+<text x="41" y="168" font-size="16" fill="#496379" font-weight="400" text-anchor="start">宿主与模型</text>
+<text x="423" y="141" font-size="19" fill="#102e47" font-weight="650" text-anchor="start">25   验收 − 仅本地</text>
+<text x="423" y="168" font-size="16" fill="#496379" font-weight="400" text-anchor="start">同模型跨宿主  ·  500 题</text>
+<text x="759" y="141" font-size="19" fill="#102e47" font-weight="650" text-anchor="start">26   历史选邻 − 随机同伴</text>
+<text x="759" y="168" font-size="16" fill="#496379" font-weight="400" text-anchor="start">相同验收  ·  100 题历史，400 题评测</text>
+<text x="42" y="222" font-size="18" fill="#102e47" font-weight="600" text-anchor="start">mini-SWE-agent</text>
+<text x="224" y="222" font-size="18" fill="#496379" font-weight="400" text-anchor="start">Qwen3-Coder</text>
+<rect x="34" y="241" width="1071" height="1" fill="#d4e0e9" rx="0"/>
+<rect x="426" y="209" width="187.5974" height="14" fill="#007257" rx="3"/>
+<text x="711" y="222" font-size="18" fill="#007257" font-weight="650" text-anchor="end">+25.351</text>
+<rect x="801.333333351" y="209" width="123.66666664900004" height="14" fill="#b13b26" rx="3"/>
+<text x="1089" y="222" font-size="18" fill="#b13b26" font-weight="650" text-anchor="end">−2.33</text>
+<text x="42" y="272" font-size="18" fill="#102e47" font-weight="600" text-anchor="start">OpenHands</text>
+<text x="224" y="272" font-size="18" fill="#496379" font-weight="400" text-anchor="start">Qwen3-Coder</text>
+<rect x="34" y="291" width="1071" height="1" fill="#d4e0e9" rx="0"/>
+<rect x="426" y="259" width="0.14800000000002456" height="14" fill="#007257" rx="3"/>
+<text x="711" y="272" font-size="18" fill="#007257" font-weight="650" text-anchor="end">+0.020</text>
+<rect x="907.333333351" y="259" width="17.666666649000035" height="14" fill="#b13b26" rx="3"/>
+<text x="1089" y="272" font-size="18" fill="#b13b26" font-weight="650" text-anchor="end">−0.33</text>
+<text x="42" y="322" font-size="18" fill="#102e47" font-weight="600" text-anchor="start">mini-SWE-agent</text>
+<text x="224" y="322" font-size="18" fill="#496379" font-weight="400" text-anchor="start">Sonnet 4</text>
+<rect x="34" y="341" width="1071" height="1" fill="#d4e0e9" rx="0"/>
+<rect x="426" y="309" width="71.9502" height="14" fill="#007257" rx="3"/>
+<text x="711" y="322" font-size="18" fill="#007257" font-weight="650" text-anchor="end">+9.723</text>
+<rect x="925" y="309" width="44.166666649000035" height="14" fill="#007257" rx="3"/>
+<text x="1089" y="322" font-size="18" fill="#007257" font-weight="650" text-anchor="end">+0.83</text>
+<text x="42" y="372" font-size="18" fill="#102e47" font-weight="600" text-anchor="start">OpenHands</text>
+<text x="224" y="372" font-size="18" fill="#496379" font-weight="400" text-anchor="start">Sonnet 4</text>
+<rect x="426" y="359" width="36.3784" height="14" fill="#007257" rx="3"/>
+<text x="711" y="372" font-size="18" fill="#007257" font-weight="650" text-anchor="end">+4.916</text>
+<rect x="854.333333351" y="359" width="70.66666664900004" height="14" fill="#b13b26" rx="3"/>
+<text x="1089" y="372" font-size="18" fill="#b13b26" font-weight="650" text-anchor="end">−1.33</text>
+<rect x="426" y="189" width="1" height="199" fill="#496379" rx="0"/>
+<rect x="925" y="189" width="1" height="199" fill="#496379" rx="0"/>
+<rect x="22" y="398" width="1096" height="56" fill="#e9f0f6" rx="9"/>
+<text x="42" y="434" font-size="20" fill="#102e47" font-weight="650" text-anchor="start">四个接收方向合计净差</text>
+<text x="711" y="435" font-size="26" fill="#007257" font-weight="700" text-anchor="end">+40.01</text>
+<text x="1089" y="435" font-size="26" fill="#b13b26" font-weight="700" text-anchor="end">−3.17</text>
+<text x="32" y="490" font-size="19" fill="#102e47" font-weight="600" text-anchor="start">事后更换 40 次测试拆分，验收通过全部门槛 27 次，历史选邻通过 0 次。</text>
+<text x="32" y="525" font-size="16" fill="#496379" font-weight="400" text-anchor="start">每次纠正得 1 分，新增错误扣 1.5 分。每次查询、每项检查分别假设扣 0.01 和 0.001 分。两列刻度不同。</text>
+<text x="32" y="552" font-size="16" fill="#496379" font-weight="400" text-anchor="start">分数来自留出测试。四个方向的结果相关，不能当作独立问题或官方榜单成绩。</text>
+</g></svg>
