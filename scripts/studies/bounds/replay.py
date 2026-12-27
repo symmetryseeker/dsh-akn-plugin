@@ -110,7 +110,7 @@ def main():
     base = run(history, test, repos, 150, 1, True)
     grid = [run(history, test, repos, w, c, False) for w in (100, 150, 200, 300) for c in (0, 1, 5)]
     output = dict(names=names, localResolved=sum(map(sum, test)), primary=base, grid=grid)
-    (HERE/"summary.json").write_text(json.dumps(output, indent=2)+"\n", encoding="utf-8")
+    (HERE/"summary.json").write_text(json.dumps(output, indent=2)+"\n", encoding="utf-8", newline="\n")
     print("V", {m: v["V"] for m, v in base["scores"].items()})
     print("pairs", base["directed"], base["undirected"], "comparisons", base["tests"])
 

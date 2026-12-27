@@ -63,7 +63,8 @@ def main():
         assert all(type(v["resolved"]) is bool for v in scores.values())
         missing[name] = sorted(ids - scores.keys())
         runs.append({k for k, v in scores.items() if v["resolved"]})
-    MANIFEST.write_text(json.dumps(dict(files=files, missing=missing), indent=2)+"\n", encoding="utf-8")
+    MANIFEST.write_text(json.dumps(dict(files=files, missing=missing), indent=2)+"\n",
+                        encoding="utf-8", newline="\n")
     with (HERE / "panel.csv").open("w", encoding="utf-8", newline="") as fp:
         out = csv.writer(fp, lineterminator="\n")
         out.writerow(["split", "repo", "created_at", "instance_id", *NAMES])

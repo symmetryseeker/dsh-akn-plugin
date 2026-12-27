@@ -73,7 +73,7 @@ def main():
                 subsets["actual"] += actual
                 subsets["gapOne"] += actual-opt
     audit = dict(toyGap=dict(sorted(toy.items())), panel=main_panel, subsets=dict(subsets))
-    (HERE/"certificates.json").write_text(json.dumps(audit, indent=2)+"\n", encoding="utf-8")
+    (HERE/"certificates.json").write_text(json.dumps(audit, indent=2)+"\n", encoding="utf-8", newline="\n")
     print(audit)
 
 
