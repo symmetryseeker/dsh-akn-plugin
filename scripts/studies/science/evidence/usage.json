@@ -1,0 +1,4538 @@
+[
+  {
+    "id": "openbookqa/1/train/0",
+    "input": 354,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 2471,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/train/0",
+    "input": 618,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 2517,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/2/train/0",
+    "input": 532,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 2763,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/train/0",
+    "input": 322,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 2763,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/1/train/1",
+    "input": 547,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 2255,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/train/1",
+    "input": 380,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 2302,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/2/train/1",
+    "input": 372,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 2289,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/train/1",
+    "input": 679,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 2475,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/1/train/advice",
+    "input": 513,
+    "output": 32,
+    "received": false,
+    "retries": 0,
+    "ms": 2269,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/train/advice",
+    "input": 304,
+    "output": 26,
+    "received": false,
+    "retries": 0,
+    "ms": 2300,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/2/train/advice",
+    "input": 397,
+    "output": 21,
+    "received": false,
+    "retries": 0,
+    "ms": 2468,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/train/advice",
+    "input": 286,
+    "output": 24,
+    "received": false,
+    "retries": 0,
+    "ms": 2664,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/0/train/0",
+    "input": 667,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 8212,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/train/0",
+    "input": 339,
+    "output": 6,
+    "received": false,
+    "retries": 0,
+    "ms": 8243,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/train/1",
+    "input": 378,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 5112,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/train/1",
+    "input": 639,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 5177,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/3/train/0",
+    "input": 11737,
+    "output": 7,
+    "received": false,
+    "retries": 0,
+    "ms": 16107,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/0/train/advice",
+    "input": 284,
+    "output": 18,
+    "received": false,
+    "retries": 0,
+    "ms": 3386,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/train/advice",
+    "input": 489,
+    "output": 21,
+    "received": false,
+    "retries": 0,
+    "ms": 3430,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/3/train/0",
+    "input": 11388,
+    "output": 7,
+    "received": false,
+    "retries": 0,
+    "ms": 17231,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/train/1",
+    "input": 11478,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 11168,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/train/1",
+    "input": 11386,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 10119,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/train/advice",
+    "input": 11289,
+    "output": 23,
+    "received": false,
+    "retries": 0,
+    "ms": 10035,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/train/advice",
+    "input": 11583,
+    "output": 24,
+    "received": false,
+    "retries": 0,
+    "ms": 11077,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/1/validation/peer/5",
+    "input": 376,
+    "output": 10,
+    "received": true,
+    "retries": 0,
+    "ms": 3680,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/validation/self/0",
+    "input": 643,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 3759,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/validation/peer/5",
+    "input": 516,
+    "output": 9,
+    "received": true,
+    "retries": 0,
+    "ms": 2825,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/validation/self/5",
+    "input": 377,
+    "output": 10,
+    "received": true,
+    "retries": 0,
+    "ms": 2928,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/validation/self/2",
+    "input": 468,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2352,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/validation/self/3",
+    "input": 715,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2337,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/3/validation/self/2",
+    "input": 11465,
+    "output": 7,
+    "received": true,
+    "retries": 0,
+    "ms": 9897,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/validation/peer/0",
+    "input": 11627,
+    "output": 7,
+    "received": true,
+    "retries": 0,
+    "ms": 10222,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/0/validation/self/0",
+    "input": 464,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 11036,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/validation/self/5",
+    "input": 391,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 11061,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/1/validation/self/1",
+    "input": 614,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2689,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/validation/self/5",
+    "input": 524,
+    "output": 9,
+    "received": true,
+    "retries": 0,
+    "ms": 2854,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/3/validation/peer/2",
+    "input": 11594,
+    "output": 9,
+    "received": true,
+    "retries": 0,
+    "ms": 12004,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/2/validation/self/3",
+    "input": 388,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1854,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/validation/self/3",
+    "input": 703,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1864,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/validation/peer/5",
+    "input": 376,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1225,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/validation/self/4",
+    "input": 609,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1460,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/validation/peer/0",
+    "input": 643,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1508,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/validation/peer/0",
+    "input": 449,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1399,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/validation/peer/3",
+    "input": 715,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1444,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/validation/peer/2",
+    "input": 467,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1518,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/validation/self/4",
+    "input": 379,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1377,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/validation/self/1",
+    "input": 602,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1403,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/validation/self/0",
+    "input": 449,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1419,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/validation/peer/2",
+    "input": 605,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1444,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/validation/peer/1",
+    "input": 441,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1403,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/validation/self/5",
+    "input": 512,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1263,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/validation/peer/3",
+    "input": 388,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1426,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/validation/peer/1",
+    "input": 614,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1500,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/validation/self/5",
+    "input": 376,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1196,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/validation/peer/4",
+    "input": 621,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1171,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/validation/self/2",
+    "input": 593,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1171,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/validation/self/1",
+    "input": 441,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1302,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/validation/peer/4",
+    "input": 379,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1072,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/validation/self/0",
+    "input": 631,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1046,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/validation/peer/5",
+    "input": 524,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1579,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/validation/self/2",
+    "input": 467,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1394,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/3/validation/self/4",
+    "input": 11573,
+    "output": 7,
+    "received": false,
+    "retries": 0,
+    "ms": 17512,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/validation/peer/4",
+    "input": 11597,
+    "output": 7,
+    "received": true,
+    "retries": 0,
+    "ms": 17820,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/0/validation/peer/2",
+    "input": 486,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 4233,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/validation/self/2",
+    "input": 615,
+    "output": 16,
+    "received": true,
+    "retries": 0,
+    "ms": 4564,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/3/validation/peer/5",
+    "input": 11370,
+    "output": 7,
+    "received": true,
+    "retries": 0,
+    "ms": 23866,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/0/validation/peer/1",
+    "input": 460,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 3597,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/validation/peer/5",
+    "input": 395,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 3393,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/validation/self/4",
+    "input": 631,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 3548,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/validation/self/5",
+    "input": 534,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 3500,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/1/validation/self/2",
+    "input": 605,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2411,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/validation/peer/1",
+    "input": 606,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2442,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/3/validation/peer/3",
+    "input": 11381,
+    "output": 9,
+    "received": true,
+    "retries": 0,
+    "ms": 16470,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/validation/self/3",
+    "input": 11674,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 10780,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/validation/self/0",
+    "input": 11446,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 18321,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/1/validation/peer/4",
+    "input": 613,
+    "output": 10,
+    "received": true,
+    "retries": 0,
+    "ms": 2990,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/validation/self/3",
+    "input": 389,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 3085,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/0/validation/peer/0",
+    "input": 625,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 7534,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/validation/self/1",
+    "input": 624,
+    "output": 9,
+    "received": true,
+    "retries": 0,
+    "ms": 7737,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/1/validation/self/4",
+    "input": 380,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2651,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/validation/self/4",
+    "input": 621,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2732,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/validation/peer/3",
+    "input": 707,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2391,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/validation/peer/0",
+    "input": 449,
+    "output": 10,
+    "received": true,
+    "retries": 0,
+    "ms": 2377,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/validation/peer/3",
+    "input": 388,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1574,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/validation/peer/0",
+    "input": 635,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1632,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/0/validation/peer/1",
+    "input": 596,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 7134,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/1/validation/peer/2",
+    "input": 597,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1469,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/validation/peer/4",
+    "input": 379,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1411,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/0/validation/self/4",
+    "input": 394,
+    "output": 16,
+    "received": true,
+    "retries": 0,
+    "ms": 7298,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/1/validation/peer/1",
+    "input": 441,
+    "output": 10,
+    "received": true,
+    "retries": 0,
+    "ms": 1624,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/validation/peer/2",
+    "input": 467,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1624,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/validation/self/1",
+    "input": 442,
+    "output": 10,
+    "received": true,
+    "retries": 0,
+    "ms": 1854,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/validation/self/0",
+    "input": 450,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1982,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/0/validation/self/3",
+    "input": 403,
+    "output": 6,
+    "received": true,
+    "retries": 0,
+    "ms": 5223,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/validation/peer/4",
+    "input": 398,
+    "output": 16,
+    "received": true,
+    "retries": 0,
+    "ms": 5621,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/3/validation/self/5",
+    "input": 11485,
+    "output": 7,
+    "received": false,
+    "retries": 0,
+    "ms": 16825,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/0/validation/peer/4",
+    "input": 603,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 3564,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/validation/self/3",
+    "input": 725,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 3710,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/3/validation/self/4",
+    "input": 11378,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 20085,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/validation/peer/2",
+    "input": 11462,
+    "output": 7,
+    "received": true,
+    "retries": 0,
+    "ms": 19603,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/0/validation/peer/5",
+    "input": 506,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 3704,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/validation/peer/3",
+    "input": 697,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 3788,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/validation/peer/2",
+    "input": 587,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 3160,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/validation/self/2",
+    "input": 482,
+    "output": 6,
+    "received": true,
+    "retries": 0,
+    "ms": 3241,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/validation/peer/3",
+    "input": 407,
+    "output": 6,
+    "received": true,
+    "retries": 0,
+    "ms": 3101,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/validation/self/0",
+    "input": 653,
+    "output": 9,
+    "received": true,
+    "retries": 0,
+    "ms": 3139,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/3/validation/self/0",
+    "input": 11603,
+    "output": 7,
+    "received": false,
+    "retries": 0,
+    "ms": 13382,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/0/validation/self/1",
+    "input": 456,
+    "output": 4,
+    "received": true,
+    "retries": 0,
+    "ms": 3503,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/validation/peer/0",
+    "input": 468,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 3481,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/3/validation/peer/5",
+    "input": 11509,
+    "output": 7,
+    "received": true,
+    "retries": 0,
+    "ms": 25413,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/validation/self/2",
+    "input": 11570,
+    "output": 9,
+    "received": false,
+    "retries": 0,
+    "ms": 27088,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/validation/peer/0",
+    "input": 11443,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 8193,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/validation/peer/4",
+    "input": 11375,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 25503,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/validation/self/3",
+    "input": 11384,
+    "output": 9,
+    "received": true,
+    "retries": 0,
+    "ms": 8805,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/validation/self/1",
+    "input": 11437,
+    "output": 9,
+    "received": true,
+    "retries": 0,
+    "ms": 7945,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/validation/self/1",
+    "input": 11574,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 8809,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/validation/peer/3",
+    "input": 11698,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 10789,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/validation/peer/1",
+    "input": 11434,
+    "output": 9,
+    "received": true,
+    "retries": 0,
+    "ms": 9426,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/validation/peer/1",
+    "input": 11598,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 15354,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/validation/self/5",
+    "input": 11373,
+    "output": 7,
+    "received": true,
+    "retries": 0,
+    "ms": 12927,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/2/test/peer/2",
+    "input": 592,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1626,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/peer/6",
+    "input": 417,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1712,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/none/1",
+    "input": 541,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 1397,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/none/7",
+    "input": 526,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 1374,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/self/10",
+    "input": 432,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1766,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/peer/0",
+    "input": 615,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1943,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/3/test/none/8",
+    "input": 11485,
+    "output": 7,
+    "received": false,
+    "retries": 0,
+    "ms": 10108,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/none/15",
+    "input": 11401,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 10522,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/2/test/none/13",
+    "input": 327,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1411,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/3/test/self/1",
+    "input": 11539,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 10563,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/2/test/none/5",
+    "input": 654,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 1591,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/self/1",
+    "input": 428,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1768,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/self/3",
+    "input": 410,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1567,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/0/test/none/11",
+    "input": 656,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 5085,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/self/1",
+    "input": 587,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 5140,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/2/test/self/15",
+    "input": 433,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1956,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/self/13",
+    "input": 737,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 2067,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/peer/13",
+    "input": 355,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1686,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/self/4",
+    "input": 540,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1989,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/none/6",
+    "input": 576,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 2709,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/1/test/self/2",
+    "input": 352,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2748,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/self/6",
+    "input": 612,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 2757,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/3/test/self/13",
+    "input": 11354,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 9020,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/self/1",
+    "input": 11426,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 10139,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/self/15",
+    "input": 11429,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 9976,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/0/test/peer/7",
+    "input": 544,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 8122,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/1/test/self/8",
+    "input": 420,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 3026,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/self/7",
+    "input": 562,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 3026,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/0/test/self/2",
+    "input": 366,
+    "output": 6,
+    "received": true,
+    "retries": 0,
+    "ms": 8567,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/1/test/none/8",
+    "input": 391,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 2250,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/self/10",
+    "input": 433,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 2811,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/2/test/self/15",
+    "input": 610,
+    "output": 12,
+    "received": true,
+    "retries": 1,
+    "ms": 2605,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/1/test/none/10",
+    "input": 404,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1700,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/none/2",
+    "input": 556,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1914,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/2/test/peer/8",
+    "input": 419,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 2142,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/peer/10",
+    "input": 535,
+    "output": 20,
+    "received": true,
+    "retries": 2,
+    "ms": 2159,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/1/test/self/2",
+    "input": 592,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 2467,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/none/10",
+    "input": 499,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1784,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/3/test/self/11",
+    "input": 11402,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 9658,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/test/none/3",
+    "input": 11590,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 9429,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/2/test/none/15",
+    "input": 405,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 2277,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/none/10",
+    "input": 404,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 2226,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/0/test/peer/0",
+    "input": 404,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 8712,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/self/2",
+    "input": 602,
+    "output": 6,
+    "received": true,
+    "retries": 0,
+    "ms": 8739,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/1/test/self/0",
+    "input": 615,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2636,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/peer/6",
+    "input": 604,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 2761,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/none/0",
+    "input": 579,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 2230,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/self/9",
+    "input": 394,
+    "output": 10,
+    "received": true,
+    "retries": 0,
+    "ms": 2327,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/3/test/peer/4",
+    "input": 11538,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 13246,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/2/test/self/0",
+    "input": 603,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 3209,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/peer/1",
+    "input": 577,
+    "output": 20,
+    "received": true,
+    "retries": 1,
+    "ms": 2038,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/1/test/peer/11",
+    "input": 404,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2119,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/peer/7",
+    "input": 374,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2171,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/2/test/self/3",
+    "input": 615,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 2149,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/1/test/none/11",
+    "input": 376,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 2043,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/none/6",
+    "input": 576,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 2220,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/2/test/none/8",
+    "input": 492,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 2258,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/0/test/self/13",
+    "input": 759,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 7727,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/peer/4",
+    "input": 390,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 7511,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/1/test/none/14",
+    "input": 534,
+    "output": 10,
+    "received": false,
+    "retries": 0,
+    "ms": 2132,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/self/15",
+    "input": 434,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2336,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/3/test/self/3",
+    "input": 11590,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 11370,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/2/test/peer/3",
+    "input": 627,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2334,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/1/test/peer/12",
+    "input": 642,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2518,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/self/12",
+    "input": 650,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2343,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/2/test/none/4",
+    "input": 343,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 2253,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/3/test/peer/9",
+    "input": 11587,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 10630,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/1/test/none/12",
+    "input": 419,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 2309,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/peer/11",
+    "input": 666,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2515,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/3/test/peer/15",
+    "input": 11426,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 16207,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/1/test/peer/0",
+    "input": 607,
+    "output": 10,
+    "received": true,
+    "retries": 0,
+    "ms": 2514,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/self/3",
+    "input": 627,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2567,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/0/test/peer/2",
+    "input": 574,
+    "output": 6,
+    "received": false,
+    "retries": 0,
+    "ms": 9469,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/none/13",
+    "input": 731,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 9374,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/1/test/self/14",
+    "input": 434,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2366,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/peer/5",
+    "input": 682,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2370,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/none/2",
+    "input": 323,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1896,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/3/test/self/2",
+    "input": 11554,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 11579,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/1/test/self/1",
+    "input": 577,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2386,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/self/8",
+    "input": 528,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2335,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/peer/7",
+    "input": 554,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2566,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/3/test/self/0",
+    "input": 11385,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 10652,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/1/test/peer/8",
+    "input": 419,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2275,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/3/test/peer/1",
+    "input": 11423,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 10582,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/1/test/none/3",
+    "input": 591,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1872,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/0/test/none/10",
+    "input": 422,
+    "output": 6,
+    "received": false,
+    "retries": 0,
+    "ms": 9203,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/self/12",
+    "input": 660,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 9172,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/1/test/peer/15",
+    "input": 614,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1656,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/self/3",
+    "input": 411,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1566,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/none/15",
+    "input": 586,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 1688,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/peer/9",
+    "input": 393,
+    "output": 10,
+    "received": true,
+    "retries": 0,
+    "ms": 1798,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/none/9",
+    "input": 570,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1245,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/peer/3",
+    "input": 410,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1593,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/3/test/none/6",
+    "input": 11569,
+    "output": 7,
+    "received": false,
+    "retries": 0,
+    "ms": 10216,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/1/test/none/9",
+    "input": 365,
+    "output": 10,
+    "received": false,
+    "retries": 0,
+    "ms": 1784,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/peer/10",
+    "input": 527,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1819,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/0/test/self/5",
+    "input": 700,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 6435,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/peer/5",
+    "input": 419,
+    "output": 6,
+    "received": true,
+    "retries": 0,
+    "ms": 6447,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/1/test/none/13",
+    "input": 327,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1370,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/none/14",
+    "input": 405,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1303,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/self/5",
+    "input": 401,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1347,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/3/test/peer/12",
+    "input": 11643,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 9358,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/1/test/self/15",
+    "input": 622,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1485,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/3/test/none/4",
+    "input": 11514,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 11435,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/1/test/self/6",
+    "input": 418,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1622,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/self/1",
+    "input": 429,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1585,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/peer/13",
+    "input": 355,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1434,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/0/test/peer/9",
+    "input": 588,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 5221,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/peer/14",
+    "input": 552,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 5157,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/1/test/self/11",
+    "input": 674,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1606,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/peer/4",
+    "input": 371,
+    "output": 9,
+    "received": true,
+    "retries": 0,
+    "ms": 1406,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/peer/4",
+    "input": 544,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1792,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/none/13",
+    "input": 713,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1620,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/none/6",
+    "input": 389,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1138,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/peer/12",
+    "input": 447,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1412,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/peer/9",
+    "input": 598,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1424,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/0/test/none/3",
+    "input": 400,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 5157,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/self/14",
+    "input": 448,
+    "output": 16,
+    "received": true,
+    "retries": 0,
+    "ms": 5546,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/1/test/self/13",
+    "input": 749,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1368,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/self/0",
+    "input": 386,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1335,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/none/7",
+    "input": 526,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1200,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/self/13",
+    "input": 356,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1313,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/peer/1",
+    "input": 428,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1465,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/self/12",
+    "input": 448,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1358,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/peer/6",
+    "input": 417,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1406,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/0/test/none/0",
+    "input": 375,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 4831,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/peer/12",
+    "input": 466,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 4947,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/1/test/peer/3",
+    "input": 619,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1544,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/peer/0",
+    "input": 385,
+    "output": 10,
+    "received": true,
+    "retries": 0,
+    "ms": 1430,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/peer/14",
+    "input": 433,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1351,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/self/5",
+    "input": 690,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1336,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/3/test/self/15",
+    "input": 11582,
+    "output": 7,
+    "received": false,
+    "retries": 0,
+    "ms": 19433,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/1/test/self/11",
+    "input": 405,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1494,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/3/test/none/12",
+    "input": 11619,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 15862,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/1/test/none/1",
+    "input": 400,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 1367,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/3/test/self/0",
+    "input": 11581,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 17158,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/1/test/self/4",
+    "input": 372,
+    "output": 10,
+    "received": true,
+    "retries": 0,
+    "ms": 1898,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/self/4",
+    "input": 552,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1975,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/0/test/peer/9",
+    "input": 412,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 5847,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/self/6",
+    "input": 622,
+    "output": 6,
+    "received": true,
+    "retries": 0,
+    "ms": 6128,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/1/test/peer/8",
+    "input": 520,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2463,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/none/8",
+    "input": 492,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 2102,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/none/1",
+    "input": 541,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1264,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/peer/14",
+    "input": 562,
+    "output": 10,
+    "received": true,
+    "retries": 0,
+    "ms": 1475,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/none/12",
+    "input": 614,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1222,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/peer/5",
+    "input": 400,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1482,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/0/test/peer/3",
+    "input": 609,
+    "output": 6,
+    "received": false,
+    "retries": 0,
+    "ms": 5672,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/1/test/none/4",
+    "input": 516,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1172,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/0/test/self/12",
+    "input": 462,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 5283,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/1/test/self/7",
+    "input": 375,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1428,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/self/9",
+    "input": 606,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1432,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/peer/13",
+    "input": 741,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1484,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/3/test/none/7",
+    "input": 11344,
+    "output": 7,
+    "received": false,
+    "retries": 0,
+    "ms": 10695,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/1/test/none/5",
+    "input": 372,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1505,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/3/test/self/13",
+    "input": 11701,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 11895,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/1/test/peer/1",
+    "input": 569,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1550,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/none/5",
+    "input": 654,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1263,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/peer/15",
+    "input": 433,
+    "output": 10,
+    "received": true,
+    "retries": 0,
+    "ms": 1487,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/0/test/none/11",
+    "input": 394,
+    "output": 6,
+    "received": false,
+    "retries": 0,
+    "ms": 5225,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/self/4",
+    "input": 562,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 5223,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/1/test/none/4",
+    "input": 343,
+    "output": 9,
+    "received": false,
+    "retries": 0,
+    "ms": 1213,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/peer/10",
+    "input": 432,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1463,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/none/3",
+    "input": 382,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1311,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/self/14",
+    "input": 570,
+    "output": 10,
+    "received": true,
+    "retries": 0,
+    "ms": 1467,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/peer/2",
+    "input": 584,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1640,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/none/15",
+    "input": 405,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1171,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/1/test/peer/2",
+    "input": 351,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1388,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/0/test/peer/4",
+    "input": 534,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 5005,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/1/test/none/0",
+    "input": 357,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1301,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/0/test/none/6",
+    "input": 594,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 4952,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/3/test/peer/15",
+    "input": 11606,
+    "output": 7,
+    "received": true,
+    "retries": 0,
+    "ms": 18416,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/1/test/none/7",
+    "input": 346,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1078,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/none/11",
+    "input": 638,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 1391,
+    "route": "messages"
+  },
+  {
+    "id": "ai2_arc/1/test/self/10",
+    "input": 535,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1580,
+    "route": "messages"
+  },
+  {
+    "id": "openbookqa/3/test/self/9",
+    "input": 11390,
+    "output": 7,
+    "received": true,
+    "retries": 0,
+    "ms": 11396,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/0/test/peer/13",
+    "input": 731,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 4299,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/none/8",
+    "input": 409,
+    "output": 6,
+    "received": false,
+    "retries": 0,
+    "ms": 4212,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/3/test/none/15",
+    "input": 11582,
+    "output": 7,
+    "received": false,
+    "retries": 0,
+    "ms": 13280,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/0/test/self/9",
+    "input": 616,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 3184,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/self/11",
+    "input": 419,
+    "output": 6,
+    "received": true,
+    "retries": 0,
+    "ms": 3208,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/self/15",
+    "input": 632,
+    "output": 16,
+    "received": true,
+    "retries": 0,
+    "ms": 3336,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/peer/15",
+    "input": 452,
+    "output": 16,
+    "received": true,
+    "retries": 0,
+    "ms": 3235,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/3/test/self/5",
+    "input": 11645,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 12046,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/none/12",
+    "input": 11419,
+    "output": 9,
+    "received": false,
+    "retries": 0,
+    "ms": 9305,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/0/test/self/0",
+    "input": 625,
+    "output": 6,
+    "received": true,
+    "retries": 0,
+    "ms": 3220,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/peer/8",
+    "input": 510,
+    "output": 6,
+    "received": false,
+    "retries": 0,
+    "ms": 3135,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/self/0",
+    "input": 400,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 3659,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/none/15",
+    "input": 604,
+    "output": 9,
+    "received": false,
+    "retries": 0,
+    "ms": 3699,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/none/12",
+    "input": 437,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 3045,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/none/14",
+    "input": 423,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 3035,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/3/test/none/1",
+    "input": 11398,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 10868,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/0/test/self/11",
+    "input": 684,
+    "output": 4,
+    "received": true,
+    "retries": 0,
+    "ms": 3408,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/none/2",
+    "input": 574,
+    "output": 6,
+    "received": false,
+    "retries": 0,
+    "ms": 3553,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/3/test/self/8",
+    "input": 11485,
+    "output": 7,
+    "received": false,
+    "retries": 0,
+    "ms": 18850,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/0/test/none/7",
+    "input": 364,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 3302,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/self/7",
+    "input": 572,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 3270,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/3/test/none/2",
+    "input": 11554,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 15440,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/0/test/none/1",
+    "input": 559,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 3297,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/self/10",
+    "input": 447,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 3314,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/3/test/self/9",
+    "input": 11563,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 10003,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/0/test/self/9",
+    "input": 408,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 3351,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/self/6",
+    "input": 432,
+    "output": 9,
+    "received": true,
+    "retries": 0,
+    "ms": 3404,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/none/6",
+    "input": 407,
+    "output": 6,
+    "received": false,
+    "retries": 0,
+    "ms": 3095,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/self/1",
+    "input": 443,
+    "output": 16,
+    "received": true,
+    "retries": 0,
+    "ms": 3320,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/none/0",
+    "input": 597,
+    "output": 6,
+    "received": false,
+    "retries": 0,
+    "ms": 2909,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/3/test/none/13",
+    "input": 11326,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 15099,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/0/test/none/2",
+    "input": 341,
+    "output": 6,
+    "received": false,
+    "retries": 0,
+    "ms": 2877,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/3/test/self/6",
+    "input": 11569,
+    "output": 7,
+    "received": false,
+    "retries": 0,
+    "ms": 12183,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/0/test/none/1",
+    "input": 418,
+    "output": 16,
+    "received": false,
+    "retries": 0,
+    "ms": 3395,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/self/8",
+    "input": 434,
+    "output": 6,
+    "received": true,
+    "retries": 0,
+    "ms": 3151,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/peer/3",
+    "input": 429,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 3115,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/self/8",
+    "input": 538,
+    "output": 6,
+    "received": true,
+    "retries": 0,
+    "ms": 3177,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/none/4",
+    "input": 361,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 3035,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/none/9",
+    "input": 383,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 3069,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/none/5",
+    "input": 672,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 3151,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/self/15",
+    "input": 448,
+    "output": 16,
+    "received": true,
+    "retries": 0,
+    "ms": 3450,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/3/test/peer/14",
+    "input": 11428,
+    "output": 7,
+    "received": true,
+    "retries": 0,
+    "ms": 14264,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/self/8",
+    "input": 11417,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 14406,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/0/test/peer/14",
+    "input": 452,
+    "output": 16,
+    "received": true,
+    "retries": 0,
+    "ms": 3653,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/3/test/peer/2",
+    "input": 11578,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 23171,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/0/test/peer/8",
+    "input": 438,
+    "output": 16,
+    "received": true,
+    "retries": 0,
+    "ms": 3641,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/self/10",
+    "input": 545,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 3208,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/self/3",
+    "input": 425,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 3140,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/peer/12",
+    "input": 632,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 2914,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/3/test/none/11",
+    "input": 11631,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 7795,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/0/test/none/12",
+    "input": 632,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 2974,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/3/test/self/5",
+    "input": 11398,
+    "output": 7,
+    "received": true,
+    "retries": 0,
+    "ms": 9491,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/none/4",
+    "input": 11345,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 8773,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/0/test/peer/11",
+    "input": 656,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 3027,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/peer/6",
+    "input": 436,
+    "output": 9,
+    "received": true,
+    "retries": 0,
+    "ms": 3232,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/none/5",
+    "input": 390,
+    "output": 6,
+    "received": false,
+    "retries": 0,
+    "ms": 3544,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/none/4",
+    "input": 534,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 3485,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/3/test/self/12",
+    "input": 11619,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 8415,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/0/test/peer/10",
+    "input": 517,
+    "output": 6,
+    "received": false,
+    "retries": 0,
+    "ms": 3238,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/none/7",
+    "input": 544,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 3087,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/3/test/peer/5",
+    "input": 11395,
+    "output": 7,
+    "received": true,
+    "retries": 0,
+    "ms": 11084,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/0/test/self/4",
+    "input": 386,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 3271,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/peer/1",
+    "input": 559,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 3057,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/3/test/none/14",
+    "input": 11403,
+    "output": 7,
+    "received": false,
+    "retries": 0,
+    "ms": 12077,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/0/test/peer/13",
+    "input": 374,
+    "output": 6,
+    "received": true,
+    "retries": 0,
+    "ms": 3332,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/none/10",
+    "input": 517,
+    "output": 6,
+    "received": false,
+    "retries": 0,
+    "ms": 3315,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/none/8",
+    "input": 510,
+    "output": 6,
+    "received": false,
+    "retries": 0,
+    "ms": 3164,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/self/3",
+    "input": 637,
+    "output": 6,
+    "received": true,
+    "retries": 0,
+    "ms": 3262,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/3/test/none/7",
+    "input": 11526,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 10906,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/0/test/none/9",
+    "input": 588,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 3534,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/peer/11",
+    "input": 423,
+    "output": 6,
+    "received": true,
+    "retries": 0,
+    "ms": 3698,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/2/test/self/2",
+    "input": 580,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1468,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/self/0",
+    "input": 385,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1651,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/3/test/none/14",
+    "input": 11517,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 14542,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/2/test/self/5",
+    "input": 400,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1342,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/none/12",
+    "input": 419,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1331,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/3/test/peer/12",
+    "input": 11444,
+    "output": 9,
+    "received": true,
+    "retries": 0,
+    "ms": 11693,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/2/test/none/8",
+    "input": 391,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1348,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/none/0",
+    "input": 357,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1525,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/0/test/peer/2",
+    "input": 370,
+    "output": 6,
+    "received": true,
+    "retries": 0,
+    "ms": 4487,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/self/14",
+    "input": 580,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 4381,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/2/test/none/4",
+    "input": 516,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 1881,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/none/9",
+    "input": 365,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 1894,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/peer/7",
+    "input": 374,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1508,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/none/3",
+    "input": 382,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 1570,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/0/test/peer/7",
+    "input": 393,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 4124,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/peer/10",
+    "input": 451,
+    "output": 6,
+    "received": true,
+    "retries": 0,
+    "ms": 4156,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/2/test/peer/11",
+    "input": 404,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1491,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/none/15",
+    "input": 586,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 1606,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/peer/1",
+    "input": 428,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1320,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/self/9",
+    "input": 393,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1198,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/3/test/none/10",
+    "input": 11497,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 8846,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/2/test/self/14",
+    "input": 558,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1604,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/self/8",
+    "input": 516,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1574,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/3/test/peer/8",
+    "input": 11509,
+    "output": 7,
+    "received": true,
+    "retries": 0,
+    "ms": 15039,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/0/test/none/13",
+    "input": 345,
+    "output": 6,
+    "received": false,
+    "retries": 0,
+    "ms": 3981,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/peer/0",
+    "input": 597,
+    "output": 6,
+    "received": false,
+    "retries": 0,
+    "ms": 3963,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/2/test/self/7",
+    "input": 374,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1563,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/self/4",
+    "input": 371,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1558,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/peer/5",
+    "input": 690,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1325,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/peer/4",
+    "input": 552,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1570,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/self/12",
+    "input": 447,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1536,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/none/6",
+    "input": 389,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1399,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/0/test/none/14",
+    "input": 552,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 4539,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/0/test/peer/1",
+    "input": 447,
+    "output": 16,
+    "received": true,
+    "retries": 0,
+    "ms": 4797,
+    "route": "completions"
+  },
+  {
+    "id": "openbookqa/2/test/none/5",
+    "input": 372,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1468,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/none/2",
+    "input": 323,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1387,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/none/14",
+    "input": 534,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 1419,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/none/12",
+    "input": 614,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 1576,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/3/test/peer/8",
+    "input": 11414,
+    "output": 7,
+    "received": true,
+    "retries": 0,
+    "ms": 9644,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/2/test/peer/15",
+    "input": 433,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1790,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/none/11",
+    "input": 638,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 1666,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/0/test/none/15",
+    "input": 423,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 4432,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/3/test/peer/13",
+    "input": 11725,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 9197,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/0/test/self/7",
+    "input": 389,
+    "output": 5,
+    "received": true,
+    "retries": 0,
+    "ms": 4453,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/2/test/self/1",
+    "input": 565,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1480,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/peer/11",
+    "input": 674,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1747,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/peer/9",
+    "input": 606,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1601,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/self/6",
+    "input": 600,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1335,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/peer/7",
+    "input": 562,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1789,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/peer/2",
+    "input": 351,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1707,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/0/test/self/5",
+    "input": 415,
+    "output": 6,
+    "received": true,
+    "retries": 0,
+    "ms": 4638,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/none/3",
+    "input": 609,
+    "output": 6,
+    "received": false,
+    "retries": 0,
+    "ms": 4362,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/2/test/self/5",
+    "input": 678,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1772,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/self/9",
+    "input": 594,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1757,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/3/test/peer/5",
+    "input": 11669,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 8143,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/2/test/self/6",
+    "input": 417,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1400,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/none/0",
+    "input": 579,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 1605,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/3/test/peer/10",
+    "input": 11426,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 26074,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/0/test/peer/6",
+    "input": 594,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 4291,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/peer/5",
+    "input": 672,
+    "output": 5,
+    "received": false,
+    "retries": 0,
+    "ms": 4343,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/2/test/self/7",
+    "input": 550,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1752,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/peer/6",
+    "input": 612,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1667,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/3/test/self/10",
+    "input": 11497,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 10609,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/2/test/peer/5",
+    "input": 400,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 2115,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/none/10",
+    "input": 499,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 2240,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/peer/10",
+    "input": 432,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1332,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/peer/8",
+    "input": 528,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1249,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/0/test/self/13",
+    "input": 370,
+    "output": 6,
+    "received": true,
+    "retries": 0,
+    "ms": 4562,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/0/test/peer/15",
+    "input": 604,
+    "output": 9,
+    "received": false,
+    "retries": 0,
+    "ms": 4602,
+    "route": "completions"
+  },
+  {
+    "id": "ai2_arc/2/test/peer/12",
+    "input": 650,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1521,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/peer/14",
+    "input": 570,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1679,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/none/14",
+    "input": 405,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 1168,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/self/12",
+    "input": 638,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1233,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/peer/15",
+    "input": 622,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 968,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/self/14",
+    "input": 433,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1053,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/self/13",
+    "input": 355,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 995,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/peer/0",
+    "input": 385,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1123,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/3/test/none/5",
+    "input": 11370,
+    "output": 7,
+    "received": false,
+    "retries": 0,
+    "ms": 10290,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/2/test/none/11",
+    "input": 376,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 980,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/self/10",
+    "input": 523,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1084,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/none/2",
+    "input": 556,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 1028,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/none/7",
+    "input": 346,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 880,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/3/test/peer/13",
+    "input": 11351,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 12570,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/test/peer/0",
+    "input": 11605,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 10129,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/2/test/peer/12",
+    "input": 447,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1059,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/none/1",
+    "input": 400,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 1145,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/none/3",
+    "input": 591,
+    "output": 13,
+    "received": false,
+    "retries": 0,
+    "ms": 1156,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/self/11",
+    "input": 662,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1046,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/peer/14",
+    "input": 433,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1342,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/peer/13",
+    "input": 749,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1448,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/self/2",
+    "input": 351,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1091,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/none/9",
+    "input": 570,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 1198,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/self/11",
+    "input": 404,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1067,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/2/test/none/13",
+    "input": 713,
+    "output": 20,
+    "received": false,
+    "retries": 0,
+    "ms": 1034,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/peer/3",
+    "input": 410,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1057,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/self/8",
+    "input": 419,
+    "output": 13,
+    "received": true,
+    "retries": 0,
+    "ms": 1096,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/peer/9",
+    "input": 393,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1153,
+    "route": "responses"
+  },
+  {
+    "id": "openbookqa/2/test/peer/4",
+    "input": 371,
+    "output": 20,
+    "received": true,
+    "retries": 0,
+    "ms": 1256,
+    "route": "responses"
+  },
+  {
+    "id": "ai2_arc/3/test/none/9",
+    "input": 11563,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 15840,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/self/4",
+    "input": 11373,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 18827,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/test/peer/14",
+    "input": 11541,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 16610,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/self/7",
+    "input": 11372,
+    "output": 7,
+    "received": true,
+    "retries": 0,
+    "ms": 16549,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/self/12",
+    "input": 11447,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 15295,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/test/self/14",
+    "input": 11517,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 19623,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/none/3",
+    "input": 11375,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 10371,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/test/none/13",
+    "input": 11701,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 12115,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/peer/3",
+    "input": 11400,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 9265,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/peer/7",
+    "input": 11369,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 9933,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/self/10",
+    "input": 11429,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 9752,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/peer/0",
+    "input": 11382,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 9028,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/test/peer/3",
+    "input": 11614,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 12619,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/peer/6",
+    "input": 11410,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 15295,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/none/0",
+    "input": 11357,
+    "output": 7,
+    "received": false,
+    "retries": 0,
+    "ms": 16146,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/self/2",
+    "input": 11347,
+    "output": 9,
+    "received": true,
+    "retries": 0,
+    "ms": 9372,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/peer/11",
+    "input": 11399,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 10162,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/test/none/5",
+    "input": 11645,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 9687,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/self/3",
+    "input": 11403,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 11010,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/self/14",
+    "input": 11431,
+    "output": 7,
+    "received": true,
+    "retries": 0,
+    "ms": 11992,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/none/6",
+    "input": 11385,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 15015,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/none/2",
+    "input": 11319,
+    "output": 9,
+    "received": false,
+    "retries": 0,
+    "ms": 12423,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/none/9",
+    "input": 11362,
+    "output": 7,
+    "received": false,
+    "retries": 0,
+    "ms": 11835,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/test/none/1",
+    "input": 11539,
+    "output": 7,
+    "received": false,
+    "retries": 0,
+    "ms": 12863,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/none/8",
+    "input": 11389,
+    "output": 7,
+    "received": false,
+    "retries": 0,
+    "ms": 10165,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/test/none/0",
+    "input": 11581,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 8677,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/test/self/7",
+    "input": 11526,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 9489,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/none/11",
+    "input": 11374,
+    "output": 9,
+    "received": false,
+    "retries": 0,
+    "ms": 9568,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/test/self/4",
+    "input": 11514,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 8923,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/peer/2",
+    "input": 11344,
+    "output": 9,
+    "received": true,
+    "retries": 0,
+    "ms": 12959,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/test/self/11",
+    "input": 11631,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 8627,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/test/peer/11",
+    "input": 11655,
+    "output": 7,
+    "received": true,
+    "retries": 0,
+    "ms": 8402,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/test/peer/10",
+    "input": 11521,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 9524,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/none/10",
+    "input": 11401,
+    "output": 8,
+    "received": false,
+    "retries": 0,
+    "ms": 8490,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/peer/9",
+    "input": 11387,
+    "output": 7,
+    "received": true,
+    "retries": 0,
+    "ms": 8274,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/test/peer/7",
+    "input": 11550,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 8829,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/peer/4",
+    "input": 11370,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 7721,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/test/peer/1",
+    "input": 11563,
+    "output": 7,
+    "received": true,
+    "retries": 0,
+    "ms": 11908,
+    "route": "native"
+  },
+  {
+    "id": "openbookqa/3/test/self/6",
+    "input": 11413,
+    "output": 8,
+    "received": true,
+    "retries": 0,
+    "ms": 10728,
+    "route": "native"
+  },
+  {
+    "id": "ai2_arc/3/test/peer/6",
+    "input": 11593,
+    "output": 7,
+    "received": true,
+    "retries": 0,
+    "ms": 12260,
+    "route": "native"
+  }
+]

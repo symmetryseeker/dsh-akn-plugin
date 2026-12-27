@@ -1,0 +1,59 @@
+name: AEN preview
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.19.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm test
+      - run: python3 -B scripts/studies/transfer/analyse.py
+      - run: node scripts/studies/demand/run.mjs
+      - run: node scripts/studies/demand/run.mjs --check
+      - run: node scripts/studies/demand/challenge.mjs
+      - run: node scripts/studies/science/replay.mjs
+      - run: node scripts/studies/science/ablate.mjs
+      - run: node scripts/studies/science/check-single.mjs
+      - run: python3 -B scripts/studies/science/analyse.py
+      - run: node scripts/studies/chronicle/replay.mjs
+      - run: python3 -B scripts/studies/chronicle/analyse.py
+      - run: node scripts/studies/intent/replay.mjs
+      - run: python3 -B scripts/studies/intent/analyse.py
+      - run: node scripts/studies/linked.mjs
+      - run: node --test scripts/studies/replication/check.mjs
+      - run: python3 -B scripts/studies/replication/check.py
+      - run: node scripts/studies/replication/budget.mjs
+      - run: node scripts/studies/lineage/replay.mjs
+      - run: node scripts/studies/lineage/availability.mjs
+      - run: node scripts/studies/drift/replay.mjs
+      - run: python3 -B scripts/studies/drift/verify.py
+      - run: node scripts/studies/partial/replay.mjs
+      - run: python3 -B scripts/studies/partial/audit.py
+      - run: node scripts/studies/audit/replay.mjs
+      - run: python3 -B scripts/studies/audit/audit.py
+      - run: node scripts/studies/audit/diagnose.mjs
+      - run: node scripts/studies/controls/replay.mjs
+      - run: python3 -B scripts/studies/controls/audit.py
+      - run: node scripts/studies/receiver/replay.mjs
+      - run: python3 -B scripts/studies/receiver/audit.py
+      - run: node scripts/studies/receiver/robustness.mjs
+      - run: node --test scripts/studies/witness/check.mjs
+      - run: node scripts/studies/witness/replay.mjs
+      - run: python3 -B scripts/studies/witness/audit.py
+      - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
+      - run: pnpm audit --prod
+      - run: pnpm pack --pack-destination .work/releases

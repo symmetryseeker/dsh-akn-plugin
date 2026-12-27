@@ -1,0 +1,3330 @@
+[
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_184975",
+    "owner": 0,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Analogous structures do not indicate close relation"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2005_8_2",
+    "owner": 0,
+    "guess": "-",
+    "gold": "C",
+    "lesson": "Pressure makes the lower mantle denser"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_401684",
+    "owner": 0,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Begging behavior dogs learn from environment"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7128695",
+    "owner": 0,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Unclear records hinder result validation"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7006790",
+    "owner": 0,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Sound energy causes windows to rattle during storms"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_400905",
+    "owner": 0,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Distance from Sun to Earth is about 500 light-seconds"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7214008",
+    "owner": 0,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Efficient logging changes land and water composition negatively"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_191625",
+    "owner": 0,
+    "guess": "-",
+    "gold": "D",
+    "lesson": "Harsh winters reduce deer populations beneficially"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_412673",
+    "owner": 0,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Flammability requires a chemical change"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7205870",
+    "owner": 0,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Models evolve with new evidence"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "LEAP__7_10354",
+    "owner": 0,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Skepticism ensures critical examination"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7183733",
+    "owner": 0,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Prey concentration affects alligator hunting"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_400400",
+    "owner": 0,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Light bulbs convert electricity into both light and heat energy"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_415354",
+    "owner": 0,
+    "guess": "D",
+    "gold": "C",
+    "lesson": "Dolphins can learn tricks like balancing balls, not innate behaviors"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7216318",
+    "owner": 0,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Diseases can disrupt an animal's ability to maintain stable internal conditions"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_180828",
+    "owner": 0,
+    "guess": "D",
+    "gold": "C",
+    "lesson": "After accidents, reporting to a teacher is crucial before cleaning up"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "NYSEDREGENTS_2015_4_25",
+    "owner": 0,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Plant growth follows seed to young plant to mature plant"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MEA_2016_5_6",
+    "owner": 0,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Freezing water changes state from liquid to solid"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MDSA_2012_8_16",
+    "owner": 0,
+    "guess": "A",
+    "gold": "B",
+    "lesson": "Underground mining preserves surface habitats better"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7201968",
+    "owner": 0,
+    "guess": "A",
+    "gold": "A",
+    "lesson": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MEA_2013_8_18",
+    "owner": 0,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Sound and light both transport energy through mediums"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2010_8_12005",
+    "owner": 0,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Trade-offs mean gaining one feature means losing another"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_407080",
+    "owner": 0,
+    "guess": "-",
+    "gold": "D",
+    "lesson": "Cooking eggs creates a new material by altering their chemical structure"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_400402",
+    "owner": 0,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Sunrises happen daily making them the most frequent natural event"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_176838",
+    "owner": 0,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Circulatory system transports nutrients and oxygen"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2005_9_17",
+    "owner": 0,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Bowling balls transmit force as longitudinal waves"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_402164",
+    "owner": 0,
+    "guess": "D",
+    "gold": "C",
+    "lesson": "Prism experiments use observation to collect data"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_405640",
+    "owner": 0,
+    "guess": "C",
+    "gold": "A",
+    "lesson": "Puppy size varies due to differences in food intake"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_1999_4_26",
+    "owner": 0,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Ice melting into water demonstrates a phase transition"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7018008",
+    "owner": 0,
+    "guess": "D",
+    "gold": "A",
+    "lesson": "Atoms typically have no overall electrical charge"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MEAP_2005_5_15",
+    "owner": 0,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Chameleons changing colors does not help them survive cold winters"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_408030",
+    "owner": 0,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Earth's axial tilt causes seasonal changes throughout the year"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7075023",
+    "owner": 0,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Multicellular organisms vary widely in their safety to humans"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7014333",
+    "owner": 0,
+    "guess": "B",
+    "gold": "A",
+    "lesson": "Light years measure cosmic distances too vast for AU"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_409171",
+    "owner": 0,
+    "guess": "D",
+    "gold": "B",
+    "lesson": "Testing designs improves structural safety in earthquakes"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2006_9_44",
+    "owner": 0,
+    "guess": "C",
+    "gold": "D",
+    "lesson": "Falling objects gain kinetic energy proportional to height"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2001_8_4",
+    "owner": 0,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Mass remains constant in chemical reactions without matter exchange"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_LBS10027",
+    "owner": 0,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Potential energy depends on an object's position, not its motion speed"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7159075",
+    "owner": 0,
+    "guess": "C",
+    "gold": "B",
+    "lesson": "Sickle cell anemia shows incomplete dominance in genetic expression"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2004_8_28",
+    "owner": 0,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Mass stays unchanged moving between Earth and Moon, weight varies"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7223370",
+    "owner": 0,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Water acts as a solvent when dissolving salt"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "AIMS_2009_4_29",
+    "owner": 0,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Refrigerators contribute to environmental issues through discarded units"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7218348",
+    "owner": 0,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Solar energy reduces air pollution compared to fossil fuels"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7199028",
+    "owner": 0,
+    "guess": "A",
+    "gold": "B",
+    "lesson": "Weight can be zero in environments without gravity"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2013_8_29432",
+    "owner": 0,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Cell walls provide structural support like skeletons"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7246925",
+    "owner": 0,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Leucine comes from digesting proteins in food"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_405685",
+    "owner": 0,
+    "guess": "A",
+    "gold": "D",
+    "lesson": "Energy transfers reduce usable energy over time"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_400661",
+    "owner": 0,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Squirrels store acorns, aiding nutrient cycling"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7217298",
+    "owner": 0,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Changing data misleads scientific understanding"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7174738",
+    "owner": 0,
+    "guess": "D",
+    "gold": "C",
+    "lesson": "Dams reduce habitats, not species, for river fish"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_406625",
+    "owner": 0,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Birds aid plant reproduction by dispersing seeds"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7097493",
+    "owner": 0,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "An atom gaining an electron becomes negatively charged"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_401656",
+    "owner": 1,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Plants need to die and bury to form coal"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7213413",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Salt dissolves in water before filtering"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_415534",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Ice water stays at freezing point"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MSA_2012_5_2",
+    "owner": 1,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Dew forms from air cooling and condensing"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_407125",
+    "owner": 1,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "A mixture can be separated into original substances"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "NYSEDREGENTS_2015_4_29",
+    "owner": 1,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Physical changes do not create new substances"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_183890",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Decomposers break down dead organisms"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "ACTAAP_2010_7_12",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Reptiles rely on external sources for body heat"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7223160",
+    "owner": 1,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "A substance's volume doesn't depend on its container"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7115063",
+    "owner": 1,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Density relates mass to volume"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "NYSEDREGENTS_2014_4_20",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Tree trunks provide structural support"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_407664",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Squeezing fruit juice is a physical change"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_415083",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Average speed is distance divided by time"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_LBS10814",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Folding plates create mountain ranges"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_LBS10933",
+    "owner": 1,
+    "guess": "-",
+    "gold": "A",
+    "lesson": "Height ratio is calculated by dividing heights"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "LEAP_2007_8_10417",
+    "owner": 1,
+    "guess": "D",
+    "gold": "A",
+    "lesson": "Dominant trait masks recessive in offspring"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7093048",
+    "owner": 1,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Fertilizers in ocean water boost algae growth"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "VASoL_2009_3_22",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Smooth texture describes surface appearance"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_1998_8_24",
+    "owner": 1,
+    "guess": "C",
+    "gold": "D",
+    "lesson": "Volcanic ash blocks sunlight cooling Earth"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_415366",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Earthworms create air spaces for tree roots"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "ACTAAP_2011_5_3",
+    "owner": 1,
+    "guess": "A",
+    "gold": "C",
+    "lesson": "Water slows down and drops larger sediment particles first"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "LEAP_2007_4_10280",
+    "owner": 1,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Breathing out on cold days causes water vapor to condense into tiny droplets"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_408042",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Sunflowers use leaves to capture sunlight for photosynthesis"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7141610",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Gravity affects weight more than mass at higher altitudes"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_400885",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Heat transfer by radiation does not require a medium."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7057313",
+    "owner": 1,
+    "guess": "C",
+    "gold": "A",
+    "lesson": "Heart muscle cells work together in a coordinated way."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_401295",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Desert animals avoid heat by being active at night."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MDSA_2008_8_20",
+    "owner": 1,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Balanced equations have equal numbers of atoms on both sides."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "TIMSS_2011_8_pg15",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Air pressure increases with lower altitude"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7011323",
+    "owner": 1,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Decomposition rates depend on material type"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_413458",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Lightning is a common fire starter"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7205135",
+    "owner": 1,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Melting increases particle movement"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7263638",
+    "owner": 1,
+    "guess": "A",
+    "gold": "B",
+    "lesson": "A planet with a magnetic field likely has an iron core"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MSA_2013_8_3",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Tectonic plate collisions create mountain ranges"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7230353",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Ozone layer protects against harmful UV radiation"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_408568",
+    "owner": 1,
+    "guess": "D",
+    "gold": "B",
+    "lesson": "More air in a ball increases bounce height"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7210508",
+    "owner": 1,
+    "guess": "D",
+    "gold": "C",
+    "lesson": "A single event doesn't define climate, only long-term patterns"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "TAKS_2009_5_14",
+    "owner": 1,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Gravity pulls objects toward Earth's center"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7268118",
+    "owner": 1,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Ecosystems need balance to survive without human care"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "TIMSS_2003_4_pg7",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Organic materials break down faster than inorganic ones"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_400057",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Animals can learn behaviors from human interactions"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_415263",
+    "owner": 1,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Cells with nuclei have organized genetic material"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_400839",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Glass containers are safer for storing chemicals"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_178255",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Acids should be neutralized before disposal"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2012_5_23625",
+    "owner": 1,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Traits like scars aren't inherited"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7017938",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Heavier objects have more momentum"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7263183",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Nervous system controls body functions"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2004_9_5",
+    "owner": 1,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "More resistance reduces electric current"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2000_4_36",
+    "owner": 1,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "The Sun's gravity keeps Earth in orbit"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "ACTAAP_2014_7_3",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Earth's tilt causes seasonal temperature changes"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_401783",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Inertia and gravity maintain orbital motion"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7006160",
+    "owner": 1,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Safety protocols must be followed before starting experiments"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_404609",
+    "owner": 2,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Glaciers leave rocky debris as they move across landscapes"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_1999_4_27",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Landing humans on Mars remains a technological challenge"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_405827",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Equal forces in opposite directions result in no movement"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "AKDE&ED_2008_8_34",
+    "owner": 2,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "The respiratory and circulatory systems remove cellular waste."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2006_8_24",
+    "owner": 2,
+    "guess": "D",
+    "gold": "A",
+    "lesson": "Ice floats because its density is less than water, displacing water equal to its submerged volume."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7093975",
+    "owner": 2,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Rivers dry naturally due to lack of precipitation, not just human factors."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7227815",
+    "owner": 2,
+    "guess": "B",
+    "gold": "D",
+    "lesson": "Prokaryotes lack chloroplasts, so scientists focus on structures like ribosomes and cell membranes."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_415272",
+    "owner": 2,
+    "guess": "C",
+    "gold": "B",
+    "lesson": "Disease-causing single-celled organisms are mostly in Bacteria and Eukarya, not Archaea."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_407260",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Chemical changes occur when substances transform into new ones"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7282608",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Greywater from sinks and tubs can be reused for irrigation"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2000_8_29",
+    "owner": 2,
+    "guess": "-",
+    "gold": "B",
+    "lesson": "Solving problems involves identifying, exploring, selecting, and evaluating solutions"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_410905",
+    "owner": 2,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Repeating experiments ensures results are reliable and valid"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2014_8_17",
+    "owner": 2,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Asexual reproduction allows new organisms to grow from a single parent."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "ACTAAP_2008_5_10",
+    "owner": 2,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Fossils of aquatic life in deserts suggest past environmental changes."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_401523",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Light-year measures vast distances in space for easier understanding."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7143308",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Outdoor temperature can greatly affect energy usage and is hard to control."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_1999_8_22",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Suspension bridges use cables to hold the deck."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_407382",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Ducks and turtles both lay eggs to reproduce."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "ACTAAP_2007_7_31",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Decibel measurements help find the quietest study spot."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2006_9_17-v1",
+    "owner": 2,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Power depends on how fast work is done."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7213430",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "An atom is the smallest unit of an element."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_412374",
+    "owner": 2,
+    "guess": "B",
+    "gold": "C",
+    "lesson": "Sexual reproduction increases genetic diversity in plants."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "TIMSS_1995_8_N2",
+    "owner": 2,
+    "guess": "-",
+    "gold": "B",
+    "lesson": "A balanced meal includes a variety of food groups."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7099103",
+    "owner": 2,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Asexual reproduction allows plants to spread quickly."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7008120",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Binary stars help measure a star's mass."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2005_5_34",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Shelves maximize storage space in small areas."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "AIMS_2008_8_6",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Used motor oil does not cause acid rain."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7241115",
+    "owner": 2,
+    "guess": "D",
+    "gold": "C",
+    "lesson": "Cooler temperatures enabled mammal diversification."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7222460",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Scientists investigate causes of atmospheric light changes."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "ACTAAP_2010_7_14",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Fish breathe oxygen dissolved in water as a solute."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_405464",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Monitoring fish populations helps understand environmental impacts."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_LBS11018",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "A substance can be ranked as the softest through scratching tests."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7245088",
+    "owner": 2,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Carbohydrates are made of saccharides forming polysaccharides"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_400744",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Forest destruction raises atmospheric carbon dioxide levels"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7015995",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Electrons are attracted to positive charges in atoms"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7099190",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Removing plants reduces nutrients for new growth."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7251668",
+    "owner": 2,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Daphnia migrate vertically in response to temperature changes."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_405086",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_408384",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Mixtures and solutions both involve combining different substances."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_402981",
+    "owner": 2,
+    "guess": "A",
+    "gold": "D",
+    "lesson": "Wearing a lab coat is necessary when adding salt to boiling water."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_401426",
+    "owner": 2,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "A dissecting microscope best views larger soil particles."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2000_4_30",
+    "owner": 2,
+    "guess": "A",
+    "gold": "D",
+    "lesson": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_402257",
+    "owner": 2,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Wood slows heat transfer more than glass, metal, or water."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MDSA_2009_8_2",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Earth rotates once every 24 hours."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_408922",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Repeated testing confirmed DDT's harmful effects on birds."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_401788",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Scientific investigations begin with asking a question."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_176855",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Photosynthesis produces glucose as an energy source."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7230073",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Suntan lotion protects against solar radiation during outdoor activities."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7043068",
+    "owner": 2,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "A jet-powered car can break the sound barrier on ground."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MDSA_2008_5_24",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Recycling paper helps reduce the need to cut down trees."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_400050",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "A thermostat triggers the furnace to turn on when the temperature is too low."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_400397",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Some animal behaviors are learned from observing their environment."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7037573",
+    "owner": 3,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Proper chemical disposal requires guidance from the teacher."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_409114",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Equal travel times permit arithmetic averaging of speeds."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "AIMS_2009_4_12",
+    "owner": 3,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Different soil types may erode at different rates."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_416536",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Rivers carry surface runoff toward the ocean."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7137165",
+    "owner": 3,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Mass affects acceleration under a given force."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7246348",
+    "owner": 3,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Diverging tectonic plates do not form trenches."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7017710",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Sound waves and ocean waves both transfer energy."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "NYSEDREGENTS_2010_4_24",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Seasonal changes and food scarcity trigger animal migration."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7009555",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Light changes wavelength and direction when entering water obliquely."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_401663",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Bean plants provide compostable organic material for nutrient recycling."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7005425",
+    "owner": 3,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Reduced turgor pressure causes nonwoody plant stems to wilt."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7032340",
+    "owner": 3,
+    "guess": "B",
+    "gold": "D",
+    "lesson": "Zoo exhibits can model communities in natural habitats."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "VASoL_2008_5_19",
+    "owner": 3,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Fair throwing tests use the same starting location."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_406482",
+    "owner": 3,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Repeated investigations help verify the accuracy of results."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_414131",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "All chemical elements are pure substances."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_LBS10131",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Conduction transfers thermal energy through direct contact."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_400063",
+    "owner": 3,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Evaporation can promote limestone formation through mineral precipitation."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2012_8_23636",
+    "owner": 3,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Ocean basins develop over millions of years."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7109498",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Forest fires reduce competition for soil nutrients."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2011_8_15365",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Vocal expressions can convey confidence and emotional states."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7064750",
+    "owner": 3,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Unlabeled chemical samples require safe disposal and replacement."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2002_8_11",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Water eventually reaches the surrounding room temperature."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_LBS10472",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Specialized tissues at stem tips enable upward growth."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_402348",
+    "owner": 3,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Acid rain typically has a pH below 5.6."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_412202",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Blue incandescence indicates higher temperatures than orange or red."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_LBS10666",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Plants use sunlight to produce sugars through photosynthesis."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7103530",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Changing one experimental variable improves result reliability."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_402145",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Rusting is a chemical change that produces new substances."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_402563",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Hydrogen becomes positively charged after losing an electron."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7008855",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Metals are generally good conductors of electricity."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_414156",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Compass needles align with Earth's magnetic field."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_401361",
+    "owner": 3,
+    "guess": "A",
+    "gold": "C",
+    "lesson": "Tinted sunglasses can reflect ultraviolet radiation."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7143518",
+    "owner": 3,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Declining beaver populations reduce pond habitats"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_180058",
+    "owner": 3,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Similar contemporaneous fossils suggest similar ancient environments"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7026355",
+    "owner": 3,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Strong tropical solar heating promotes hurricane formation"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7168053",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Growing plant roots cause mechanical weathering"
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_400392",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Squirrels help trees reproduce by burying seeds."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7025008",
+    "owner": 3,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Stationary objects require external forces to begin moving."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_410602",
+    "owner": 3,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Travel time equals distance divided by constant speed."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "AKDE&ED_2008_4_35",
+    "owner": 3,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Polar summers experience the longest periods of daylight."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7210245",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Liquid water is essential for living organisms."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7032498",
+    "owner": 3,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Sweat evaporation helps cool the body during exercise."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2004_9_15-v1",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Hydraulic systems use liquids while pneumatic systems use gases."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_LBS10018",
+    "owner": 3,
+    "guess": "B",
+    "gold": "A",
+    "lesson": "All matter has mass and occupies space."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7210473",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7001295",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Comparable experiments require consistent equipment and procedures."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2011_5_17673",
+    "owner": 3,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Like magnetic poles repel each other."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7123393",
+    "owner": 3,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Meteorite impacts can create bowl-shaped craters."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7085820",
+    "owner": 3,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Water molecules slow down as water begins freezing."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7011130",
+    "owner": 3,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Endothermic reactions absorb energy from their surroundings."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7014368",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Longshore currents transport sand and create sandbars."
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "ACTAAP_2013_5_17",
+    "owner": 3,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Breaking objects into smaller pieces is a physical change."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1924",
+    "owner": 0,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Deserts receive lots of sunlight daily"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-482",
+    "owner": 0,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Oxygen deficiency causes animals to lose consciousness quickly"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1003",
+    "owner": 0,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Turbine produced electricity comes from renewable sources"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "767",
+    "owner": 0,
+    "guess": "-",
+    "gold": "A",
+    "lesson": "Plant cells perform photosynthesis to produce energy"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-490",
+    "owner": 0,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Elbows vary by genetics not passed directly"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "68",
+    "owner": 0,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Oil leaks harm marine ecosystems directly"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-511",
+    "owner": 0,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Humans thrive best in structured towns"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1572",
+    "owner": 0,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Only mammals can urinate among given options"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-953",
+    "owner": 0,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Windmills generate clean energy with minimal pollution"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-445",
+    "owner": 0,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Seasonal changes like grass turning brown can affect mood"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "570",
+    "owner": 0,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Plucking strings creates musical notes and melodies"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "224",
+    "owner": 0,
+    "guess": "C",
+    "gold": "B",
+    "lesson": "Mines are excavated under mountains for resources"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "661",
+    "owner": 0,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Stars appear dimmest despite being incredibly far away"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-289",
+    "owner": 0,
+    "guess": "C",
+    "gold": "D",
+    "lesson": "Grass snakes prefer living among grass and similar habitats"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-510",
+    "owner": 0,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Floods can make pesticide runoff poisonous"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-1110",
+    "owner": 0,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Electrical current traversing a wire causes it to heat up"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-520",
+    "owner": 0,
+    "guess": "-",
+    "gold": "C",
+    "lesson": "The Sun provides the closest plasma to Earth"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-59",
+    "owner": 0,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Leaves produce nutrients through photosynthesis"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-1166",
+    "owner": 0,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Plants need suitable climates to survive and thrive"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-675",
+    "owner": 0,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Solar panels convert sunlight into home electricity"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-851",
+    "owner": 0,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Population growth spikes when birth rates surge"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1161",
+    "owner": 0,
+    "guess": "-",
+    "gold": "B",
+    "lesson": "Moon phases reflect changing sunlight angles not cheese transformations"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-966",
+    "owner": 0,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Quartz crystals form hexagonal structures naturally"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1774",
+    "owner": 0,
+    "guess": "D",
+    "gold": "B",
+    "lesson": "Digestion completes when nutrients absorbed post meal"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-1018",
+    "owner": 0,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "A pulley uses a wheel to change the direction of a force"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "520",
+    "owner": 0,
+    "guess": "-",
+    "gold": "C",
+    "lesson": "Earthquakes can cause objects to fall over"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "898",
+    "owner": 0,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Green parts absorb light for energy"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-524",
+    "owner": 0,
+    "guess": "D",
+    "gold": "B",
+    "lesson": "Islands may appear due to hidden underwater volcanic activity"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1923",
+    "owner": 0,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Plant roots anchor firmly, causing extraction resistance"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1698",
+    "owner": 0,
+    "guess": "D",
+    "gold": "A",
+    "lesson": "Corn can be fermented into alcohol"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-195",
+    "owner": 0,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Sledding occurs during winter when snow is present"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-50",
+    "owner": 0,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Overpopulation stresses ecosystem resources, leading to potential decline"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-93",
+    "owner": 0,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Rotavirus harms the body"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "398",
+    "owner": 0,
+    "guess": "B",
+    "gold": "D",
+    "lesson": "Least pressure on a flying falcon"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-758",
+    "owner": 0,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Sunlight evaporates water over time"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-89",
+    "owner": 0,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Burning impairs reproduction in organisms"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "676",
+    "owner": 0,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Animals store more fat in polar areas than elsewhere"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-436",
+    "owner": 0,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Satellites orbit around terrestrial bodies like Earth"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-63",
+    "owner": 0,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Beak shapes help birds eat specific types of food"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-999",
+    "owner": 0,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Heat turns fresh red beef into browned meat"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "397",
+    "owner": 0,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Fossils form from organisms buried under sediment"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-159",
+    "owner": 0,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "The Grand Canyon was carved by continuous water erosion"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-346",
+    "owner": 0,
+    "guess": "D",
+    "gold": "A",
+    "lesson": "Apples taste sweet, not sour"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-932",
+    "owner": 0,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Radios transfer signals through airwaves"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-349",
+    "owner": 0,
+    "guess": "D",
+    "gold": "A",
+    "lesson": "Shale forms from water evaporation in mineral solutions"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-381",
+    "owner": 0,
+    "guess": "-",
+    "gold": "D",
+    "lesson": "Earth revolves around an energy source, not the moon"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-677",
+    "owner": 0,
+    "guess": "A",
+    "gold": "C",
+    "lesson": "Deserts are arid, parched, and sun-baked environments"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-459",
+    "owner": 0,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Quartz ruins a TV screen more than other materials do"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-18",
+    "owner": 0,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Dogs eat large meals before working hard"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "474",
+    "owner": 0,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Plants absorb water through their roots not branches"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-428",
+    "owner": 0,
+    "guess": "-",
+    "gold": "B",
+    "lesson": "Tree rings show the age when the tree started growing"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-229",
+    "owner": 0,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Bats use sound reflections to navigate at night"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-902",
+    "owner": 1,
+    "guess": "C",
+    "gold": "D",
+    "lesson": "The moon's gravity affects ocean tides"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-561",
+    "owner": 1,
+    "guess": "C",
+    "gold": "D",
+    "lesson": "Air fills hollow objects like beach balls"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-107",
+    "owner": 1,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Earth's tilt causes seasonal changes"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-124",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Fire can start from lightning strikes"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "354",
+    "owner": 1,
+    "guess": "D",
+    "gold": "A",
+    "lesson": "Animals give birth to live young"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1324",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Eggs need water to survive"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-1194",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Bees are caught with beaks"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-391",
+    "owner": 1,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Feeders attract animals"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "385",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Organic remains in lakes can fossilize"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "48",
+    "owner": 1,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Fire can combust items"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-108",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Fastest four-legged mammal is the cheetah"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-100",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Grey clouds bring falling water molecules"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-140",
+    "owner": 1,
+    "guess": "D",
+    "gold": "C",
+    "lesson": "A written message can be seen by the eye"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-993",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Trees are the main material for notebooks"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-519",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Soil contains tiny lifeforms"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "785",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "A stopwatch measures time intervals"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-441",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Fans move air without heating it"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-308",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Sound waves help navigate in darkness"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-57",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Closed circuits allow electricity to flow"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "998",
+    "owner": 1,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Camouflage helps animals avoid detection"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1359",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Photosynthesis nourishes plants with sunlight and water"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-61",
+    "owner": 1,
+    "guess": "B",
+    "gold": "D",
+    "lesson": "Farms thrive in grassland areas"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-1077",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Moving objects have kinetic energy"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "423",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Canyons are formed by erosion of rock"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-298",
+    "owner": 1,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Conservation saves resources"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-390",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Rainwater is safer to drink"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "35",
+    "owner": 1,
+    "guess": "B",
+    "gold": "A",
+    "lesson": "January has more dead plants"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1525",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Fragrance attracts more pollinators"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-983",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Crop rotation improves soil health"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-29",
+    "owner": 1,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Trees provide habitat until cut"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1334",
+    "owner": 1,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Water conducts electricity during storms"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "485",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Wind erodes soil over time"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "158",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Objects appear largest when viewed from the closest distance"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1032",
+    "owner": 1,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Plants grow best in soil that is both malleable and nutritious"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "591",
+    "owner": 1,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Energy is required for animals to move but not for plants"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-198",
+    "owner": 1,
+    "guess": "D",
+    "gold": "A",
+    "lesson": "Lions do not live in trees as they are not arboreal animals"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-725",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Wind erodes stones into smaller particles over time"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-988",
+    "owner": 1,
+    "guess": "C",
+    "gold": "B",
+    "lesson": "Pandas are kept in enclosures for conservation"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-1140",
+    "owner": 1,
+    "guess": "B",
+    "gold": "D",
+    "lesson": "Summer solstice occurs before October in the northern hemisphere"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-435",
+    "owner": 1,
+    "guess": "D",
+    "gold": "C",
+    "lesson": "Plants need soil for strong growth"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-106",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Plants convert light to energy"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-1117",
+    "owner": 1,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Frogs eat insects"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-1197",
+    "owner": 1,
+    "guess": "D",
+    "gold": "A",
+    "lesson": "Cold spreads from cooler to warmer"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-471",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Recycling bins sort materials"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1213",
+    "owner": 1,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Animals need warmth to survive in cold environments"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-1036",
+    "owner": 1,
+    "guess": "B",
+    "gold": "C",
+    "lesson": "Plants use sunlight to make their food"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-104",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Birds build nests in trees for safety"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-786",
+    "owner": 1,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Earth's tilt causes seasonal changes"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1023",
+    "owner": 1,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Spinning motion can generate electricity."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-454",
+    "owner": 1,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Pollination helps plants spread seeds."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-1132",
+    "owner": 1,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Magnets attract certain metals."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "745",
+    "owner": 1,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Wax and rubber both insulate heat."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "353",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Animals shiver most in the Arctic Circle due to extreme cold."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-852",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Phloem transports nutrients in plants like blood in the body."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1392",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Nerves sense physical sensations like touch and warmth."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-343",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Saving money involves reducing unnecessary spending."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-566",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Heavy rain increases stress on dams"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "470",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Hunting includes throwing spears at animals"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "695",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Bears and people can eat berries"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "229",
+    "owner": 2,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "The sun's rays come from nuclear activity."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "163",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Commercial planes transport the most mass"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "880",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Predators eat prey like bunnies"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1759",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Thermometers help track body temperature"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1411",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Polar bears live in cold, frosty areas."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-799",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Snowy places have lots of frozen water"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1305",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Vitamin D is not in gumdrops or water"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1129",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Fog is common near wet areas like marshes"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-753",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Deer leave an area if food sources disappear due to disease."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-53",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Jaguar dashboards typically display distance in kilometers"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "869",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Ramen provides heat energy when consumed"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-165",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Tuna mainly feed on spineless and gelatinous sea creatures"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-787",
+    "owner": 2,
+    "guess": "A",
+    "gold": "C",
+    "lesson": "Honey-producing insects eat plant reproductive parts"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-783",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Solids form more easily in very cold conditions."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-206",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Staring at a solar eclipse can lead to dangerous distractions."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "178",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Landslides frequently involve large amounts of mud."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-732",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Coal is heated in power stations to generate energy."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "669",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Carpets reduce sound in apartments."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-740",
+    "owner": 2,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Frogs primarily eat insects."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1208",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Removing steak from freezer increases its temperature."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-1166",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": ""
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-461",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Sudden fog can reduce visibility to a foot in seconds."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1764",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Evaporation turns water into vapor, not solid forms like snow."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-494",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "The Moon is the closest major celestial body to Earth."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-93",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Weather can erode materials, altering the size of statues over time."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "926",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "A decrease in diseases leads to fewer sick people"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "230",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Boiling point is when a liquid turns to gas"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1890",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Camouflage helps organisms blend into their surroundings"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-326",
+    "owner": 2,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Melting turns a solid into a liquid."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-518",
+    "owner": 2,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Bees turn flower nectar into sweet grocery store syrup."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-573",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Medicine can help cure but might cause vomiting reactions."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-1050",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Evaporation is nature's way of making water seem to vanish."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-208",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Storms can cause creek beds to overflow with water."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-903",
+    "owner": 2,
+    "guess": "A",
+    "gold": "B",
+    "lesson": "Dirt is mostly made of broken stones"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-911",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Animals leave habitats that can't support them"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-935",
+    "owner": 2,
+    "guess": "B",
+    "gold": "D",
+    "lesson": "Water becomes vapor only above its boiling point"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-937",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Cactus stems store water for dry periods."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1835",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Seals thrive in cold Arctic environments."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-1139",
+    "owner": 2,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Touching an electrical transformer can cause serious injury."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-416",
+    "owner": 2,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Planting oaks benefits the environment."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-540",
+    "owner": 2,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Heat increases molecular movement in apples."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "283",
+    "owner": 2,
+    "guess": "B",
+    "gold": "C",
+    "lesson": "The Grand Canyon was shaped by the Colorado River over millions of years."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "50",
+    "owner": 2,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "A wooded area on former ocean land shows Earth's surface changes over time."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-1167",
+    "owner": 2,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Erosion happens through weather processes like wind and water wearing away rock."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "508",
+    "owner": 2,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "A spa trip can support better health by promoting relaxation and self-care."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1530",
+    "owner": 3,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Music travels through air as sound waves."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-419",
+    "owner": 3,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Strong floral aromas can attract pollinators."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "44",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Skills are acquired through learning and practice."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-1163",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Ion movement in batteries enables electric motor operation."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-28",
+    "owner": 3,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Photosynthesis requires carbon dioxide, water, and sunlight"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-893",
+    "owner": 3,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Electron flow powers light emission in flashlights"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-74",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Apples provide chemical energy when consumed"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-491",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Heavy rainfall increases water levels in ponds"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "473",
+    "owner": 3,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Tuna feed on fish such as Atlantic menhaden."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-612",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Cellular respiration releases energy from nutrients."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-463",
+    "owner": 3,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Coffee solidifies when it reaches its freezing point."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "530",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Airborne planes experience no friction with the ground."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-1180",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Female mosquitoes feed on blood to produce eggs."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1635",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Human activities can increase surface water runoff."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-596",
+    "owner": 3,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Magnetized iron can align with Earth's magnetic field."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1215",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Fallen leaves decompose and release nutrients."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-904",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Cell membranes help maintain cellular integrity."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-671",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Approaching objects appear increasingly large."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-1003",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Tearing separates materials into smaller pieces."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-424",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Diving suits facilitate underwater clam collection."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-900",
+    "owner": 3,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Tunnels help loosen compacted soil."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1393",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "First quarter follows the waxing crescent phase."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "78",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Bees carry collected nectar to their hive."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-685",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Many lizards feed primarily on small invertebrates."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-444",
+    "owner": 3,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Muscles move bones to wiggle the toes."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-97",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Electromagnets require a continuous flow of electric current."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "60",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "A full moon typically occurs once per month."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-192",
+    "owner": 3,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Roasting a turkey requires adding thermal energy."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-350",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Earthworm burrows create favorable conditions for root growth."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-244",
+    "owner": 3,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Ice melts and shrinks when heated by sunlight."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "226",
+    "owner": 3,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Electric cars and blenders use electrical energy."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-1097",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": ""
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-65",
+    "owner": 3,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Running car engines can heat their hoods."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "381",
+    "owner": 3,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Many plants reproduce by producing seeds."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1937",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Wedges require mechanical energy to perform work."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "132",
+    "owner": 3,
+    "guess": "A",
+    "gold": "A",
+    "lesson": "Balloons expand as the gas inside warms."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-249",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Telephones transmit sound information using electrical signals."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-877",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Arctic foxes have white winter fur and bushy tails."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-528",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "The heart is a highly muscular organ."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-683",
+    "owner": 3,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Objects appear larger as the viewing distance decreases."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-456",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Precipitation occurs when water falls from clouds."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-479",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Tadpoles develop into adult frogs through metamorphosis."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1674",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Humans typically have ten toenails throughout life."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1200",
+    "owner": 3,
+    "guess": "A",
+    "gold": "B",
+    "lesson": "Winter generally has shorter daylight hours than summer."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-417",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "High temperatures can cause animals to shed fur."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-775",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Each lunar phase recurs approximately every 30 days."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-831",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Brick walls are generally poor conductors of electricity."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1942",
+    "owner": 3,
+    "guess": "D",
+    "gold": "D",
+    "lesson": "Resource scarcity encourages organisms to conserve available resources."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "433",
+    "owner": 3,
+    "guess": "D",
+    "gold": "B",
+    "lesson": "Force can increase speed when aligned with motion."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "342",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Conventional corn may contain pesticide residues."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-253",
+    "owner": 3,
+    "guess": "C",
+    "gold": "C",
+    "lesson": "Horned lizards are adapted to desert environments."
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-369",
+    "owner": 3,
+    "guess": "B",
+    "gold": "B",
+    "lesson": "Average speed equals distance traveled divided by elapsed time."
+  }
+]

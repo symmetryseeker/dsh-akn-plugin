@@ -1,0 +1,176 @@
+{
+  "receipts": "e462bf68eb3401aa5720349ab72fb5fc2a2f9c0f60262d468f8d64e7ade78857",
+  "validation": "416ea450c326d264cf34777c37d882eeb47e581ff2531c29fc549421f023fbe9",
+  "panelHash": "39e46f185daa66f0c968303f2f98dba3afe7a83429469b8db5fbfd8f27d47efd",
+  "policy": "4d96c8e6ee20bbbabaa2811206d3c4098ec5adc5a22ff39afbc6fbc3b48df79f",
+  "plan": {
+    "ai2_arc": {
+      "scores": [
+        36,
+        33,
+        43,
+        46
+      ],
+      "top": 3,
+      "top3": 2,
+      "nodes": [
+        {
+          "source": 3,
+          "transfer": {
+            "decision": "rollback",
+            "net": -10,
+            "worstLeaveOneOut": -10
+          },
+          "adopt": false,
+          "cooperative": {
+            "decision": "eligible",
+            "net": 6,
+            "worstLeaveOneOut": 2
+          },
+          "three": {
+            "decision": "eligible",
+            "net": 7,
+            "worstLeaveOneOut": 3
+          }
+        },
+        {
+          "source": 0,
+          "transfer": {
+            "decision": "rollback",
+            "net": -8,
+            "worstLeaveOneOut": -8
+          },
+          "adopt": false,
+          "cooperative": {
+            "decision": "eligible",
+            "net": 10,
+            "worstLeaveOneOut": 7
+          },
+          "three": {
+            "decision": "eligible",
+            "net": 10,
+            "worstLeaveOneOut": 7
+          }
+        },
+        {
+          "source": 1,
+          "transfer": {
+            "decision": "shadow",
+            "net": 0,
+            "worstLeaveOneOut": 0
+          },
+          "adopt": false,
+          "cooperative": {
+            "decision": "eligible",
+            "net": 2,
+            "worstLeaveOneOut": 1
+          },
+          "three": {
+            "decision": "shadow",
+            "net": 0,
+            "worstLeaveOneOut": 0
+          }
+        },
+        {
+          "source": 2,
+          "transfer": {
+            "decision": "shadow",
+            "net": 0,
+            "worstLeaveOneOut": 0
+          },
+          "adopt": false,
+          "cooperative": {
+            "decision": "shadow",
+            "net": 0,
+            "worstLeaveOneOut": 0
+          },
+          "three": null
+        }
+      ]
+    },
+    "openbookqa": {
+      "scores": [
+        19,
+        30,
+        43,
+        47
+      ],
+      "top": 3,
+      "top3": 2,
+      "nodes": [
+        {
+          "source": 1,
+          "transfer": {
+            "decision": "eligible",
+            "net": 5,
+            "worstLeaveOneOut": 2
+          },
+          "adopt": true,
+          "cooperative": {
+            "decision": "eligible",
+            "net": 20,
+            "worstLeaveOneOut": 13
+          },
+          "three": {
+            "decision": "eligible",
+            "net": 16,
+            "worstLeaveOneOut": 11
+          }
+        },
+        {
+          "source": 2,
+          "transfer": {
+            "decision": "rollback",
+            "net": -3,
+            "worstLeaveOneOut": -4
+          },
+          "adopt": false,
+          "cooperative": {
+            "decision": "eligible",
+            "net": 10,
+            "worstLeaveOneOut": 5
+          },
+          "three": {
+            "decision": "eligible",
+            "net": 5,
+            "worstLeaveOneOut": 3
+          }
+        },
+        {
+          "source": 3,
+          "transfer": {
+            "decision": "rollback",
+            "net": -1,
+            "worstLeaveOneOut": -1
+          },
+          "adopt": false,
+          "cooperative": {
+            "decision": "shadow",
+            "net": 0,
+            "worstLeaveOneOut": 0
+          },
+          "three": {
+            "decision": "shadow",
+            "net": 0,
+            "worstLeaveOneOut": 0
+          }
+        },
+        {
+          "source": 0,
+          "transfer": {
+            "decision": "shadow",
+            "net": 0,
+            "worstLeaveOneOut": 0
+          },
+          "adopt": false,
+          "cooperative": {
+            "decision": "shadow",
+            "net": 0,
+            "worstLeaveOneOut": 0
+          },
+          "three": null
+        }
+      ]
+    }
+  }
+}

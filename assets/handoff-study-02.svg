@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="456" viewBox="0 0 960 456" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">三种上下文交接方式的精确匹配率</title>
+<desc id="desc">GSM8K 首批 · 数学 32 题，仅原文 42.19%，仅摘要 46.09%，原文加摘要 49.22%。SQuAD 2.0 首批 · 阅读 32 题，仅原文 68.23%，仅摘要 55.21%，原文加摘要 59.90%。SQuAD 2.0 复核 · 阅读 70 题，仅原文 61.90%，仅摘要 48.10%，原文加摘要 54.29%。</desc>
+<rect width="960" height="456" rx="14" fill="#ffffff"/>
+<rect x="654" y="72" width="278" height="364" rx="12" fill="#eef7f5"/>
+<g font-family="Inter, system-ui, -apple-system, Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="30" y="45" fill="#162d3d" font-size="25" font-weight="700" text-anchor="start">精确匹配率</text>
+<rect x="520" y="29" width="16" height="16" rx="3" fill="#087f72"/>
+<text x="545" y="44" fill="#162d3d" font-size="18" font-weight="500" text-anchor="start">仅原文</text>
+<rect x="648" y="29" width="16" height="16" rx="3" fill="#ce7229"/>
+<text x="673" y="44" fill="#162d3d" font-size="18" font-weight="500" text-anchor="start">仅摘要</text>
+<rect x="776" y="29" width="16" height="16" rx="3" fill="#586ab6"/>
+<text x="801" y="44" fill="#162d3d" font-size="18" font-weight="500" text-anchor="start">原文加摘要</text>
+<text x="61" y="355" fill="#4c6271" font-size="16" font-weight="500" text-anchor="end">0%</text>
+<path d="M76 349H916" stroke="#4c6271" stroke-width="1"/>
+<text x="61" y="291" fill="#4c6271" font-size="16" font-weight="500" text-anchor="end">20%</text>
+<path d="M76 285H916" stroke="#dce4e8" stroke-width="1"/>
+<text x="61" y="227" fill="#4c6271" font-size="16" font-weight="500" text-anchor="end">40%</text>
+<path d="M76 221H916" stroke="#dce4e8" stroke-width="1"/>
+<text x="61" y="163" fill="#4c6271" font-size="16" font-weight="500" text-anchor="end">60%</text>
+<path d="M76 157H916" stroke="#dce4e8" stroke-width="1"/>
+<text x="61" y="99" fill="#4c6271" font-size="16" font-weight="500" text-anchor="end">80%</text>
+<path d="M76 93H916" stroke="#dce4e8" stroke-width="1"/>
+<g stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">
+<path d="M92 349V219.00q0 -5 5 -5h56q5 0 5 5V349Z" stroke="none" fill="#087f72"/>
+<text x="125" y="203.0" fill="#162d3d" font-size="18" font-weight="650" text-anchor="middle">42.19%</text>
+<path d="M176 349V206.50q0 -5 5 -5h56q5 0 5 5V349Z" stroke="none" fill="#ce7229"/>
+<text x="209" y="190.5" fill="#162d3d" font-size="18" font-weight="650" text-anchor="middle">46.09%</text>
+<path d="M260 349V196.50q0 -5 5 -5h56q5 0 5 5V349Z" stroke="none" fill="#586ab6"/>
+<text x="293" y="180.5" fill="#162d3d" font-size="18" font-weight="650" text-anchor="middle">49.22%</text>
+</g>
+<text x="209" y="383" fill="#162d3d" font-size="21" font-weight="700" text-anchor="middle">GSM8K</text>
+<text x="209" y="413" fill="#4c6271" font-size="17" font-weight="500" text-anchor="middle">首批 · 数学 · 32 题</text>
+<g stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">
+<path d="M384 349V135.67q0 -5 5 -5h56q5 0 5 5V349Z" stroke="none" fill="#087f72"/>
+<text x="417" y="119.67" fill="#162d3d" font-size="18" font-weight="650" text-anchor="middle">68.23%</text>
+<path d="M468 349V177.33q0 -5 5 -5h56q5 0 5 5V349Z" stroke="none" fill="#ce7229"/>
+<text x="501" y="161.33" fill="#162d3d" font-size="18" font-weight="650" text-anchor="middle">55.21%</text>
+<path d="M552 349V162.33q0 -5 5 -5h56q5 0 5 5V349Z" stroke="none" fill="#586ab6"/>
+<text x="585" y="146.33" fill="#162d3d" font-size="18" font-weight="650" text-anchor="middle">59.90%</text>
+</g>
+<text x="501" y="383" fill="#162d3d" font-size="21" font-weight="700" text-anchor="middle">SQuAD 2.0</text>
+<text x="501" y="413" fill="#4c6271" font-size="17" font-weight="500" text-anchor="middle">首批 · 阅读 · 32 题</text>
+<g stroke="#eef7f5" stroke-width="4" paint-order="stroke" stroke-linejoin="round">
+<path d="M676 349V155.90q0 -5 5 -5h56q5 0 5 5V349Z" stroke="none" fill="#087f72"/>
+<text x="709" y="139.9" fill="#162d3d" font-size="18" font-weight="650" text-anchor="middle">61.90%</text>
+<path d="M760 349V200.10q0 -5 5 -5h56q5 0 5 5V349Z" stroke="none" fill="#ce7229"/>
+<text x="793" y="184.1" fill="#162d3d" font-size="18" font-weight="650" text-anchor="middle">48.10%</text>
+<path d="M844 349V180.29q0 -5 5 -5h56q5 0 5 5V349Z" stroke="none" fill="#586ab6"/>
+<text x="877" y="164.29" fill="#162d3d" font-size="18" font-weight="650" text-anchor="middle">54.29%</text>
+</g>
+<text x="793" y="383" fill="#162d3d" font-size="21" font-weight="700" text-anchor="middle">SQuAD 2.0</text>
+<text x="793" y="413" fill="#4c6271" font-size="17" font-weight="500" text-anchor="middle">复核 · 阅读 · 70 题</text>
+</g>
+</svg>

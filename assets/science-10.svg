@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1190" height="592" viewBox="0 0 1190 592" role="img" aria-labelledby="title desc">
+<title id="title">不同 Agent 与模型组合接入经验和同题协作后的准确率</title>
+<desc id="desc">ARC-Challenge 和 OpenBookQA 测试子集。颜色相对自身经验。投票、协作与历史经验单独比较。</desc>
+<rect width="1190" height="592" rx="18" fill="#f8fbfd"/>
+<g font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="34" y="39" font-size="17" font-weight="700" fill="#006955" text-anchor="start">AEN    /    10</text>
+<text x="34" y="83" font-size="27" font-weight="700" fill="#102d43" text-anchor="start">借鉴经验与同题协作，分别带来多少改善？</text>
+<text x="1154" y="82" font-size="17" font-weight="500" fill="#465e73" text-anchor="end">ARC-Challenge  +  OpenBookQA   ·   各 128 题</text>
+<rect x="34" y="105" width="1122" height="1" rx="0" fill="#d2e1ea"/>
+<text x="34" y="153" font-size="18" font-weight="600" fill="#465e73" text-anchor="start">宿主与模型</text>
+<text x="563" y="138" font-size="17" font-weight="600" fill="#465e73" text-anchor="middle">单节点作答</text>
+<text x="1015" y="138" font-size="17" font-weight="600" fill="#465e73" text-anchor="middle">共享同题判断</text>
+<rect x="290" y="152" width="554" height="1" rx="0" fill="#d2e1ea"/>
+<rect x="884" y="152" width="272" height="1" rx="0" fill="#d2e1ea"/>
+<text x="351" y="182" font-size="18" font-weight="600" fill="#102d43" text-anchor="middle">无经验</text>
+<text x="492" y="182" font-size="18" font-weight="600" fill="#102d43" text-anchor="middle">仅自身</text>
+<text x="633" y="182" font-size="18" font-weight="600" fill="#102d43" text-anchor="middle">仅同伴</text>
+<text x="774" y="182" font-size="18" font-weight="600" fill="#102d43" text-anchor="middle">历史治理</text>
+<text x="947" y="182" font-size="18" font-weight="600" fill="#102d43" text-anchor="middle">普通投票</text>
+<text x="1088" y="182" font-size="18" font-weight="600" fill="#102d43" text-anchor="middle">治理协作</text>
+<text x="34" y="223" font-size="19" font-weight="650" fill="#102d43" text-anchor="start">DSH</text>
+<text x="34" y="244" font-size="15" font-weight="400" fill="#465e73" text-anchor="start">Qwen2.5-14B</text>
+<text x="351" y="233" font-size="20" font-weight="400" fill="#102d43" text-anchor="middle">61.33%</text>
+<rect x="428" y="204" width="128" height="44" rx="6" fill="#e9f0f4"/>
+<text x="492" y="233" font-size="20" font-weight="400" fill="#102d43" text-anchor="middle">67.19%</text>
+<rect x="569" y="204" width="128" height="44" rx="6" fill="#fceae6"/>
+<text x="633" y="233" font-size="20" font-weight="400" fill="#a33723" text-anchor="middle">66.80%</text>
+<rect x="710" y="204" width="128" height="44" rx="6" fill="#dff5ee"/>
+<text x="774" y="233" font-size="20" font-weight="650" fill="#006955" text-anchor="middle">67.58%</text>
+<rect x="883" y="204" width="128" height="44" rx="6" fill="#dff5ee"/>
+<text x="947" y="233" font-size="20" font-weight="400" fill="#006955" text-anchor="middle">93.36%</text>
+<rect x="1024" y="204" width="128" height="44" rx="6" fill="#dff5ee"/>
+<text x="1088" y="233" font-size="20" font-weight="650" fill="#006955" text-anchor="middle">91.02%</text>
+<text x="34" y="282" font-size="19" font-weight="650" fill="#102d43" text-anchor="start">Claude Code</text>
+<text x="34" y="303" font-size="15" font-weight="400" fill="#465e73" text-anchor="start">Qwen3-8B</text>
+<text x="351" y="292" font-size="20" font-weight="400" fill="#102d43" text-anchor="middle">78.52%</text>
+<rect x="428" y="263" width="128" height="44" rx="6" fill="#e9f0f4"/>
+<text x="492" y="292" font-size="20" font-weight="400" fill="#102d43" text-anchor="middle">80.86%</text>
+<rect x="569" y="263" width="128" height="44" rx="6" fill="#fceae6"/>
+<text x="633" y="292" font-size="20" font-weight="400" fill="#a33723" text-anchor="middle">73.44%</text>
+<rect x="710" y="263" width="128" height="44" rx="6" fill="#e9f0f4"/>
+<text x="774" y="292" font-size="20" font-weight="650" fill="#102d43" text-anchor="middle">80.86%</text>
+<rect x="883" y="263" width="128" height="44" rx="6" fill="#dff5ee"/>
+<text x="947" y="292" font-size="20" font-weight="400" fill="#006955" text-anchor="middle">92.19%</text>
+<rect x="1024" y="263" width="128" height="44" rx="6" fill="#dff5ee"/>
+<text x="1088" y="292" font-size="20" font-weight="650" fill="#006955" text-anchor="middle">92.19%</text>
+<text x="34" y="341" font-size="19" font-weight="650" fill="#102d43" text-anchor="start">Codex CLI</text>
+<text x="34" y="362" font-size="15" font-weight="400" fill="#465e73" text-anchor="start">Qwen3-32B</text>
+<text x="351" y="351" font-size="20" font-weight="400" fill="#102d43" text-anchor="middle">92.58%</text>
+<rect x="428" y="322" width="128" height="44" rx="6" fill="#e9f0f4"/>
+<text x="492" y="351" font-size="20" font-weight="400" fill="#102d43" text-anchor="middle">89.45%</text>
+<rect x="569" y="322" width="128" height="44" rx="6" fill="#dff5ee"/>
+<text x="633" y="351" font-size="20" font-weight="400" fill="#006955" text-anchor="middle">92.58%</text>
+<rect x="710" y="322" width="128" height="44" rx="6" fill="#e9f0f4"/>
+<text x="774" y="351" font-size="20" font-weight="650" fill="#102d43" text-anchor="middle">89.45%</text>
+<rect x="883" y="322" width="128" height="44" rx="6" fill="#dff5ee"/>
+<text x="947" y="351" font-size="20" font-weight="400" fill="#006955" text-anchor="middle">94.92%</text>
+<rect x="1024" y="322" width="128" height="44" rx="6" fill="#dff5ee"/>
+<text x="1088" y="351" font-size="20" font-weight="650" fill="#006955" text-anchor="middle">93.36%</text>
+<text x="34" y="400" font-size="19" font-weight="650" fill="#102d43" text-anchor="start">Codex CLI</text>
+<text x="34" y="421" font-size="15" font-weight="400" fill="#465e73" text-anchor="start">GPT-6.2-Sol</text>
+<text x="351" y="410" font-size="20" font-weight="400" fill="#102d43" text-anchor="middle">93.36%</text>
+<rect x="428" y="381" width="128" height="44" rx="6" fill="#e9f0f4"/>
+<text x="492" y="410" font-size="20" font-weight="400" fill="#102d43" text-anchor="middle">92.19%</text>
+<rect x="569" y="381" width="128" height="44" rx="6" fill="#fceae6"/>
+<text x="633" y="410" font-size="20" font-weight="400" fill="#a33723" text-anchor="middle">88.67%</text>
+<rect x="710" y="381" width="128" height="44" rx="6" fill="#e9f0f4"/>
+<text x="774" y="410" font-size="20" font-weight="650" fill="#102d43" text-anchor="middle">92.19%</text>
+<rect x="883" y="381" width="128" height="44" rx="6" fill="#dff5ee"/>
+<text x="947" y="410" font-size="20" font-weight="400" fill="#006955" text-anchor="middle">94.92%</text>
+<rect x="1024" y="381" width="128" height="44" rx="6" fill="#e9f0f4"/>
+<text x="1088" y="410" font-size="20" font-weight="650" fill="#102d43" text-anchor="middle">92.19%</text>
+<text x="34" y="459" font-size="19" font-weight="650" fill="#102d43" text-anchor="start">合计</text>
+<text x="34" y="480" font-size="15" font-weight="400" fill="#465e73" text-anchor="start">1,024 个位置</text>
+<text x="351" y="469" font-size="20" font-weight="650" fill="#102d43" text-anchor="middle">81.45%</text>
+<rect x="428" y="440" width="128" height="44" rx="6" fill="#e9f0f4"/>
+<text x="492" y="469" font-size="20" font-weight="650" fill="#102d43" text-anchor="middle">82.42%</text>
+<rect x="569" y="440" width="128" height="44" rx="6" fill="#fceae6"/>
+<text x="633" y="469" font-size="20" font-weight="650" fill="#a33723" text-anchor="middle">80.37%</text>
+<rect x="710" y="440" width="128" height="44" rx="6" fill="#dff5ee"/>
+<text x="774" y="469" font-size="20" font-weight="650" fill="#006955" text-anchor="middle">82.52%</text>
+<rect x="883" y="440" width="128" height="44" rx="6" fill="#dff5ee"/>
+<text x="947" y="469" font-size="20" font-weight="650" fill="#006955" text-anchor="middle">93.85%</text>
+<rect x="1024" y="440" width="128" height="44" rx="6" fill="#dff5ee"/>
+<text x="1088" y="469" font-size="20" font-weight="650" fill="#006955" text-anchor="middle">92.19%</text>
+<rect x="34" y="505" width="1122" height="1" rx="0" fill="#d2e1ea"/>
+<text x="34" y="540" font-size="17" font-weight="400" fill="#465e73" text-anchor="start">绿色和红色分别表示高于、低于仅自身经验的准确率。灰色为基准或持平。所有无效答复均计错。</text>
+<text x="34" y="568" font-size="17" font-weight="400" fill="#465e73" text-anchor="start">历史治理只参考训练和验证记录。右两列额外使用四个节点对同一道题的独立回答。</text>
+</g></svg>

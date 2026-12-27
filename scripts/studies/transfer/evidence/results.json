@@ -1,0 +1,670 @@
+{
+  "primary": {
+    "n": 672,
+    "wins": 155,
+    "losses": 25,
+    "net": 130,
+    "pp": 19.345,
+    "low": 13.542,
+    "high": 23.958,
+    "p": 0.03125,
+    "extreme": 2,
+    "permutations": 64,
+    "co_valid": 376,
+    "co_valid_gain": 97,
+    "by_repo": {
+      "astropy/astropy": 2,
+      "django/django": 41,
+      "pydata/xarray": 8,
+      "scikit-learn/scikit-learn": 36,
+      "sphinx-doc/sphinx": 4,
+      "sympy/sympy": 39
+    }
+  },
+  "verified_vs_hop": {
+    "n": 672,
+    "wins": 86,
+    "losses": 17,
+    "net": 69,
+    "pp": 10.268,
+    "low": 7.812,
+    "high": 12.5,
+    "p": 0.03125,
+    "extreme": 2,
+    "permutations": 64,
+    "co_valid": 304,
+    "co_valid_gain": 5,
+    "by_repo": {
+      "astropy/astropy": 3,
+      "django/django": 17,
+      "pydata/xarray": 3,
+      "scikit-learn/scikit-learn": 17,
+      "sphinx-doc/sphinx": 5,
+      "sympy/sympy": 24
+    }
+  },
+  "verified_vs_flood": {
+    "n": 672,
+    "wins": 95,
+    "losses": 32,
+    "net": 63,
+    "pp": 9.375,
+    "low": 5.859,
+    "high": 11.375,
+    "p": 0.0625,
+    "extreme": 4,
+    "permutations": 64,
+    "co_valid": 432,
+    "co_valid_gain": 59,
+    "by_repo": {
+      "astropy/astropy": 1,
+      "django/django": 27,
+      "pydata/xarray": 0,
+      "scikit-learn/scikit-learn": 15,
+      "sphinx-doc/sphinx": 6,
+      "sympy/sympy": 14
+    }
+  },
+  "component_delta": {
+    "n": 672,
+    "wins": 76,
+    "losses": 42,
+    "net": 34,
+    "pp": 5.06,
+    "low": -0.164,
+    "high": 10.27,
+    "p": 0.375,
+    "extreme": 24,
+    "permutations": 64,
+    "co_valid": 376,
+    "co_valid_gain": 0,
+    "by_repo": {
+      "astropy/astropy": -1,
+      "django/django": 0,
+      "pydata/xarray": 1,
+      "scikit-learn/scikit-learn": 18,
+      "sphinx-doc/sphinx": 0,
+      "sympy/sympy": 16
+    }
+  },
+  "totals": {
+    "local": {
+      "n": 672,
+      "fault": 168,
+      "valid": 400,
+      "component": 251,
+      "queue": 156,
+      "joint": 140
+    },
+    "hop": {
+      "n": 672,
+      "fault": 168,
+      "valid": 304,
+      "component": 209,
+      "queue": 210,
+      "joint": 201
+    },
+    "flood": {
+      "n": 672,
+      "fault": 168,
+      "valid": 488,
+      "component": 288,
+      "queue": 240,
+      "joint": 207
+    },
+    "verified": {
+      "n": 672,
+      "fault": 168,
+      "valid": 504,
+      "component": 285,
+      "queue": 280,
+      "joint": 270
+    }
+  },
+  "by_node": {
+    "qwen2.5-14B": {
+      "local": {
+        "n": 168,
+        "fault": 42,
+        "valid": 72,
+        "component": 20,
+        "queue": 11,
+        "joint": 5
+      },
+      "hop": {
+        "n": 168,
+        "fault": 42,
+        "valid": 64,
+        "component": 19,
+        "queue": 20,
+        "joint": 14
+      },
+      "flood": {
+        "n": 168,
+        "fault": 42,
+        "valid": 136,
+        "component": 50,
+        "queue": 39,
+        "joint": 23
+      },
+      "verified": {
+        "n": 168,
+        "fault": 42,
+        "valid": 144,
+        "component": 44,
+        "queue": 41,
+        "joint": 36
+      }
+    },
+    "qwen3-32b": {
+      "local": {
+        "n": 168,
+        "fault": 42,
+        "valid": 144,
+        "component": 63,
+        "queue": 44,
+        "joint": 34
+      },
+      "hop": {
+        "n": 168,
+        "fault": 42,
+        "valid": 72,
+        "component": 29,
+        "queue": 29,
+        "joint": 26
+      },
+      "flood": {
+        "n": 168,
+        "fault": 42,
+        "valid": 144,
+        "component": 67,
+        "queue": 65,
+        "joint": 53
+      },
+      "verified": {
+        "n": 168,
+        "fault": 42,
+        "valid": 160,
+        "component": 72,
+        "queue": 70,
+        "joint": 67
+      }
+    },
+    "qwen3-8b": {
+      "local": {
+        "n": 168,
+        "fault": 42,
+        "valid": 16,
+        "component": 6,
+        "queue": 3,
+        "joint": 3
+      },
+      "hop": {
+        "n": 168,
+        "fault": 42,
+        "valid": 0,
+        "component": 0,
+        "queue": 0,
+        "joint": 0
+      },
+      "flood": {
+        "n": 168,
+        "fault": 42,
+        "valid": 40,
+        "component": 12,
+        "queue": 14,
+        "joint": 9
+      },
+      "verified": {
+        "n": 168,
+        "fault": 42,
+        "valid": 32,
+        "component": 9,
+        "queue": 9,
+        "joint": 7
+      }
+    },
+    "gpt-6.2-sol": {
+      "local": {
+        "n": 168,
+        "fault": 42,
+        "valid": 168,
+        "component": 162,
+        "queue": 98,
+        "joint": 98
+      },
+      "hop": {
+        "n": 168,
+        "fault": 42,
+        "valid": 168,
+        "component": 161,
+        "queue": 161,
+        "joint": 161
+      },
+      "flood": {
+        "n": 168,
+        "fault": 42,
+        "valid": 168,
+        "component": 159,
+        "queue": 122,
+        "joint": 122
+      },
+      "verified": {
+        "n": 168,
+        "fault": 42,
+        "valid": 168,
+        "component": 160,
+        "queue": 160,
+        "joint": 160
+      }
+    }
+  },
+  "by_repo": {
+    "astropy/astropy": {
+      "local": {
+        "n": 32,
+        "fault": 8,
+        "valid": 24,
+        "component": 12,
+        "queue": 9,
+        "joint": 9
+      },
+      "hop": {
+        "n": 32,
+        "fault": 8,
+        "valid": 8,
+        "component": 8,
+        "queue": 8,
+        "joint": 8
+      },
+      "flood": {
+        "n": 32,
+        "fault": 8,
+        "valid": 32,
+        "component": 17,
+        "queue": 13,
+        "joint": 10
+      },
+      "verified": {
+        "n": 32,
+        "fault": 8,
+        "valid": 16,
+        "component": 11,
+        "queue": 11,
+        "joint": 11
+      }
+    },
+    "django/django": {
+      "local": {
+        "n": 224,
+        "fault": 56,
+        "valid": 144,
+        "component": 93,
+        "queue": 50,
+        "joint": 46
+      },
+      "hop": {
+        "n": 224,
+        "fault": 56,
+        "valid": 112,
+        "component": 72,
+        "queue": 72,
+        "joint": 70
+      },
+      "flood": {
+        "n": 224,
+        "fault": 56,
+        "valid": 176,
+        "component": 95,
+        "queue": 72,
+        "joint": 60
+      },
+      "verified": {
+        "n": 224,
+        "fault": 56,
+        "valid": 176,
+        "component": 93,
+        "queue": 93,
+        "joint": 87
+      }
+    },
+    "pydata/xarray": {
+      "local": {
+        "n": 32,
+        "fault": 8,
+        "valid": 24,
+        "component": 14,
+        "queue": 6,
+        "joint": 5
+      },
+      "hop": {
+        "n": 32,
+        "fault": 8,
+        "valid": 16,
+        "component": 11,
+        "queue": 10,
+        "joint": 10
+      },
+      "flood": {
+        "n": 32,
+        "fault": 8,
+        "valid": 24,
+        "component": 16,
+        "queue": 14,
+        "joint": 13
+      },
+      "verified": {
+        "n": 32,
+        "fault": 8,
+        "valid": 24,
+        "component": 15,
+        "queue": 14,
+        "joint": 13
+      }
+    },
+    "scikit-learn/scikit-learn": {
+      "local": {
+        "n": 128,
+        "fault": 32,
+        "valid": 72,
+        "component": 48,
+        "queue": 31,
+        "joint": 25
+      },
+      "hop": {
+        "n": 128,
+        "fault": 32,
+        "valid": 64,
+        "component": 44,
+        "queue": 49,
+        "joint": 44
+      },
+      "flood": {
+        "n": 128,
+        "fault": 32,
+        "valid": 80,
+        "component": 57,
+        "queue": 54,
+        "joint": 46
+      },
+      "verified": {
+        "n": 128,
+        "fault": 32,
+        "valid": 104,
+        "component": 66,
+        "queue": 62,
+        "joint": 61
+      }
+    },
+    "sphinx-doc/sphinx": {
+      "local": {
+        "n": 64,
+        "fault": 16,
+        "valid": 40,
+        "component": 19,
+        "queue": 17,
+        "joint": 15
+      },
+      "hop": {
+        "n": 64,
+        "fault": 16,
+        "valid": 24,
+        "component": 14,
+        "queue": 14,
+        "joint": 14
+      },
+      "flood": {
+        "n": 64,
+        "fault": 16,
+        "valid": 40,
+        "component": 19,
+        "queue": 15,
+        "joint": 13
+      },
+      "verified": {
+        "n": 64,
+        "fault": 16,
+        "valid": 48,
+        "component": 19,
+        "queue": 19,
+        "joint": 19
+      }
+    },
+    "sympy/sympy": {
+      "local": {
+        "n": 192,
+        "fault": 48,
+        "valid": 96,
+        "component": 65,
+        "queue": 43,
+        "joint": 40
+      },
+      "hop": {
+        "n": 192,
+        "fault": 48,
+        "valid": 80,
+        "component": 60,
+        "queue": 57,
+        "joint": 55
+      },
+      "flood": {
+        "n": 192,
+        "fault": 48,
+        "valid": 136,
+        "component": 84,
+        "queue": 72,
+        "joint": 65
+      },
+      "verified": {
+        "n": 192,
+        "fault": 48,
+        "valid": 136,
+        "component": 81,
+        "queue": 81,
+        "joint": 79
+      }
+    }
+  },
+  "by_fault": {
+    "affected": {
+      "local": {
+        "n": 168,
+        "fault": 168,
+        "valid": 96,
+        "component": 60,
+        "queue": 43,
+        "joint": 38
+      },
+      "hop": {
+        "n": 168,
+        "fault": 168,
+        "valid": 76,
+        "component": 54,
+        "queue": 53,
+        "joint": 52
+      },
+      "flood": {
+        "n": 168,
+        "fault": 168,
+        "valid": 119,
+        "component": 68,
+        "queue": 15,
+        "joint": 13
+      },
+      "verified": {
+        "n": 168,
+        "fault": 168,
+        "valid": 127,
+        "component": 69,
+        "queue": 70,
+        "joint": 67
+      }
+    },
+    "other": {
+      "local": {
+        "n": 504,
+        "fault": 0,
+        "valid": 304,
+        "component": 191,
+        "queue": 113,
+        "joint": 102
+      },
+      "hop": {
+        "n": 504,
+        "fault": 0,
+        "valid": 228,
+        "component": 155,
+        "queue": 157,
+        "joint": 149
+      },
+      "flood": {
+        "n": 504,
+        "fault": 0,
+        "valid": 369,
+        "component": 220,
+        "queue": 225,
+        "joint": 194
+      },
+      "verified": {
+        "n": 504,
+        "fault": 0,
+        "valid": 377,
+        "component": 216,
+        "queue": 210,
+        "joint": 203
+      }
+    }
+  },
+  "diagnostic": {
+    "local": {
+      "n": 144,
+      "defer": 75,
+      "valid": 143,
+      "component": 104,
+      "joint": 50
+    },
+    "hop": {
+      "n": 144,
+      "defer": 39,
+      "valid": 143,
+      "component": 104,
+      "joint": 76
+    },
+    "flood": {
+      "n": 144,
+      "defer": 1,
+      "valid": 143,
+      "component": 104,
+      "joint": 81
+    },
+    "verified": {
+      "n": 144,
+      "defer": 1,
+      "valid": 143,
+      "component": 104,
+      "joint": 104
+    }
+  },
+  "both_valid": {
+    "local": {
+      "n": 376,
+      "fault": 91,
+      "valid": 376,
+      "component": 246,
+      "queue": 153,
+      "joint": 138
+    },
+    "hop": {
+      "n": 376,
+      "fault": 91,
+      "valid": 264,
+      "component": 200,
+      "queue": 199,
+      "joint": 193
+    },
+    "flood": {
+      "n": 376,
+      "fault": 91,
+      "valid": 344,
+      "component": 238,
+      "queue": 197,
+      "joint": 180
+    },
+    "verified": {
+      "n": 376,
+      "fault": 91,
+      "valid": 376,
+      "component": 246,
+      "queue": 241,
+      "joint": 235
+    }
+  },
+  "usage": {
+    "local": {
+      "requests": 84,
+      "inputs": 301623,
+      "outputs": 2175,
+      "invalid_batches": 34
+    },
+    "hop": {
+      "requests": 84,
+      "inputs": 301762,
+      "outputs": 2072,
+      "invalid_batches": 46
+    },
+    "flood": {
+      "requests": 84,
+      "inputs": 301927,
+      "outputs": 1946,
+      "invalid_batches": 23
+    },
+    "verified": {
+      "requests": 84,
+      "inputs": 301927,
+      "outputs": 1900,
+      "invalid_batches": 21
+    }
+  },
+  "single": {
+    "local": {
+      "valid": 134,
+      "component": 87,
+      "queue": 66,
+      "joint": 64
+    },
+    "verified": {
+      "valid": 142,
+      "component": 108,
+      "queue": 108,
+      "joint": 107
+    }
+  },
+  "single_delta": {
+    "n": 144,
+    "wins": 47,
+    "losses": 4,
+    "net": 43,
+    "pp": 29.861,
+    "low": 24.306,
+    "high": 35.938,
+    "p": 0.03125,
+    "extreme": 2,
+    "permutations": 64,
+    "co_valid": 133,
+    "co_valid_gain": 37,
+    "by_repo": {
+      "astropy/astropy": 4,
+      "django/django": 7,
+      "pydata/xarray": 7,
+      "scikit-learn/scikit-learn": 9,
+      "sphinx-doc/sphinx": 4,
+      "sympy/sympy": 12
+    }
+  },
+  "significant_positive": true,
+  "hashes": {
+    "primary": "ccab423a828355e83bd50f194330875cc9509ab7db2922347fdd89e76bcf79f3",
+    "diagnostic": "14262fe30b7ca5262db7822e633a29368dc9874cf5c6b90e376e2fc17e374dce",
+    "single": "b9b13de95949f0b0f73c181b929c24bd5a514489a6dee5cd46708763c4b1d1f1"
+  }
+}

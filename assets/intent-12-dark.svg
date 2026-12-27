@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="572" viewBox="0 0 1160 572" role="img" aria-labelledby="title desc">
+<title id="title">历史判断经过核对后，接收者答对多少题？</title>
+<desc id="desc">四个接收者各答 77 题。全网核对与自身核对配对比较。</desc>
+<rect width="1160" height="572" rx="20" fill="#0f1e2c"/>
+<g font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="34" y="40" font-size="17" fill="#73dbc2" font-weight="700" text-anchor="start">AEN    /    12      ·      BANKING77</text>
+<text x="34" y="86" font-size="30" fill="#f2f6fc" font-weight="700" text-anchor="start">共享历史判断前，先核对结果</text>
+<text x="1126" y="84" font-size="18" fill="#b5cadb" font-weight="400" text-anchor="end">308 条不同请求    ·    原始 77 类意图准确率</text>
+<rect x="34" y="110" width="1092.00" height="1" rx="0" fill="#314b5f"/>
+<text x="34" y="149" font-size="17" fill="#b5cadb" font-weight="600" text-anchor="start">历史条件</text>
+<text x="282" y="149" font-size="17" fill="#b5cadb" font-weight="600" text-anchor="start">四个接收者合计</text>
+<text x="913" y="149" font-size="17" fill="#b5cadb" font-weight="600" text-anchor="end">答对题数</text>
+<text x="1126" y="149" font-size="17" fill="#b5cadb" font-weight="600" text-anchor="end">准确率</text>
+<text x="34" y="199" font-size="20" fill="#f2f6fc" font-weight="450" text-anchor="start">无历史</text>
+<rect x="282" y="184" width="445.00" height="14" rx="7" fill="#263b4d"/>
+<rect x="282" y="184" width="241.28" height="14" rx="7" fill="#7190ac"/>
+<text x="913" y="199" font-size="20" fill="#f2f6fc" font-weight="550" text-anchor="end">167 / 308</text>
+<text x="1126" y="199" font-size="22" fill="#f2f6fc" font-weight="700" text-anchor="end">54.22%</text>
+<text x="34" y="252" font-size="20" fill="#f2f6fc" font-weight="450" text-anchor="start">全网 · 原始预测</text>
+<rect x="282" y="237" width="445.00" height="14" rx="7" fill="#263b4d"/>
+<rect x="282" y="237" width="239.84" height="14" rx="7" fill="#7190ac"/>
+<text x="913" y="252" font-size="20" fill="#f2f6fc" font-weight="550" text-anchor="end">166 / 308</text>
+<text x="1126" y="252" font-size="22" fill="#f2f6fc" font-weight="700" text-anchor="end">53.90%</text>
+<text x="34" y="305" font-size="20" fill="#f2f6fc" font-weight="450" text-anchor="start">自身 · 核对后</text>
+<rect x="282" y="290" width="445.00" height="14" rx="7" fill="#263b4d"/>
+<rect x="282" y="290" width="277.40" height="14" rx="7" fill="#7190ac"/>
+<text x="913" y="305" font-size="20" fill="#f2f6fc" font-weight="550" text-anchor="end">192 / 308</text>
+<text x="1126" y="305" font-size="22" fill="#f2f6fc" font-weight="700" text-anchor="end">62.34%</text>
+<text x="34" y="358" font-size="20" fill="#91c7ff" font-weight="700" text-anchor="start">全网 · 核对后</text>
+<rect x="282" y="343" width="445.00" height="14" rx="7" fill="#263b4d"/>
+<rect x="282" y="343" width="296.19" height="14" rx="7" fill="#91c7ff"/>
+<text x="913" y="358" font-size="20" fill="#91c7ff" font-weight="550" text-anchor="end">205 / 308</text>
+<text x="1126" y="358" font-size="22" fill="#91c7ff" font-weight="700" text-anchor="end">66.56%</text>
+<rect x="34" y="391" width="1092.00" height="1" rx="0" fill="#314b5f"/>
+<text x="34" y="436" font-size="19" fill="#f2f6fc" font-weight="650" text-anchor="start">全网核对 vs 自身核对</text>
+<text x="315" y="436" font-size="19" fill="#73dbc2" font-weight="650" text-anchor="start">纠正 39 题</text>
+<text x="483" y="436" font-size="19" fill="#ffae99" font-weight="650" text-anchor="start">新增错误 26 题</text>
+<text x="1126" y="436" font-size="21" fill="#91c7ff" font-weight="700" text-anchor="end">净增 13 题    ·    +4.22 个百分点</text>
+<text x="34" y="484" font-size="18" fill="#f2f6fc" font-weight="500" text-anchor="start">按批次重抽的 95% 区间为 -2.92 至 +11.36 个百分点，双侧 p = 0.302。尚未确认扩大共享范围能稳定提高准确率。</text>
+<text x="34" y="531" font-size="17" fill="#b5cadb" font-weight="400" text-anchor="start">每批 7 题，四组保留所有格式失败。全网两组读取相同的历史记录，仅标签不同。</text>
+</g></svg>

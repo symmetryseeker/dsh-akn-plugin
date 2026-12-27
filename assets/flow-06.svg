@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="528" viewBox="0 0 1180 528" role="img" aria-labelledby="title desc">
+<title id="title">经验来自哪里，交换之后多答对多少题？</title>
+<desc id="desc">左表按接收方和原作者计算实际展示次数，右图为三节点组与其他组的配对正确率差及区间。</desc>
+<rect width="1180" height="528" fill="#f8fbfd" rx="18"/>
+<g font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="35" y="43" font-size="17" fill="#00765f" font-weight="700" text-anchor="start">AEN    /    06</text>
+<text x="35" y="84" font-size="27" fill="#122d44" font-weight="700" text-anchor="start">经验在三个节点之间怎样流动？</text>
+<text x="1144" y="82" font-size="18" fill="#496179" font-weight="400" text-anchor="end">216 道新题   ×   3 个接收模型   ×   每题 4 条记录</text>
+<path d="M35 109 L1144 109" fill="none" stroke="#d3e1eb" stroke-linecap="round" stroke-width="1"/>
+<path d="M544 138 L544 446" fill="none" stroke="#d3e1eb" stroke-linecap="round" stroke-width="1"/>
+<text x="35" y="151" font-size="22" fill="#122d44" font-weight="650" text-anchor="start">实际展示次数</text>
+<text x="35" y="189" font-size="16" fill="#496179" font-weight="400" text-anchor="start">接收方 ↓</text>
+<text x="509" y="150" font-size="16" fill="#496179" font-weight="400" text-anchor="end">列为经验来源</text>
+<text x="214" y="189" font-size="17" fill="#496179" font-weight="500" text-anchor="middle">2.5-14B</text>
+<text x="35" y="239" font-size="16" fill="#122d44" font-weight="600" text-anchor="start">Qwen2.5-14B</text>
+<rect x="160" y="204" width="108" height="58" rx="8" fill="#496179" opacity="0.09"/>
+<text x="214" y="240" font-size="22" fill="#496179" font-weight="650" text-anchor="middle">278</text>
+<rect x="278" y="204" width="108" height="58" rx="8" fill="#00765f" opacity="0.18"/>
+<text x="332" y="240" font-size="22" fill="#00765f" font-weight="650" text-anchor="middle">264</text>
+<rect x="396" y="204" width="108" height="58" rx="8" fill="#00765f" opacity="0.18"/>
+<text x="450" y="240" font-size="22" fill="#00765f" font-weight="650" text-anchor="middle">322</text>
+<text x="332" y="189" font-size="17" fill="#496179" font-weight="500" text-anchor="middle">3-32B</text>
+<text x="35" y="306" font-size="16" fill="#122d44" font-weight="600" text-anchor="start">Qwen3-32B</text>
+<rect x="160" y="271" width="108" height="58" rx="8" fill="#00765f" opacity="0.18"/>
+<text x="214" y="307" font-size="22" fill="#00765f" font-weight="650" text-anchor="middle">278</text>
+<rect x="278" y="271" width="108" height="58" rx="8" fill="#496179" opacity="0.09"/>
+<text x="332" y="307" font-size="22" fill="#496179" font-weight="650" text-anchor="middle">264</text>
+<rect x="396" y="271" width="108" height="58" rx="8" fill="#00765f" opacity="0.18"/>
+<text x="450" y="307" font-size="22" fill="#00765f" font-weight="650" text-anchor="middle">322</text>
+<text x="450" y="189" font-size="17" fill="#496179" font-weight="500" text-anchor="middle">3-8B</text>
+<text x="35" y="373" font-size="16" fill="#122d44" font-weight="600" text-anchor="start">Qwen3-8B</text>
+<rect x="160" y="338" width="108" height="58" rx="8" fill="#00765f" opacity="0.18"/>
+<text x="214" y="374" font-size="22" fill="#00765f" font-weight="650" text-anchor="middle">278</text>
+<rect x="278" y="338" width="108" height="58" rx="8" fill="#00765f" opacity="0.18"/>
+<text x="332" y="374" font-size="22" fill="#00765f" font-weight="650" text-anchor="middle">264</text>
+<rect x="396" y="338" width="108" height="58" rx="8" fill="#496179" opacity="0.09"/>
+<text x="450" y="374" font-size="22" fill="#496179" font-weight="650" text-anchor="middle">322</text>
+<text x="35" y="435" font-size="17" fill="#00765f" font-weight="600" text-anchor="start">外部来源 1728 次，其中两跳转发 864 次</text>
+<text x="578" y="151" font-size="22" fill="#122d44" font-weight="650" text-anchor="start">三节点组的正确率差</text>
+<text x="1144" y="150" font-size="16" fill="#496179" font-weight="400" text-anchor="end">百分点  ·  配对 95% 区间</text>
+<text x="578" y="193" font-size="17" fill="#122d44" font-weight="500" text-anchor="start">相对本地记忆</text>
+<text x="1144" y="193" font-size="18" fill="#00765f" font-weight="650" text-anchor="end">-1.85   [-5.25, +1.54]</text>
+<path d="M596.0 213 L1126.0 213" fill="none" stroke="#d3e1eb" stroke-linecap="round" stroke-width="1"/>
+<path d="M861.0 203 L861.0 223" fill="none" stroke="#496179" stroke-linecap="round" stroke-width="1.4"/>
+<path d="M629.12 213 L929.02 213" fill="none" stroke="#00765f" stroke-linecap="round" stroke-width="4"/>
+<circle cx="779.29" cy="213" r="6.5" fill="#00765f" stroke="#f8fbfd" stroke-width="2"/>
+<text x="578" y="260" font-size="17" fill="#122d44" font-weight="500" text-anchor="start">相对集中案例库</text>
+<text x="1144" y="260" font-size="18" fill="#1b61ad" font-weight="650" text-anchor="end">-1.54   [-3.40, +0.15]</text>
+<path d="M596.0 280 L1126.0 280" fill="none" stroke="#d3e1eb" stroke-linecap="round" stroke-width="1"/>
+<path d="M861.0 270 L861.0 290" fill="none" stroke="#496179" stroke-linecap="round" stroke-width="1.4"/>
+<path d="M710.83 280 L867.62 280" fill="none" stroke="#1b61ad" stroke-linecap="round" stroke-width="4"/>
+<circle cx="792.98" cy="280" r="6.5" fill="#1b61ad" stroke="#f8fbfd" stroke-width="2"/>
+<text x="578" y="327" font-size="17" fill="#122d44" font-weight="500" text-anchor="start">相对单跳读取</text>
+<text x="1144" y="327" font-size="18" fill="#1b61ad" font-weight="650" text-anchor="end">-1.54   [-4.32, +1.39]</text>
+<path d="M596.0 347 L1126.0 347" fill="none" stroke="#d3e1eb" stroke-linecap="round" stroke-width="1"/>
+<path d="M861.0 337 L861.0 357" fill="none" stroke="#496179" stroke-linecap="round" stroke-width="1.4"/>
+<path d="M670.2 347 L922.39 347" fill="none" stroke="#1b61ad" stroke-linecap="round" stroke-width="4"/>
+<circle cx="792.98" cy="347" r="6.5" fill="#1b61ad" stroke="#f8fbfd" stroke-width="2"/>
+<text x="578" y="394" font-size="17" fill="#122d44" font-weight="500" text-anchor="start">相对随机选取</text>
+<text x="1144" y="394" font-size="18" fill="#1b61ad" font-weight="650" text-anchor="end">-1.08   [-4.48, +2.47]</text>
+<path d="M596.0 414 L1126.0 414" fill="none" stroke="#d3e1eb" stroke-linecap="round" stroke-width="1"/>
+<path d="M861.0 404 L861.0 424" fill="none" stroke="#496179" stroke-linecap="round" stroke-width="1.4"/>
+<path d="M663.13 414 L970.09 414" fill="none" stroke="#1b61ad" stroke-linecap="round" stroke-width="4"/>
+<circle cx="813.3" cy="414" r="6.5" fill="#1b61ad" stroke="#f8fbfd" stroke-width="2"/>
+<text x="596.0" y="445" font-size="14" fill="#496179" font-weight="400" text-anchor="middle">-6</text>
+<text x="861.0" y="445" font-size="14" fill="#496179" font-weight="400" text-anchor="middle">0</text>
+<text x="1126.0" y="445" font-size="14" fill="#496179" font-weight="400" text-anchor="middle">6</text>
+<path d="M35 465 L1144 465" fill="none" stroke="#d3e1eb" stroke-linecap="round" stroke-width="1"/>
+<text x="35" y="502" font-size="17" fill="#496179" font-weight="400" text-anchor="start">SWE-bench 改编的组件定位任务   ·   六个仓库内按题重采样   ·   经验展示不等于采纳   ·   主比较不含 Sol</text>
+</g></svg>

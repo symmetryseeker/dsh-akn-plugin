@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="488" viewBox="0 0 1130 488" role="img" aria-labelledby="t d">
+<title id="t">软件问题定位中的文件命中与补充检索</title>
+<desc id="d">每种条件有四百四十一次可以命中文件，四百五十九次应继续检索。分开列出两种正确决定及其合计正确率。</desc>
+<rect width="1130" height="488" rx="18" fill="#111b27"/>
+<g font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="35" y="42" font-size="17" font-weight="700" fill="#65d2b0" text-anchor="start">AEN   /   05</text>
+<text x="35" y="83" font-size="28" font-weight="700" fill="#e9f3fa" text-anchor="start">选对文件，还是正确判断需要继续检索？</text>
+<text x="1094" y="80" font-size="17" font-weight="400" fill="#bfd1df" text-anchor="end">SWE-bench Lite   ·   文件定位子任务</text>
+<rect x="35" y="101" width="1059.00" height="1" rx="0.5" fill="#304357"/>
+<text x="35" y="138" font-size="18" font-weight="400" fill="#bfd1df" text-anchor="start">实验条件</text>
+<text x="273" y="138" font-size="18" font-weight="600" fill="#80bbff" text-anchor="start">文件命中  /  441</text>
+<text x="594" y="138" font-size="18" font-weight="600" fill="#65d2b0" text-anchor="start">正确要求继续检索  /  459</text>
+<text x="1093" y="138" font-size="18" font-weight="500" fill="#bfd1df" text-anchor="end">合计正确率</text>
+<text x="35" y="183" font-size="19" font-weight="400" fill="#e9f3fa" text-anchor="start">初始策略</text>
+<rect x="273" y="171" width="208.00" height="10" rx="5.0" fill="#304357"/>
+<rect x="273" y="171" width="177.34" height="10" rx="5.0" fill="#80bbff"/>
+<text x="543" y="183" font-size="21" font-weight="650" fill="#80bbff" text-anchor="end">376</text>
+<rect x="594" y="171" width="208.00" height="10" rx="5.0" fill="#304357"/>
+<rect x="594" y="171" width="39.42" height="10" rx="5.0" fill="#65d2b0"/>
+<text x="864" y="183" font-size="21" font-weight="650" fill="#65d2b0" text-anchor="end">87</text>
+<text x="1093" y="183" font-size="22" font-weight="650" fill="#e9f3fa" text-anchor="end">51.44%</text>
+<text x="35" y="235" font-size="19" font-weight="400" fill="#e9f3fa" text-anchor="start">直接加入 Sol 建议</text>
+<rect x="273" y="223" width="208.00" height="10" rx="5.0" fill="#304357"/>
+<rect x="273" y="223" width="177.81" height="10" rx="5.0" fill="#80bbff"/>
+<text x="543" y="235" font-size="21" font-weight="650" fill="#80bbff" text-anchor="end">377</text>
+<rect x="594" y="223" width="208.00" height="10" rx="5.0" fill="#304357"/>
+<rect x="594" y="223" width="48.03" height="10" rx="5.0" fill="#65d2b0"/>
+<text x="864" y="235" font-size="21" font-weight="650" fill="#65d2b0" text-anchor="end">106</text>
+<text x="1093" y="235" font-size="22" font-weight="650" fill="#e9f3fa" text-anchor="end">53.67%</text>
+<text x="35" y="287" font-size="19" font-weight="400" fill="#e9f3fa" text-anchor="start">二次复核 · 通用提示</text>
+<rect x="273" y="275" width="208.00" height="10" rx="5.0" fill="#304357"/>
+<rect x="273" y="275" width="147.63" height="10" rx="5.0" fill="#80bbff"/>
+<text x="543" y="287" font-size="21" font-weight="650" fill="#80bbff" text-anchor="end">313</text>
+<rect x="594" y="275" width="208.00" height="10" rx="5.0" fill="#304357"/>
+<rect x="594" y="275" width="163.14" height="10" rx="5.0" fill="#65d2b0"/>
+<text x="864" y="287" font-size="21" font-weight="650" fill="#65d2b0" text-anchor="end">360</text>
+<text x="1093" y="287" font-size="22" font-weight="650" fill="#e9f3fa" text-anchor="end">74.78%</text>
+<text x="35" y="339" font-size="19" font-weight="400" fill="#e9f3fa" text-anchor="start">二次复核 · Sol 建议</text>
+<rect x="273" y="327" width="208.00" height="10" rx="5.0" fill="#304357"/>
+<rect x="273" y="327" width="144.33" height="10" rx="5.0" fill="#80bbff"/>
+<text x="543" y="339" font-size="21" font-weight="650" fill="#80bbff" text-anchor="end">306</text>
+<rect x="594" y="327" width="208.00" height="10" rx="5.0" fill="#304357"/>
+<rect x="594" y="327" width="164.95" height="10" rx="5.0" fill="#65d2b0"/>
+<text x="864" y="339" font-size="21" font-weight="650" fill="#65d2b0" text-anchor="end">364</text>
+<text x="1093" y="339" font-size="22" font-weight="650" fill="#e9f3fa" text-anchor="end">74.44%</text>
+<text x="35" y="391" font-size="19" font-weight="600" fill="#e9f3fa" text-anchor="start">按接收模型选择与回滚</text>
+<rect x="273" y="379" width="208.00" height="10" rx="5.0" fill="#304357"/>
+<rect x="273" y="379" width="168.85" height="10" rx="5.0" fill="#80bbff"/>
+<text x="543" y="391" font-size="21" font-weight="650" fill="#80bbff" text-anchor="end">358</text>
+<rect x="594" y="379" width="208.00" height="10" rx="5.0" fill="#304357"/>
+<rect x="594" y="379" width="77.04" height="10" rx="5.0" fill="#65d2b0"/>
+<text x="864" y="391" font-size="21" font-weight="650" fill="#65d2b0" text-anchor="end">170</text>
+<text x="1093" y="391" font-size="22" font-weight="650" fill="#e9f3fa" text-anchor="end">58.67%</text>
+<rect x="35" y="417" width="1059.00" height="1" rx="0.5" fill="#304357"/>
+<text x="35" y="456" font-size="17" font-weight="400" fill="#bfd1df" text-anchor="start">300 道问题 × 3 个接收模型   ·   后三行是同题追加实验   ·   未生成补丁或运行修复测试</text>
+</g></svg>

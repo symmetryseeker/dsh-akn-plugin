@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="616" viewBox="0 0 1180 616" role="img" aria-labelledby="t d">
+<title id="t">经验积累和动态选择来源</title>
+<desc id="d">来源质量每四期轮换时，最近两期反馈相对全部反馈的净增是 2.28 和 8.64 个百分点。数字任务没有超过本地对照。</desc>
+<rect width="1180" height="616" rx="22" fill="#f8fbfd"/>
+<g font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="34" y="40" fill="#04755b" font-size="17" font-weight="700" text-anchor="start">AEN   /   15 + 16</text>
+<text x="34" y="85" fill="#122f46" font-size="30" font-weight="700" text-anchor="start">历史可以积累，选邻居时该回看多久？</text>
+<text x="1146" y="83" fill="#46637b" font-size="17" font-weight="450" text-anchor="end">四节点  ·  16 期  ·  40 组错标排列  ·  离线重放</text>
+<path d="M34,112 L1146,112" stroke="#d6e3ec" stroke-width="1" fill="none"/>
+<text x="34" y="153" fill="#122f46" font-size="21" font-weight="650" text-anchor="start">最近两期选邻相对全部反馈选邻</text>
+<text x="1146" y="153" fill="#46637b" font-size="17" font-weight="400" text-anchor="end">准确率变化（百分点）</text>
+<text x="34" y="202" fill="#46637b" font-size="18" font-weight="550" text-anchor="start">任务</text>
+<text x="460" y="202" fill="#46637b" font-size="18" font-weight="550" text-anchor="end">无错标</text>
+<text x="770" y="202" fill="#46637b" font-size="18" font-weight="550" text-anchor="end">固定来源受损</text>
+<text x="1094" y="202" fill="#46637b" font-size="18" font-weight="550" text-anchor="end">受损来源轮换</text>
+<text x="34" y="251" fill="#122f46" font-size="20" font-weight="600" text-anchor="start">BANKING77</text>
+<text x="460" y="251" fill="#04755b" font-size="21" font-weight="700" text-anchor="end">+0.49</text>
+<path d="M272,230 L272,256" stroke="#7c97ad" stroke-width="1" fill="none"/>
+<path d="M272,243 L277.357143,243" stroke="#04755b" stroke-width="10" fill="none"/>
+<text x="770" y="251" fill="#ad4229" font-size="21" font-weight="700" text-anchor="end">-1.08</text>
+<path d="M582,230 L582,256" stroke="#7c97ad" stroke-width="1" fill="none"/>
+<path d="M582,243 L570.125005,243" stroke="#ad4229" stroke-width="10" fill="none"/>
+<text x="1094" y="251" fill="#04755b" font-size="21" font-weight="700" text-anchor="end">+2.28</text>
+<path d="M906,230 L906,256" stroke="#7c97ad" stroke-width="1" fill="none"/>
+<path d="M906,243 L931.0446460000001,243" stroke="#04755b" stroke-width="10" fill="none"/>
+<text x="34" y="302" fill="#122f46" font-size="20" font-weight="600" text-anchor="start">UCI 手写数字</text>
+<text x="460" y="302" fill="#ad4229" font-size="21" font-weight="700" text-anchor="end">-0.11</text>
+<path d="M272,281 L272,307" stroke="#7c97ad" stroke-width="1" fill="none"/>
+<path d="M272,294 L270.775733,294" stroke="#ad4229" stroke-width="10" fill="none"/>
+<text x="770" y="302" fill="#ad4229" font-size="21" font-weight="700" text-anchor="end">-0.40</text>
+<path d="M582,281 L582,307" stroke="#7c97ad" stroke-width="1" fill="none"/>
+<path d="M582,294 L577.638566,294" stroke="#ad4229" stroke-width="10" fill="none"/>
+<text x="1094" y="302" fill="#04755b" font-size="21" font-weight="700" text-anchor="end">+8.64</text>
+<path d="M906,281 L906,307" stroke="#7c97ad" stroke-width="1" fill="none"/>
+<path d="M906,294 L1001.094604,294" stroke="#04755b" stroke-width="10" fill="none"/>
+<path d="M34,333 L1146,333" stroke="#d6e3ec" stroke-width="1" fill="none"/>
+<text x="34" y="376" fill="#122f46" font-size="21" font-weight="650" text-anchor="start">轮换场景中，是否超过只用自己的记录？</text>
+<text x="1146" y="376" fill="#46637b" font-size="17" font-weight="400" text-anchor="end">首选类别准确率</text>
+<text x="34" y="418" fill="#46637b" font-size="18" font-weight="550" text-anchor="start">任务</text>
+<text x="460" y="418" fill="#46637b" font-size="18" font-weight="550" text-anchor="end">只用自身</text>
+<text x="770" y="418" fill="#46637b" font-size="18" font-weight="550" text-anchor="end">近期选邻</text>
+<text x="1094" y="418" fill="#46637b" font-size="18" font-weight="550" text-anchor="end">近期选邻并可拒绝</text>
+<text x="34" y="463" fill="#122f46" font-size="20" font-weight="600" text-anchor="start">BANKING77</text>
+<text x="460" y="463" fill="#122f46" font-size="20" font-weight="600" text-anchor="end">45.03%</text>
+<text x="770" y="463" fill="#122f46" font-size="20" font-weight="600" text-anchor="end">49.80%</text>
+<text x="1094" y="463" fill="#215d9e" font-size="20" font-weight="600" text-anchor="end">48.37%</text>
+<text x="34" y="508" fill="#122f46" font-size="20" font-weight="600" text-anchor="start">UCI 手写数字</text>
+<text x="460" y="508" fill="#122f46" font-size="20" font-weight="600" text-anchor="end">93.10%</text>
+<text x="770" y="508" fill="#122f46" font-size="20" font-weight="600" text-anchor="end">90.01%</text>
+<text x="1094" y="508" fill="#215d9e" font-size="20" font-weight="600" text-anchor="end">93.29%</text>
+<path d="M34,540 L1146,540" stroke="#d6e3ec" stroke-width="1" fill="none"/>
+<text x="34" y="582" fill="#46637b" font-size="17" font-weight="400" text-anchor="start">每四期轮换两个受损来源。固定来源时，较长的反馈历史在两项任务上都更准确。没有新增模型调用。</text>
+</g></svg>

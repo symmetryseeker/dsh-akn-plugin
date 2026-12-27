@@ -1,0 +1,450 @@
+[
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_191625",
+    "gold": "D",
+    "self": "-DDD",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_407080",
+    "gold": "D",
+    "self": "-DDD",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_LBS10933",
+    "gold": "A",
+    "self": "--AA",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_405086",
+    "gold": "B",
+    "self": "BBBB",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7213413",
+    "gold": "D",
+    "self": "-DDD",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7137165",
+    "gold": "A",
+    "self": "AAAA",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_408384",
+    "gold": "B",
+    "self": "BBBB",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_184975",
+    "gold": "C",
+    "self": "CDCC",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7222460",
+    "gold": "A",
+    "self": "-AAA",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7109498",
+    "gold": "B",
+    "self": "-BBB",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "TIMSS_2011_8_pg15",
+    "gold": "D",
+    "self": "-DDD",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7201968",
+    "gold": "A",
+    "self": "AAAA",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7217298",
+    "gold": "A",
+    "self": "AAAA",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_2005_8_2",
+    "gold": "C",
+    "self": "-CCC",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MDSA_2009_8_2",
+    "gold": "A",
+    "self": "AAAA",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_LBS10131",
+    "gold": "C",
+    "self": "CCCC",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_415534",
+    "gold": "B",
+    "self": "BBBB",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "AIMS_2008_8_6",
+    "gold": "B",
+    "self": "BBBB",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MEAP_2005_5_15",
+    "gold": "B",
+    "self": "BBBB",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7268118",
+    "gold": "C",
+    "self": "CCCC",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_407664",
+    "gold": "D",
+    "self": "-DDD",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7223160",
+    "gold": "C",
+    "self": "-CCC",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "NYSEDREGENTS_2015_4_29",
+    "gold": "A",
+    "self": "AAAA",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_408922",
+    "gold": "C",
+    "self": "-CCC",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_400057",
+    "gold": "D",
+    "self": "-DDD",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7263638",
+    "gold": "B",
+    "self": "-ABB",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_409114",
+    "gold": "B",
+    "self": "-BBB",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_SC_402981",
+    "gold": "D",
+    "self": "-DAD",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7005425",
+    "gold": "A",
+    "self": "AAAA",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7214008",
+    "gold": "C",
+    "self": "CCCC",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "MCAS_1999_4_26",
+    "gold": "C",
+    "self": "CCCC",
+    "alternate": ""
+  },
+  {
+    "ds": "ai2_arc",
+    "id": "Mercury_7025008",
+    "gold": "A",
+    "self": "-AAA",
+    "alternate": ""
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-520",
+    "gold": "C",
+    "self": "-ACC",
+    "alternate": "-"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-494",
+    "gold": "C",
+    "self": "-CCC",
+    "alternate": "-"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "397",
+    "gold": "D",
+    "self": "DDDD",
+    "alternate": "D"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1759",
+    "gold": "A",
+    "self": "AAAA",
+    "alternate": "A"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-107",
+    "gold": "A",
+    "self": "AAAA",
+    "alternate": "A"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-732",
+    "gold": "A",
+    "self": "AAAA",
+    "alternate": "A"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "354",
+    "gold": "A",
+    "self": "ADAA",
+    "alternate": "A"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-1077",
+    "gold": "D",
+    "self": "DDDD",
+    "alternate": "-"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-519",
+    "gold": "B",
+    "self": "BBBB",
+    "alternate": "B"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "530",
+    "gold": "B",
+    "self": "BCBB",
+    "alternate": "-"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-511",
+    "gold": "C",
+    "self": "CCCC",
+    "alternate": "C"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-417",
+    "gold": "B",
+    "self": "BDBB",
+    "alternate": "-"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-783",
+    "gold": "C",
+    "self": "-CCC",
+    "alternate": "-"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "695",
+    "gold": "A",
+    "self": "ADAA",
+    "alternate": "A"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "470",
+    "gold": "A",
+    "self": "AAAA",
+    "alternate": "A"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-159",
+    "gold": "C",
+    "self": "CCCC",
+    "alternate": "C"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "898",
+    "gold": "B",
+    "self": "BBBB",
+    "alternate": "B"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-208",
+    "gold": "C",
+    "self": "CCCC",
+    "alternate": "C"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-89",
+    "gold": "A",
+    "self": "AAAA",
+    "alternate": "A"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "48",
+    "gold": "C",
+    "self": "-CCC",
+    "alternate": "-"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-28",
+    "gold": "D",
+    "self": "DDDD",
+    "alternate": "-"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "385",
+    "gold": "D",
+    "self": "-DDD",
+    "alternate": "-"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "926",
+    "gold": "C",
+    "self": "CCCC",
+    "alternate": "C"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "1129",
+    "gold": "A",
+    "self": "AAAA",
+    "alternate": "A"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "520",
+    "gold": "C",
+    "self": "-CCC",
+    "alternate": "-"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "229",
+    "gold": "D",
+    "self": "DDDD",
+    "alternate": "-"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-381",
+    "gold": "D",
+    "self": "-CCD",
+    "alternate": "-"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "8-253",
+    "gold": "C",
+    "self": "CCCC",
+    "alternate": "C"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "7-725",
+    "gold": "D",
+    "self": "DDDD",
+    "alternate": "D"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-799",
+    "gold": "C",
+    "self": "CCCC",
+    "alternate": "C"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "9-482",
+    "gold": "D",
+    "self": "DDDD",
+    "alternate": "D"
+  },
+  {
+    "ds": "openbookqa",
+    "id": "44",
+    "gold": "B",
+    "self": "BBBB",
+    "alternate": "B"
+  }
+]

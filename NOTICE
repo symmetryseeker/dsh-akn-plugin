@@ -1,0 +1,9 @@
+Agent Experience Network (AEN)
+
+This standalone distribution is derived from the Apache-2.0 reference implementation
+at https://github.com/symmetryseeker/dsh-akn-plugin, maintained by symmetryseeker
+and Jiaoyang Li (@jiaoyangli-shadow7day). See LICENSE.
+
+This distribution separates the host-independent protocol, benchmark, evidence,
+retrieval, MCP and Hub modules from the DSH adapter. It adds local authoring,
+a Codex profile, self-contained build entry points and integration tests.

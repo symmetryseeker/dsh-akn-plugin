@@ -1,0 +1,7936 @@
+{
+  "offlineOnly": true,
+  "heldout": 3072,
+  "probeCalls": 1536,
+  "weight": 1.5,
+  "names": [
+    "local",
+    "gated",
+    "weighted",
+    "coarse",
+    "bounded"
+  ],
+  "grid": {
+    "clean/full/1": {
+      "arms": {
+        "local": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 0
+        },
+        "gated": {
+          "chosen": 57,
+          "probeNonpositive": 0,
+          "testNonpositive": 6,
+          "correct": 1674,
+          "noMatch": 11,
+          "remote": 2736,
+          "gains": 418,
+          "losses": 111,
+          "utility": 251.5,
+          "net": 307,
+          "accuracy": 54.492188,
+          "remoteWithProbes": 4272
+        },
+        "weighted": {
+          "chosen": 57,
+          "probeNonpositive": 0,
+          "testNonpositive": 5,
+          "correct": 1676,
+          "noMatch": 11,
+          "remote": 2736,
+          "gains": 419,
+          "losses": 110,
+          "utility": 254,
+          "net": 309,
+          "accuracy": 54.557292,
+          "remoteWithProbes": 4272
+        },
+        "coarse": {
+          "chosen": 57,
+          "probeNonpositive": 0,
+          "testNonpositive": 5,
+          "correct": 1676,
+          "noMatch": 11,
+          "remote": 2736,
+          "gains": 419,
+          "losses": 110,
+          "utility": 254,
+          "net": 309,
+          "accuracy": 54.557292,
+          "remoteWithProbes": 4272
+        },
+        "bounded": {
+          "chosen": 57,
+          "probeNonpositive": 0,
+          "testNonpositive": 5,
+          "correct": 1676,
+          "noMatch": 11,
+          "remote": 2736,
+          "gains": 419,
+          "losses": 110,
+          "utility": 254,
+          "net": 309,
+          "accuracy": 54.557292,
+          "remoteWithProbes": 4272
+        }
+      },
+      "primary": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "positive": 0,
+        "negative": 0
+      },
+      "utilityByEpoch": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          0,
+          18,
+          18,
+          18,
+          18
+        ],
+        [
+          0,
+          6.5,
+          6.5,
+          6.5,
+          6.5
+        ],
+        [
+          0,
+          23.5,
+          23.5,
+          23.5,
+          23.5
+        ],
+        [
+          0,
+          15.5,
+          15.5,
+          15.5,
+          15.5
+        ],
+        [
+          0,
+          19,
+          19,
+          19,
+          19
+        ],
+        [
+          0,
+          13.5,
+          13.5,
+          13.5,
+          13.5
+        ],
+        [
+          0,
+          34.5,
+          34.5,
+          34.5,
+          34.5
+        ],
+        [
+          0,
+          9,
+          9,
+          9,
+          9
+        ],
+        [
+          0,
+          24.5,
+          24.5,
+          24.5,
+          24.5
+        ],
+        [
+          0,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          0,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          0,
+          7.5,
+          10,
+          10,
+          10
+        ],
+        [
+          0,
+          13.5,
+          13.5,
+          13.5,
+          13.5
+        ],
+        [
+          0,
+          13.5,
+          13.5,
+          13.5,
+          13.5
+        ]
+      ],
+      "seedTable": [
+        [
+          0,
+          "5e29d4e50565d96869830e1ae71e7a256c1e8d1d073d3a068d0908f5b9f84c84",
+          0,
+          251.5,
+          254,
+          254,
+          254
+        ]
+      ]
+    },
+    "clean/full/3": {
+      "arms": {
+        "local": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 0
+        },
+        "gated": {
+          "chosen": 51,
+          "probeNonpositive": 0,
+          "testNonpositive": 10,
+          "correct": 1627,
+          "noMatch": 11,
+          "remote": 2448,
+          "gains": 370,
+          "losses": 110,
+          "utility": 205,
+          "net": 260,
+          "accuracy": 52.96224,
+          "remoteWithProbes": 3984
+        },
+        "weighted": {
+          "chosen": 51,
+          "probeNonpositive": 0,
+          "testNonpositive": 10,
+          "correct": 1628,
+          "noMatch": 11,
+          "remote": 2448,
+          "gains": 372,
+          "losses": 111,
+          "utility": 205.5,
+          "net": 261,
+          "accuracy": 52.994792,
+          "remoteWithProbes": 3984
+        },
+        "coarse": {
+          "chosen": 51,
+          "probeNonpositive": 0,
+          "testNonpositive": 10,
+          "correct": 1628,
+          "noMatch": 11,
+          "remote": 2448,
+          "gains": 372,
+          "losses": 111,
+          "utility": 205.5,
+          "net": 261,
+          "accuracy": 52.994792,
+          "remoteWithProbes": 3984
+        },
+        "bounded": {
+          "chosen": 51,
+          "probeNonpositive": 0,
+          "testNonpositive": 10,
+          "correct": 1628,
+          "noMatch": 11,
+          "remote": 2448,
+          "gains": 372,
+          "losses": 111,
+          "utility": 205.5,
+          "net": 261,
+          "accuracy": 52.994792,
+          "remoteWithProbes": 3984
+        }
+      },
+      "primary": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "positive": 0,
+        "negative": 0
+      },
+      "utilityByEpoch": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10.5,
+          10.5,
+          10.5,
+          10.5
+        ],
+        [
+          0,
+          26,
+          26,
+          26,
+          26
+        ],
+        [
+          0,
+          10.5,
+          10.5,
+          10.5,
+          10.5
+        ],
+        [
+          0,
+          21.5,
+          21.5,
+          21.5,
+          21.5
+        ],
+        [
+          0,
+          11,
+          11,
+          11,
+          11
+        ],
+        [
+          0,
+          29,
+          29,
+          29,
+          29
+        ],
+        [
+          0,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          19,
+          19,
+          19,
+          19
+        ],
+        [
+          0,
+          11,
+          11,
+          11,
+          11
+        ],
+        [
+          0,
+          13,
+          13,
+          13,
+          13
+        ],
+        [
+          0,
+          14.5,
+          14.5,
+          14.5,
+          14.5
+        ],
+        [
+          0,
+          23,
+          23,
+          23,
+          23
+        ],
+        [
+          0,
+          13,
+          13.5,
+          13.5,
+          13.5
+        ]
+      ],
+      "seedTable": [
+        [
+          0,
+          "ef582c73c0e2e01a5a4cf56cd47fe4506a47e1f275440b15081b0a20b5682300",
+          0,
+          205,
+          205.5,
+          205.5,
+          205.5
+        ]
+      ]
+    },
+    "clean/randomHalf/1": {
+      "arms": {
+        "local": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 0
+        },
+        "gated": {
+          "chosen": 54,
+          "probeNonpositive": 4,
+          "testNonpositive": 8,
+          "correct": 1635,
+          "noMatch": 11,
+          "remote": 2592,
+          "gains": 383,
+          "losses": 115,
+          "utility": 210.5,
+          "net": 268,
+          "accuracy": 53.222656,
+          "remoteWithProbes": 4128
+        },
+        "weighted": {
+          "chosen": 54,
+          "probeNonpositive": 4,
+          "testNonpositive": 8,
+          "correct": 1636,
+          "noMatch": 11,
+          "remote": 2592,
+          "gains": 384,
+          "losses": 115,
+          "utility": 211.5,
+          "net": 269,
+          "accuracy": 53.255208,
+          "remoteWithProbes": 4128
+        },
+        "coarse": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 1536
+        },
+        "bounded": {
+          "chosen": 12,
+          "probeNonpositive": 0,
+          "testNonpositive": 2,
+          "correct": 1433,
+          "noMatch": 12,
+          "remote": 576,
+          "gains": 91,
+          "losses": 25,
+          "utility": 53.5,
+          "net": 66,
+          "accuracy": 46.647135,
+          "remoteWithProbes": 2112
+        }
+      },
+      "primary": {
+        "mean": -158,
+        "min": -158,
+        "max": -158,
+        "positive": 0,
+        "negative": 1
+      },
+      "utilityByEpoch": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          19,
+          19,
+          0,
+          10
+        ],
+        [
+          0,
+          11,
+          11,
+          0,
+          4
+        ],
+        [
+          0,
+          10.5,
+          10.5,
+          0,
+          0
+        ],
+        [
+          0,
+          23.5,
+          23.5,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          16.5,
+          17.5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -0.5
+        ],
+        [
+          0,
+          34.5,
+          34.5,
+          0,
+          9
+        ],
+        [
+          0,
+          11,
+          11,
+          0,
+          3
+        ],
+        [
+          0,
+          19,
+          19,
+          0,
+          6.5
+        ],
+        [
+          0,
+          7,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          15,
+          15,
+          0,
+          9.5
+        ],
+        [
+          0,
+          4.5,
+          4.5,
+          0,
+          4
+        ],
+        [
+          0,
+          13,
+          13,
+          0,
+          5
+        ],
+        [
+          0,
+          16,
+          16,
+          0,
+          3
+        ]
+      ],
+      "seedTable": [
+        [
+          0,
+          "80965ea2ce1fa97e0aae0f98dadc1d0fb87280f4a2dba41593465ee4df4e4acf",
+          0,
+          210.5,
+          211.5,
+          0,
+          53.5
+        ]
+      ]
+    },
+    "clean/randomHalf/3": {
+      "arms": {
+        "local": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 0
+        },
+        "gated": {
+          "chosen": 46,
+          "probeNonpositive": 2,
+          "testNonpositive": 8,
+          "correct": 1596,
+          "noMatch": 11,
+          "remote": 2208,
+          "gains": 324,
+          "losses": 95,
+          "utility": 181.5,
+          "net": 229,
+          "accuracy": 51.953125,
+          "remoteWithProbes": 3744
+        },
+        "weighted": {
+          "chosen": 46,
+          "probeNonpositive": 2,
+          "testNonpositive": 8,
+          "correct": 1590,
+          "noMatch": 11,
+          "remote": 2208,
+          "gains": 319,
+          "losses": 96,
+          "utility": 175,
+          "net": 223,
+          "accuracy": 51.757813,
+          "remoteWithProbes": 3744
+        },
+        "coarse": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 1536
+        },
+        "bounded": {
+          "chosen": 10,
+          "probeNonpositive": 0,
+          "testNonpositive": 2,
+          "correct": 1415,
+          "noMatch": 12,
+          "remote": 480,
+          "gains": 70,
+          "losses": 22,
+          "utility": 37,
+          "net": 48,
+          "accuracy": 46.061198,
+          "remoteWithProbes": 2016
+        }
+      },
+      "primary": {
+        "mean": -138,
+        "min": -138,
+        "max": -138,
+        "positive": 0,
+        "negative": 1
+      },
+      "utilityByEpoch": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          6,
+          0,
+          4.5
+        ],
+        [
+          0,
+          18.5,
+          18.5,
+          0,
+          7
+        ],
+        [
+          0,
+          8,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          21.5,
+          21.5,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          26,
+          19.5,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          -4.5
+        ],
+        [
+          0,
+          19,
+          19,
+          0,
+          1.5
+        ],
+        [
+          0,
+          15,
+          15,
+          0,
+          6
+        ],
+        [
+          0,
+          13.5,
+          13.5,
+          0,
+          2.5
+        ],
+        [
+          0,
+          18,
+          18,
+          0,
+          0
+        ],
+        [
+          0,
+          20.5,
+          20.5,
+          0,
+          12
+        ],
+        [
+          0,
+          10.5,
+          10.5,
+          0,
+          8
+        ]
+      ],
+      "seedTable": [
+        [
+          0,
+          "9769699591d369b7c8340523816afa7e91f42d55b411b5e856d596f646cab2ee",
+          0,
+          181.5,
+          175,
+          0,
+          37
+        ]
+      ]
+    },
+    "clean/positiveHalf/1": {
+      "arms": {
+        "local": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 0
+        },
+        "gated": {
+          "chosen": 60,
+          "probeNonpositive": 5,
+          "testNonpositive": 6,
+          "correct": 1680,
+          "noMatch": 11,
+          "remote": 2880,
+          "gains": 435,
+          "losses": 122,
+          "utility": 252,
+          "net": 313,
+          "accuracy": 54.6875,
+          "remoteWithProbes": 4416
+        },
+        "weighted": {
+          "chosen": 60,
+          "probeNonpositive": 5,
+          "testNonpositive": 6,
+          "correct": 1680,
+          "noMatch": 11,
+          "remote": 2880,
+          "gains": 435,
+          "losses": 122,
+          "utility": 252,
+          "net": 313,
+          "accuracy": 54.6875,
+          "remoteWithProbes": 4416
+        },
+        "coarse": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 1536
+        },
+        "bounded": {
+          "chosen": 44,
+          "probeNonpositive": 0,
+          "testNonpositive": 4,
+          "correct": 1615,
+          "noMatch": 12,
+          "remote": 2112,
+          "gains": 329,
+          "losses": 81,
+          "utility": 207.5,
+          "net": 248,
+          "accuracy": 52.571615,
+          "remoteWithProbes": 3648
+        }
+      },
+      "primary": {
+        "mean": -44.5,
+        "min": -44.5,
+        "max": -44.5,
+        "positive": 0,
+        "negative": 1
+      },
+      "utilityByEpoch": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          29,
+          29,
+          0,
+          17
+        ],
+        [
+          0,
+          14.5,
+          14.5,
+          0,
+          16
+        ],
+        [
+          0,
+          15,
+          15,
+          0,
+          10
+        ],
+        [
+          0,
+          22.5,
+          22.5,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          13,
+          0,
+          13
+        ],
+        [
+          0,
+          14,
+          14,
+          0,
+          16.5
+        ],
+        [
+          0,
+          13.5,
+          13.5,
+          0,
+          11
+        ],
+        [
+          0,
+          29,
+          29,
+          0,
+          34.5
+        ],
+        [
+          0,
+          9,
+          9,
+          0,
+          9
+        ],
+        [
+          0,
+          16.5,
+          16.5,
+          0,
+          24.5
+        ],
+        [
+          0,
+          7,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          16,
+          16,
+          0,
+          21.5
+        ],
+        [
+          0,
+          15,
+          15,
+          0,
+          7
+        ],
+        [
+          0,
+          17.5,
+          17.5,
+          0,
+          20.5
+        ],
+        [
+          0,
+          20.5,
+          20.5,
+          0,
+          7
+        ]
+      ],
+      "seedTable": [
+        [
+          0,
+          "b3a08b47b7776d89ab4fe1395c92bf9bd54997cf2d258b3ebe1d22fe082c9bb2",
+          0,
+          252,
+          252,
+          0,
+          207.5
+        ]
+      ]
+    },
+    "clean/positiveHalf/3": {
+      "arms": {
+        "local": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 0
+        },
+        "gated": {
+          "chosen": 52,
+          "probeNonpositive": 3,
+          "testNonpositive": 9,
+          "correct": 1636,
+          "noMatch": 11,
+          "remote": 2496,
+          "gains": 375,
+          "losses": 106,
+          "utility": 216,
+          "net": 269,
+          "accuracy": 53.255208,
+          "remoteWithProbes": 4032
+        },
+        "weighted": {
+          "chosen": 52,
+          "probeNonpositive": 3,
+          "testNonpositive": 9,
+          "correct": 1636,
+          "noMatch": 11,
+          "remote": 2496,
+          "gains": 375,
+          "losses": 106,
+          "utility": 216,
+          "net": 269,
+          "accuracy": 53.255208,
+          "remoteWithProbes": 4032
+        },
+        "coarse": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 1536
+        },
+        "bounded": {
+          "chosen": 39,
+          "probeNonpositive": 0,
+          "testNonpositive": 8,
+          "correct": 1569,
+          "noMatch": 11,
+          "remote": 1872,
+          "gains": 281,
+          "losses": 79,
+          "utility": 162.5,
+          "net": 202,
+          "accuracy": 51.074219,
+          "remoteWithProbes": 3408
+        }
+      },
+      "primary": {
+        "mean": -53.5,
+        "min": -53.5,
+        "max": -53.5,
+        "positive": 0,
+        "negative": 1
+      },
+      "utilityByEpoch": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          11.5,
+          11.5,
+          0,
+          6
+        ],
+        [
+          0,
+          26,
+          26,
+          0,
+          19.5
+        ],
+        [
+          0,
+          15.5,
+          15.5,
+          0,
+          15.5
+        ],
+        [
+          0,
+          17,
+          17,
+          0,
+          0
+        ],
+        [
+          0,
+          17,
+          17,
+          0,
+          11
+        ],
+        [
+          0,
+          24.5,
+          24.5,
+          0,
+          27
+        ],
+        [
+          0,
+          3,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          18,
+          18,
+          0,
+          19
+        ],
+        [
+          0,
+          11,
+          11,
+          0,
+          11
+        ],
+        [
+          0,
+          13.5,
+          13.5,
+          0,
+          13
+        ],
+        [
+          0,
+          18,
+          18,
+          0,
+          11
+        ],
+        [
+          0,
+          23,
+          23,
+          0,
+          18.5
+        ],
+        [
+          0,
+          18,
+          18,
+          0,
+          11
+        ]
+      ],
+      "seedTable": [
+        [
+          0,
+          "83c2ecea104bd534348a874a91d9ef847c0b5ad37290797ffa4e177525b85001",
+          0,
+          216,
+          216,
+          0,
+          162.5
+        ]
+      ]
+    },
+    "fixed/full/1": {
+      "arms": {
+        "local": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 0
+        },
+        "gated": {
+          "chosen": 51.7,
+          "probeNonpositive": 1.925,
+          "testNonpositive": 13.4,
+          "correct": 1544.5,
+          "noMatch": 10.875,
+          "remote": 2481.6,
+          "gains": 314.75,
+          "losses": 137.25,
+          "utility": 108.875,
+          "net": 177.5,
+          "accuracy": 50.276693,
+          "remoteWithProbes": 4017.6
+        },
+        "weighted": {
+          "chosen": 50,
+          "probeNonpositive": 0,
+          "testNonpositive": 12.125,
+          "correct": 1542.8,
+          "noMatch": 10.875,
+          "remote": 2400,
+          "gains": 305.95,
+          "losses": 130.15,
+          "utility": 110.725,
+          "net": 175.8,
+          "accuracy": 50.221354,
+          "remoteWithProbes": 3936
+        },
+        "coarse": {
+          "chosen": 50,
+          "probeNonpositive": 0,
+          "testNonpositive": 12.125,
+          "correct": 1542.8,
+          "noMatch": 10.875,
+          "remote": 2400,
+          "gains": 305.95,
+          "losses": 130.15,
+          "utility": 110.725,
+          "net": 175.8,
+          "accuracy": 50.221354,
+          "remoteWithProbes": 3936
+        },
+        "bounded": {
+          "chosen": 50,
+          "probeNonpositive": 0,
+          "testNonpositive": 12.125,
+          "correct": 1542.8,
+          "noMatch": 10.875,
+          "remote": 2400,
+          "gains": 305.95,
+          "losses": 130.15,
+          "utility": 110.725,
+          "net": 175.8,
+          "accuracy": 50.221354,
+          "remoteWithProbes": 3936
+        }
+      },
+      "primary": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "positive": 0,
+        "negative": 0
+      },
+      "utilityByEpoch": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          16.8375,
+          16.8375,
+          16.8375,
+          16.8375
+        ],
+        [
+          0,
+          7.1625,
+          7.1625,
+          7.1625,
+          7.1625
+        ],
+        [
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          11.8875,
+          12.175,
+          12.175,
+          12.175
+        ],
+        [
+          0,
+          7.9375,
+          8.1625,
+          8.1625,
+          8.1625
+        ],
+        [
+          0,
+          9.525,
+          11.1125,
+          11.1125,
+          11.1125
+        ],
+        [
+          0,
+          -0.7,
+          -0.6125,
+          -0.6125,
+          -0.6125
+        ],
+        [
+          0,
+          23.8875,
+          24.25,
+          24.25,
+          24.25
+        ],
+        [
+          0,
+          -9.5875,
+          -8.9875,
+          -8.9875,
+          -8.9875
+        ],
+        [
+          0,
+          12.2125,
+          7.55,
+          7.55,
+          7.55
+        ],
+        [
+          0,
+          2.4875,
+          2.4875,
+          2.4875,
+          2.4875
+        ],
+        [
+          0,
+          14.3125,
+          14.3125,
+          14.3125,
+          14.3125
+        ],
+        [
+          0,
+          -2.5375,
+          -1.225,
+          -1.225,
+          -1.225
+        ],
+        [
+          0,
+          11.5625,
+          11.775,
+          11.775,
+          11.775
+        ],
+        [
+          0,
+          1.8875,
+          3.725,
+          3.725,
+          3.725
+        ]
+      ],
+      "seedTable": [
+        [
+          0,
+          "f1344f6164b4eea56b798aad79729618241f64ad2ad566f841019f3144ad05bc",
+          0,
+          90.5,
+          97.5,
+          97.5,
+          97.5
+        ],
+        [
+          1,
+          "88ed514ee9636f05dd37ab1df7172d3fa82966dc3eab0e2902c31fe75f12c980",
+          0,
+          50.5,
+          80.5,
+          80.5,
+          80.5
+        ],
+        [
+          2,
+          "030f28a62db7d4d4ec0e1bbe1eb1c354bfd9c362e2f93bce6ec595be21259d8d",
+          0,
+          130.5,
+          126,
+          126,
+          126
+        ],
+        [
+          3,
+          "8151bab8352c148d814dac12caa8fc37a6282de03393f4da86a5e5ff3ac30c57",
+          0,
+          105.5,
+          107,
+          107,
+          107
+        ],
+        [
+          4,
+          "9e841c6c696414e860cb80a56816b596f45f74c262abaaa660b1614bf62195a8",
+          0,
+          68,
+          72.5,
+          72.5,
+          72.5
+        ],
+        [
+          5,
+          "96f56016a5d3c4357a2037323633f60c24f28d470e30ab15a1d8fafb6e2f0d8c",
+          0,
+          53.5,
+          62.5,
+          62.5,
+          62.5
+        ],
+        [
+          6,
+          "592afdc5b9627d0960a935f2d8256e4ff576f6c500dd9ff2b0a57b2f41bf4c0e",
+          0,
+          139,
+          133.5,
+          133.5,
+          133.5
+        ],
+        [
+          7,
+          "49856d2f00e22e9357f0eefc45d917938ea49dae9cd50b87315ee613ba433c38",
+          0,
+          122,
+          120.5,
+          120.5,
+          120.5
+        ],
+        [
+          8,
+          "306662411495c82f23fe9c066b42997de57d4dc10f8333c65508af5735add9f5",
+          0,
+          133.5,
+          129,
+          129,
+          129
+        ],
+        [
+          9,
+          "85d717fc264c3256ccef4b14da297f8fec66e7d0251aa0b8d650cb93a694e8b8",
+          0,
+          121,
+          118,
+          118,
+          118
+        ],
+        [
+          10,
+          "520e8400473dc8c2fed315a65706924bbcb6ba23d7e8f44af7bb9063959d25c6",
+          0,
+          121,
+          127.5,
+          127.5,
+          127.5
+        ],
+        [
+          11,
+          "d2c30f3480923648cb3b4f832ad549a5b3253268341ec94e7bba08eed55d2e51",
+          0,
+          79.5,
+          83.5,
+          83.5,
+          83.5
+        ],
+        [
+          12,
+          "db71631904320c5a28a9ec7f191cac0d3c9369245e23e98e7d98758209c604eb",
+          0,
+          104,
+          104.5,
+          104.5,
+          104.5
+        ],
+        [
+          13,
+          "ee2b806379ea8f7ae3b1b3edae60c3f8da206450e33be8c0a3d4a848705cf964",
+          0,
+          96,
+          96,
+          96,
+          96
+        ],
+        [
+          14,
+          "c445534078bac5a58d853496406ac99b04f63080a73ffff3d2ef6e67df27740f",
+          0,
+          120.5,
+          128.5,
+          128.5,
+          128.5
+        ],
+        [
+          15,
+          "91566a51e74dd4a89ac55c6448f68c35a2afd0b381af1b9485e2619254bc02ed",
+          0,
+          109.5,
+          113.5,
+          113.5,
+          113.5
+        ],
+        [
+          16,
+          "9f9045c42a19efe7b80168dc0a812ddd7b87cf833e06f8faa5f9d3e9528ba404",
+          0,
+          123.5,
+          118,
+          118,
+          118
+        ],
+        [
+          17,
+          "010f33a4c8b3c3d48937dfad8442b614656dc84e57a008e596149ff4b98aac28",
+          0,
+          93.5,
+          93.5,
+          93.5,
+          93.5
+        ],
+        [
+          18,
+          "c1bf1df28addf62b56304bd23627bd940533a802a6a401118ed1dcfdedaed791",
+          0,
+          111.5,
+          106,
+          106,
+          106
+        ],
+        [
+          19,
+          "0bfa0d0ae1ff021cc651b3127f4fbb925ba55a0a750fabdf6432ab4fd32dc4a1",
+          0,
+          117,
+          130,
+          130,
+          130
+        ],
+        [
+          20,
+          "56de0c43927b30eb08adb08fcbc64a8bc1a1a9d88a423994b229ce40bf30916b",
+          0,
+          114,
+          109.5,
+          109.5,
+          109.5
+        ],
+        [
+          21,
+          "1821ea032061e2f79c800d9cd14119a116d2fa33a0385c2b32622af833db8a9b",
+          0,
+          132,
+          127.5,
+          127.5,
+          127.5
+        ],
+        [
+          22,
+          "c59e3ab6d8e108794780ac1f4cf4c6f51691008be3fc844cb3278f86e17893d8",
+          0,
+          129,
+          131.5,
+          131.5,
+          131.5
+        ],
+        [
+          23,
+          "b1ec9c3e5bd04fdb34a6a0ecd6784404f0c99918b7bbea47ca24ac0036611ac8",
+          0,
+          104.5,
+          99,
+          99,
+          99
+        ],
+        [
+          24,
+          "7668dd38c40ce1022716e4c8d9a25482da203c6cdef21020048dd2b051f8a4d4",
+          0,
+          116.5,
+          120.5,
+          120.5,
+          120.5
+        ],
+        [
+          25,
+          "0658a63afc524b95bb5c2865cdef9cb2cd605d7ad23cd851773b4a64e09028ba",
+          0,
+          142,
+          141.5,
+          141.5,
+          141.5
+        ],
+        [
+          26,
+          "9ef8256a6dcb2b6ae81dbefa85e3c8d71ea6f236387e2143a4e2134cace0689c",
+          0,
+          66.5,
+          73,
+          73,
+          73
+        ],
+        [
+          27,
+          "24e8339d291d443c85066e6a7b97d133bb152bee94cc0b101d8ed5d6c542e591",
+          0,
+          102.5,
+          102.5,
+          102.5,
+          102.5
+        ],
+        [
+          28,
+          "3f9b2a2d0a01de496698291d0ff13e0fbf8c0140861234015644a4bfb65ac630",
+          0,
+          128,
+          123.5,
+          123.5,
+          123.5
+        ],
+        [
+          29,
+          "16a5d9759a2ffd0d526e3131bbbf091271c5ae3a8a3303bf2889007824b0c21b",
+          0,
+          133,
+          139,
+          139,
+          139
+        ],
+        [
+          30,
+          "a114b58d99fd818608d73e19587c9cd7ab4e45b0c5ad8e33a8fddf5d5883e020",
+          0,
+          115.5,
+          133,
+          133,
+          133
+        ],
+        [
+          31,
+          "0402acf18e330f4bd49e8a1bff134918adb7cf88c11e861104c1a5214bf57463",
+          0,
+          90.5,
+          100.5,
+          100.5,
+          100.5
+        ],
+        [
+          32,
+          "7b5d00183fdc5d99b2d722e2c2ea5a69a613e6db85c86f73480fea6995fc9a75",
+          0,
+          108,
+          103.5,
+          103.5,
+          103.5
+        ],
+        [
+          33,
+          "50a4eeb30fd0af37e7a944718eaae954897ee5a89655e62b8bbc9d4c15e3a340",
+          0,
+          129.5,
+          125,
+          125,
+          125
+        ],
+        [
+          34,
+          "ccdeb5ed7767601dfbb52dd6c93fd805ccf1d0a788860ccb4a2b881789877a48",
+          0,
+          127.5,
+          134.5,
+          134.5,
+          134.5
+        ],
+        [
+          35,
+          "b78215e35861e718268501f2537a718f8e2b56f173813ea60d7d966f74dc39eb",
+          0,
+          110.5,
+          105,
+          105,
+          105
+        ],
+        [
+          36,
+          "285d1f137db49d21018f088572744d7dc5635e195dd6ca502b38f353494568b4",
+          0,
+          83.5,
+          79,
+          79,
+          79
+        ],
+        [
+          37,
+          "80ea1a96d05be3d8637c5a4b84e171fdb3e49635d8995af4fc973d1d96c7f7eb",
+          0,
+          145.5,
+          145,
+          145,
+          145
+        ],
+        [
+          38,
+          "5620c51182fe1d2f467a56fd7bc747187ebaa0eceaa6577623bd5e59041b2230",
+          0,
+          80.5,
+          75,
+          75,
+          75
+        ],
+        [
+          39,
+          "9e50c9090f9b40308f308b560f5359c71c50681c90cb6f09dbba4102befc50a0",
+          0,
+          106,
+          113,
+          113,
+          113
+        ]
+      ]
+    },
+    "fixed/full/3": {
+      "arms": {
+        "local": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 0
+        },
+        "gated": {
+          "chosen": 46.35,
+          "probeNonpositive": 1.775,
+          "testNonpositive": 12.225,
+          "correct": 1520.45,
+          "noMatch": 11,
+          "remote": 2224.8,
+          "gains": 277,
+          "losses": 123.55,
+          "utility": 91.675,
+          "net": 153.45,
+          "accuracy": 49.493815,
+          "remoteWithProbes": 3760.8
+        },
+        "weighted": {
+          "chosen": 44.75,
+          "probeNonpositive": 0,
+          "testNonpositive": 11.8,
+          "correct": 1514.2,
+          "noMatch": 11,
+          "remote": 2148,
+          "gains": 267.125,
+          "losses": 119.925,
+          "utility": 87.2375,
+          "net": 147.2,
+          "accuracy": 49.290365,
+          "remoteWithProbes": 3684
+        },
+        "coarse": {
+          "chosen": 44.75,
+          "probeNonpositive": 0,
+          "testNonpositive": 11.8,
+          "correct": 1514.2,
+          "noMatch": 11,
+          "remote": 2148,
+          "gains": 267.125,
+          "losses": 119.925,
+          "utility": 87.2375,
+          "net": 147.2,
+          "accuracy": 49.290365,
+          "remoteWithProbes": 3684
+        },
+        "bounded": {
+          "chosen": 44.75,
+          "probeNonpositive": 0,
+          "testNonpositive": 11.8,
+          "correct": 1514.2,
+          "noMatch": 11,
+          "remote": 2148,
+          "gains": 267.125,
+          "losses": 119.925,
+          "utility": 87.2375,
+          "net": 147.2,
+          "accuracy": 49.290365,
+          "remoteWithProbes": 3684
+        }
+      },
+      "primary": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "positive": 0,
+        "negative": 0
+      },
+      "utilityByEpoch": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2.525,
+          2.525,
+          2.525,
+          2.525
+        ],
+        [
+          0,
+          7.3125,
+          7.3125,
+          7.3125,
+          7.3125
+        ],
+        [
+          0,
+          1.9875,
+          1.9875,
+          1.9875,
+          1.9875
+        ],
+        [
+          0,
+          7.725,
+          8.15,
+          8.15,
+          8.15
+        ],
+        [
+          0,
+          -3.45,
+          -3.5125,
+          -3.5125,
+          -3.5125
+        ],
+        [
+          0,
+          18.6625,
+          19.2875,
+          19.2875,
+          19.2875
+        ],
+        [
+          0,
+          -3.1,
+          -2.875,
+          -2.875,
+          -2.875
+        ],
+        [
+          0,
+          14.8375,
+          15.05,
+          15.05,
+          15.05
+        ],
+        [
+          0,
+          3.125,
+          2.825,
+          2.825,
+          2.825
+        ],
+        [
+          0,
+          12.3625,
+          4.3125,
+          4.3125,
+          4.3125
+        ],
+        [
+          0,
+          5.85,
+          5.85,
+          5.85,
+          5.85
+        ],
+        [
+          0,
+          20.1125,
+          20.1125,
+          20.1125,
+          20.1125
+        ],
+        [
+          0,
+          3.725,
+          6.2125,
+          6.2125,
+          6.2125
+        ]
+      ],
+      "seedTable": [
+        [
+          0,
+          "36de3dc7f9102535b76940fc835f13a3710eb56c39d0d438cdb857b869c60179",
+          0,
+          111,
+          110,
+          110,
+          110
+        ],
+        [
+          1,
+          "e5223b3f36642da7eed0595ecb53195643029a35c625cee4dcaea4ae0b0f053e",
+          0,
+          29.5,
+          65.5,
+          65.5,
+          65.5
+        ],
+        [
+          2,
+          "6711d97912e489908ab2aff1eb5f559905702e63a119ca499cd127f129dd6ff7",
+          0,
+          93,
+          83,
+          83,
+          83
+        ],
+        [
+          3,
+          "75ed4d626f95c6b8844a24582eb5cae90bffae831cb11b6bff12198a039a0993",
+          0,
+          106.5,
+          90.5,
+          90.5,
+          90.5
+        ],
+        [
+          4,
+          "cb6dffc42df5bb9fa90b9bb242269ee75614878ff6f6e17846b4d261c963c94b",
+          0,
+          87,
+          77.5,
+          77.5,
+          77.5
+        ],
+        [
+          5,
+          "3ce7ce3b23d8b35f21cdd7e1588e4fcab9e41066f639dd5292116b76b581f616",
+          0,
+          66,
+          65,
+          65,
+          65
+        ],
+        [
+          6,
+          "05dbf631d7b39477c085eaed40d30dc583501c25d2283a6f247060a414da6d92",
+          0,
+          100.5,
+          91,
+          91,
+          91
+        ],
+        [
+          7,
+          "b759aa15a558fa63d722374f3de0207b5873aa77899286c5b9391f2d62d2bcee",
+          0,
+          89.5,
+          94.5,
+          94.5,
+          94.5
+        ],
+        [
+          8,
+          "b25ac3f81a2e129f6c8ccf74c53a856103968f988fafc0e4620db8868b4c0ac6",
+          0,
+          102.5,
+          92.5,
+          92.5,
+          92.5
+        ],
+        [
+          9,
+          "0b3136d8428fa0572e485f127957a8e44ec44645fced88007f722723d005fa96",
+          0,
+          104,
+          105.5,
+          105.5,
+          105.5
+        ],
+        [
+          10,
+          "1d64a003a437b506b19acd368003f2b1d263a0201b08ca3405058fb3037d30b2",
+          0,
+          111.5,
+          103,
+          103,
+          103
+        ],
+        [
+          11,
+          "8a25f37259c1f7d57767e7cda4f4a7254edac7076cab1c2991033ee98cf522be",
+          0,
+          104.5,
+          94.5,
+          94.5,
+          94.5
+        ],
+        [
+          12,
+          "90faae416142f94d93dba7d124fc833fc39727048cd0dcca54071d4745355a65",
+          0,
+          85.5,
+          68,
+          68,
+          68
+        ],
+        [
+          13,
+          "75574ca145090ab3488366ca8984cc0543ff1736cf700738c02a0d162ad9c972",
+          0,
+          63,
+          63,
+          63,
+          63
+        ],
+        [
+          14,
+          "83b60f8e0dccc2ca69a7b2bdc91b13b81928c9c5bb9c3fe82ae7b7f3f5e44932",
+          0,
+          104.5,
+          96,
+          96,
+          96
+        ],
+        [
+          15,
+          "e61d1b58b474edf61aa7a51c3aa32c1292afe0e0ab4150a2246ad23bd216c6ed",
+          0,
+          99.5,
+          89.5,
+          89.5,
+          89.5
+        ],
+        [
+          16,
+          "fccd916bccda82e2da9dc6661e672d93adb62c6b06e798aac2e8a1802cd2f241",
+          0,
+          93,
+          83.5,
+          83.5,
+          83.5
+        ],
+        [
+          17,
+          "88f81239ed9f94841a86d2061bc1bbd1b8ac3a8f1396ef9bcef266cc2bfdc343",
+          0,
+          71,
+          71,
+          71,
+          71
+        ],
+        [
+          18,
+          "7e11bf180e349de3e2f937ee8bdfaac1ac6ee913d31fe6558a61c7a323968766",
+          0,
+          83,
+          73.5,
+          73.5,
+          73.5
+        ],
+        [
+          19,
+          "be368ab79be1547ee65567ca355c4303e059f6c08471f2af461d993ce8cd08e7",
+          0,
+          97,
+          96.5,
+          96.5,
+          96.5
+        ],
+        [
+          20,
+          "9956cd76839d9e2d0ba15d3e86d2f16ade51d16a1f118ea6aeb2c8988d07bc2e",
+          0,
+          105.5,
+          95.5,
+          95.5,
+          95.5
+        ],
+        [
+          21,
+          "4e9a0fe8166473afe969e7d5b9616f758a8c8e37dade2780cf9dc5da8bae751d",
+          0,
+          96.5,
+          86.5,
+          86.5,
+          86.5
+        ],
+        [
+          22,
+          "68c3bd2b5b187e1ae39d90ab0eeebd382b42a7f03275b8e2d419216b388e4e52",
+          0,
+          89,
+          85,
+          85,
+          85
+        ],
+        [
+          23,
+          "7b7323474760947d10e3be853218192beacd029d3004cc8a076cadcedcf3d2a4",
+          0,
+          105,
+          95.5,
+          95.5,
+          95.5
+        ],
+        [
+          24,
+          "f417396da45da160d5162623ecbae34bdbe8436ce13e7e141a68beb32605475a",
+          0,
+          86.5,
+          86,
+          86,
+          86
+        ],
+        [
+          25,
+          "c11cad83d39df6582ddfa4c628379a898a4c75cfe3d0ed389c473bd7288eb9ae",
+          0,
+          89.5,
+          94,
+          94,
+          94
+        ],
+        [
+          26,
+          "3624f094a9733b4b9ed6bf53a9fac312cd79deb6f7fc9c6f42da6fce5cd32d19",
+          0,
+          79.5,
+          82,
+          82,
+          82
+        ],
+        [
+          27,
+          "7ed0214af3e4044669f8d640b1f0def28e403e041b10ed8b934a63ed3a0b55f4",
+          0,
+          83,
+          83,
+          83,
+          83
+        ],
+        [
+          28,
+          "fabb32b59a86e54da2e7c801d154b7f2bdb631f00a60b69ac48fa7c2d28b1f70",
+          0,
+          103.5,
+          93.5,
+          93.5,
+          93.5
+        ],
+        [
+          29,
+          "8c2c976fa92ad43844ca93c116b31e7e1e3d55493fb72cbb05a7e7b8d5a2c0b1",
+          0,
+          83.5,
+          86.5,
+          86.5,
+          86.5
+        ],
+        [
+          30,
+          "f3965cbc1289a940ef4af0680b0192878c7fdad7bc4c9a8469f75df395e9d543",
+          0,
+          100,
+          118.5,
+          118.5,
+          118.5
+        ],
+        [
+          31,
+          "846456bb0078984951247f0ea9852b356650e3eb326b0c3608c0374903f83992",
+          0,
+          92.5,
+          90,
+          90,
+          90
+        ],
+        [
+          32,
+          "56a01246c6b74815abb5885f858f6425dc3c0a0e7b0618ab99e74acedf53c330",
+          0,
+          93,
+          83,
+          83,
+          83
+        ],
+        [
+          33,
+          "c0bc589e14174b84c0d2c455e3a0cd972cac8db12104e1e24b63b35353739afd",
+          0,
+          107,
+          97,
+          97,
+          97
+        ],
+        [
+          34,
+          "9215077760e4a082a7fa8bd4f2af5b16f5b4a745ea021377e686c306e46c3e20",
+          0,
+          102,
+          92,
+          92,
+          92
+        ],
+        [
+          35,
+          "ea719dd5b1ba8d444bee512d9dc35c5cf2aeb9f253b10804e0aaaf43396e3e27",
+          0,
+          71,
+          61.5,
+          61.5,
+          61.5
+        ],
+        [
+          36,
+          "0cc26510c3c937af7c0d2470b785d86132db7147a8b08959e7bf8b3ae7eee31a",
+          0,
+          101.5,
+          91.5,
+          91.5,
+          91.5
+        ],
+        [
+          37,
+          "d83f11158ed2e0632227be68d68bc0deefc5dbd758511ae32dd66c01147d0cd6",
+          0,
+          122,
+          112,
+          112,
+          112
+        ],
+        [
+          38,
+          "93e400c9a4cb00ff2e87b4d55a72c89f0b7fa4fd2e1fa6019234340eeb139686",
+          0,
+          56,
+          46.5,
+          46.5,
+          46.5
+        ],
+        [
+          39,
+          "15e05df7589967bd04bce3d5298c33a2cfa7c7ce382a09e3081c9890419f8401",
+          0,
+          98.5,
+          96.5,
+          96.5,
+          96.5
+        ]
+      ]
+    },
+    "fixed/randomHalf/1": {
+      "arms": {
+        "local": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 0
+        },
+        "gated": {
+          "chosen": 44.95,
+          "probeNonpositive": 6.025,
+          "testNonpositive": 13.175,
+          "correct": 1503.525,
+          "noMatch": 11.2,
+          "remote": 2157.6,
+          "gains": 264.475,
+          "losses": 127.95,
+          "utility": 72.55,
+          "net": 136.525,
+          "accuracy": 48.942871,
+          "remoteWithProbes": 3693.6
+        },
+        "weighted": {
+          "chosen": 44.925,
+          "probeNonpositive": 5.75,
+          "testNonpositive": 12.425,
+          "correct": 1510.425,
+          "noMatch": 11.2,
+          "remote": 2156.4,
+          "gains": 267.8,
+          "losses": 124.375,
+          "utility": 81.2375,
+          "net": 143.425,
+          "accuracy": 49.16748,
+          "remoteWithProbes": 3692.4
+        },
+        "coarse": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 1536
+        },
+        "bounded": {
+          "chosen": 6.1,
+          "probeNonpositive": 0,
+          "testNonpositive": 1.275,
+          "correct": 1390.575,
+          "noMatch": 12,
+          "remote": 292.8,
+          "gains": 39,
+          "losses": 15.425,
+          "utility": 15.8625,
+          "net": 23.575,
+          "accuracy": 45.266113,
+          "remoteWithProbes": 1828.8
+        }
+      },
+      "primary": {
+        "mean": -65.375,
+        "min": -131.5,
+        "max": -7.5,
+        "positive": 0,
+        "negative": 40
+      },
+      "utilityByEpoch": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          14.0125,
+          14.0125,
+          0,
+          2.8875
+        ],
+        [
+          0,
+          7.4625,
+          7.3375,
+          0,
+          1.175
+        ],
+        [
+          0,
+          2.0625,
+          2.2,
+          0,
+          0.4125
+        ],
+        [
+          0,
+          10.05,
+          10.5375,
+          0,
+          0.5125
+        ],
+        [
+          0,
+          4.9,
+          5.7375,
+          0,
+          1.275
+        ],
+        [
+          0,
+          2.775,
+          5.0625,
+          0,
+          1.0125
+        ],
+        [
+          0,
+          -1.8125,
+          -1.5875,
+          0,
+          -0.1125
+        ],
+        [
+          0,
+          17.7125,
+          19.1625,
+          0,
+          2.2
+        ],
+        [
+          0,
+          -6.925,
+          -6.925,
+          0,
+          -0.7625
+        ],
+        [
+          0,
+          4.1875,
+          4.8625,
+          0,
+          0
+        ],
+        [
+          0,
+          0.925,
+          0.925,
+          0,
+          -0.05
+        ],
+        [
+          0,
+          10.5,
+          10.5,
+          0,
+          2.6375
+        ],
+        [
+          0,
+          -1.2125,
+          -1.125,
+          0,
+          1.2
+        ],
+        [
+          0,
+          6.5,
+          7.2875,
+          0,
+          3.05
+        ],
+        [
+          0,
+          1.4125,
+          3.25,
+          0,
+          0.425
+        ]
+      ],
+      "seedTable": [
+        [
+          0,
+          "1e97ddbc0b7f24101252663141a05b5c6d871e9d2efb88a949f3120aee5c02a0",
+          0,
+          69.5,
+          87,
+          0,
+          41
+        ],
+        [
+          1,
+          "09de734ce0f1691580c05b6b8505f56dfb3030c099f6333594ccd7c36c72a8f4",
+          0,
+          -16,
+          8,
+          0,
+          0.5
+        ],
+        [
+          2,
+          "4c21e9526f07b559fe25e8af33ac49fa0f166fb9f138ba06db149ed643bc62cb",
+          0,
+          87.5,
+          94.5,
+          0,
+          27
+        ],
+        [
+          3,
+          "164f3f2cb6f7ae0f7c92fec7e6b763d1f4b014f17ce74855dfad384bc7b36456",
+          0,
+          6.5,
+          31.5,
+          0,
+          -6.5
+        ],
+        [
+          4,
+          "4aa4e2e963e76484ccd4b2ce0186d6808e46a4c6abeda7bdc3e72c6d06fc584c",
+          0,
+          68,
+          104,
+          0,
+          14
+        ],
+        [
+          5,
+          "fc017a623c8190943936e8a41a9071f36eb168e088a6e588c7d82ab24e0a31af",
+          0,
+          38,
+          38,
+          0,
+          -8
+        ],
+        [
+          6,
+          "c57fcbbc84d3f85fb6f620735efbab631e2fb3f9eb3c28a8bcfadd7efec235ea",
+          0,
+          73,
+          73,
+          0,
+          16
+        ],
+        [
+          7,
+          "ce6ac7ff5cd3d4a1699c3758394ab3e67ee8b3deff26c89b220b19c64de1e54b",
+          0,
+          85,
+          82,
+          0,
+          28.5
+        ],
+        [
+          8,
+          "1d0b84151da1947a2bc23c12a932b24a9dd36205f45dc668e9c5f1c25ad49b5c",
+          0,
+          67.5,
+          85.5,
+          0,
+          13
+        ],
+        [
+          9,
+          "0d874a43f2cf238943e00e79155f0d4ef3305d01aa91cd92ab34e800637bda4c",
+          0,
+          45.5,
+          61,
+          0,
+          28
+        ],
+        [
+          10,
+          "fb0061fd79c9cd9e868e12ab0afe0c725a685adee89d434e06ea5a4b4824620f",
+          0,
+          70,
+          81,
+          0,
+          15
+        ],
+        [
+          11,
+          "9e4261dda102fff8520676742b147976e54be23b3e4fc65ae113ab72b85fd900",
+          0,
+          93.5,
+          110.5,
+          0,
+          25
+        ],
+        [
+          12,
+          "dcb2295687305b909bf2773232cdc5fdaecf32e80db0a3f669f203208ae4b13a",
+          0,
+          85.5,
+          86.5,
+          0,
+          22
+        ],
+        [
+          13,
+          "b61b3627541264befe8b1303e184f334c214601271772f86dd969f5ae6cb3d5d",
+          0,
+          98,
+          138.5,
+          0,
+          13
+        ],
+        [
+          14,
+          "7778d4c2025b6d9c3c748586799af12d9aea25765479ac3b5ea3803b93fb8f2d",
+          0,
+          108.5,
+          122,
+          0,
+          -9.5
+        ],
+        [
+          15,
+          "16eca09506ace20f86d4b9806ae50b8f8f1f37ba642e1735b1ccf095ad8fe20f",
+          0,
+          49.5,
+          55,
+          0,
+          11.5
+        ],
+        [
+          16,
+          "0b77b2f30daa941963ab287091933f2cabcfe64336e69219a734b50f9e1f1523",
+          0,
+          57.5,
+          58.5,
+          0,
+          15
+        ],
+        [
+          17,
+          "c880528c3ddf6e9699296c1bdccef0d579876367a9dfb2e26b1a41e0040116c8",
+          0,
+          63,
+          78.5,
+          0,
+          -7
+        ],
+        [
+          18,
+          "78710079447b989efbd49a0de10d26d4fdf211ed88dab8ab8edff25b3dbd7364",
+          0,
+          64,
+          64,
+          0,
+          34.5
+        ],
+        [
+          19,
+          "8c7e05a60be0259add037afb98bfb3811e92e52ef5b03ce4d58de45bfc376b97",
+          0,
+          90,
+          90,
+          0,
+          25.5
+        ],
+        [
+          20,
+          "444dd38e77492f05002619597f1d17f20e138d8d6b3ca4e6a884dab043e48560",
+          0,
+          81.5,
+          81.5,
+          0,
+          14.5
+        ],
+        [
+          21,
+          "b8650dec4b3cce133401b05747ce1d7b9a332548c1d97f93b3c782eb3c185ebc",
+          0,
+          58,
+          58,
+          0,
+          2
+        ],
+        [
+          22,
+          "df119b5900de6228473eb133e497bf669002be419ebd71c3b9b27b20258e2294",
+          0,
+          57,
+          59.5,
+          0,
+          21
+        ],
+        [
+          23,
+          "cef18e1c421f4c946742195d74cfb9bf0175574d8e7cbd9393e0fb6f4ed643ee",
+          0,
+          60,
+          69.5,
+          0,
+          21
+        ],
+        [
+          24,
+          "f2b9a9416a87c999e52a1ac21422952cd4a2045520d036e83cbae2a0ca83de53",
+          0,
+          85.5,
+          93.5,
+          0,
+          12.5
+        ],
+        [
+          25,
+          "650d9e1841618e1f445038f64feb688e4c98242df4d47f14e61e6f28a4613483",
+          0,
+          65,
+          69.5,
+          0,
+          18
+        ],
+        [
+          26,
+          "d51ca13a71a52ba2aaf2564b40fa25b66972c970bb80315d4a2f9b86d0aaa3f9",
+          0,
+          108,
+          103,
+          0,
+          21.5
+        ],
+        [
+          27,
+          "dbf1cf70b6dbb6e58b21b1eb7fad7d06a9c87a579089f77c6e6998b469c377d1",
+          0,
+          68.5,
+          68.5,
+          0,
+          18.5
+        ],
+        [
+          28,
+          "5bb0d2407116b2e2fc5e634ef36023583421f2e2326fe46b391302199e58439f",
+          0,
+          112.5,
+          113.5,
+          0,
+          9.5
+        ],
+        [
+          29,
+          "36b8ee4f340ee6e0d13804dbb1584b510933223ec2006c0e889e0261fd6b1ca2",
+          0,
+          78.5,
+          78.5,
+          0,
+          29
+        ],
+        [
+          30,
+          "1f35a4cc3c85b4bf850f153c058bf3cba487e7e049439a7a2d427c01f8162b21",
+          0,
+          117,
+          136.5,
+          0,
+          12.5
+        ],
+        [
+          31,
+          "4751d86038b720c7883493415c443d39c8f25643ea7f8088c71ab1f00efad5ef",
+          0,
+          86.5,
+          86.5,
+          0,
+          11
+        ],
+        [
+          32,
+          "f745c32a1ff23401ad621876aebe724c1581bdf4e9863ec7c0b7ec0eaf3db7de",
+          0,
+          50,
+          51,
+          0,
+          19
+        ],
+        [
+          33,
+          "aa8d95ddc723cf16fd42a8b1d0e4bae31368531edafa9434104876a3b9acfc08",
+          0,
+          112.5,
+          112.5,
+          0,
+          37.5
+        ],
+        [
+          34,
+          "91d5ea2ffcaec03ac1ec0f25ec865da03cd7e66990899ef02a23aa712a8d015b",
+          0,
+          100.5,
+          100.5,
+          0,
+          11
+        ],
+        [
+          35,
+          "4202a123196bc3a180f182b9802afcfa601bf32699a8f3c17cadbce8e62cba87",
+          0,
+          85.5,
+          93.5,
+          0,
+          20
+        ],
+        [
+          36,
+          "978541ff9103c005a2c76ce8417f1606bfa26fea7196e73ae8c5f79e441262a8",
+          0,
+          70.5,
+          79,
+          0,
+          25.5
+        ],
+        [
+          37,
+          "726eb1e76f30d9f255ac3dc84463a38d2884fa633817c659640594daec3387b6",
+          0,
+          62.5,
+          81,
+          0,
+          23
+        ],
+        [
+          38,
+          "6da14703464482ff5284fee846e03959a11e37199b5d8da0cbf8c0e9d53ecaa7",
+          0,
+          57,
+          75,
+          0,
+          2
+        ],
+        [
+          39,
+          "f704e206eb86bc1b4cb1aeb777560d7bc669f97ce8010c745f639544df731e23",
+          0,
+          81.5,
+          90,
+          0,
+          7
+        ]
+      ]
+    },
+    "fixed/randomHalf/3": {
+      "arms": {
+        "local": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 0
+        },
+        "gated": {
+          "chosen": 39.85,
+          "probeNonpositive": 4.925,
+          "testNonpositive": 12.275,
+          "correct": 1483.8,
+          "noMatch": 11.6,
+          "remote": 1912.8,
+          "gains": 232.775,
+          "losses": 115.975,
+          "utility": 58.8125,
+          "net": 116.8,
+          "accuracy": 48.300781,
+          "remoteWithProbes": 3448.8
+        },
+        "weighted": {
+          "chosen": 39.825,
+          "probeNonpositive": 4.65,
+          "testNonpositive": 11.825,
+          "correct": 1487.15,
+          "noMatch": 11.6,
+          "remote": 1911.6,
+          "gains": 234.325,
+          "losses": 114.175,
+          "utility": 63.0625,
+          "net": 120.15,
+          "accuracy": 48.409831,
+          "remoteWithProbes": 3447.6
+        },
+        "coarse": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 1536
+        },
+        "bounded": {
+          "chosen": 5.225,
+          "probeNonpositive": 0,
+          "testNonpositive": 1.075,
+          "correct": 1388.875,
+          "noMatch": 11.9,
+          "remote": 250.8,
+          "gains": 33.8,
+          "losses": 11.925,
+          "utility": 15.9125,
+          "net": 21.875,
+          "accuracy": 45.210775,
+          "remoteWithProbes": 1786.8
+        }
+      },
+      "primary": {
+        "mean": -47.15,
+        "min": -114.5,
+        "max": 34.5,
+        "positive": 2,
+        "negative": 38
+      },
+      "utilityByEpoch": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3.1,
+          3.1,
+          0,
+          0.775
+        ],
+        [
+          0,
+          7.1375,
+          7.175,
+          0,
+          1.4
+        ],
+        [
+          0,
+          1.225,
+          1.3625,
+          0,
+          1.575
+        ],
+        [
+          0,
+          6.7625,
+          7.3875,
+          0,
+          0.425
+        ],
+        [
+          0,
+          -4.7125,
+          -4.275,
+          0,
+          -0.0125
+        ],
+        [
+          0,
+          12.75,
+          13,
+          0,
+          2.5
+        ],
+        [
+          0,
+          -4.65,
+          -4.4375,
+          0,
+          -0.8
+        ],
+        [
+          0,
+          9.3625,
+          10.4375,
+          0,
+          1.5
+        ],
+        [
+          0,
+          0.075,
+          0.075,
+          0,
+          0.225
+        ],
+        [
+          0,
+          3.3625,
+          3.75,
+          0,
+          0
+        ],
+        [
+          0,
+          6.425,
+          6.425,
+          0,
+          1.375
+        ],
+        [
+          0,
+          17.0625,
+          17.0625,
+          0,
+          4.6625
+        ],
+        [
+          0,
+          0.9125,
+          2,
+          0,
+          2.2875
+        ]
+      ],
+      "seedTable": [
+        [
+          0,
+          "d9bfd0e278c83aaf736d7c71df4ce8acd796510896f9bd9555326022e0ce36d6",
+          0,
+          32,
+          41.5,
+          0,
+          28.5
+        ],
+        [
+          1,
+          "d5e02d4a202618793d67156c80b7b901f7b890795e21c2ffcc4430c2aeb88a3c",
+          0,
+          -39,
+          -28.5,
+          0,
+          6
+        ],
+        [
+          2,
+          "e36ea7f390d5ba7238f18ab7352ab3a232a9cb9d7a818b212d481e9a31c02d2e",
+          0,
+          16.5,
+          29.5,
+          0,
+          24.5
+        ],
+        [
+          3,
+          "7ba732f02b5fcf58f735a0aa2db08b93899eceae1ba158604e8eabe18cc921d7",
+          0,
+          10.5,
+          22.5,
+          0,
+          16
+        ],
+        [
+          4,
+          "e35c65a38cf8320c33affa70db067b42cf0bb1abd71dfa70a53bb05d04535698",
+          0,
+          71,
+          88.5,
+          0,
+          17.5
+        ],
+        [
+          5,
+          "7e1b92732bed2c1504043dac85557867b6b225d7c88b76f680ab808c95af262d",
+          0,
+          42.5,
+          42.5,
+          0,
+          7
+        ],
+        [
+          6,
+          "7640503d3b077dd9da5836f873572a98e86d90a73712eeb3ea99fc424b9bf086",
+          0,
+          58,
+          58,
+          0,
+          29
+        ],
+        [
+          7,
+          "51f744111656ce0dd7fb2ffc03ede1043f7c4cdd76174428366f19478d8a82c7",
+          0,
+          75,
+          74.5,
+          0,
+          20
+        ],
+        [
+          8,
+          "3fbfe4f00bccb6ce960c8df8356aee1cdf1896c88f4fcd47667afce955889199",
+          0,
+          26.5,
+          45,
+          0,
+          8.5
+        ],
+        [
+          9,
+          "6161f751c297f352902fa7887346f658f724eff32f4f391e38aafe2cbbd70892",
+          0,
+          70.5,
+          70.5,
+          0,
+          34.5
+        ],
+        [
+          10,
+          "733df92be8dc278708ad17d39899f9f0f3869e3c703f6ad3671979bd300d6778",
+          0,
+          56,
+          57.5,
+          0,
+          10.5
+        ],
+        [
+          11,
+          "76131f5fb871983376dd64460053c9987f7027a30c7b83df1a20a0cfa365e539",
+          0,
+          101.5,
+          101.5,
+          0,
+          27.5
+        ],
+        [
+          12,
+          "77a400bbbb0e8d85a09e1d75b3be2709c9044175b7e318339fc7dff5bde7203d",
+          0,
+          37,
+          30.5,
+          0,
+          18
+        ],
+        [
+          13,
+          "1b430bf9d0e67960d7d195905c455b6547ed44dcbf5690d6948cb85bb40e015b",
+          0,
+          69,
+          97.5,
+          0,
+          4
+        ],
+        [
+          14,
+          "5d309be7c9d4f085fa1d1c5045386a9dd0364e1343dafafc863bb7b3eca67c15",
+          0,
+          98.5,
+          99.5,
+          0,
+          -9
+        ],
+        [
+          15,
+          "b24f4fc750fc0c2b802de67a26ff88580ac18eb36c7c85ec63dc0393aa8514a5",
+          0,
+          95,
+          86.5,
+          0,
+          5.5
+        ],
+        [
+          16,
+          "ed07f05de3f1a193773420d94af0e9c969972f990d8fbac7115eec6cf92697e8",
+          0,
+          41,
+          34.5,
+          0,
+          16
+        ],
+        [
+          17,
+          "ad70bb4e2710dfc3a759f7fd736cb372f1f0987da644a32f16ce09f5aec35c89",
+          0,
+          24,
+          31,
+          0,
+          3
+        ],
+        [
+          18,
+          "6b4104880a0486aeea53e20424bed60d696d2f417a349d083c36c32818456654",
+          0,
+          12,
+          12,
+          0,
+          29
+        ],
+        [
+          19,
+          "b32ba7b2105cbce90b94d58ef823d7c2ddb02377bd251e16d92e157330ffd7d3",
+          0,
+          84.5,
+          84.5,
+          0,
+          36
+        ],
+        [
+          20,
+          "3ca3f4b48f2aefadea451edd526b6352253353031bfcf32aee47b0af79c27cd1",
+          0,
+          51.5,
+          51.5,
+          0,
+          11.5
+        ],
+        [
+          21,
+          "dcf7f157e1b147e3d01d6c4ae61b2e54990c90898b9fae6e7ae366e4ea8d5edf",
+          0,
+          62.5,
+          62.5,
+          0,
+          6
+        ],
+        [
+          22,
+          "7740d58f31c50977b679215819616a3436351dfa82fb027f174d87463e63b3b5",
+          0,
+          24.5,
+          24.5,
+          0,
+          8.5
+        ],
+        [
+          23,
+          "3d01029a004479d03e0af81528bb883afa9f0674407eb4facc9aabe072955ea0",
+          0,
+          53.5,
+          69.5,
+          0,
+          21
+        ],
+        [
+          24,
+          "5c495308265ea52332bfec4f4c23b41658f65ae6005c586404c0d255fb1601b2",
+          0,
+          60.5,
+          60.5,
+          0,
+          21
+        ],
+        [
+          25,
+          "6d444493328d1b5055878b778686cdf3f5cf8672433bb1bf82dbb167f4a46963",
+          0,
+          75.5,
+          75.5,
+          0,
+          16.5
+        ],
+        [
+          26,
+          "b28dcf842af79df8c4ff5e6cf0f32757d394b67df0c711cb6cf0c99307509f3c",
+          0,
+          102.5,
+          104,
+          0,
+          16
+        ],
+        [
+          27,
+          "ef234f95d709825e8435cd37580e0c37b53797ab1c0e137f3910ba8e2b26719d",
+          0,
+          96.5,
+          96.5,
+          0,
+          22.5
+        ],
+        [
+          28,
+          "42cbe42503c81c69ba7c827b53d89709f6a9ab7d88bf5d3318755a618322921b",
+          0,
+          103,
+          103,
+          0,
+          16
+        ],
+        [
+          29,
+          "496584d3d45b48f0fe39b9c8c7bc719c18a318f19de9c4dfc88cf3783ef2c2e5",
+          0,
+          38,
+          38,
+          0,
+          -4
+        ],
+        [
+          30,
+          "7a57b894e878ab28c015ca50c4f28a4b4cc353208168766b66165461f18ab890",
+          0,
+          113,
+          133.5,
+          0,
+          19
+        ],
+        [
+          31,
+          "1306118cc99acea43d374a36f77b48d0a831078a1137bd328b591f6283bdfeb7",
+          0,
+          87,
+          87,
+          0,
+          3.5
+        ],
+        [
+          32,
+          "df7b03da85e76c2275fad482a791f3a1df710780cd8730c1601afcd4d7e0b82c",
+          0,
+          71.5,
+          71.5,
+          0,
+          18.5
+        ],
+        [
+          33,
+          "a36ca4d3591819ceefad9a087e3282e3e1479825c270890a8f401362d9c354da",
+          0,
+          85,
+          85,
+          0,
+          38
+        ],
+        [
+          34,
+          "544a4fb00e9ae9ca332c26430e46124f8ed6a7983d29455ef9fcce7e6a356713",
+          0,
+          78.5,
+          78.5,
+          0,
+          19.5
+        ],
+        [
+          35,
+          "fe6ff8174995c7b7ddf5eae1aeecaa5f397d1c459404d0f38b47ed91c4595b41",
+          0,
+          52,
+          62,
+          0,
+          14
+        ],
+        [
+          36,
+          "0bdf6995d3edc0cb3ebf8c3934cbc62e29bb129127fe2fb34711a59edb211b61",
+          0,
+          60.5,
+          53.5,
+          0,
+          30
+        ],
+        [
+          37,
+          "be58fa255841d0eec0ad284997a88e754778516eafed28dffa4a9cd13d4ff91f",
+          0,
+          65.5,
+          84.5,
+          0,
+          17.5
+        ],
+        [
+          38,
+          "29822c6369f12f49d2d2624e6c0bd4af777fa99c6232b72e58eac20dd469c8fe",
+          0,
+          6,
+          13,
+          0,
+          3.5
+        ],
+        [
+          39,
+          "70694bfa0cf7ba3130a927ab380a0387fcf908fa8e162f75193a3cc8906a3acd",
+          0,
+          83.5,
+          89.5,
+          0,
+          6
+        ]
+      ]
+    },
+    "fixed/positiveHalf/1": {
+      "arms": {
+        "local": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 0
+        },
+        "gated": {
+          "chosen": 59.225,
+          "probeNonpositive": 15.125,
+          "testNonpositive": 17.975,
+          "correct": 1542.025,
+          "noMatch": 10.7,
+          "remote": 2842.8,
+          "gains": 344.325,
+          "losses": 169.3,
+          "utility": 90.375,
+          "net": 175.025,
+          "accuracy": 50.196126,
+          "remoteWithProbes": 4378.8
+        },
+        "weighted": {
+          "chosen": 59.225,
+          "probeNonpositive": 15.075,
+          "testNonpositive": 17.925,
+          "correct": 1542.675,
+          "noMatch": 10.7,
+          "remote": 2842.8,
+          "gains": 344.775,
+          "losses": 169.1,
+          "utility": 91.125,
+          "net": 175.675,
+          "accuracy": 50.217285,
+          "remoteWithProbes": 4378.8
+        },
+        "coarse": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 1536
+        },
+        "bounded": {
+          "chosen": 30.975,
+          "probeNonpositive": 0,
+          "testNonpositive": 7.05,
+          "correct": 1487.625,
+          "noMatch": 11.9,
+          "remote": 1486.8,
+          "gains": 200.2,
+          "losses": 79.575,
+          "utility": 80.8375,
+          "net": 120.625,
+          "accuracy": 48.425293,
+          "remoteWithProbes": 3022.8
+        }
+      },
+      "primary": {
+        "mean": -10.2875,
+        "min": -64.5,
+        "max": 51.5,
+        "positive": 13,
+        "negative": 27
+      },
+      "utilityByEpoch": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          17.4625,
+          17.4625,
+          0,
+          12.2375
+        ],
+        [
+          0,
+          11.8,
+          11.8,
+          0,
+          5.9625
+        ],
+        [
+          0,
+          -0.075,
+          -0.075,
+          0,
+          2.6
+        ],
+        [
+          0,
+          9.65,
+          9.65,
+          0,
+          2.4125
+        ],
+        [
+          0,
+          7.2,
+          7.2,
+          0,
+          6.375
+        ],
+        [
+          0,
+          -1.6375,
+          -0.8875,
+          0,
+          6.6625
+        ],
+        [
+          0,
+          -3.4875,
+          -3.4875,
+          0,
+          -0.2375
+        ],
+        [
+          0,
+          19.275,
+          19.275,
+          0,
+          21.075
+        ],
+        [
+          0,
+          -6.575,
+          -6.575,
+          0,
+          -6.5625
+        ],
+        [
+          0,
+          1.0875,
+          1.0875,
+          0,
+          2.6875
+        ],
+        [
+          0,
+          5.9375,
+          5.9375,
+          0,
+          -0.1625
+        ],
+        [
+          0,
+          13.0125,
+          13.0125,
+          0,
+          11.975
+        ],
+        [
+          0,
+          0.225,
+          0.225,
+          0,
+          0.9875
+        ],
+        [
+          0,
+          14.5625,
+          14.5625,
+          0,
+          12.7875
+        ],
+        [
+          0,
+          1.9375,
+          1.9375,
+          0,
+          2.0375
+        ]
+      ],
+      "seedTable": [
+        [
+          0,
+          "bc4d058c8f5074ce95d7147d481617a4bee60338185b2566dfa3f08952f1590c",
+          0,
+          89,
+          89,
+          0,
+          82
+        ],
+        [
+          1,
+          "f7d3046abb045a6364458e1d9a44e552a946ad52b8f65206336cbe3b114d8da6",
+          0,
+          27,
+          27,
+          0,
+          55
+        ],
+        [
+          2,
+          "0a37a2679dc65e3cb016ea0c35e3b036c1d06c8241533921802f61f99a360303",
+          0,
+          119,
+          119,
+          0,
+          54.5
+        ],
+        [
+          3,
+          "339640b3dafe0b132d48feab76c21b179b635e1b5a9294bc389925ea5b3c4043",
+          0,
+          91,
+          91,
+          0,
+          105
+        ],
+        [
+          4,
+          "7fea24831df4be85c5a84ae62d5a69baaf40c43f0d84aa3351428b847a01b247",
+          0,
+          40.5,
+          40.5,
+          0,
+          31.5
+        ],
+        [
+          5,
+          "f2369a23cd07092de6f1ddb5578f884780c7754633bfc05f9a57301d329a188f",
+          0,
+          24,
+          24,
+          0,
+          33.5
+        ],
+        [
+          6,
+          "974bb779b4e917ea939653d96a8550d58c1dbadb17e3c3947072e2a47d0d503e",
+          0,
+          95.5,
+          95.5,
+          0,
+          106.5
+        ],
+        [
+          7,
+          "59310315be9722666e67f4ef34598c255ab3d728d972622d9d61dc516bf6c4e8",
+          0,
+          116,
+          116,
+          0,
+          122.5
+        ],
+        [
+          8,
+          "788f05988a8b581c20aaf90bb3400b34af8bdcc7fb848fe194add7b24c98223c",
+          0,
+          97,
+          97,
+          0,
+          77.5
+        ],
+        [
+          9,
+          "0d655e4eaf920fe96ce16d20f43b601d39aef00f577c8365d807fab093aeee73",
+          0,
+          75,
+          75,
+          0,
+          97
+        ],
+        [
+          10,
+          "5c9f8dc54c10fd2eee87a4836446524e06c799424c95e0492f9ec65d3dc9a212",
+          0,
+          135,
+          135,
+          0,
+          88.5
+        ],
+        [
+          11,
+          "c4bf77b1af647403ed14c53b5574e5b9ec292de0f41f178ec18884c39fb1746a",
+          0,
+          76.5,
+          76.5,
+          0,
+          53
+        ],
+        [
+          12,
+          "59222d93ff32ae0e622e03c4c110318d2fcfd0e2850825d134946ac940ece85e",
+          0,
+          83.5,
+          83.5,
+          0,
+          92
+        ],
+        [
+          13,
+          "8bb44d037df48395826700a228f7da78487e61f3b139321bddc4e4c65ef61820",
+          0,
+          75.5,
+          75.5,
+          0,
+          101
+        ],
+        [
+          14,
+          "1b9a5f0637203a791f4d8f36c6360c13f634ddf632d6201c77414caa7013b469",
+          0,
+          120,
+          120,
+          0,
+          84.5
+        ],
+        [
+          15,
+          "26f1f2516c8fc1f72e73d8254860b4941b5a80e63cff2ae5fa403cf1b2259fe5",
+          0,
+          105,
+          105,
+          0,
+          79
+        ],
+        [
+          16,
+          "01f488fb12411ea4b2a2573496c44ef56a392db7f0cf1df44acdd87b3929c97c",
+          0,
+          83,
+          83,
+          0,
+          77.5
+        ],
+        [
+          17,
+          "fe87d87df2604dfedc61dc23703808cfa56b6aaf597246e32a3ff6ffc2f185c1",
+          0,
+          105.5,
+          105.5,
+          0,
+          74.5
+        ],
+        [
+          18,
+          "82d81a02616ea902cb9bcb4d450b6c27a41a32eaa1170fc8c420f88a19481255",
+          0,
+          87.5,
+          87.5,
+          0,
+          64
+        ],
+        [
+          19,
+          "e83ac207754d32216944dd30f57db5c98bfe2fec772ef8693b08ccb341f8063e",
+          0,
+          93.5,
+          93.5,
+          0,
+          90
+        ],
+        [
+          20,
+          "c9e655b27a12f6607e20b50ddc7d77348e3058ac6ce7c6d34e55f7b73e496a15",
+          0,
+          105,
+          105,
+          0,
+          101.5
+        ],
+        [
+          21,
+          "6d458b5fc13413458e52165545eee7bad96adc135175a82a1785a62041bb99a0",
+          0,
+          104,
+          104,
+          0,
+          93
+        ],
+        [
+          22,
+          "d64561326cdd9e2269ec9aaa2aa1067ec0e81f16f38c6674778fe4f2ce95d0f7",
+          0,
+          89,
+          89,
+          0,
+          87.5
+        ],
+        [
+          23,
+          "953864b66c00b1c022326df68b0e359742d42f3f7a00d1482e8c054d4a26a199",
+          0,
+          107,
+          107,
+          0,
+          72
+        ],
+        [
+          24,
+          "15ab5e4d605e9afc97a026f6c3042cc1f51ac3286c2c6234f3dad57824b78ec8",
+          0,
+          77.5,
+          77.5,
+          0,
+          62
+        ],
+        [
+          25,
+          "3d78148c0936ec3907931dd62603575287258c1785edd2d9ff90cd61a5af3f25",
+          0,
+          121.5,
+          139.5,
+          0,
+          85.5
+        ],
+        [
+          26,
+          "5f76b0737f05414cba647de15cc328a57c5fc116e76c7870c9832cddaddd3e10",
+          0,
+          35,
+          35,
+          0,
+          69
+        ],
+        [
+          27,
+          "4514626bb06457ea5e083b3f0f1e47bf6f2ffa5d70c99164ddc29a7156cb2535",
+          0,
+          88,
+          88,
+          0,
+          75
+        ],
+        [
+          28,
+          "9a8089175aad6bd687b206665d2ab7c3002fd5dd5e676b274ba1e71aa76f8ef2",
+          0,
+          126,
+          126,
+          0,
+          75.5
+        ],
+        [
+          29,
+          "6edb0c31f5e66f1ea5e2cfaf3ad9caf2b2b78fb8d9f0a34180fc41eb1b854db5",
+          0,
+          99,
+          99,
+          0,
+          97
+        ],
+        [
+          30,
+          "132b731861ddd40e62ee6950bd724bf0238f34e16182a2254a5084f9063b3659",
+          0,
+          76,
+          76,
+          0,
+          92.5
+        ],
+        [
+          31,
+          "6b92b037ec0e47de9f9aaf7717c131a035110a44bca69c41ffc7dd7fe417272c",
+          0,
+          82.5,
+          82.5,
+          0,
+          98.5
+        ],
+        [
+          32,
+          "44b4841bc20545503f4c2611bc246335016e4bf7b7df262c163f06cbd0bca0ad",
+          0,
+          69.5,
+          69.5,
+          0,
+          80
+        ],
+        [
+          33,
+          "ed206c5fb8da5f3e5fd7bb303b2a27ff3a838b5f8deead316b890369ce2890b1",
+          0,
+          109,
+          109,
+          0,
+          77.5
+        ],
+        [
+          34,
+          "66a87fd9edb693489c5e608dd7cf58865244c573ffd12532cc44c4712fed8982",
+          0,
+          138.5,
+          138.5,
+          0,
+          82
+        ],
+        [
+          35,
+          "645fa205c282292f9f054a7ba22dc4676a5902a8705dff2759a426bc5a4321c8",
+          0,
+          94.5,
+          94.5,
+          0,
+          70
+        ],
+        [
+          36,
+          "27dbf3474ea3357bd91d46c09d9335aafb7eac669c828435b7f67b1fdbddf621",
+          0,
+          44,
+          44,
+          0,
+          95.5
+        ],
+        [
+          37,
+          "4e6701112046073d4e0195de90b7c151a6042f74e85feb357e4a856468ad311c",
+          0,
+          114.5,
+          126.5,
+          0,
+          91
+        ],
+        [
+          38,
+          "67882249d33a60b9b6a97b8530e3390cc672553c9636d625d93625614bf8d44d",
+          0,
+          96,
+          96,
+          0,
+          90
+        ],
+        [
+          39,
+          "6e92ac4c01efcb4ccbe80534744f0fb864a6b6e7e0a7fb62750ce792235cfdcb",
+          0,
+          99.5,
+          99.5,
+          0,
+          69.5
+        ]
+      ]
+    },
+    "fixed/positiveHalf/3": {
+      "arms": {
+        "local": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 0
+        },
+        "gated": {
+          "chosen": 51.225,
+          "probeNonpositive": 11.9,
+          "testNonpositive": 18.425,
+          "correct": 1501.525,
+          "noMatch": 11,
+          "remote": 2458.8,
+          "gains": 291.75,
+          "losses": 157.225,
+          "utility": 55.9125,
+          "net": 134.525,
+          "accuracy": 48.877767,
+          "remoteWithProbes": 3994.8
+        },
+        "weighted": {
+          "chosen": 51.225,
+          "probeNonpositive": 11.85,
+          "testNonpositive": 18.375,
+          "correct": 1502.25,
+          "noMatch": 11,
+          "remote": 2458.8,
+          "gains": 292.025,
+          "losses": 156.775,
+          "utility": 56.8625,
+          "net": 135.25,
+          "accuracy": 48.901367,
+          "remoteWithProbes": 3994.8
+        },
+        "coarse": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 1536
+        },
+        "bounded": {
+          "chosen": 28.1,
+          "probeNonpositive": 0,
+          "testNonpositive": 5.3,
+          "correct": 1479.125,
+          "noMatch": 11.175,
+          "remote": 1348.8,
+          "gains": 176.675,
+          "losses": 64.55,
+          "utility": 79.85,
+          "net": 112.125,
+          "accuracy": 48.1486,
+          "remoteWithProbes": 2884.8
+        }
+      },
+      "primary": {
+        "mean": 22.9875,
+        "min": -15.5,
+        "max": 76,
+        "positive": 33,
+        "negative": 6
+      },
+      "utilityByEpoch": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2.0125,
+          2.0125,
+          0,
+          3.575
+        ],
+        [
+          0,
+          9.8125,
+          9.8125,
+          0,
+          6.6
+        ],
+        [
+          0,
+          0.375,
+          0.375,
+          0,
+          8.2625
+        ],
+        [
+          0,
+          5.425,
+          5.425,
+          0,
+          1.8875
+        ],
+        [
+          0,
+          -6.3375,
+          -6.3375,
+          0,
+          -0.2125
+        ],
+        [
+          0,
+          7.6875,
+          8.6375,
+          0,
+          12.05
+        ],
+        [
+          0,
+          -10,
+          -10,
+          0,
+          -1.65
+        ],
+        [
+          0,
+          11.075,
+          11.075,
+          0,
+          10.3875
+        ],
+        [
+          0,
+          0.0625,
+          0.0625,
+          0,
+          2.025
+        ],
+        [
+          0,
+          4.4,
+          4.4,
+          0,
+          1.275
+        ],
+        [
+          0,
+          11.4125,
+          11.4125,
+          0,
+          10.1
+        ],
+        [
+          0,
+          19.55,
+          19.55,
+          0,
+          18.5625
+        ],
+        [
+          0,
+          0.4375,
+          0.4375,
+          0,
+          6.9875
+        ]
+      ],
+      "seedTable": [
+        [
+          0,
+          "c11821255ff9af99dd76dcbee8f15067d52c00827ad3d1d55215f7019680a0aa",
+          0,
+          73,
+          73,
+          0,
+          89.5
+        ],
+        [
+          1,
+          "5b053bb7c4048ff77814589f910cd2f55984fd63e54ab70f2756ddf48275e323",
+          0,
+          16.5,
+          16.5,
+          0,
+          72
+        ],
+        [
+          2,
+          "8124e9cfe734b0d0b63589e9bec7a5b6cfab54521413d1a103377cc80aca021b",
+          0,
+          36,
+          36,
+          0,
+          64.5
+        ],
+        [
+          3,
+          "4a3a011f331a73c47f19a749857b7c653f99e4a4e664131a7a57afb75e12b7af",
+          0,
+          55,
+          55,
+          0,
+          95
+        ],
+        [
+          4,
+          "ec7d0036f3bef0c6d78e34de00d136add71381d0b60cb7e0bf3b3410b0bc6bb5",
+          0,
+          61,
+          61,
+          0,
+          62.5
+        ],
+        [
+          5,
+          "11df8836190a570e80d8e978819cec01794d59fdfe3e413258065649fde8308a",
+          0,
+          39.5,
+          39.5,
+          0,
+          51
+        ],
+        [
+          6,
+          "aafdece74f71a18bb772499cc9c0d005b109e472f1b90b8041a8c78dc881ecef",
+          0,
+          45,
+          45,
+          0,
+          88.5
+        ],
+        [
+          7,
+          "89f5ca74c6384747bdb9188f064db22f0bb8d2c25d2624925613870fe8384a79",
+          0,
+          82,
+          82,
+          0,
+          113.5
+        ],
+        [
+          8,
+          "cc225095c4ecd9f73ab38e75784f2b8442854b8cb6988553d209f6d2390d23fd",
+          0,
+          43,
+          43,
+          0,
+          84.5
+        ],
+        [
+          9,
+          "38892bf0292a2b2e2511bb865515f89091ca7b41d085733cb37ffabac2a36d6e",
+          0,
+          45.5,
+          45.5,
+          0,
+          87
+        ],
+        [
+          10,
+          "44889dd89364c6ab90435c28a023906250e765fe6e9b8bf7962e88878ce7575c",
+          0,
+          89.5,
+          89.5,
+          0,
+          92
+        ],
+        [
+          11,
+          "0e34ceec250fd287c6ead3f0a26dc0e8d80dbe48e18bd0d702c3ad991f162f09",
+          0,
+          79.5,
+          79.5,
+          0,
+          81
+        ],
+        [
+          12,
+          "0482278e824fa4c5de237fab6675ddecb3cd7a1a2220584413abe735dee1d89c",
+          0,
+          69,
+          69,
+          0,
+          79.5
+        ],
+        [
+          13,
+          "709d1814c881901c0d71766bb95f817c02c9e34ad2f90e180363c38beab0161d",
+          0,
+          45,
+          45,
+          0,
+          89.5
+        ],
+        [
+          14,
+          "2b76ba5c86dcd7c9c6c27d3529284e254fb073e5ae80c3ae4e2e87b29d3eb93f",
+          0,
+          91,
+          91,
+          0,
+          93.5
+        ],
+        [
+          15,
+          "30f6f62050e03ec0ffef3a4e7bb1e8bf6081ae677e66eac31708938551b99880",
+          0,
+          65,
+          65,
+          0,
+          64
+        ],
+        [
+          16,
+          "ee060dff4f857c9686517b238a5caec40d3203e0edeadf2679203b686f69d56e",
+          0,
+          18,
+          18,
+          0,
+          70
+        ],
+        [
+          17,
+          "7b2a3e2d158ec6ec86c9a3eaa7ed81655f72c105ff4e09fa4391e26650b6dc43",
+          0,
+          50.5,
+          50.5,
+          0,
+          81
+        ],
+        [
+          18,
+          "0414dc9ea3e8bc91fc762c1d8af7f50a3d42da0e62d66cd5f1d776da6c621723",
+          0,
+          35.5,
+          35.5,
+          0,
+          76.5
+        ],
+        [
+          19,
+          "89246d666cd1f84025fd1793d2fb48d75c327d616f9f6401ca18e00e1540c5e5",
+          0,
+          48.5,
+          48.5,
+          0,
+          89.5
+        ],
+        [
+          20,
+          "b730e57b5060d22e7c9d334f9bb77095f8cde1f9765416894eb6e54a1eeeb914",
+          0,
+          73,
+          73,
+          0,
+          89
+        ],
+        [
+          21,
+          "e7cfac591c6967281ffb77ca34bf97c803019c95400ac8a1b616b24fbc3fb079",
+          0,
+          71,
+          71,
+          0,
+          84
+        ],
+        [
+          22,
+          "7303ab5e66a3e71cc8aa4cc4962cab3d2e3007b7f6429f8d43270e70ee0f3a73",
+          0,
+          27.5,
+          27.5,
+          0,
+          84.5
+        ],
+        [
+          23,
+          "72405f054cb3f4051195b4efbff7252d9f1efdeb0cdc63e5e7c58a2a301c6d4e",
+          0,
+          84.5,
+          84.5,
+          0,
+          85
+        ],
+        [
+          24,
+          "bc038e2cbb2f4673ef0b2806c564bd7cf582e6adb05c75894c6bc52df21d64ff",
+          0,
+          47,
+          47,
+          0,
+          53.5
+        ],
+        [
+          25,
+          "71411eef59743984a5019a6d1dea0c669343e545628df0752815773c8c61c2b1",
+          0,
+          63,
+          82,
+          0,
+          83.5
+        ],
+        [
+          26,
+          "f81496c94c9b2abe764eae0bb3d6c07113efc24963f86f474c30ad465f465771",
+          0,
+          56.5,
+          56.5,
+          0,
+          72.5
+        ],
+        [
+          27,
+          "d7cd6a8c9ba4b0f8f1cbcf9c00cb72ca35b89efc8aab95ce09d61e9949dec614",
+          0,
+          19,
+          19,
+          0,
+          66
+        ],
+        [
+          28,
+          "eb00692bfe774049e080ab12f6691173ab94e9d3e0d0d3dff88eeea1cdbc24b9",
+          0,
+          77,
+          77,
+          0,
+          67
+        ],
+        [
+          29,
+          "585383dd55d4f10e7e09225297b3bbeeb6063542e9221f70203ecf9ce041e6db",
+          0,
+          44.5,
+          44.5,
+          0,
+          99
+        ],
+        [
+          30,
+          "58c62713a3005b8987d589a5c51eb04717a19106c7ec8ccca408111c11ccc199",
+          0,
+          46.5,
+          46.5,
+          0,
+          95.5
+        ],
+        [
+          31,
+          "45b6fd51cbccdaeb467cd57c5b690ec874e354421f6c2babbf40c020c4c2830b",
+          0,
+          75.5,
+          75.5,
+          0,
+          82
+        ],
+        [
+          32,
+          "59d7269b8d9a26608e17c95bbf7602896a111d80efd79b10468d35c0d6acab5b",
+          0,
+          22,
+          22,
+          0,
+          98
+        ],
+        [
+          33,
+          "354ecf9c3357e91bbaf4f955874484c1b5ff310bdee0953c83e401db00e77d22",
+          0,
+          80.5,
+          80.5,
+          0,
+          71.5
+        ],
+        [
+          34,
+          "2b183fa779a6715adba7380dcf706a775067c34fb8e1bfc049381173e902cbc2",
+          0,
+          90,
+          90,
+          0,
+          85.5
+        ],
+        [
+          35,
+          "85f9a01d96f96b13143504b0b3674db580438a1f71770d2633060a39472cc46d",
+          0,
+          45,
+          45,
+          0,
+          55.5
+        ],
+        [
+          36,
+          "74aefd2f311066877b33944cd0abe6d33f51cfe6e4aa4f3ab7ad7f7707b09d74",
+          0,
+          19,
+          19,
+          0,
+          91.5
+        ],
+        [
+          37,
+          "c3ce6939f94ea16520e7d460f107a43e1b7d8ff8742c59cec178f1499bfc96f1",
+          0,
+          66,
+          85,
+          0,
+          80.5
+        ],
+        [
+          38,
+          "2dc20ebe0556cc9e5e98a3b5dcabf1e05167ee3e7ddf9ef633310b0dfc499b69",
+          0,
+          65,
+          65,
+          0,
+          49.5
+        ],
+        [
+          39,
+          "32a9d601dcda7435c78abacb638773ff6e383296aa07410729468c6dcf8fe35e",
+          0,
+          76,
+          76,
+          0,
+          76
+        ]
+      ]
+    },
+    "rotate/full/1": {
+      "arms": {
+        "local": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 0
+        },
+        "gated": {
+          "chosen": 47.375,
+          "probeNonpositive": 0.45,
+          "testNonpositive": 17.3,
+          "correct": 1496.125,
+          "noMatch": 11.85,
+          "remote": 2274,
+          "gains": 277.875,
+          "losses": 148.75,
+          "utility": 54.75,
+          "net": 129.125,
+          "accuracy": 48.701986,
+          "remoteWithProbes": 3810
+        },
+        "weighted": {
+          "chosen": 46.95,
+          "probeNonpositive": 0,
+          "testNonpositive": 16.85,
+          "correct": 1497.625,
+          "noMatch": 11.85,
+          "remote": 2253.6,
+          "gains": 276.15,
+          "losses": 145.525,
+          "utility": 57.8625,
+          "net": 130.625,
+          "accuracy": 48.750814,
+          "remoteWithProbes": 3789.6
+        },
+        "coarse": {
+          "chosen": 46.95,
+          "probeNonpositive": 0,
+          "testNonpositive": 16.85,
+          "correct": 1497.625,
+          "noMatch": 11.85,
+          "remote": 2253.6,
+          "gains": 276.15,
+          "losses": 145.525,
+          "utility": 57.8625,
+          "net": 130.625,
+          "accuracy": 48.750814,
+          "remoteWithProbes": 3789.6
+        },
+        "bounded": {
+          "chosen": 46.95,
+          "probeNonpositive": 0,
+          "testNonpositive": 16.85,
+          "correct": 1497.625,
+          "noMatch": 11.85,
+          "remote": 2253.6,
+          "gains": 276.15,
+          "losses": 145.525,
+          "utility": 57.8625,
+          "net": 130.625,
+          "accuracy": 48.750814,
+          "remoteWithProbes": 3789.6
+        }
+      },
+      "primary": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "positive": 0,
+        "negative": 0
+      },
+      "utilityByEpoch": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          16.8375,
+          16.8375,
+          16.8375,
+          16.8375
+        ],
+        [
+          0,
+          7.1625,
+          7.1625,
+          7.1625,
+          7.1625
+        ],
+        [
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          -10.2875,
+          -10.5,
+          -10.5,
+          -10.5
+        ],
+        [
+          0,
+          -15.6625,
+          -15.6,
+          -15.6,
+          -15.6
+        ],
+        [
+          0,
+          3.0875,
+          4.4125,
+          4.4125,
+          4.4125
+        ],
+        [
+          0,
+          -1.0875,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          -9.425,
+          -9.9875,
+          -9.9875,
+          -9.9875
+        ],
+        [
+          0,
+          7.925,
+          7.525,
+          7.525,
+          7.525
+        ],
+        [
+          0,
+          24.5,
+          24.5,
+          24.5,
+          24.5
+        ],
+        [
+          0,
+          0.1,
+          2.725,
+          2.725,
+          2.725
+        ],
+        [
+          0,
+          -1.775,
+          -1.775,
+          -1.775,
+          -1.775
+        ],
+        [
+          0,
+          6.6625,
+          6.65,
+          6.65,
+          6.65
+        ],
+        [
+          0,
+          11.2125,
+          11.4125,
+          11.4125,
+          11.4125
+        ],
+        [
+          0,
+          13.5,
+          13.5,
+          13.5,
+          13.5
+        ]
+      ],
+      "seedTable": [
+        [
+          0,
+          "ae72621a0e9a13c0dc3f23ae72df994969f9261cdd57110ffc3fc751109636c1",
+          0,
+          25,
+          42.5,
+          42.5,
+          42.5
+        ],
+        [
+          1,
+          "3dea6dd9c15a68e38e3737bc2005b179e46fd14a5e806c7f1308031bbabea71d",
+          0,
+          45,
+          45,
+          45,
+          45
+        ],
+        [
+          2,
+          "f3e57a49b4bca499ea206fad68708c154acbb098dccf9c26330a52eb5d9a5efd",
+          0,
+          60,
+          60,
+          60,
+          60
+        ],
+        [
+          3,
+          "3257f07cc3f5a927d566996c6ecf16a04e39bf84c6c3ee0fcd888dce9e9e09d6",
+          0,
+          91.5,
+          92,
+          92,
+          92
+        ],
+        [
+          4,
+          "0b0e6c93de7dd52df864ed6db65d308bf0c7bf6d3762443c0c361b75f871cc69",
+          0,
+          59,
+          77,
+          77,
+          77
+        ],
+        [
+          5,
+          "aa7de8c8bc7885389409e9a132d5da3f2ee4cccca583555a0474298225c023b4",
+          0,
+          56.5,
+          70.5,
+          70.5,
+          70.5
+        ],
+        [
+          6,
+          "8bc7d81dbcd0250dd2e309f5f8af8996183a182197508c15ce36737abb3424b1",
+          0,
+          40,
+          40,
+          40,
+          40
+        ],
+        [
+          7,
+          "05e34d7b4c058691dde2c16d3266880fe0208452f18cc384f09887e70781297d",
+          0,
+          37.5,
+          48.5,
+          48.5,
+          48.5
+        ],
+        [
+          8,
+          "5a911c0a0073129f151a2d80fbb94af7a97510d1ccf12937c50bdb5f9446d6ae",
+          0,
+          73,
+          73,
+          73,
+          73
+        ],
+        [
+          9,
+          "db0d6911876085e8e0863d19d4a37d6f575360d7a14e9256a16a46460a3e1c0c",
+          0,
+          18.5,
+          26.5,
+          26.5,
+          26.5
+        ],
+        [
+          10,
+          "6f4dbc46810c2118fa131267bb8bbe30ddeea55af048cfb12b75d8a133d78923",
+          0,
+          86,
+          94,
+          94,
+          94
+        ],
+        [
+          11,
+          "d914f5f78120f21be6b6afdd14baae29d6e758ff252ce5064c16b3638649179b",
+          0,
+          46,
+          46,
+          46,
+          46
+        ],
+        [
+          12,
+          "4989e31fa2423d1c2a9a9a4f6798702e394e544996f4572842230b0a0a18ecfb",
+          0,
+          51.5,
+          61.5,
+          61.5,
+          61.5
+        ],
+        [
+          13,
+          "27ae851ff69c3312b6b716e58d32197457fedc4946c6ea6530ef58e3bc021693",
+          0,
+          50,
+          50,
+          50,
+          50
+        ],
+        [
+          14,
+          "fa2c9bf9c68f99bdd26d086680fa5b21dafab6592fca4307ccf5dd65fa961d47",
+          0,
+          40,
+          40,
+          40,
+          40
+        ],
+        [
+          15,
+          "c8e570f3432da3a5dad17edd412e178aee18954fc5e9c792661133c461e1e960",
+          0,
+          61.5,
+          61.5,
+          61.5,
+          61.5
+        ],
+        [
+          16,
+          "b54fff610ba60fa8fa7b9390fd32e3204d293794067bf08cfb649bc976d47e26",
+          0,
+          83.5,
+          64.5,
+          64.5,
+          64.5
+        ],
+        [
+          17,
+          "1e370f1a0b459a5a7072a7d07249593302ec181435971ab8587d22781b25fcd0",
+          0,
+          56,
+          56,
+          56,
+          56
+        ],
+        [
+          18,
+          "45fcc7e314ab410d565c559de12dea91345ec6355e87f22991b182a6ef8085dd",
+          0,
+          72.5,
+          79,
+          79,
+          79
+        ],
+        [
+          19,
+          "255576578b5a94077bcd2f1f52328eb3ec88920eb4fa95742c26a3cb60e04db0",
+          0,
+          69,
+          69,
+          69,
+          69
+        ],
+        [
+          20,
+          "5d9d3d8c5d1c0a59dd40d48d76e9dfe1a5fdf7e1adaa15a66d693f8ea5aa2ea0",
+          0,
+          17,
+          19,
+          19,
+          19
+        ],
+        [
+          21,
+          "6d032f691a61008c9e77ca716d1f7d78464cfe4342fe18fc99b78b219ba89c08",
+          0,
+          75,
+          75,
+          75,
+          75
+        ],
+        [
+          22,
+          "5278f4e11a5facea3953bc9a64daa061ae10fecb1dfc7bf23bda0bfd13d15cb0",
+          0,
+          67,
+          69.5,
+          69.5,
+          69.5
+        ],
+        [
+          23,
+          "5300470faa3ad6d8f9ad95574508e234f984fb1c1cef01f8335e792c3b28fbf0",
+          0,
+          82,
+          82,
+          82,
+          82
+        ],
+        [
+          24,
+          "b01c0cc25b8721f711f18c363c217ad942e4b89b2901da62fb38cde72748bd36",
+          0,
+          63.5,
+          59,
+          59,
+          59
+        ],
+        [
+          25,
+          "70efede4d84f2c152cd333bdbf78d66a1a1a97e007d23fab8ec437eb7804657d",
+          0,
+          39,
+          39,
+          39,
+          39
+        ],
+        [
+          26,
+          "8ce1e6c8aa4f16aedf160483f351ff764d1223a83219fa6a20ae880af0a98958",
+          0,
+          52,
+          69,
+          69,
+          69
+        ],
+        [
+          27,
+          "b12f1f5cdef0bb8826c71488a67f902e59f229e1001bb7d95dceccd694bdbf26",
+          0,
+          70,
+          46,
+          46,
+          46
+        ],
+        [
+          28,
+          "c322a2170f8f6f9ecf9beb2436c5d26101543e68a1ad4058da358af51a7c93bd",
+          0,
+          46.5,
+          45.5,
+          45.5,
+          45.5
+        ],
+        [
+          29,
+          "640c20b2f76899b3d31449ef61b20291c36cbacf2149af0638e7232939894c1a",
+          0,
+          46,
+          46,
+          46,
+          46
+        ],
+        [
+          30,
+          "f68c1fae1ff9fc15623b80ae5f37b3283de37419d0dea31293b0d5e26cd0161d",
+          0,
+          21.5,
+          38,
+          38,
+          38
+        ],
+        [
+          31,
+          "9841d3ac3ba06be44589fd09803abce70bb1bd5511b1de51dc9bbf79bc2ee295",
+          0,
+          70,
+          74,
+          74,
+          74
+        ],
+        [
+          32,
+          "e629390cc7b57799ec143895728148ced57c40722256d48ef25f45d715449011",
+          0,
+          38,
+          54,
+          54,
+          54
+        ],
+        [
+          33,
+          "68e6a20199bc605245fee51cdf5ee2b1f4d805d32ce7d8c3b10c7ee8a0bd6a5a",
+          0,
+          84.5,
+          84.5,
+          84.5,
+          84.5
+        ],
+        [
+          34,
+          "8f1abfcf42186c732916af9996b89380cc1081c5d963d1de9a5e568b78d4f064",
+          0,
+          46,
+          73.5,
+          73.5,
+          73.5
+        ],
+        [
+          35,
+          "617c444e1d8a652db89c0d7476e01814f189e1641877b6fba7b0b7ab23c5a7b5",
+          0,
+          82.5,
+          61.5,
+          61.5,
+          61.5
+        ],
+        [
+          36,
+          "6e2a07fe72f31f6c9b0de5c255c33652701dd5fa2fe5de31954d9d0f776b54d0",
+          0,
+          43.5,
+          39.5,
+          39.5,
+          39.5
+        ],
+        [
+          37,
+          "0c77287a5f44593885c5de1196564dd923b83bd888f1cd82f67fa49c2ac60154",
+          0,
+          29.5,
+          29.5,
+          29.5,
+          29.5
+        ],
+        [
+          38,
+          "1ff388445dc8c2fabf95cf990ac9cd9d65eeac061c72934922fd0559ac1a6b12",
+          0,
+          46,
+          49.5,
+          49.5,
+          49.5
+        ],
+        [
+          39,
+          "72c01d138eb31747c95202ac4ca44f0ee4ec96bbdbb3890cd234ca10547bbf95",
+          0,
+          48.5,
+          64,
+          64,
+          64
+        ]
+      ]
+    },
+    "rotate/full/3": {
+      "arms": {
+        "local": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 0
+        },
+        "gated": {
+          "chosen": 41.375,
+          "probeNonpositive": 0.45,
+          "testNonpositive": 20.125,
+          "correct": 1415.075,
+          "noMatch": 11,
+          "remote": 1986,
+          "gains": 211.825,
+          "losses": 163.75,
+          "utility": -33.8,
+          "net": 48.075,
+          "accuracy": 46.063639,
+          "remoteWithProbes": 3522
+        },
+        "weighted": {
+          "chosen": 40.95,
+          "probeNonpositive": 0,
+          "testNonpositive": 20.15,
+          "correct": 1411.475,
+          "noMatch": 11,
+          "remote": 1965.6,
+          "gains": 208.4,
+          "losses": 163.925,
+          "utility": -37.4875,
+          "net": 44.475,
+          "accuracy": 45.946452,
+          "remoteWithProbes": 3501.6
+        },
+        "coarse": {
+          "chosen": 40.95,
+          "probeNonpositive": 0,
+          "testNonpositive": 20.15,
+          "correct": 1411.475,
+          "noMatch": 11,
+          "remote": 1965.6,
+          "gains": 208.4,
+          "losses": 163.925,
+          "utility": -37.4875,
+          "net": 44.475,
+          "accuracy": 45.946452,
+          "remoteWithProbes": 3501.6
+        },
+        "bounded": {
+          "chosen": 40.95,
+          "probeNonpositive": 0,
+          "testNonpositive": 20.15,
+          "correct": 1411.475,
+          "noMatch": 11,
+          "remote": 1965.6,
+          "gains": 208.4,
+          "losses": 163.925,
+          "utility": -37.4875,
+          "net": 44.475,
+          "accuracy": 45.946452,
+          "remoteWithProbes": 3501.6
+        }
+      },
+      "primary": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "positive": 0,
+        "negative": 0
+      },
+      "utilityByEpoch": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2.525,
+          2.525,
+          2.525,
+          2.525
+        ],
+        [
+          0,
+          14.375,
+          14.375,
+          14.375,
+          14.375
+        ],
+        [
+          0,
+          3.0375,
+          3.0375,
+          3.0375,
+          3.0375
+        ],
+        [
+          0,
+          -17.0625,
+          -17.0375,
+          -17.0375,
+          -17.0375
+        ],
+        [
+          0,
+          -20.05,
+          -21.475,
+          -21.475,
+          -21.475
+        ],
+        [
+          0,
+          4.625,
+          4.0375,
+          4.0375,
+          4.0375
+        ],
+        [
+          0,
+          -6.55,
+          -6.625,
+          -6.625,
+          -6.625
+        ],
+        [
+          0,
+          -5.9875,
+          -6.55,
+          -6.55,
+          -6.55
+        ],
+        [
+          0,
+          13.2875,
+          12.9,
+          12.9,
+          12.9
+        ],
+        [
+          0,
+          -4.0125,
+          -4.0125,
+          -4.0125,
+          -4.0125
+        ],
+        [
+          0,
+          -12.425,
+          -13,
+          -13,
+          -13
+        ],
+        [
+          0,
+          -11.875,
+          -11.875,
+          -11.875,
+          -11.875
+        ],
+        [
+          0,
+          6.3125,
+          6.2125,
+          6.2125,
+          6.2125
+        ]
+      ],
+      "seedTable": [
+        [
+          0,
+          "3e3eb36b2ec431e8be67455af2220e300e41a14ad5c6c45cc5b8eea53d5af5dd",
+          0,
+          -45,
+          -51.5,
+          -51.5,
+          -51.5
+        ],
+        [
+          1,
+          "f93d8983a59ba97f5701a2e508dd94123501bb362d9ddd9ed6e08b7dc504d813",
+          0,
+          -22,
+          -22,
+          -22,
+          -22
+        ],
+        [
+          2,
+          "0f42d9d76f9cd63aab0eeae5cda735f958b2223393161c05af9fb3078cbacfc3",
+          0,
+          -48.5,
+          -48.5,
+          -48.5,
+          -48.5
+        ],
+        [
+          3,
+          "14a67befe5ce73de89d62723196686edbf721caebbc7c7d8238c00db5f9e2a2f",
+          0,
+          19.5,
+          5.5,
+          5.5,
+          5.5
+        ],
+        [
+          4,
+          "e98cb51c7080a715b4b98035edf6b4993e634480c1f2ef180f9e33dbc38fd953",
+          0,
+          -62,
+          -63,
+          -63,
+          -63
+        ],
+        [
+          5,
+          "7004cd8c77493d299b8545b44ac21e5827644d8b8a76f5a0f39a3eaa3b836328",
+          0,
+          -1,
+          3.5,
+          3.5,
+          3.5
+        ],
+        [
+          6,
+          "28cb6d2ce217cb50dd07e20a0cc842e1190607fc980801367de803beb1c760d1",
+          0,
+          -62.5,
+          -78.5,
+          -78.5,
+          -78.5
+        ],
+        [
+          7,
+          "c5f403bcd25a774fbdf0817a5261aa415d7afbfd12e3114b108221bcbf8ab911",
+          0,
+          -51,
+          -56.5,
+          -56.5,
+          -56.5
+        ],
+        [
+          8,
+          "fee4783f4f95060063e1cefd902228bd2ad5f53ce8fea9bde99b4cafc9e88d8a",
+          0,
+          -13.5,
+          -13.5,
+          -13.5,
+          -13.5
+        ],
+        [
+          9,
+          "0e8f3a45c0c40b4ebd69123056f0e7692cf7cb3a08c0117f6d9cc3eecf12540e",
+          0,
+          -52,
+          -52.5,
+          -52.5,
+          -52.5
+        ],
+        [
+          10,
+          "1b3c4ae73f4de34a091a6b73200c6b7d422563de147d2a5211335c475a745f86",
+          0,
+          -27.5,
+          -33.5,
+          -33.5,
+          -33.5
+        ],
+        [
+          11,
+          "c73d2da306959f98b825e2607753c0921b9d790e1964d7e64085effc5a3b82d3",
+          0,
+          -17,
+          -17,
+          -17,
+          -17
+        ],
+        [
+          12,
+          "bf588b4b712100bf6521294d4bf72e3fb3eeca12b5ca4dbe7676ae897da0144b",
+          0,
+          -7.5,
+          -19.5,
+          -19.5,
+          -19.5
+        ],
+        [
+          13,
+          "f628e4a4a2439a41bf8da35025b2be92eb2531dddb962f68ac4e8cf55b2e532d",
+          0,
+          -33.5,
+          -33.5,
+          -33.5,
+          -33.5
+        ],
+        [
+          14,
+          "b455db601bf02a2db1a29ae6c3dfcce00d482d423fa13841ccbde8933f14b682",
+          0,
+          -79.5,
+          -79.5,
+          -79.5,
+          -79.5
+        ],
+        [
+          15,
+          "32aadb0743ea5686aadbd659c133a9246791a370437e49d135f1c3702da47e50",
+          0,
+          -3,
+          -3,
+          -3,
+          -3
+        ],
+        [
+          16,
+          "7435229aa110a549dec04832fef0f2e8a22e1935700196fec779ee5e6b580fa0",
+          0,
+          -7,
+          -19,
+          -19,
+          -19
+        ],
+        [
+          17,
+          "0a0005ca20b7fc6156ca63913932bb5df19424e1b281c6448cf77fe083742e41",
+          0,
+          -7.5,
+          -7.5,
+          -7.5,
+          -7.5
+        ],
+        [
+          18,
+          "bc8c14bcb845d2e88fe614b5a867f6f3e77ae79a6d266e0ca74e9cbaf2d94068",
+          0,
+          -7.5,
+          -12,
+          -12,
+          -12
+        ],
+        [
+          19,
+          "0316541c186ca3e49871af5eeb6bcb472055580a0a52189260f358b2c8640f7e",
+          0,
+          -28,
+          -28,
+          -28,
+          -28
+        ],
+        [
+          20,
+          "e47501dfc80b3d5d4f37fb755241023b032602938be5a5365802ed8e9166aea1",
+          0,
+          -78.5,
+          -78.5,
+          -78.5,
+          -78.5
+        ],
+        [
+          21,
+          "df67d0d2aa62e7a3e000f487952bc5e7ab1e124aea4c6963886345164177dbbc",
+          0,
+          -56.5,
+          -56.5,
+          -56.5,
+          -56.5
+        ],
+        [
+          22,
+          "4b16a5bcf650e166f92620ed32fe4d434628b87453214e3da73454bb147790b0",
+          0,
+          -33.5,
+          -33.5,
+          -33.5,
+          -33.5
+        ],
+        [
+          23,
+          "9ab76ebed0f4208b978293eac2b4fddf56c6adf803e59ad911f7dda16de79a4f",
+          0,
+          -18,
+          -18,
+          -18,
+          -18
+        ],
+        [
+          24,
+          "058c322500c03a08e4ed70784dd57d86940a8ea137438f0779b9ebcecba386e6",
+          0,
+          -16.5,
+          -16.5,
+          -16.5,
+          -16.5
+        ],
+        [
+          25,
+          "de9624e0e8b21a088dd34c8df15c61a5f24db83ec21c20360b46357144de8591",
+          0,
+          -86.5,
+          -86.5,
+          -86.5,
+          -86.5
+        ],
+        [
+          26,
+          "718cc6b6585dbdc69da414a1f0f533dd82db88aab5a576733775c4e626114ef4",
+          0,
+          -24,
+          -35,
+          -35,
+          -35
+        ],
+        [
+          27,
+          "d60d72958e48be9c35647120529c499fcfbc1231f3711638cc87ac1b9403349b",
+          0,
+          -24,
+          -35,
+          -35,
+          -35
+        ],
+        [
+          28,
+          "d7be945fcb03337095b3c7a15772a5872756271518b1549bb03650ed6ede3c85",
+          0,
+          -5,
+          -18.5,
+          -18.5,
+          -18.5
+        ],
+        [
+          29,
+          "afe5e8469322f4f7c5fac46aa8dea2a4d740e0ddfc9125ba8fba2d955b0f9103",
+          0,
+          -41.5,
+          -41.5,
+          -41.5,
+          -41.5
+        ],
+        [
+          30,
+          "f7eda65ca7ae9bff78ca39bbf3536c3d43399178873eb1555aa44047a4020855",
+          0,
+          -28.5,
+          -32,
+          -32,
+          -32
+        ],
+        [
+          31,
+          "fadfeec6a03ee74d074b71b4ae34d1f6de86e4043ca230633c43f5e03b0f8a16",
+          0,
+          -49.5,
+          -52,
+          -52,
+          -52
+        ],
+        [
+          32,
+          "55128e3dfdca4826dcf62a5207a904d85f821d451e3bc82815c39e4e392a00b6",
+          0,
+          -61.5,
+          -71,
+          -71,
+          -71
+        ],
+        [
+          33,
+          "1d4eaa71d882e6b318f0cef7f63ae2c9d328fa1b74a42d1c579d7791837e24de",
+          0,
+          -7.5,
+          -7.5,
+          -7.5,
+          -7.5
+        ],
+        [
+          34,
+          "699f2568526592c8ad0ec0f66a71d3797141f7070099b32d61d61123acac5b3c",
+          0,
+          -19,
+          -8,
+          -8,
+          -8
+        ],
+        [
+          35,
+          "77f0d18eaa84e3d7fd9228354f4337ac5431c3ce55b16f45225413ffdf37ee32",
+          0,
+          -43.5,
+          -58.5,
+          -58.5,
+          -58.5
+        ],
+        [
+          36,
+          "761cc2c0f28e755bc26f8c9a81036639096c05ce15f7064044bb7a49525d0ca7",
+          0,
+          -55,
+          -74,
+          -74,
+          -74
+        ],
+        [
+          37,
+          "cecab6c0a4ce6ec1fdbe9340e038798d4bee8b303c0bcfa7010794312f34389a",
+          0,
+          -58,
+          -58,
+          -58,
+          -58
+        ],
+        [
+          38,
+          "dce01836c63ba55bd97a9c48df44a11750d9ab07c34e61cd37d912c0295c1573",
+          0,
+          -31.5,
+          -31.5,
+          -31.5,
+          -31.5
+        ],
+        [
+          39,
+          "32de5b4e0ba8d71bf086f2262d568719cce8ef65aa28caf9ef9c845e7ebbd40d",
+          0,
+          -58,
+          -58,
+          -58,
+          -58
+        ]
+      ]
+    },
+    "rotate/randomHalf/1": {
+      "arms": {
+        "local": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 0
+        },
+        "gated": {
+          "chosen": 42,
+          "probeNonpositive": 6.1,
+          "testNonpositive": 16.225,
+          "correct": 1468.7,
+          "noMatch": 11.425,
+          "remote": 2016,
+          "gains": 237.2,
+          "losses": 135.5,
+          "utility": 33.95,
+          "net": 101.7,
+          "accuracy": 47.809245,
+          "remoteWithProbes": 3552
+        },
+        "weighted": {
+          "chosen": 41.95,
+          "probeNonpositive": 6,
+          "testNonpositive": 16.15,
+          "correct": 1467.5,
+          "noMatch": 11.425,
+          "remote": 2013.6,
+          "gains": 236.35,
+          "losses": 135.85,
+          "utility": 32.575,
+          "net": 100.5,
+          "accuracy": 47.770182,
+          "remoteWithProbes": 3549.6
+        },
+        "coarse": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 1536
+        },
+        "bounded": {
+          "chosen": 4.3,
+          "probeNonpositive": 0,
+          "testNonpositive": 1,
+          "correct": 1382.25,
+          "noMatch": 12,
+          "remote": 206.4,
+          "gains": 27.775,
+          "losses": 12.525,
+          "utility": 8.9875,
+          "net": 15.25,
+          "accuracy": 44.995117,
+          "remoteWithProbes": 1742.4
+        }
+      },
+      "primary": {
+        "mean": -23.5875,
+        "min": -92.5,
+        "max": 39.5,
+        "positive": 10,
+        "negative": 29
+      },
+      "utilityByEpoch": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          14.0125,
+          14.0125,
+          0,
+          2.8875
+        ],
+        [
+          0,
+          7.4625,
+          7.3375,
+          0,
+          1.175
+        ],
+        [
+          0,
+          2.0625,
+          2.2,
+          0,
+          0.4125
+        ],
+        [
+          0,
+          -6.875,
+          -6.9625,
+          0,
+          -0.075
+        ],
+        [
+          0,
+          -9.5125,
+          -9.475,
+          0,
+          -0.8125
+        ],
+        [
+          0,
+          -1.25,
+          -1.3875,
+          0,
+          0
+        ],
+        [
+          0,
+          -2.4625,
+          -3.1,
+          0,
+          0.025
+        ],
+        [
+          0,
+          -7.7125,
+          -8.6625,
+          0,
+          -0.225
+        ],
+        [
+          0,
+          0.7875,
+          0.7875,
+          0,
+          0.575
+        ],
+        [
+          0,
+          12.7375,
+          12.5375,
+          0,
+          1.825
+        ],
+        [
+          0,
+          3.3625,
+          3.3625,
+          0,
+          -0.1125
+        ],
+        [
+          0,
+          -3.525,
+          -3.7,
+          0,
+          -1.5625
+        ],
+        [
+          0,
+          3.5875,
+          3.8875,
+          0,
+          -0.05
+        ],
+        [
+          0,
+          10.4625,
+          10.6625,
+          0,
+          3.2125
+        ],
+        [
+          0,
+          10.8125,
+          11.075,
+          0,
+          1.7125
+        ]
+      ],
+      "seedTable": [
+        [
+          0,
+          "7062cb1ef4c8cabca7efc129151d8ca551625e6637e320700fa44e005c3e562f",
+          0,
+          66,
+          66.5,
+          0,
+          33
+        ],
+        [
+          1,
+          "ac051f65a420ef820f526910457bc4308a17a8d349f62f637a8c2960c5162070",
+          0,
+          64.5,
+          32,
+          0,
+          -9
+        ],
+        [
+          2,
+          "22d15cb7e5087952fed0a18e74dee2c527ce84dcb7103ab9ec5710d808235503",
+          0,
+          10,
+          4.5,
+          0,
+          16
+        ],
+        [
+          3,
+          "cc53ef90179f6ffc55692617253d11477e563c633a27e61eefcbb674a42f39db",
+          0,
+          89,
+          70.5,
+          0,
+          15
+        ],
+        [
+          4,
+          "583e98a427174a31097b5f3c8b8db4bf6e5defb704cf8306f36292df21f9c22c",
+          0,
+          19.5,
+          3.5,
+          0,
+          16
+        ],
+        [
+          5,
+          "387017badd97ba5528d30d3a2a6abbc71c075b66aedba59663547314e8464a22",
+          0,
+          25.5,
+          25.5,
+          0,
+          7
+        ],
+        [
+          6,
+          "4228e3ac1b7808637b2fbfd69f93504fbab40020bc36c35f2385d36347b9ad8a",
+          0,
+          32.5,
+          28.5,
+          0,
+          6.5
+        ],
+        [
+          7,
+          "02d5d725510adcaca286fab22545d3ba3b6fcaad65090d9802a1e1b57c7274a6",
+          0,
+          38.5,
+          35.5,
+          0,
+          18.5
+        ],
+        [
+          8,
+          "9c0d242ba42268f92bbb5f6dec1ec8b1c45b47dc4efc346f69575e474453f579",
+          0,
+          46,
+          42,
+          0,
+          -2
+        ],
+        [
+          9,
+          "29edb73303a72e4d225353b8963c08afcda2d5924e3d8ab360d0aedd84122027",
+          0,
+          -5,
+          -5,
+          0,
+          26.5
+        ],
+        [
+          10,
+          "e4b3d9b7aa785ab725261e7dbfad5b85516075216b265d54b2c3fffacb461b0f",
+          0,
+          106,
+          106,
+          0,
+          13.5
+        ],
+        [
+          11,
+          "7d7f74b6c99f287949886f4ab013c5404f80eec6916f3ce96225a99a6982728e",
+          0,
+          53.5,
+          39.5,
+          0,
+          9
+        ],
+        [
+          12,
+          "c91756fc6c9b17f2dd4f585a5dbc7e426497aaccc72367186156897800d7679b",
+          0,
+          63.5,
+          63.5,
+          0,
+          21
+        ],
+        [
+          13,
+          "20dcdfb5e795657e91906aedf9baf3cb20ca83adfc2ea2c11cd84501b4b91c89",
+          0,
+          6.5,
+          2,
+          0,
+          11.5
+        ],
+        [
+          14,
+          "74486206ac5952465d5682ac71f3360bc753337331553d4b0faf05c11d4737ea",
+          0,
+          36.5,
+          36.5,
+          0,
+          -10.5
+        ],
+        [
+          15,
+          "d0283009f1b9ce707a3769cfeee04296b32740789b84ac3c698db3f6a154dcbb",
+          0,
+          66,
+          71.5,
+          0,
+          0.5
+        ],
+        [
+          16,
+          "1bda66b3056a5fa1f418d36b9e7b4985e0416174c7e631bb8cb6c37a4dc4865a",
+          0,
+          32.5,
+          37,
+          0,
+          -10.5
+        ],
+        [
+          17,
+          "5b82aae6f3fcde1be8e7faa2fc832d26f483d340510886a6d82663c39fa4d896",
+          0,
+          45.5,
+          50,
+          0,
+          -7
+        ],
+        [
+          18,
+          "6636f49454b2a478eb69465221439aacb3f0dfd7867d2e1443c23b1fc6214cbf",
+          0,
+          81,
+          87.5,
+          0,
+          0
+        ],
+        [
+          19,
+          "68b6e4da46510fbfc5211b560ec300b9bce86ab506b8f6edf9ca85d6cb8e7dd1",
+          0,
+          16,
+          16,
+          0,
+          4.5
+        ],
+        [
+          20,
+          "4f53384de3bbbae7073d248a340fd4b2d4b7a7d00e58e353a1f7be6e1ec0da72",
+          0,
+          48,
+          48,
+          0,
+          10.5
+        ],
+        [
+          21,
+          "bc30b15496e38f02b45e3d264f4f5c130465617d918b5a14d177733764d7e6e7",
+          0,
+          9,
+          6.5,
+          0,
+          -5
+        ],
+        [
+          22,
+          "232cd4916c71e7994120bbe6b5b341cf5e5fe1ac461462b35acbfbec379971ad",
+          0,
+          31.5,
+          34,
+          0,
+          2
+        ],
+        [
+          23,
+          "7d568557ec87c581691f2d79631f041931755ca1324f7edd65d344e54cf25954",
+          0,
+          94,
+          106,
+          0,
+          14.5
+        ],
+        [
+          24,
+          "5f263037df25e35a8faf4fdae3988d672971c82b91348387438a0a23cb303ed8",
+          0,
+          25,
+          25,
+          0,
+          7
+        ],
+        [
+          25,
+          "aaaed3ecdff59a1db6b59d2c88317036f4df0e67d4ff1d4edd7f633f0457f664",
+          0,
+          25,
+          33.5,
+          0,
+          14
+        ],
+        [
+          26,
+          "8dca3d145b7c5a05820a8205199aac7f64dc6ea8a9f6dd174e0de6a70df4d93e",
+          0,
+          61,
+          56,
+          0,
+          16
+        ],
+        [
+          27,
+          "e5ebbe030ba4e0aa4370ab65b237068586604a502c82fb251a65fc372c4d5d3b",
+          0,
+          34,
+          34,
+          0,
+          3.5
+        ],
+        [
+          28,
+          "49380ae1fb52703416a0b1f9219122c6f01c76f385ebdc48c809ff65d9392508",
+          0,
+          -8,
+          -8,
+          0,
+          10
+        ],
+        [
+          29,
+          "c5e0b8d3f2ba44cd28400b7028aaf5c9c08403aecbf2e10f73889f60e82207cd",
+          0,
+          -4,
+          -12,
+          0,
+          27.5
+        ],
+        [
+          30,
+          "a44345828f7c3a781c76a028e24a490f59535c64c3f37834381e4b7cbba1734a",
+          0,
+          50.5,
+          50.5,
+          0,
+          9
+        ],
+        [
+          31,
+          "7b4b79f5573a43090099a085b42b0014601c5369fec7dcd6ae2ba168ae62d80b",
+          0,
+          57.5,
+          57.5,
+          0,
+          14.5
+        ],
+        [
+          32,
+          "5ec8b7191d5c28c1da1c8b45f9735cae523600d62fb56f06565701c1aaa0959b",
+          0,
+          1.5,
+          4.5,
+          0,
+          20
+        ],
+        [
+          33,
+          "bb18126a1456d88085ab894448613bd3e0eae857bd642feffe5bca4765dd2fab",
+          0,
+          10,
+          10,
+          0,
+          1
+        ],
+        [
+          34,
+          "e63ab4f12cd23cfd9a2bc312f8a058967b1986b3017a1b34f1c195d432c36332",
+          0,
+          -29.5,
+          -29.5,
+          0,
+          0
+        ],
+        [
+          35,
+          "dcf4b94a5909dfe0bfbca2d514d0e567a1d860e135555e0e62149ffb6352108d",
+          0,
+          44.5,
+          44.5,
+          0,
+          15.5
+        ],
+        [
+          36,
+          "756eb5cf54d5ac5f77603aa2616634de38157690c3b4d69bd6a6ae291914dd48",
+          0,
+          20.5,
+          31,
+          0,
+          31
+        ],
+        [
+          37,
+          "14936dcddbf53ef0993656cf31ed8d1ecbac26fd67d988adb592a03e8e698652",
+          0,
+          -14,
+          -14,
+          0,
+          -13.5
+        ],
+        [
+          38,
+          "3680a1b196dc59dac22d47c9d9f3ea001fbb6c69a184de019f66ea3d978c0ee4",
+          0,
+          29,
+          25,
+          0,
+          13.5
+        ],
+        [
+          39,
+          "b9cf0f696277d61f90a1ec4d5da3e33d06c95c56a4044a7ce52f8cdcd4a3c231",
+          0,
+          -21,
+          -12.5,
+          0,
+          9
+        ]
+      ]
+    },
+    "rotate/randomHalf/3": {
+      "arms": {
+        "local": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 0
+        },
+        "gated": {
+          "chosen": 36.35,
+          "probeNonpositive": 5.5,
+          "testNonpositive": 18.625,
+          "correct": 1400.325,
+          "noMatch": 11.5,
+          "remote": 1744.8,
+          "gains": 182.6,
+          "losses": 149.275,
+          "utility": -41.3125,
+          "net": 33.325,
+          "accuracy": 45.583496,
+          "remoteWithProbes": 3280.8
+        },
+        "weighted": {
+          "chosen": 36.3,
+          "probeNonpositive": 5.425,
+          "testNonpositive": 18.65,
+          "correct": 1399.275,
+          "noMatch": 11.5,
+          "remote": 1742.4,
+          "gains": 181.35,
+          "losses": 149.075,
+          "utility": -42.2625,
+          "net": 32.275,
+          "accuracy": 45.549316,
+          "remoteWithProbes": 3278.4
+        },
+        "coarse": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 1536
+        },
+        "bounded": {
+          "chosen": 3.2,
+          "probeNonpositive": 0,
+          "testNonpositive": 1.125,
+          "correct": 1374.25,
+          "noMatch": 11.8,
+          "remote": 153.6,
+          "gains": 17.2,
+          "losses": 9.95,
+          "utility": 2.275,
+          "net": 7.25,
+          "accuracy": 44.734701,
+          "remoteWithProbes": 1689.6
+        }
+      },
+      "primary": {
+        "mean": 44.5375,
+        "min": -27,
+        "max": 124,
+        "positive": 34,
+        "negative": 6
+      },
+      "utilityByEpoch": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3.1,
+          3.1,
+          0,
+          0.775
+        ],
+        [
+          0,
+          9.7625,
+          10.075,
+          0,
+          1.4
+        ],
+        [
+          0,
+          0.9375,
+          1.05,
+          0,
+          1.225
+        ],
+        [
+          0,
+          -13.45,
+          -13.3875,
+          0,
+          -0.1125
+        ],
+        [
+          0,
+          -11.8625,
+          -12.5625,
+          0,
+          -0.8375
+        ],
+        [
+          0,
+          5.2,
+          4.675,
+          0,
+          0.6375
+        ],
+        [
+          0,
+          -7.4,
+          -7.8125,
+          0,
+          -0.15
+        ],
+        [
+          0,
+          -7.4125,
+          -7.975,
+          0,
+          -0.5
+        ],
+        [
+          0,
+          3.2125,
+          3.2125,
+          0,
+          1.25
+        ],
+        [
+          0,
+          -7.3375,
+          -6.625,
+          0,
+          0.625
+        ],
+        [
+          0,
+          -10.35,
+          -10.35,
+          0,
+          0
+        ],
+        [
+          0,
+          -7.2375,
+          -7.625,
+          0,
+          -2.0625
+        ],
+        [
+          0,
+          1.525,
+          1.9625,
+          0,
+          0.025
+        ]
+      ],
+      "seedTable": [
+        [
+          0,
+          "0e2e52ad7a20372a3ab91aa16e0292040c713316d4ac2ad16a2f65e74087c184",
+          0,
+          -84,
+          -75,
+          0,
+          18
+        ],
+        [
+          1,
+          "11af4ace823d6fbf0cb1ac636417c5178d3b98932afcfa864546f6e69fb6c5e2",
+          0,
+          8,
+          -19,
+          0,
+          -17.5
+        ],
+        [
+          2,
+          "9d11fc39d4c61546578fe766ec21c01ab2473568ef491dd96eaf01415bebb042",
+          0,
+          -72.5,
+          -86.5,
+          0,
+          -13
+        ],
+        [
+          3,
+          "cbceb06e42e8ebbbb830a5bd732874e7c74ea2fe46096e77549178d6af517cb3",
+          0,
+          19,
+          1,
+          0,
+          22.5
+        ],
+        [
+          4,
+          "c6881ce7d7a62c57e9aa12287fd0b6be49a3f2719589e13c079dbc43a74d2828",
+          0,
+          -133,
+          -141,
+          0,
+          -17
+        ],
+        [
+          5,
+          "413bc9766cf55fe30658dd6e8aa40e9097eefb7a51b9607b621c045503f6c27a",
+          0,
+          12.5,
+          12.5,
+          0,
+          1.5
+        ],
+        [
+          6,
+          "844633d7a4d57c45279e49e608950ab0eac4f0177afb65e3791c1556fa308e90",
+          0,
+          -55,
+          -42,
+          0,
+          5
+        ],
+        [
+          7,
+          "11487fdda2a1f603d2e6960ae7a1d6ef505d0f726e6d4b953dda637c3f64d8a1",
+          0,
+          -23,
+          -15.5,
+          0,
+          3
+        ],
+        [
+          8,
+          "2fc875a6074da096239482d9454511e9755ad0e421dbd547277a98b7ff04b19f",
+          0,
+          -10.5,
+          -17,
+          0,
+          32.5
+        ],
+        [
+          9,
+          "854b4a86a6b1f42fc5cd68a01a05ba73a62d9cc0cc49e1e6bc25f01cd3fde6c8",
+          0,
+          -20,
+          -20,
+          0,
+          19
+        ],
+        [
+          10,
+          "98e3915fe6ef4d6af46aa403005be9d13d7778e0649ac6be0e50ba33c92e0fdf",
+          0,
+          28.5,
+          28.5,
+          0,
+          1.5
+        ],
+        [
+          11,
+          "013d536cc565aef013ab74345db1096ea739b9732f8df29fa9815a4866bfe3d6",
+          0,
+          -43,
+          -41,
+          0,
+          -8
+        ],
+        [
+          12,
+          "90ff3f723436f092e24c08bceb74b387ff0104645f53ab4af5cd9f47a865fe67",
+          0,
+          -47,
+          -47,
+          0,
+          2
+        ],
+        [
+          13,
+          "082ecf1217c950a85ee4d79c16de8345904fd9a88bb5f75b39b140626e1c0a33",
+          0,
+          -34,
+          -45.5,
+          0,
+          5.5
+        ],
+        [
+          14,
+          "7cae4770515deb192bba00b69ca8ba96b1c07cbab6c70fa7932c6f93d9203b15",
+          0,
+          -70.5,
+          -70.5,
+          0,
+          1.5
+        ],
+        [
+          15,
+          "2ae606d183cbe3f520e3aaf406f8fc7ffc2c7e9e847b3d6e7085c49f9e85fcbc",
+          0,
+          12.5,
+          12.5,
+          0,
+          -3
+        ],
+        [
+          16,
+          "02b3b4bccd820644bbd71bd685fddcf46bb66ec3e3e490bf65c46cdeed06ae0c",
+          0,
+          -82.5,
+          -81,
+          0,
+          3.5
+        ],
+        [
+          17,
+          "c24f635099bb50cb9adca8d771a0731dcb486af987b053a5a920273c0dddcff6",
+          0,
+          -63,
+          -67.5,
+          0,
+          -7.5
+        ],
+        [
+          18,
+          "0f9fa8e15a8850e9ed4e7ac7acb03658daeb06332acf33f469b4ea0e6abdb6bf",
+          0,
+          -16,
+          -26.5,
+          0,
+          -6
+        ],
+        [
+          19,
+          "f7429e0995544d33d2de6224db58a08bd2c33801471424b137e1466bfda59648",
+          0,
+          -15.5,
+          -15.5,
+          0,
+          7.5
+        ],
+        [
+          20,
+          "37e3827af0f874bf9aa93c64752ed732a363702553bb937e6728f36db34d23bc",
+          0,
+          -25,
+          -25,
+          0,
+          9.5
+        ],
+        [
+          21,
+          "9145be9f943d3a32bf322c1300ce8e10b025b8a35d22d64c9cea80f0ed914e7e",
+          0,
+          -60.5,
+          -74.5,
+          0,
+          3
+        ],
+        [
+          22,
+          "b32e326b9f433999c4b8ad1bce9d53a764f9e7344e290e281c3269ef31d771e1",
+          0,
+          -73.5,
+          -73.5,
+          0,
+          -3
+        ],
+        [
+          23,
+          "88f67b47ba2784a56a7fd4ff611509ab446814e028aee76563779ca1fff86223",
+          0,
+          -27,
+          -9.5,
+          0,
+          -4.5
+        ],
+        [
+          24,
+          "ce850bb6e7d096f9b1d942a01935e79ebadf19f2ba979044b2292c35f6846443",
+          0,
+          -54,
+          -54,
+          0,
+          -7
+        ],
+        [
+          25,
+          "1da475c70b0f50805c90c207a70de7b849cc19c34ca9cb11d47fda21c91cac82",
+          0,
+          -4.5,
+          10,
+          0,
+          5.5
+        ],
+        [
+          26,
+          "6985e8f7314709524d47969a150a13ffd4dd2e0356f83b6ad528e981b635287d",
+          0,
+          -8.5,
+          4,
+          0,
+          -5
+        ],
+        [
+          27,
+          "4a98c926006a026d7d87db6e9a118e0908181e1071d8db8911c5197f4896f79b",
+          0,
+          4,
+          4,
+          0,
+          0.5
+        ],
+        [
+          28,
+          "3d92231c601c1475a511c6ba3f32b2c3386fdb7304d4639a8da679f28df949b3",
+          0,
+          -41,
+          -41,
+          0,
+          -8
+        ],
+        [
+          29,
+          "de35de886dc70c562b386a6890156075521d9edf2391c97e321734095aba3c86",
+          0,
+          -62.5,
+          -79,
+          0,
+          9
+        ],
+        [
+          30,
+          "f64d057cdb622c451ec7965948bbe5b3bb08afd57ce5b68cb3105cc89aea8e9b",
+          0,
+          -22,
+          -22,
+          0,
+          6.5
+        ],
+        [
+          31,
+          "3eebb4683c48e8be70d59408ace7ad1a93cdcbb053169e0bfeb7ae4654df13c5",
+          0,
+          -49,
+          -49,
+          0,
+          5.5
+        ],
+        [
+          32,
+          "42991e1d5c6fcc4d7e0b7c1cf13f2f3ee1f0277087c1d28c2cc86d9f6eae9ede",
+          0,
+          -70.5,
+          -68,
+          0,
+          22.5
+        ],
+        [
+          33,
+          "6eca05888290fd1c6a73ed208f2124bb649d5a407679e5418ee996a760b6724a",
+          0,
+          -105,
+          -105,
+          0,
+          -12.5
+        ],
+        [
+          34,
+          "6f11ac7fd4dac79e24a581b8af9fcc7e274247f19ccba0dfce99832e59c3de2a",
+          0,
+          -79.5,
+          -79.5,
+          0,
+          7
+        ],
+        [
+          35,
+          "da043ace97a33b9c8217eb5e09806ae9e88ff8b1a51c0f2c77b03951006dabca",
+          0,
+          -74.5,
+          -74.5,
+          0,
+          -1
+        ],
+        [
+          36,
+          "3f9f74368c3f04ca032f00fb66c2722b35aa3134b82d4dbcc807a6f2a417a725",
+          0,
+          -32.5,
+          -32.5,
+          0,
+          29.5
+        ],
+        [
+          37,
+          "e5e3499290d4c2ff62686200872bc5c44b773f9c579ea5dc5ce02c599ca6d066",
+          0,
+          -121.5,
+          -121.5,
+          0,
+          -24
+        ],
+        [
+          38,
+          "169f93e1f47a922d6d76e64854517abdb450da60bffe3ec065295c34c4632586",
+          0,
+          -24,
+          -8.5,
+          0,
+          6.5
+        ],
+        [
+          39,
+          "0600a5d3a9f015a8d653ae1c4be4860e5a312a3476b76656c4fcb5aa19178e3b",
+          0,
+          -32.5,
+          -35.5,
+          0,
+          0
+        ]
+      ]
+    },
+    "rotate/positiveHalf/1": {
+      "arms": {
+        "local": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 0
+        },
+        "gated": {
+          "chosen": 58.5,
+          "probeNonpositive": 16.875,
+          "testNonpositive": 23.925,
+          "correct": 1487.3,
+          "noMatch": 10.7,
+          "remote": 2808,
+          "gains": 325.6,
+          "losses": 205.3,
+          "utility": 17.65,
+          "net": 120.3,
+          "accuracy": 48.414714,
+          "remoteWithProbes": 4344
+        },
+        "weighted": {
+          "chosen": 58.5,
+          "probeNonpositive": 16.875,
+          "testNonpositive": 23.925,
+          "correct": 1487.3,
+          "noMatch": 10.7,
+          "remote": 2808,
+          "gains": 325.6,
+          "losses": 205.3,
+          "utility": 17.65,
+          "net": 120.3,
+          "accuracy": 48.414714,
+          "remoteWithProbes": 4344
+        },
+        "coarse": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 1536
+        },
+        "bounded": {
+          "chosen": 27.125,
+          "probeNonpositive": 0,
+          "testNonpositive": 7.2,
+          "correct": 1460.525,
+          "noMatch": 12,
+          "remote": 1302,
+          "gains": 172.375,
+          "losses": 78.85,
+          "utility": 54.1,
+          "net": 93.525,
+          "accuracy": 47.543132,
+          "remoteWithProbes": 2838
+        }
+      },
+      "primary": {
+        "mean": 36.45,
+        "min": -39,
+        "max": 97.5,
+        "positive": 34,
+        "negative": 5
+      },
+      "utilityByEpoch": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          17.4625,
+          17.4625,
+          0,
+          12.2375
+        ],
+        [
+          0,
+          11.8,
+          11.8,
+          0,
+          5.9625
+        ],
+        [
+          0,
+          -0.075,
+          -0.075,
+          0,
+          2.6
+        ],
+        [
+          0,
+          -6.15,
+          -6.15,
+          0,
+          -0.2
+        ],
+        [
+          0,
+          -11.8,
+          -11.8,
+          0,
+          -6.9875
+        ],
+        [
+          0,
+          0.5125,
+          0.5125,
+          0,
+          0.4
+        ],
+        [
+          0,
+          -2.0375,
+          -2.0375,
+          0,
+          -0.1375
+        ],
+        [
+          0,
+          -12.2875,
+          -12.2875,
+          0,
+          -8.575
+        ],
+        [
+          0,
+          -2.925,
+          -2.925,
+          0,
+          3.0875
+        ],
+        [
+          0,
+          13.075,
+          13.075,
+          0,
+          15.8375
+        ],
+        [
+          0,
+          -0.975,
+          -0.975,
+          0,
+          1.275
+        ],
+        [
+          0,
+          -17.575,
+          -17.575,
+          0,
+          -4.4625
+        ],
+        [
+          0,
+          2.975,
+          2.975,
+          0,
+          8.3
+        ],
+        [
+          0,
+          7.0375,
+          7.0375,
+          0,
+          12.6875
+        ],
+        [
+          0,
+          18.6125,
+          18.6125,
+          0,
+          12.075
+        ]
+      ],
+      "seedTable": [
+        [
+          0,
+          "01bb56cad28929a8d6a54e28823bda11ab34b4d8dac44eb6da53e9a8c2cf3333",
+          0,
+          -25,
+          -25,
+          0,
+          57
+        ],
+        [
+          1,
+          "856a9a90267c28927cf9ba5cb7bc6eabf53dabe11a797b0d0573abaa4ca48936",
+          0,
+          36.5,
+          36.5,
+          0,
+          43
+        ],
+        [
+          2,
+          "3aa75eb454c2db49a47942d12ffec591e330e208340b87588229beef6675929f",
+          0,
+          -11,
+          -11,
+          0,
+          35
+        ],
+        [
+          3,
+          "dd67317e72b1c8dcd13ab577f09e2c73943ea308f3c495da2e60d037cc0de34a",
+          0,
+          79,
+          79,
+          0,
+          68
+        ],
+        [
+          4,
+          "abc454950a84ff7a4997915cbe1d632e45fef25a12f0cada1e66a350639b4011",
+          0,
+          13,
+          13,
+          0,
+          51
+        ],
+        [
+          5,
+          "29100d01e9db7d33d49a994b01a3fc37c0df1972bbfd1e6135b3c483cd374f9a",
+          0,
+          -6.5,
+          -6.5,
+          0,
+          60.5
+        ],
+        [
+          6,
+          "7fe86135fa43ac55e54389ce805185ae8f54b26abc0f21de5fbc2be1412020ab",
+          0,
+          24.5,
+          24.5,
+          0,
+          32.5
+        ],
+        [
+          7,
+          "f76b3bd08d1996af541f69ab97214a9b549e3a76c503afd938e2d34aab2507a1",
+          0,
+          -37.5,
+          -37.5,
+          0,
+          17
+        ],
+        [
+          8,
+          "325b51acbfcbb3bcc6084532d1bb9da85614d6fce045d1da87fece06fe405b73",
+          0,
+          34.5,
+          34.5,
+          0,
+          66.5
+        ],
+        [
+          9,
+          "5658bee7c020726e09bcf5d7472b2ec633d722a090f7a7d60d28af7d76a0f18e",
+          0,
+          -9,
+          -9,
+          0,
+          44.5
+        ],
+        [
+          10,
+          "a937633eb77a34feed7f80bbd9a084f223e5aa4d8656ac8c4fa4a66686787be4",
+          0,
+          70.5,
+          70.5,
+          0,
+          44
+        ],
+        [
+          11,
+          "5912da6e48405bf58a165ed082066cb3d96eea89871e74d02d9957c62c91bf76",
+          0,
+          44,
+          44,
+          0,
+          34
+        ],
+        [
+          12,
+          "9f69cda910fb6907f1bcf733296863f6df11033a94cda5364b1a6fefab7905b2",
+          0,
+          78,
+          78,
+          0,
+          49.5
+        ],
+        [
+          13,
+          "2a1697bed60ee93358056332f305988cc7edae4a48f23a71d9e7f3e38349fefb",
+          0,
+          -15,
+          -15,
+          0,
+          48.5
+        ],
+        [
+          14,
+          "381390d45dd6454a2da325091d5fd56855d8fc7d49c9f751c3e3ea0ebef3eda8",
+          0,
+          28,
+          28,
+          0,
+          42
+        ],
+        [
+          15,
+          "29171f2912e0c3929e5dd9a2a1a830127c6115c8c98cb79e5fbccadacfe7da9f",
+          0,
+          -17,
+          -17,
+          0,
+          15.5
+        ],
+        [
+          16,
+          "0dc684361ece0990030afa57e6be31bbd67fe6e2993dae6ae7e8fe7963c9118f",
+          0,
+          84,
+          84,
+          0,
+          45
+        ],
+        [
+          17,
+          "8e18f437079ca2bf8cf987a4b28ba693d946e31be19c136f772ec854e9a0afc1",
+          0,
+          8,
+          8,
+          0,
+          70
+        ],
+        [
+          18,
+          "ce816bd6aa7ef54d57f971a2d6b7b472407dd1d8c422d6b12795d1449f1dfd5c",
+          0,
+          62,
+          62,
+          0,
+          64.5
+        ],
+        [
+          19,
+          "58cb081389ccb3d798918a8b3fb3c7d86efbc08cea5eed163f6f605e1a0f32e0",
+          0,
+          34,
+          34,
+          0,
+          44.5
+        ],
+        [
+          20,
+          "b462aa49d5f522f5d875f7821cf8e7ddc17d822cae7ac72a14513b6870a4e8f4",
+          0,
+          -48.5,
+          -48.5,
+          0,
+          37.5
+        ],
+        [
+          21,
+          "b005ffbb64ed9e888ab1934b58ac7a3f64aaa815194f2b2608f081ece69c74ef",
+          0,
+          6,
+          6,
+          0,
+          60
+        ],
+        [
+          22,
+          "1639dd4ebfb4f1fb5a52821fc81ad2a075f944453d5b4829e6ce15da42c26b90",
+          0,
+          25,
+          25,
+          0,
+          43
+        ],
+        [
+          23,
+          "834775561ea5fc57a4c473b91073eaa5cd70d6ab4323c290cb76e8321d63b544",
+          0,
+          70.5,
+          70.5,
+          0,
+          70.5
+        ],
+        [
+          24,
+          "7c99cc4abce14fc5b70d5551a3ee8d1a657ef26e0bde7a680abd491399bac342",
+          0,
+          -4.5,
+          -4.5,
+          0,
+          55.5
+        ],
+        [
+          25,
+          "0b10925bf07a503f884515fdc3f78107084cf23eeed37034559dc9b5f0af2341",
+          0,
+          -9,
+          -9,
+          0,
+          43.5
+        ],
+        [
+          26,
+          "722ecde5fd50373ced246b010193a0a8bd7820c78df5ecda6b48bca10b315ef7",
+          0,
+          13.5,
+          13.5,
+          0,
+          77
+        ],
+        [
+          27,
+          "b8c14ff944ec3635cdb6a564c9345bf708504e2f06016235918bda5baabb252c",
+          0,
+          54,
+          54,
+          0,
+          81
+        ],
+        [
+          28,
+          "a399605ff054d4ee5cdbe89b433c0f6f3b09d873b4afb43718f5198f0f0cff31",
+          0,
+          24.5,
+          24.5,
+          0,
+          85.5
+        ],
+        [
+          29,
+          "7b465c6303e66511f629a5d0beee27c91e4c53b93c92cb6ce22414aa444d5248",
+          0,
+          -15.5,
+          -15.5,
+          0,
+          50.5
+        ],
+        [
+          30,
+          "4022fd7146d0172baaa6c23c8ad1a3a5640a970336930d4d24561c253f543f9a",
+          0,
+          6.5,
+          6.5,
+          0,
+          48.5
+        ],
+        [
+          31,
+          "f3dd03cc7a41657b81343429bc0dd843f7646f5fd62e9bf1d71b7b97605dd542",
+          0,
+          56.5,
+          56.5,
+          0,
+          57.5
+        ],
+        [
+          32,
+          "a035adcae31df81ebc0e8b00f9748a31af620dd88bbf53c4f217675616641a09",
+          0,
+          -8.5,
+          -8.5,
+          0,
+          72.5
+        ],
+        [
+          33,
+          "d59f1e124f04f6ecfc1cc7d6f685d93d8e738cd5331bbf6e3bcb6c3471e132bf",
+          0,
+          37.5,
+          37.5,
+          0,
+          54.5
+        ],
+        [
+          34,
+          "4dbe3c617ffd207b82479fd18ece31b08a470825e9d754b21d5a32f31c5f16b0",
+          0,
+          7.5,
+          7.5,
+          0,
+          59.5
+        ],
+        [
+          35,
+          "7d71422cd847ece7379019b24dcf18df98933454deecc1cd4a9637ab088d1d86",
+          0,
+          54,
+          54,
+          0,
+          81
+        ],
+        [
+          36,
+          "491b821a59ee03293b210e48e02e7b458035c17845f553784d2072b7c7810cbf",
+          0,
+          -14,
+          -14,
+          0,
+          72
+        ],
+        [
+          37,
+          "20c57405a1f271731188ddfb892f89737f3d828cb40ff1fd6f29dd4326c0b91c",
+          0,
+          -34,
+          -34,
+          0,
+          63.5
+        ],
+        [
+          38,
+          "329f18ddca6cab8d748193dd3f0df9da628fda84f7c1ab812d3c7a468b458c81",
+          0,
+          9.5,
+          9.5,
+          0,
+          48.5
+        ],
+        [
+          39,
+          "95e9d87c0dbf515f5266fa178dfd03668d690909a7006d19fd2897cfaab2fb11",
+          0,
+          0,
+          0,
+          0,
+          70
+        ]
+      ]
+    },
+    "rotate/positiveHalf/3": {
+      "arms": {
+        "local": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 0
+        },
+        "gated": {
+          "chosen": 50.5,
+          "probeNonpositive": 14.525,
+          "testNonpositive": 24.8,
+          "correct": 1423.25,
+          "noMatch": 11,
+          "remote": 2424,
+          "gains": 268.05,
+          "losses": 211.8,
+          "utility": -49.65,
+          "net": 56.25,
+          "accuracy": 46.329753,
+          "remoteWithProbes": 3960
+        },
+        "weighted": {
+          "chosen": 50.5,
+          "probeNonpositive": 14.525,
+          "testNonpositive": 24.8,
+          "correct": 1423.25,
+          "noMatch": 11,
+          "remote": 2424,
+          "gains": 268.05,
+          "losses": 211.8,
+          "utility": -49.65,
+          "net": 56.25,
+          "accuracy": 46.329753,
+          "remoteWithProbes": 3960
+        },
+        "coarse": {
+          "chosen": 0,
+          "probeNonpositive": 0,
+          "testNonpositive": 0,
+          "correct": 1367,
+          "noMatch": 12,
+          "remote": 0,
+          "gains": 0,
+          "losses": 0,
+          "utility": 0,
+          "net": 0,
+          "accuracy": 44.498698,
+          "remoteWithProbes": 1536
+        },
+        "bounded": {
+          "chosen": 22,
+          "probeNonpositive": 0,
+          "testNonpositive": 8.65,
+          "correct": 1401.55,
+          "noMatch": 11,
+          "remote": 1056,
+          "gains": 112.625,
+          "losses": 78.075,
+          "utility": -4.4875,
+          "net": 34.55,
+          "accuracy": 45.623372,
+          "remoteWithProbes": 2592
+        }
+      },
+      "primary": {
+        "mean": 45.1625,
+        "min": -41,
+        "max": 116.5,
+        "positive": 35,
+        "negative": 5
+      },
+      "utilityByEpoch": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2.0125,
+          2.0125,
+          0,
+          3.575
+        ],
+        [
+          0,
+          11.6875,
+          11.6875,
+          0,
+          6.775
+        ],
+        [
+          0,
+          5.2875,
+          5.2875,
+          0,
+          8.025
+        ],
+        [
+          0,
+          -11.225,
+          -11.225,
+          0,
+          -1.3625
+        ],
+        [
+          0,
+          -15.7625,
+          -15.7625,
+          0,
+          -8.675
+        ],
+        [
+          0,
+          14.475,
+          14.475,
+          0,
+          6.0375
+        ],
+        [
+          0,
+          -3.375,
+          -3.375,
+          0,
+          -6
+        ],
+        [
+          0,
+          -11.75,
+          -11.75,
+          0,
+          -7.375
+        ],
+        [
+          0,
+          -3.5875,
+          -3.5875,
+          0,
+          6.5875
+        ],
+        [
+          0,
+          -12.9625,
+          -12.9625,
+          0,
+          -12.1
+        ],
+        [
+          0,
+          -7.6625,
+          -7.6625,
+          0,
+          -0.4625
+        ],
+        [
+          0,
+          -18.1375,
+          -18.1375,
+          0,
+          -6.6625
+        ],
+        [
+          0,
+          1.35,
+          1.35,
+          0,
+          7.15
+        ]
+      ],
+      "seedTable": [
+        [
+          0,
+          "931dcfd6e019d365ec76ec9d2a24417a8d050c98d2e540eaa8cd188409571ba4",
+          0,
+          -65.5,
+          -65.5,
+          0,
+          2.5
+        ],
+        [
+          1,
+          "f7da94f4b13e88abafeb75e1f34e4e925ac2f57ea488405a6c00918c82f06773",
+          0,
+          -40,
+          -40,
+          0,
+          21.5
+        ],
+        [
+          2,
+          "102968406cc748d6e9a5974c3f66c8276eb9cc1d1a188fd9bffc0482f03fad78",
+          0,
+          -84.5,
+          -84.5,
+          0,
+          -20
+        ],
+        [
+          3,
+          "2415794fab99c9783532630e93e59dc55e2d16d90b0864459e6cdb7d87053932",
+          0,
+          -6.5,
+          -6.5,
+          0,
+          -19
+        ],
+        [
+          4,
+          "7b67ed3efdf7e98a5fd615bb3161a8fc575c6d1a226aa2f8af95538a0bea512e",
+          0,
+          -107,
+          -107,
+          0,
+          -24
+        ],
+        [
+          5,
+          "dc565481670fad58353d204b7121e9a33f33a8485d29ec6d952bc812d21d9916",
+          0,
+          -16.5,
+          -16.5,
+          0,
+          22.5
+        ],
+        [
+          6,
+          "7897fe65fd5c5b9ab0ee9c89f87bdee8958f154e5411254880133de60f24e74a",
+          0,
+          -26.5,
+          -26.5,
+          0,
+          -12.5
+        ],
+        [
+          7,
+          "3702f5cd6d9c01c51e26047712979eca0d743f470eafa40a0d104bcc3c84bcf5",
+          0,
+          -80,
+          -80,
+          0,
+          -23
+        ],
+        [
+          8,
+          "aab0b577ddf0f677b9c00cd4796af781e2d0d6e58e2b998e7a6b3ec238377cbc",
+          0,
+          -41.5,
+          -41.5,
+          0,
+          7
+        ],
+        [
+          9,
+          "3ce94e2374d7df476d73cf6b4f02c82b0defe1984565af54e13b436f8ae24909",
+          0,
+          -34.5,
+          -34.5,
+          0,
+          -14.5
+        ],
+        [
+          10,
+          "5bf3d2cdd9aa2a275dcf960f093dcec6bced65399e0c615452ca1c957ea03a86",
+          0,
+          -20,
+          -20,
+          0,
+          -10.5
+        ],
+        [
+          11,
+          "7e9c2f92165d0434be82bf6f6923e3b3758e5a0955b918a81bedb5297dcd1825",
+          0,
+          -71.5,
+          -71.5,
+          0,
+          5.5
+        ],
+        [
+          12,
+          "0b48daa33d2b1ffd9958666987bf7c4bf34ae74314c9edf34309c8ab4fdb5c07",
+          0,
+          5,
+          5,
+          0,
+          1
+        ],
+        [
+          13,
+          "178dfb422d31302765d7fed0f4fe889348afff3d64f1f1540da4ffa9268ada90",
+          0,
+          -73.5,
+          -73.5,
+          0,
+          -3.5
+        ],
+        [
+          14,
+          "71b1361102508ee8e4213afc13668f3918f0ef2c70e38cfa783282c5eb3a81f7",
+          0,
+          -73,
+          -73,
+          0,
+          -4
+        ],
+        [
+          15,
+          "bac2edfc2f43b2fc26fd347330991fbd2278db8947ccadf78de9a2be65b14da7",
+          0,
+          -35.5,
+          -35.5,
+          0,
+          5
+        ],
+        [
+          16,
+          "f72e2035635658a92ce093e8398a3d47db4fcc289e4fc3ac93407e79dd067f03",
+          0,
+          14,
+          14,
+          0,
+          -25
+        ],
+        [
+          17,
+          "da7dde776724ceb55f92987426474d94c9aa79cbb669722820cc2eeeb73487fd",
+          0,
+          -17,
+          -17,
+          0,
+          17.5
+        ],
+        [
+          18,
+          "9a40d0ca518c8cb7c6ac91418f874a6c08336e71a426aed68bfbbcaf8ae4a8fc",
+          0,
+          -41,
+          -41,
+          0,
+          -14
+        ],
+        [
+          19,
+          "56facf85ea820b0c69cdcade54563dfaedfdcdec94e9ef173480bfee15942b89",
+          0,
+          -21.5,
+          -21.5,
+          0,
+          -4
+        ],
+        [
+          20,
+          "040975e6612104cb65d2f1bd7f87ca744456112ab5c24eb810b7897ccb542038",
+          0,
+          -116.5,
+          -116.5,
+          0,
+          0
+        ],
+        [
+          21,
+          "0b4bd99b1fbbb471234b007a3bd88a42ca61fde04776385fac3b625b19462d6e",
+          0,
+          -102.5,
+          -102.5,
+          0,
+          -10.5
+        ],
+        [
+          22,
+          "94df9d2d88fb4cf0b052b7ef331db983630493e1b314fcebf1e30e9a724978ad",
+          0,
+          -98.5,
+          -98.5,
+          0,
+          -18
+        ],
+        [
+          23,
+          "fad58e622ce33e658727410832cd75f5e01be8bed7e9521a3caa6e7d09a3aa55",
+          0,
+          -14,
+          -14,
+          0,
+          -26
+        ],
+        [
+          24,
+          "d850adcacad058bfd98991bb00e515baec4d0a8f42c243f52cad4452a94ff758",
+          0,
+          -80,
+          -80,
+          0,
+          -18.5
+        ],
+        [
+          25,
+          "49320d6fe701046719d79a4af5f87b5c66e036a480971e55914175018c45dbec",
+          0,
+          -99,
+          -99,
+          0,
+          -24
+        ],
+        [
+          26,
+          "89dca60a542564d0ce63a229c032ce315ee792bee5454057e161c412190cb4ff",
+          0,
+          -27.5,
+          -27.5,
+          0,
+          -8
+        ],
+        [
+          27,
+          "f63b10d1990da7a34d7b82ac222e89e9ce60e438f87fd6c816983d241fba03b1",
+          0,
+          -18.5,
+          -18.5,
+          0,
+          9
+        ],
+        [
+          28,
+          "2ec4c02e309a3f97ddf011427bb3adcb9f181f360e516c2f9bfd2da1babf7e1d",
+          0,
+          -17.5,
+          -17.5,
+          0,
+          -2
+        ],
+        [
+          29,
+          "20eb7a2c6e1d899d850f86444955245ee5dce586001baea3ba365a47781f366d",
+          0,
+          -58.5,
+          -58.5,
+          0,
+          18.5
+        ],
+        [
+          30,
+          "f91a540ee2937e78406f1e770c4f083e824ab63023567905da0f7f03e1c1adc9",
+          0,
+          25,
+          25,
+          0,
+          -16
+        ],
+        [
+          31,
+          "f6a6595caa7f9cf42b837a95132cad86c8c76ebdbfc89032d65b54a742c4f409",
+          0,
+          -58.5,
+          -58.5,
+          0,
+          6.5
+        ],
+        [
+          32,
+          "2f65ec757fb1170e839195d0916ed81b101970e02653d460e9f71321288dae3b",
+          0,
+          -93.5,
+          -93.5,
+          0,
+          15.5
+        ],
+        [
+          33,
+          "17e2d8d4e648da6aff4df8be8287cfeae593aa82d3d416f5f5aa7fdaddcb1943",
+          0,
+          -55.5,
+          -55.5,
+          0,
+          -10.5
+        ],
+        [
+          34,
+          "5d2025e75d337fd08e68e6ce94dea91e714a2704ac33c08d155339ee7f5cdc0a",
+          0,
+          -24,
+          -24,
+          0,
+          11.5
+        ],
+        [
+          35,
+          "6e85c0983e013742abc2884a89811a925b07b9b89865abef2ec58dbc962103d7",
+          0,
+          -87,
+          -87,
+          0,
+          1
+        ],
+        [
+          36,
+          "c4645ae107e5dff61553906d1d3161d92d4842b4aec0ae5cc4d1ef091905d5bc",
+          0,
+          -48,
+          -48,
+          0,
+          1.5
+        ],
+        [
+          37,
+          "d77197c64ed2256a6c5b1a558a31a159d67eab0f66e94430891338ad690c19f3",
+          0,
+          -79,
+          -79,
+          0,
+          -3
+        ],
+        [
+          38,
+          "c487b9a4b8eff5a5ae04ab140a1b46c40d274a9dae5a6f258ade1cf4cb5c783f",
+          0,
+          -59,
+          -59,
+          0,
+          -3
+        ],
+        [
+          39,
+          "e9cef369ea3c16104e67e438c65d7582b21d1a947214513b349ec8cd6d5e7f28",
+          0,
+          -37.5,
+          -37.5,
+          0,
+          -12
+        ]
+      ]
+    }
+  },
+  "advance": true
+}

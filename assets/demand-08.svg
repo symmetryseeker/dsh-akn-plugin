@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="528" viewBox="0 0 1150 528" role="img" aria-labelledby="title desc">
+<title id="title">共享带来的额外分派与错误代价</title>
+<desc id="desc">相对仅本地分派，新增正确数减三倍新增误派数。后两列为不同故障下最差轮次。费用未扣除。</desc>
+<rect width="1150" height="528" rx="18" fill="#f8fbfd"/>
+<g font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="34" y="39" text-anchor="start" font-size="17" font-weight="700" fill="#006553">AEN    /    08</text>
+<text x="34" y="82" text-anchor="start" font-size="28" font-weight="700" fill="#102d43">什么时候值得采用同伴经验？</text>
+<text x="1116" y="81" text-anchor="end" font-size="18" font-weight="400" fill="#4d667d">132 道工程题   ·   四个节点   ·   528 个分派位置</text>
+<rect x="34" y="103" width="1082" height="1" rx="0" fill="#d5e2ec"/>
+<text x="34" y="141" text-anchor="start" font-size="17" font-weight="600" fill="#4d667d">外部规则的采用条件</text>
+<text x="368" y="141" text-anchor="middle" font-size="17" font-weight="600" fill="#4d667d">新增正确</text>
+<text x="499" y="141" text-anchor="middle" font-size="17" font-weight="600" fill="#4d667d">新增误派</text>
+<text x="648" y="141" text-anchor="middle" font-size="17" font-weight="600" fill="#4d667d">无故障净值</text>
+<text x="840" y="141" text-anchor="middle" font-size="17" font-weight="600" fill="#4d667d">隐藏同源 · 最差</text>
+<text x="1030" y="141" text-anchor="middle" font-size="17" font-weight="600" fill="#4d667d">编号互换 · 最差</text>
+<text x="34" y="192" text-anchor="start" font-size="19" font-weight="400" fill="#102d43">只核对事实来源</text>
+<text x="368" y="192" text-anchor="middle" font-size="21" font-weight="400" fill="#102d43">154</text>
+<text x="499" y="192" text-anchor="middle" font-size="21" font-weight="400" fill="#102d43">105</text>
+<rect x="565" y="164" width="166" height="40" rx="7" fill="#fbe9e4"/>
+<text x="648" y="192" text-anchor="middle" font-size="22" font-weight="700" fill="#a73121">-161</text>
+<rect x="757" y="164" width="166" height="40" rx="7" fill="#fbe9e4"/>
+<text x="840" y="192" text-anchor="middle" font-size="22" font-weight="700" fill="#a73121">-333</text>
+<rect x="947" y="164" width="166" height="40" rx="7" fill="#fbe9e4"/>
+<text x="1030" y="192" text-anchor="middle" font-size="22" font-weight="700" fill="#a73121">-489</text>
+<text x="34" y="245" text-anchor="start" font-size="19" font-weight="400" fill="#102d43">加组件判断一致  2 / 4</text>
+<text x="368" y="245" text-anchor="middle" font-size="21" font-weight="400" fill="#102d43">137</text>
+<text x="499" y="245" text-anchor="middle" font-size="21" font-weight="400" fill="#102d43">42</text>
+<rect x="565" y="217" width="166" height="40" rx="7" fill="#dff4eb"/>
+<text x="648" y="245" text-anchor="middle" font-size="22" font-weight="700" fill="#006553">+11</text>
+<rect x="757" y="217" width="166" height="40" rx="7" fill="#fbe9e4"/>
+<text x="840" y="245" text-anchor="middle" font-size="22" font-weight="700" fill="#a73121">-145</text>
+<rect x="947" y="217" width="166" height="40" rx="7" fill="#fbe9e4"/>
+<text x="1030" y="245" text-anchor="middle" font-size="22" font-weight="700" fill="#a73121">-285</text>
+<text x="34" y="298" text-anchor="start" font-size="19" font-weight="650" fill="#102d43">加组件判断一致  3 / 4</text>
+<text x="368" y="298" text-anchor="middle" font-size="21" font-weight="400" fill="#102d43">93</text>
+<text x="499" y="298" text-anchor="middle" font-size="21" font-weight="400" fill="#102d43">9</text>
+<rect x="565" y="270" width="166" height="40" rx="7" fill="#dff4eb"/>
+<text x="648" y="298" text-anchor="middle" font-size="22" font-weight="700" fill="#006553">+66</text>
+<rect x="757" y="270" width="166" height="40" rx="7" fill="#fbe9e4"/>
+<text x="840" y="298" text-anchor="middle" font-size="22" font-weight="700" fill="#a73121">-58</text>
+<rect x="947" y="270" width="166" height="40" rx="7" fill="#fbe9e4"/>
+<text x="1030" y="298" text-anchor="middle" font-size="22" font-weight="700" fill="#a73121">-158</text>
+<text x="34" y="351" text-anchor="start" font-size="19" font-weight="400" fill="#102d43">加组件判断一致  4 / 4</text>
+<text x="368" y="351" text-anchor="middle" font-size="21" font-weight="400" fill="#102d43">26</text>
+<text x="499" y="351" text-anchor="middle" font-size="21" font-weight="400" fill="#102d43">0</text>
+<rect x="565" y="323" width="166" height="40" rx="7" fill="#dff4eb"/>
+<text x="648" y="351" text-anchor="middle" font-size="22" font-weight="700" fill="#006553">+26</text>
+<rect x="757" y="323" width="166" height="40" rx="7" fill="#fbe9e4"/>
+<text x="840" y="351" text-anchor="middle" font-size="22" font-weight="700" fill="#a73121">-46</text>
+<rect x="947" y="323" width="166" height="40" rx="7" fill="#fbe9e4"/>
+<text x="1030" y="351" text-anchor="middle" font-size="22" font-weight="700" fill="#a73121">-62</text>
+<text x="34" y="404" text-anchor="start" font-size="19" font-weight="650" fill="#102d43">3 / 4  再查编号冲突</text>
+<text x="368" y="404" text-anchor="middle" font-size="21" font-weight="400" fill="#102d43">93</text>
+<text x="499" y="404" text-anchor="middle" font-size="21" font-weight="400" fill="#102d43">9</text>
+<rect x="565" y="376" width="166" height="40" rx="7" fill="#dff4eb"/>
+<text x="648" y="404" text-anchor="middle" font-size="22" font-weight="700" fill="#006553">+66</text>
+<rect x="757" y="376" width="166" height="40" rx="7" fill="#dff4eb"/>
+<text x="840" y="404" text-anchor="middle" font-size="22" font-weight="700" fill="#006553">+35</text>
+<rect x="947" y="376" width="166" height="40" rx="7" fill="#fbe9e4"/>
+<text x="1030" y="404" text-anchor="middle" font-size="22" font-weight="700" fill="#a73121">-83</text>
+<rect x="34" y="431" width="1082" height="1" rx="0" fill="#d5e2ec"/>
+<text x="34" y="467" text-anchor="start" font-size="17" font-weight="400" fill="#4d667d">以仅本地为基线。前两列为无故障增量，净值 = 新增正确 − 3 × 新增误派。转交计 0，未扣推理和通信费用。</text>
+<text x="34" y="500" text-anchor="start" font-size="17" font-weight="400" fill="#4d667d">队列编号为模拟规则。最后两列各取最差故障轮次，不能用来估算真实环境的错误率。</text>
+</g></svg>

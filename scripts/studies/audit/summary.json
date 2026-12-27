@@ -1,0 +1,4875 @@
+{
+  "pins": {
+    "bank": "0c0c79978aa5442959704bc7ef63893fc0c478d359777a73b4a485d805be7c71",
+    "letter": "fdba7ef42375c4e9435b951a4367a2c51dee3f16fbede2a7c010a58675ec4efb"
+  },
+  "traces": "be04d097a6ad433da626f43998613842358056ba06b7897df571d14addcbf1a9",
+  "gates": {
+    "18": {
+      "test": "ipw-biased",
+      "delay": 1,
+      "details": {
+        "bank": {
+          "delta": 13.0625,
+          "wins": 29,
+          "U": 18.8875,
+          "pass": false
+        },
+        "letter": {
+          "delta": 49.775,
+          "wins": 33,
+          "U": 95.4625,
+          "pass": true
+        }
+      },
+      "pass": false
+    },
+    "19": {
+      "test": "ttl-ipw",
+      "delay": "jitter",
+      "details": {
+        "bank": {
+          "delta": 9.525,
+          "wins": 26,
+          "U": 10.2875,
+          "pass": false
+        },
+        "letter": {
+          "delta": -9.0625,
+          "wins": 14,
+          "U": 54.0125,
+          "pass": false
+        }
+      },
+      "pass": false
+    },
+    "20": {
+      "test": "adaptive-ipw",
+      "delay": "jitter",
+      "details": {
+        "bank": {
+          "delta": -14.075,
+          "wins": 11,
+          "U": -13.3125,
+          "pass": false
+        },
+        "letter": {
+          "delta": -79.3125,
+          "wins": 1,
+          "U": -16.2375,
+          "pass": false
+        }
+      },
+      "pass": false
+    },
+    "21": {
+      "test": "adaptive-local",
+      "delay": "jitter",
+      "details": {
+        "bank": {
+          "delta": -13.3125,
+          "wins": 13,
+          "U": -13.3125,
+          "pass": false
+        },
+        "letter": {
+          "delta": -16.2375,
+          "wins": 15,
+          "U": -16.2375,
+          "pass": false
+        }
+      },
+      "pass": false
+    }
+  },
+  "grid": {
+    "bank/clean/1": {
+      "stats": {
+        "local": {
+          "correct": 881,
+          "noMatch": 7,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.430176,
+          "U": 0,
+          "net01": 0
+        },
+        "random": {
+          "correct": 1108.05,
+          "noMatch": 3.1,
+          "gains": 314.875,
+          "losses": 87.825,
+          "remote": 2048,
+          "probes": 0,
+          "accuracy": 0.54104,
+          "U": 183.1375,
+          "net01": 162.6575
+        },
+        "pooled": {
+          "correct": 1270,
+          "noMatch": 1,
+          "gains": 514,
+          "losses": 125,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.620117,
+          "U": 326.5,
+          "net01": 326.5
+        },
+        "biased": {
+          "correct": 1098.05,
+          "noMatch": 4,
+          "gains": 300.8,
+          "losses": 83.75,
+          "remote": 1920,
+          "probes": 1536,
+          "accuracy": 0.536157,
+          "U": 175.175,
+          "net01": 140.615
+        },
+        "bounded": {
+          "correct": 1039.675,
+          "noMatch": 5,
+          "gains": 213.325,
+          "losses": 54.65,
+          "remote": 1350.4,
+          "probes": 1536,
+          "accuracy": 0.507654,
+          "U": 131.35,
+          "net01": 102.486
+        },
+        "mix": {
+          "correct": 1089.1,
+          "noMatch": 4,
+          "gains": 287.35,
+          "losses": 79.25,
+          "remote": 1888.8,
+          "probes": 1536,
+          "accuracy": 0.531787,
+          "U": 168.475,
+          "net01": 134.227
+        },
+        "ipw": {
+          "correct": 1083.775,
+          "noMatch": 4.125,
+          "gains": 281.1,
+          "losses": 78.325,
+          "remote": 1852,
+          "probes": 1536,
+          "accuracy": 0.529187,
+          "U": 163.6125,
+          "net01": 129.7325
+        },
+        "uniform": {
+          "correct": 1065.925,
+          "noMatch": 4.25,
+          "gains": 257.925,
+          "losses": 73,
+          "remote": 1685.6,
+          "probes": 1536,
+          "accuracy": 0.520471,
+          "U": 148.425,
+          "net01": 116.209
+        },
+        "arrival": {
+          "correct": 1083.775,
+          "noMatch": 4.125,
+          "gains": 281.1,
+          "losses": 78.325,
+          "remote": 1852,
+          "probes": 1536,
+          "accuracy": 0.529187,
+          "U": 163.6125,
+          "net01": 129.7325
+        },
+        "ttl": {
+          "correct": 1083.775,
+          "noMatch": 4.125,
+          "gains": 281.1,
+          "losses": 78.325,
+          "remote": 1852,
+          "probes": 1536,
+          "accuracy": 0.529187,
+          "U": 163.6125,
+          "net01": 129.7325
+        },
+        "prefix": {
+          "correct": 1084.025,
+          "noMatch": 4.125,
+          "gains": 287.85,
+          "losses": 84.825,
+          "remote": 1907.2,
+          "probes": 1536,
+          "accuracy": 0.529309,
+          "U": 160.6125,
+          "net01": 126.1805
+        },
+        "adaptive": {
+          "correct": 1052.275,
+          "noMatch": 5.25,
+          "gains": 243.325,
+          "losses": 72.05,
+          "remote": 1596.8,
+          "probes": 1536,
+          "accuracy": 0.513806,
+          "U": 135.25,
+          "net01": 103.922
+        }
+      },
+      "contrasts": {
+        "ipw-biased": {
+          "delta": -11.5625,
+          "wins": 6,
+          "ties": 0,
+          "min": -36.5,
+          "max": 6.5,
+          "net01": -10.8825
+        },
+        "ipw-mix": {
+          "delta": -4.8625,
+          "wins": 5,
+          "ties": 3,
+          "min": -21,
+          "max": 15,
+          "net01": -4.4945
+        },
+        "mix-biased": {
+          "delta": -6.7,
+          "wins": 10,
+          "ties": 0,
+          "min": -25,
+          "max": 11,
+          "net01": -6.388
+        },
+        "ipw-uniform": {
+          "delta": 15.1875,
+          "wins": 32,
+          "ties": 0,
+          "min": -17.5,
+          "max": 50.5,
+          "net01": 13.5235
+        },
+        "ipw-bounded": {
+          "delta": 32.2625,
+          "wins": 40,
+          "ties": 0,
+          "min": 6,
+          "max": 70,
+          "net01": 27.2465
+        },
+        "ttl-ipw": {
+          "delta": 0,
+          "wins": 0,
+          "ties": 40,
+          "min": 0,
+          "max": 0,
+          "net01": 0
+        },
+        "arrival-ipw": {
+          "delta": 0,
+          "wins": 0,
+          "ties": 40,
+          "min": 0,
+          "max": 0,
+          "net01": 0
+        },
+        "adaptive-ipw": {
+          "delta": -28.3625,
+          "wins": 0,
+          "ties": 0,
+          "min": -62,
+          "max": -0.5,
+          "net01": -25.8105
+        },
+        "adaptive-local": {
+          "delta": 135.25,
+          "wins": 40,
+          "ties": 0,
+          "min": 93,
+          "max": 163.5,
+          "net01": 103.922
+        },
+        "adaptive-ttl": {
+          "delta": -28.3625,
+          "wins": 0,
+          "ties": 0,
+          "min": -62,
+          "max": -0.5,
+          "net01": -25.8105
+        },
+        "adaptive-random": {
+          "delta": -47.8875,
+          "wins": 0,
+          "ties": 0,
+          "min": -97.5,
+          "max": -15,
+          "net01": -58.7355
+        },
+        "adaptive-pooled": {
+          "delta": -191.25,
+          "wins": 0,
+          "ties": 0,
+          "min": -233.5,
+          "max": -163,
+          "net01": -222.578
+        },
+        "ipw-pooled": {
+          "delta": -162.8875,
+          "wins": 0,
+          "ties": 0,
+          "min": -186.5,
+          "max": -143,
+          "net01": -196.7675
+        },
+        "uniform-pooled": {
+          "delta": -178.075,
+          "wins": 0,
+          "ties": 0,
+          "min": -206.5,
+          "max": -160,
+          "net01": -210.291
+        },
+        "ttl-pooled": {
+          "delta": -162.8875,
+          "wins": 0,
+          "ties": 0,
+          "min": -186.5,
+          "max": -143,
+          "net01": -196.7675
+        },
+        "bounded-pooled": {
+          "delta": -195.15,
+          "wins": 0,
+          "ties": 0,
+          "min": -213,
+          "max": -177.5,
+          "net01": -224.014
+        }
+      }
+    },
+    "bank/clean/3": {
+      "stats": {
+        "local": {
+          "correct": 881,
+          "noMatch": 7,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.430176,
+          "U": 0,
+          "net01": 0
+        },
+        "random": {
+          "correct": 1108.05,
+          "noMatch": 3.1,
+          "gains": 314.875,
+          "losses": 87.825,
+          "remote": 2048,
+          "probes": 0,
+          "accuracy": 0.54104,
+          "U": 183.1375,
+          "net01": 162.6575
+        },
+        "pooled": {
+          "correct": 1270,
+          "noMatch": 1,
+          "gains": 514,
+          "losses": 125,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.620117,
+          "U": 326.5,
+          "net01": 326.5
+        },
+        "biased": {
+          "correct": 1070.225,
+          "noMatch": 6,
+          "gains": 264.025,
+          "losses": 74.8,
+          "remote": 1664,
+          "probes": 1536,
+          "accuracy": 0.522571,
+          "U": 151.825,
+          "net01": 119.825
+        },
+        "bounded": {
+          "correct": 989,
+          "noMatch": 7,
+          "gains": 165.55,
+          "losses": 57.55,
+          "remote": 1184,
+          "probes": 1536,
+          "accuracy": 0.48291,
+          "U": 79.225,
+          "net01": 52.025
+        },
+        "mix": {
+          "correct": 1060.075,
+          "noMatch": 6,
+          "gains": 252.625,
+          "losses": 73.55,
+          "remote": 1642.4,
+          "probes": 1536,
+          "accuracy": 0.517615,
+          "U": 142.3,
+          "net01": 110.516
+        },
+        "ipw": {
+          "correct": 1057.4,
+          "noMatch": 6.125,
+          "gains": 247.85,
+          "losses": 71.45,
+          "remote": 1616.8,
+          "probes": 1536,
+          "accuracy": 0.516309,
+          "U": 140.675,
+          "net01": 109.147
+        },
+        "uniform": {
+          "correct": 1037.775,
+          "noMatch": 6.2,
+          "gains": 222.4,
+          "losses": 65.625,
+          "remote": 1484.8,
+          "probes": 1536,
+          "accuracy": 0.506726,
+          "U": 123.9625,
+          "net01": 93.7545
+        },
+        "arrival": {
+          "correct": 1057.4,
+          "noMatch": 6.125,
+          "gains": 247.85,
+          "losses": 71.45,
+          "remote": 1616.8,
+          "probes": 1536,
+          "accuracy": 0.516309,
+          "U": 140.675,
+          "net01": 109.147
+        },
+        "ttl": {
+          "correct": 881,
+          "noMatch": 7,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.430176,
+          "U": 0,
+          "net01": -15.36
+        },
+        "prefix": {
+          "correct": 1055.15,
+          "noMatch": 6.125,
+          "gains": 254.625,
+          "losses": 80.475,
+          "remote": 1654.4,
+          "probes": 1536,
+          "accuracy": 0.51521,
+          "U": 133.9125,
+          "net01": 102.0085
+        },
+        "adaptive": {
+          "correct": 994.975,
+          "noMatch": 7,
+          "gains": 162.025,
+          "losses": 48.05,
+          "remote": 1067.2,
+          "probes": 1536,
+          "accuracy": 0.485828,
+          "U": 89.95,
+          "net01": 63.918
+        }
+      },
+      "contrasts": {
+        "ipw-biased": {
+          "delta": -11.15,
+          "wins": 4,
+          "ties": 1,
+          "min": -32,
+          "max": 12,
+          "net01": -10.678
+        },
+        "ipw-mix": {
+          "delta": -1.625,
+          "wins": 18,
+          "ties": 1,
+          "min": -17.5,
+          "max": 13,
+          "net01": -1.369
+        },
+        "mix-biased": {
+          "delta": -9.525,
+          "wins": 3,
+          "ties": 0,
+          "min": -28,
+          "max": 2.5,
+          "net01": -9.309
+        },
+        "ipw-uniform": {
+          "delta": 16.7125,
+          "wins": 39,
+          "ties": 0,
+          "min": -4,
+          "max": 41,
+          "net01": 15.3925
+        },
+        "ipw-bounded": {
+          "delta": 61.45,
+          "wins": 40,
+          "ties": 0,
+          "min": 28,
+          "max": 92.5,
+          "net01": 57.122
+        },
+        "ttl-ipw": {
+          "delta": -140.675,
+          "wins": 0,
+          "ties": 0,
+          "min": -161,
+          "max": -121.5,
+          "net01": -124.507
+        },
+        "arrival-ipw": {
+          "delta": 0,
+          "wins": 0,
+          "ties": 40,
+          "min": 0,
+          "max": 0,
+          "net01": 0
+        },
+        "adaptive-ipw": {
+          "delta": -50.725,
+          "wins": 0,
+          "ties": 0,
+          "min": -77.5,
+          "max": -34,
+          "net01": -45.229
+        },
+        "adaptive-local": {
+          "delta": 89.95,
+          "wins": 40,
+          "ties": 0,
+          "min": 63.5,
+          "max": 111.5,
+          "net01": 63.918
+        },
+        "adaptive-ttl": {
+          "delta": 89.95,
+          "wins": 40,
+          "ties": 0,
+          "min": 63.5,
+          "max": 111.5,
+          "net01": 79.278
+        },
+        "adaptive-random": {
+          "delta": -93.1875,
+          "wins": 0,
+          "ties": 0,
+          "min": -141,
+          "max": -44,
+          "net01": -98.7395
+        },
+        "adaptive-pooled": {
+          "delta": -236.55,
+          "wins": 0,
+          "ties": 0,
+          "min": -263,
+          "max": -215,
+          "net01": -262.582
+        },
+        "ipw-pooled": {
+          "delta": -185.825,
+          "wins": 0,
+          "ties": 0,
+          "min": -205,
+          "max": -165.5,
+          "net01": -217.353
+        },
+        "uniform-pooled": {
+          "delta": -202.5375,
+          "wins": 0,
+          "ties": 0,
+          "min": -226,
+          "max": -184.5,
+          "net01": -232.7455
+        },
+        "ttl-pooled": {
+          "delta": -326.5,
+          "wins": 0,
+          "ties": 0,
+          "min": -326.5,
+          "max": -326.5,
+          "net01": -341.86
+        },
+        "bounded-pooled": {
+          "delta": -247.275,
+          "wins": 0,
+          "ties": 0,
+          "min": -269.5,
+          "max": -223.5,
+          "net01": -274.475
+        }
+      }
+    },
+    "bank/clean/jitter": {
+      "stats": {
+        "local": {
+          "correct": 881,
+          "noMatch": 7,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.430176,
+          "U": 0,
+          "net01": 0
+        },
+        "random": {
+          "correct": 1108.05,
+          "noMatch": 3.1,
+          "gains": 314.875,
+          "losses": 87.825,
+          "remote": 2048,
+          "probes": 0,
+          "accuracy": 0.54104,
+          "U": 183.1375,
+          "net01": 162.6575
+        },
+        "pooled": {
+          "correct": 1270,
+          "noMatch": 1,
+          "gains": 514,
+          "losses": 125,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.620117,
+          "U": 326.5,
+          "net01": 326.5
+        },
+        "biased": {
+          "correct": 1080.3,
+          "noMatch": 4.825,
+          "gains": 278.325,
+          "losses": 79.025,
+          "remote": 1819.2,
+          "probes": 1536,
+          "accuracy": 0.52749,
+          "U": 159.7875,
+          "net01": 126.2355
+        },
+        "bounded": {
+          "correct": 1013.95,
+          "noMatch": 5.775,
+          "gains": 186.15,
+          "losses": 53.2,
+          "remote": 1259.2,
+          "probes": 1536,
+          "accuracy": 0.495093,
+          "U": 106.35,
+          "net01": 78.398
+        },
+        "mix": {
+          "correct": 1073.425,
+          "noMatch": 4.825,
+          "gains": 270.15,
+          "losses": 77.725,
+          "remote": 1783.2,
+          "probes": 1536,
+          "accuracy": 0.524133,
+          "U": 153.5625,
+          "net01": 120.3705
+        },
+        "ipw": {
+          "correct": 1070.4,
+          "noMatch": 4.925,
+          "gains": 265.975,
+          "losses": 76.575,
+          "remote": 1754.4,
+          "probes": 1536,
+          "accuracy": 0.522656,
+          "U": 151.1125,
+          "net01": 118.2085
+        },
+        "uniform": {
+          "correct": 1051.375,
+          "noMatch": 5.075,
+          "gains": 239.3,
+          "losses": 68.925,
+          "remote": 1585.6,
+          "probes": 1536,
+          "accuracy": 0.513367,
+          "U": 135.9125,
+          "net01": 104.6965
+        },
+        "arrival": {
+          "correct": 1068.225,
+          "noMatch": 4.95,
+          "gains": 264.35,
+          "losses": 77.125,
+          "remote": 1752.8,
+          "probes": 1536,
+          "accuracy": 0.521594,
+          "U": 148.6625,
+          "net01": 115.7745
+        },
+        "ttl": {
+          "correct": 1017.6,
+          "noMatch": 5.1,
+          "gains": 194.025,
+          "losses": 57.425,
+          "remote": 1273.6,
+          "probes": 1536,
+          "accuracy": 0.496875,
+          "U": 107.8875,
+          "net01": 79.7915
+        },
+        "prefix": {
+          "correct": 1072.4,
+          "noMatch": 4.925,
+          "gains": 275.125,
+          "losses": 83.725,
+          "remote": 1809.6,
+          "probes": 1536,
+          "accuracy": 0.523633,
+          "U": 149.5375,
+          "net01": 116.0815
+        },
+        "adaptive": {
+          "correct": 1015.05,
+          "noMatch": 6.125,
+          "gains": 194.125,
+          "losses": 60.075,
+          "remote": 1288,
+          "probes": 1536,
+          "accuracy": 0.49563,
+          "U": 104.0125,
+          "net01": 75.7725
+        }
+      },
+      "contrasts": {
+        "ipw-biased": {
+          "delta": -8.675,
+          "wins": 11,
+          "ties": 0,
+          "min": -42,
+          "max": 21,
+          "net01": -8.027
+        },
+        "ipw-mix": {
+          "delta": -2.45,
+          "wins": 17,
+          "ties": 2,
+          "min": -25.5,
+          "max": 11,
+          "net01": -2.162
+        },
+        "mix-biased": {
+          "delta": -6.225,
+          "wins": 12,
+          "ties": 0,
+          "min": -38,
+          "max": 26.5,
+          "net01": -5.865
+        },
+        "ipw-uniform": {
+          "delta": 15.2,
+          "wins": 31,
+          "ties": 1,
+          "min": -18.5,
+          "max": 59,
+          "net01": 13.512
+        },
+        "ipw-bounded": {
+          "delta": 44.7625,
+          "wins": 40,
+          "ties": 0,
+          "min": 13.5,
+          "max": 86.5,
+          "net01": 39.8105
+        },
+        "ttl-ipw": {
+          "delta": -43.225,
+          "wins": 0,
+          "ties": 0,
+          "min": -78,
+          "max": -12.5,
+          "net01": -38.417
+        },
+        "arrival-ipw": {
+          "delta": -2.45,
+          "wins": 15,
+          "ties": 1,
+          "min": -21,
+          "max": 13,
+          "net01": -2.434
+        },
+        "adaptive-ipw": {
+          "delta": -47.1,
+          "wins": 0,
+          "ties": 0,
+          "min": -86,
+          "max": -10,
+          "net01": -42.436
+        },
+        "adaptive-local": {
+          "delta": 104.0125,
+          "wins": 40,
+          "ties": 0,
+          "min": 71.5,
+          "max": 147,
+          "net01": 75.7725
+        },
+        "adaptive-ttl": {
+          "delta": -3.875,
+          "wins": 16,
+          "ties": 1,
+          "min": -37,
+          "max": 40,
+          "net01": -4.019
+        },
+        "adaptive-random": {
+          "delta": -79.125,
+          "wins": 0,
+          "ties": 0,
+          "min": -127.5,
+          "max": -34.5,
+          "net01": -86.885
+        },
+        "adaptive-pooled": {
+          "delta": -222.4875,
+          "wins": 0,
+          "ties": 0,
+          "min": -255,
+          "max": -179.5,
+          "net01": -250.7275
+        },
+        "ipw-pooled": {
+          "delta": -175.3875,
+          "wins": 0,
+          "ties": 0,
+          "min": -212,
+          "max": -138.5,
+          "net01": -208.2915
+        },
+        "uniform-pooled": {
+          "delta": -190.5875,
+          "wins": 0,
+          "ties": 0,
+          "min": -235.5,
+          "max": -152.5,
+          "net01": -221.8035
+        },
+        "ttl-pooled": {
+          "delta": -218.6125,
+          "wins": 0,
+          "ties": 0,
+          "min": -254,
+          "max": -186,
+          "net01": -246.7085
+        },
+        "bounded-pooled": {
+          "delta": -220.15,
+          "wins": 0,
+          "ties": 0,
+          "min": -249.5,
+          "max": -194,
+          "net01": -248.102
+        }
+      }
+    },
+    "bank/fixed/1": {
+      "stats": {
+        "local": {
+          "correct": 881,
+          "noMatch": 7,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.430176,
+          "U": 0,
+          "net01": 0
+        },
+        "random": {
+          "correct": 938.275,
+          "noMatch": 3.1,
+          "gains": 216.425,
+          "losses": 159.15,
+          "remote": 2048,
+          "probes": 0,
+          "accuracy": 0.458142,
+          "U": -22.3,
+          "net01": -42.78
+        },
+        "pooled": {
+          "correct": 980.2,
+          "noMatch": 1,
+          "gains": 354.25,
+          "losses": 255.05,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.478613,
+          "U": -28.325,
+          "net01": -28.325
+        },
+        "biased": {
+          "correct": 1011.325,
+          "noMatch": 4.2,
+          "gains": 239.55,
+          "losses": 109.225,
+          "remote": 1891.2,
+          "probes": 1536,
+          "accuracy": 0.493811,
+          "U": 75.7125,
+          "net01": 41.4405
+        },
+        "bounded": {
+          "correct": 975.4,
+          "noMatch": 5,
+          "gains": 137.775,
+          "losses": 43.375,
+          "remote": 990.4,
+          "probes": 1536,
+          "accuracy": 0.47627,
+          "U": 72.7125,
+          "net01": 47.4485
+        },
+        "mix": {
+          "correct": 1015.325,
+          "noMatch": 4.25,
+          "gains": 231.375,
+          "losses": 97.05,
+          "remote": 1829.6,
+          "probes": 1536,
+          "accuracy": 0.495764,
+          "U": 85.8,
+          "net01": 52.144
+        },
+        "ipw": {
+          "correct": 1004.1,
+          "noMatch": 4.3,
+          "gains": 216.725,
+          "losses": 93.625,
+          "remote": 1721.6,
+          "probes": 1536,
+          "accuracy": 0.490283,
+          "U": 76.2875,
+          "net01": 43.7115
+        },
+        "uniform": {
+          "correct": 979.175,
+          "noMatch": 4.75,
+          "gains": 179.075,
+          "losses": 80.9,
+          "remote": 1431.2,
+          "probes": 1536,
+          "accuracy": 0.478113,
+          "U": 57.725,
+          "net01": 28.053
+        },
+        "arrival": {
+          "correct": 1004.1,
+          "noMatch": 4.3,
+          "gains": 216.725,
+          "losses": 93.625,
+          "remote": 1721.6,
+          "probes": 1536,
+          "accuracy": 0.490283,
+          "U": 76.2875,
+          "net01": 43.7115
+        },
+        "ttl": {
+          "correct": 1004.1,
+          "noMatch": 4.3,
+          "gains": 216.725,
+          "losses": 93.625,
+          "remote": 1721.6,
+          "probes": 1536,
+          "accuracy": 0.490283,
+          "U": 76.2875,
+          "net01": 43.7115
+        },
+        "prefix": {
+          "correct": 1029.175,
+          "noMatch": 4.575,
+          "gains": 241.45,
+          "losses": 93.275,
+          "remote": 1794.4,
+          "probes": 1536,
+          "accuracy": 0.502527,
+          "U": 101.5375,
+          "net01": 68.2335
+        },
+        "adaptive": {
+          "correct": 983.025,
+          "noMatch": 5.6,
+          "gains": 174.7,
+          "losses": 72.675,
+          "remote": 1339.2,
+          "probes": 1536,
+          "accuracy": 0.479993,
+          "U": 65.6875,
+          "net01": 36.9355
+        }
+      },
+      "contrasts": {
+        "ipw-biased": {
+          "delta": 0.575,
+          "wins": 18,
+          "ties": 1,
+          "min": -33,
+          "max": 54,
+          "net01": 2.271
+        },
+        "ipw-mix": {
+          "delta": -9.5125,
+          "wins": 13,
+          "ties": 0,
+          "min": -45,
+          "max": 27,
+          "net01": -8.4325
+        },
+        "mix-biased": {
+          "delta": 10.0875,
+          "wins": 29,
+          "ties": 0,
+          "min": -18.5,
+          "max": 49.5,
+          "net01": 10.7035
+        },
+        "ipw-uniform": {
+          "delta": 18.5625,
+          "wins": 32,
+          "ties": 1,
+          "min": -17.5,
+          "max": 72,
+          "net01": 15.6585
+        },
+        "ipw-bounded": {
+          "delta": 3.575,
+          "wins": 23,
+          "ties": 1,
+          "min": -35.5,
+          "max": 33.5,
+          "net01": -3.737
+        },
+        "ttl-ipw": {
+          "delta": 0,
+          "wins": 0,
+          "ties": 40,
+          "min": 0,
+          "max": 0,
+          "net01": 0
+        },
+        "arrival-ipw": {
+          "delta": 0,
+          "wins": 0,
+          "ties": 40,
+          "min": 0,
+          "max": 0,
+          "net01": 0
+        },
+        "adaptive-ipw": {
+          "delta": -10.6,
+          "wins": 10,
+          "ties": 0,
+          "min": -45.5,
+          "max": 21.5,
+          "net01": -6.776
+        },
+        "adaptive-local": {
+          "delta": 65.6875,
+          "wins": 40,
+          "ties": 0,
+          "min": 11.5,
+          "max": 97,
+          "net01": 36.9355
+        },
+        "adaptive-ttl": {
+          "delta": -10.6,
+          "wins": 10,
+          "ties": 0,
+          "min": -45.5,
+          "max": 21.5,
+          "net01": -6.776
+        },
+        "adaptive-random": {
+          "delta": 87.9875,
+          "wins": 40,
+          "ties": 0,
+          "min": 24,
+          "max": 138,
+          "net01": 79.7155
+        },
+        "adaptive-pooled": {
+          "delta": 94.0125,
+          "wins": 40,
+          "ties": 0,
+          "min": 45.5,
+          "max": 135.5,
+          "net01": 65.2605
+        },
+        "ipw-pooled": {
+          "delta": 104.6125,
+          "wins": 40,
+          "ties": 0,
+          "min": 62.5,
+          "max": 141.5,
+          "net01": 72.0365
+        },
+        "uniform-pooled": {
+          "delta": 86.05,
+          "wins": 40,
+          "ties": 0,
+          "min": 21,
+          "max": 141,
+          "net01": 56.378
+        },
+        "ttl-pooled": {
+          "delta": 104.6125,
+          "wins": 40,
+          "ties": 0,
+          "min": 62.5,
+          "max": 141.5,
+          "net01": 72.0365
+        },
+        "bounded-pooled": {
+          "delta": 101.0375,
+          "wins": 40,
+          "ties": 0,
+          "min": 46,
+          "max": 151.5,
+          "net01": 75.7735
+        }
+      }
+    },
+    "bank/fixed/3": {
+      "stats": {
+        "local": {
+          "correct": 881,
+          "noMatch": 7,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.430176,
+          "U": 0,
+          "net01": 0
+        },
+        "random": {
+          "correct": 938.275,
+          "noMatch": 3.1,
+          "gains": 216.425,
+          "losses": 159.15,
+          "remote": 2048,
+          "probes": 0,
+          "accuracy": 0.458142,
+          "U": -22.3,
+          "net01": -42.78
+        },
+        "pooled": {
+          "correct": 980.2,
+          "noMatch": 1,
+          "gains": 354.25,
+          "losses": 255.05,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.478613,
+          "U": -28.325,
+          "net01": -28.325
+        },
+        "biased": {
+          "correct": 995.775,
+          "noMatch": 6.2,
+          "gains": 211.375,
+          "losses": 96.6,
+          "remote": 1635.2,
+          "probes": 1536,
+          "accuracy": 0.486218,
+          "U": 66.475,
+          "net01": 34.763
+        },
+        "bounded": {
+          "correct": 959.55,
+          "noMatch": 7,
+          "gains": 125,
+          "losses": 46.45,
+          "remote": 896.8,
+          "probes": 1536,
+          "accuracy": 0.46853,
+          "U": 55.325,
+          "net01": 30.997
+        },
+        "mix": {
+          "correct": 1004.25,
+          "noMatch": 6.25,
+          "gains": 211.725,
+          "losses": 88.475,
+          "remote": 1589.6,
+          "probes": 1536,
+          "accuracy": 0.490356,
+          "U": 79.0125,
+          "net01": 47.7565
+        },
+        "ipw": {
+          "correct": 996.325,
+          "noMatch": 6.3,
+          "gains": 201.95,
+          "losses": 86.625,
+          "remote": 1515.2,
+          "probes": 1536,
+          "accuracy": 0.486487,
+          "U": 72.0125,
+          "net01": 41.5005
+        },
+        "uniform": {
+          "correct": 976.925,
+          "noMatch": 6.7,
+          "gains": 168.55,
+          "losses": 72.625,
+          "remote": 1276.8,
+          "probes": 1536,
+          "accuracy": 0.477014,
+          "U": 59.6125,
+          "net01": 31.4845
+        },
+        "arrival": {
+          "correct": 996.325,
+          "noMatch": 6.3,
+          "gains": 201.95,
+          "losses": 86.625,
+          "remote": 1515.2,
+          "probes": 1536,
+          "accuracy": 0.486487,
+          "U": 72.0125,
+          "net01": 41.5005
+        },
+        "ttl": {
+          "correct": 881,
+          "noMatch": 7,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.430176,
+          "U": 0,
+          "net01": -15.36
+        },
+        "prefix": {
+          "correct": 1003.875,
+          "noMatch": 6.3,
+          "gains": 212.45,
+          "losses": 89.575,
+          "remote": 1552.8,
+          "probes": 1536,
+          "accuracy": 0.490173,
+          "U": 78.0875,
+          "net01": 47.1995
+        },
+        "adaptive": {
+          "correct": 956.35,
+          "noMatch": 7,
+          "gains": 121.7,
+          "losses": 46.35,
+          "remote": 852,
+          "probes": 1536,
+          "accuracy": 0.466968,
+          "U": 52.175,
+          "net01": 28.295
+        }
+      },
+      "contrasts": {
+        "ipw-biased": {
+          "delta": 5.5375,
+          "wins": 25,
+          "ties": 1,
+          "min": -22,
+          "max": 39,
+          "net01": 6.7375
+        },
+        "ipw-mix": {
+          "delta": -7,
+          "wins": 13,
+          "ties": 0,
+          "min": -39.5,
+          "max": 14.5,
+          "net01": -6.256
+        },
+        "mix-biased": {
+          "delta": 12.5375,
+          "wins": 32,
+          "ties": 0,
+          "min": -15,
+          "max": 36.5,
+          "net01": 12.9935
+        },
+        "ipw-uniform": {
+          "delta": 12.4,
+          "wins": 29,
+          "ties": 0,
+          "min": -26,
+          "max": 57.5,
+          "net01": 10.016
+        },
+        "ipw-bounded": {
+          "delta": 16.6875,
+          "wins": 31,
+          "ties": 1,
+          "min": -15,
+          "max": 53,
+          "net01": 10.5035
+        },
+        "ttl-ipw": {
+          "delta": -72.0125,
+          "wins": 0,
+          "ties": 0,
+          "min": -101.5,
+          "max": -37,
+          "net01": -56.8605
+        },
+        "arrival-ipw": {
+          "delta": 0,
+          "wins": 0,
+          "ties": 40,
+          "min": 0,
+          "max": 0,
+          "net01": 0
+        },
+        "adaptive-ipw": {
+          "delta": -19.8375,
+          "wins": 4,
+          "ties": 0,
+          "min": -43.5,
+          "max": 13.5,
+          "net01": -13.2055
+        },
+        "adaptive-local": {
+          "delta": 52.175,
+          "wins": 40,
+          "ties": 0,
+          "min": 14.5,
+          "max": 90,
+          "net01": 28.295
+        },
+        "adaptive-ttl": {
+          "delta": 52.175,
+          "wins": 40,
+          "ties": 0,
+          "min": 14.5,
+          "max": 90,
+          "net01": 43.655
+        },
+        "adaptive-random": {
+          "delta": 74.475,
+          "wins": 40,
+          "ties": 0,
+          "min": 17,
+          "max": 131,
+          "net01": 71.075
+        },
+        "adaptive-pooled": {
+          "delta": 80.5,
+          "wins": 40,
+          "ties": 0,
+          "min": 32.5,
+          "max": 146.5,
+          "net01": 56.62
+        },
+        "ipw-pooled": {
+          "delta": 100.3375,
+          "wins": 40,
+          "ties": 0,
+          "min": 55.5,
+          "max": 178.5,
+          "net01": 69.8255
+        },
+        "uniform-pooled": {
+          "delta": 87.9375,
+          "wins": 40,
+          "ties": 0,
+          "min": 45,
+          "max": 154.5,
+          "net01": 59.8095
+        },
+        "ttl-pooled": {
+          "delta": 28.325,
+          "wins": 38,
+          "ties": 1,
+          "min": -18.5,
+          "max": 82,
+          "net01": 12.965
+        },
+        "bounded-pooled": {
+          "delta": 83.65,
+          "wins": 40,
+          "ties": 0,
+          "min": 30.5,
+          "max": 138,
+          "net01": 59.322
+        }
+      }
+    },
+    "bank/fixed/jitter": {
+      "stats": {
+        "local": {
+          "correct": 881,
+          "noMatch": 7,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.430176,
+          "U": 0,
+          "net01": 0
+        },
+        "random": {
+          "correct": 938.275,
+          "noMatch": 3.1,
+          "gains": 216.425,
+          "losses": 159.15,
+          "remote": 2048,
+          "probes": 0,
+          "accuracy": 0.458142,
+          "U": -22.3,
+          "net01": -42.78
+        },
+        "pooled": {
+          "correct": 980.2,
+          "noMatch": 1,
+          "gains": 354.25,
+          "losses": 255.05,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.478613,
+          "U": -28.325,
+          "net01": -28.325
+        },
+        "biased": {
+          "correct": 1002.35,
+          "noMatch": 4.95,
+          "gains": 225.075,
+          "losses": 103.725,
+          "remote": 1781.6,
+          "probes": 1536,
+          "accuracy": 0.489429,
+          "U": 69.4875,
+          "net01": 36.3115
+        },
+        "bounded": {
+          "correct": 972.925,
+          "noMatch": 5.925,
+          "gains": 135.5,
+          "losses": 43.575,
+          "remote": 971.2,
+          "probes": 1536,
+          "accuracy": 0.475061,
+          "U": 70.1375,
+          "net01": 45.0655
+        },
+        "mix": {
+          "correct": 1009.15,
+          "noMatch": 5.05,
+          "gains": 220.6,
+          "losses": 92.45,
+          "remote": 1716,
+          "probes": 1536,
+          "accuracy": 0.492749,
+          "U": 81.925,
+          "net01": 49.405
+        },
+        "ipw": {
+          "correct": 1000.325,
+          "noMatch": 5.075,
+          "gains": 209.55,
+          "losses": 90.225,
+          "remote": 1627.2,
+          "probes": 1536,
+          "accuracy": 0.48844,
+          "U": 74.2125,
+          "net01": 42.5805
+        },
+        "uniform": {
+          "correct": 981.45,
+          "noMatch": 5.5,
+          "gains": 176.05,
+          "losses": 75.6,
+          "remote": 1365.6,
+          "probes": 1536,
+          "accuracy": 0.479224,
+          "U": 62.65,
+          "net01": 33.634
+        },
+        "arrival": {
+          "correct": 999.9,
+          "noMatch": 5.15,
+          "gains": 208.6,
+          "losses": 89.7,
+          "remote": 1616.8,
+          "probes": 1536,
+          "accuracy": 0.488232,
+          "U": 74.05,
+          "net01": 42.522
+        },
+        "ttl": {
+          "correct": 953.95,
+          "noMatch": 5.175,
+          "gains": 144.925,
+          "losses": 71.975,
+          "remote": 1176,
+          "probes": 1536,
+          "accuracy": 0.465796,
+          "U": 36.9625,
+          "net01": 9.8425
+        },
+        "prefix": {
+          "correct": 1019.35,
+          "noMatch": 5.175,
+          "gains": 231.2,
+          "losses": 92.85,
+          "remote": 1704,
+          "probes": 1536,
+          "accuracy": 0.497729,
+          "U": 91.925,
+          "net01": 59.525
+        },
+        "adaptive": {
+          "correct": 960.725,
+          "noMatch": 6.3,
+          "gains": 143.225,
+          "losses": 63.5,
+          "remote": 1096.8,
+          "probes": 1536,
+          "accuracy": 0.469104,
+          "U": 47.975,
+          "net01": 21.647
+        }
+      },
+      "contrasts": {
+        "ipw-biased": {
+          "delta": 4.725,
+          "wins": 19,
+          "ties": 1,
+          "min": -53,
+          "max": 55.5,
+          "net01": 6.269
+        },
+        "ipw-mix": {
+          "delta": -7.7125,
+          "wins": 12,
+          "ties": 0,
+          "min": -50.5,
+          "max": 33.5,
+          "net01": -6.8245
+        },
+        "mix-biased": {
+          "delta": 12.4375,
+          "wins": 24,
+          "ties": 0,
+          "min": -30,
+          "max": 57,
+          "net01": 13.0935
+        },
+        "ipw-uniform": {
+          "delta": 11.5625,
+          "wins": 30,
+          "ties": 0,
+          "min": -57,
+          "max": 63,
+          "net01": 8.9465
+        },
+        "ipw-bounded": {
+          "delta": 4.075,
+          "wins": 21,
+          "ties": 1,
+          "min": -53.5,
+          "max": 77,
+          "net01": -2.485
+        },
+        "ttl-ipw": {
+          "delta": -37.25,
+          "wins": 0,
+          "ties": 0,
+          "min": -66.5,
+          "max": -11.5,
+          "net01": -32.738
+        },
+        "arrival-ipw": {
+          "delta": -0.1625,
+          "wins": 23,
+          "ties": 0,
+          "min": -38,
+          "max": 38.5,
+          "net01": -0.0585
+        },
+        "adaptive-ipw": {
+          "delta": -26.2375,
+          "wins": 3,
+          "ties": 0,
+          "min": -71,
+          "max": 17.5,
+          "net01": -20.9335
+        },
+        "adaptive-local": {
+          "delta": 47.975,
+          "wins": 39,
+          "ties": 0,
+          "min": -8,
+          "max": 91,
+          "net01": 21.647
+        },
+        "adaptive-ttl": {
+          "delta": 11.0125,
+          "wins": 28,
+          "ties": 0,
+          "min": -26,
+          "max": 55.5,
+          "net01": 11.8045
+        },
+        "adaptive-random": {
+          "delta": 70.275,
+          "wins": 39,
+          "ties": 0,
+          "min": -2,
+          "max": 137.5,
+          "net01": 64.427
+        },
+        "adaptive-pooled": {
+          "delta": 76.3,
+          "wins": 40,
+          "ties": 0,
+          "min": 29.5,
+          "max": 141,
+          "net01": 49.972
+        },
+        "ipw-pooled": {
+          "delta": 102.5375,
+          "wins": 40,
+          "ties": 0,
+          "min": 56.5,
+          "max": 172.5,
+          "net01": 70.9055
+        },
+        "uniform-pooled": {
+          "delta": 90.975,
+          "wins": 40,
+          "ties": 0,
+          "min": 48,
+          "max": 161.5,
+          "net01": 61.959
+        },
+        "ttl-pooled": {
+          "delta": 65.2875,
+          "wins": 40,
+          "ties": 0,
+          "min": 28.5,
+          "max": 107.5,
+          "net01": 38.1675
+        },
+        "bounded-pooled": {
+          "delta": 98.4625,
+          "wins": 40,
+          "ties": 0,
+          "min": 24,
+          "max": 144.5,
+          "net01": 73.3905
+        }
+      }
+    },
+    "bank/rotate/1": {
+      "stats": {
+        "local": {
+          "correct": 881,
+          "noMatch": 7,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.430176,
+          "U": 0,
+          "net01": 0
+        },
+        "random": {
+          "correct": 940.125,
+          "noMatch": 3.1,
+          "gains": 216.85,
+          "losses": 157.725,
+          "remote": 2048,
+          "probes": 0,
+          "accuracy": 0.459045,
+          "U": -19.7375,
+          "net01": -40.2175
+        },
+        "pooled": {
+          "correct": 991.925,
+          "noMatch": 1,
+          "gains": 355.8,
+          "losses": 244.875,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.484338,
+          "U": -11.5125,
+          "net01": -11.5125
+        },
+        "biased": {
+          "correct": 955.575,
+          "noMatch": 4.2,
+          "gains": 212.075,
+          "losses": 137.5,
+          "remote": 1863.2,
+          "probes": 1536,
+          "accuracy": 0.466589,
+          "U": 5.825,
+          "net01": -28.167
+        },
+        "bounded": {
+          "correct": 947.85,
+          "noMatch": 5,
+          "gains": 114.45,
+          "losses": 47.6,
+          "remote": 844,
+          "probes": 1536,
+          "accuracy": 0.462817,
+          "U": 43.05,
+          "net01": 19.25
+        },
+        "mix": {
+          "correct": 964.65,
+          "noMatch": 4.25,
+          "gains": 207.15,
+          "losses": 123.5,
+          "remote": 1771.2,
+          "probes": 1536,
+          "accuracy": 0.471021,
+          "U": 21.9,
+          "net01": -11.172
+        },
+        "ipw": {
+          "correct": 957.425,
+          "noMatch": 4.3,
+          "gains": 191.5,
+          "losses": 115.075,
+          "remote": 1656.8,
+          "probes": 1536,
+          "accuracy": 0.467493,
+          "U": 18.8875,
+          "net01": -13.0405
+        },
+        "uniform": {
+          "correct": 950,
+          "noMatch": 4.75,
+          "gains": 160.25,
+          "losses": 91.25,
+          "remote": 1344,
+          "probes": 1536,
+          "accuracy": 0.463867,
+          "U": 23.375,
+          "net01": -5.425
+        },
+        "arrival": {
+          "correct": 957.425,
+          "noMatch": 4.3,
+          "gains": 191.5,
+          "losses": 115.075,
+          "remote": 1656.8,
+          "probes": 1536,
+          "accuracy": 0.467493,
+          "U": 18.8875,
+          "net01": -13.0405
+        },
+        "ttl": {
+          "correct": 957.425,
+          "noMatch": 4.3,
+          "gains": 191.5,
+          "losses": 115.075,
+          "remote": 1656.8,
+          "probes": 1536,
+          "accuracy": 0.467493,
+          "U": 18.8875,
+          "net01": -13.0405
+        },
+        "prefix": {
+          "correct": 934.325,
+          "noMatch": 4.575,
+          "gains": 176.575,
+          "losses": 123.25,
+          "remote": 1597.6,
+          "probes": 1536,
+          "accuracy": 0.456213,
+          "U": -8.3,
+          "net01": -39.636
+        },
+        "adaptive": {
+          "correct": 919.375,
+          "noMatch": 5.6,
+          "gains": 115.375,
+          "losses": 77,
+          "remote": 1032,
+          "probes": 1536,
+          "accuracy": 0.448914,
+          "U": -0.125,
+          "net01": -25.805
+        }
+      },
+      "contrasts": {
+        "ipw-biased": {
+          "delta": 13.0625,
+          "wins": 29,
+          "ties": 1,
+          "min": -26.5,
+          "max": 59,
+          "net01": 15.1265
+        },
+        "ipw-mix": {
+          "delta": -3.0125,
+          "wins": 16,
+          "ties": 1,
+          "min": -41,
+          "max": 25.5,
+          "net01": -1.8685
+        },
+        "mix-biased": {
+          "delta": 16.075,
+          "wins": 33,
+          "ties": 2,
+          "min": -14,
+          "max": 49,
+          "net01": 16.995
+        },
+        "ipw-uniform": {
+          "delta": -4.4875,
+          "wins": 19,
+          "ties": 0,
+          "min": -62.5,
+          "max": 34.5,
+          "net01": -7.6155
+        },
+        "ipw-bounded": {
+          "delta": -24.1625,
+          "wins": 6,
+          "ties": 0,
+          "min": -77,
+          "max": 26.5,
+          "net01": -32.2905
+        },
+        "ttl-ipw": {
+          "delta": 0,
+          "wins": 0,
+          "ties": 40,
+          "min": 0,
+          "max": 0,
+          "net01": 0
+        },
+        "arrival-ipw": {
+          "delta": 0,
+          "wins": 0,
+          "ties": 40,
+          "min": 0,
+          "max": 0,
+          "net01": 0
+        },
+        "adaptive-ipw": {
+          "delta": -19.0125,
+          "wins": 5,
+          "ties": 1,
+          "min": -61.5,
+          "max": 13.5,
+          "net01": -12.7645
+        },
+        "adaptive-local": {
+          "delta": -0.125,
+          "wins": 22,
+          "ties": 2,
+          "min": -41,
+          "max": 39,
+          "net01": -25.805
+        },
+        "adaptive-ttl": {
+          "delta": -19.0125,
+          "wins": 5,
+          "ties": 1,
+          "min": -61.5,
+          "max": 13.5,
+          "net01": -12.7645
+        },
+        "adaptive-random": {
+          "delta": 19.6125,
+          "wins": 31,
+          "ties": 1,
+          "min": -37.5,
+          "max": 77,
+          "net01": 14.4125
+        },
+        "adaptive-pooled": {
+          "delta": 11.3875,
+          "wins": 27,
+          "ties": 0,
+          "min": -41,
+          "max": 67,
+          "net01": -14.2925
+        },
+        "ipw-pooled": {
+          "delta": 30.4,
+          "wins": 37,
+          "ties": 0,
+          "min": -17.5,
+          "max": 87,
+          "net01": -1.528
+        },
+        "uniform-pooled": {
+          "delta": 34.8875,
+          "wins": 39,
+          "ties": 0,
+          "min": -9,
+          "max": 107.5,
+          "net01": 6.0875
+        },
+        "ttl-pooled": {
+          "delta": 30.4,
+          "wins": 37,
+          "ties": 0,
+          "min": -17.5,
+          "max": 87,
+          "net01": -1.528
+        },
+        "bounded-pooled": {
+          "delta": 54.5625,
+          "wins": 40,
+          "ties": 0,
+          "min": 12.5,
+          "max": 99.5,
+          "net01": 30.7625
+        }
+      }
+    },
+    "bank/rotate/3": {
+      "stats": {
+        "local": {
+          "correct": 881,
+          "noMatch": 7,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.430176,
+          "U": 0,
+          "net01": 0
+        },
+        "random": {
+          "correct": 940.125,
+          "noMatch": 3.1,
+          "gains": 216.85,
+          "losses": 157.725,
+          "remote": 2048,
+          "probes": 0,
+          "accuracy": 0.459045,
+          "U": -19.7375,
+          "net01": -40.2175
+        },
+        "pooled": {
+          "correct": 991.925,
+          "noMatch": 1,
+          "gains": 355.8,
+          "losses": 244.875,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.484338,
+          "U": -11.5125,
+          "net01": -11.5125
+        },
+        "biased": {
+          "correct": 921.55,
+          "noMatch": 6.2,
+          "gains": 168.9,
+          "losses": 128.35,
+          "remote": 1607.2,
+          "probes": 1536,
+          "accuracy": 0.449976,
+          "U": -23.625,
+          "net01": -55.057
+        },
+        "bounded": {
+          "correct": 899.375,
+          "noMatch": 7,
+          "gains": 69.4,
+          "losses": 51.025,
+          "remote": 678.4,
+          "probes": 1536,
+          "accuracy": 0.439148,
+          "U": -7.1375,
+          "net01": -29.2815
+        },
+        "mix": {
+          "correct": 922.05,
+          "noMatch": 6.25,
+          "gains": 163.475,
+          "losses": 122.425,
+          "remote": 1541.6,
+          "probes": 1536,
+          "accuracy": 0.45022,
+          "U": -20.1625,
+          "net01": -50.9385
+        },
+        "ipw": {
+          "correct": 921.175,
+          "noMatch": 6.3,
+          "gains": 154.45,
+          "losses": 114.275,
+          "remote": 1449.6,
+          "probes": 1536,
+          "accuracy": 0.449792,
+          "U": -16.9625,
+          "net01": -46.8185
+        },
+        "uniform": {
+          "correct": 911.525,
+          "noMatch": 6.7,
+          "gains": 121.475,
+          "losses": 90.95,
+          "remote": 1162.4,
+          "probes": 1536,
+          "accuracy": 0.445081,
+          "U": -14.95,
+          "net01": -41.934
+        },
+        "arrival": {
+          "correct": 921.175,
+          "noMatch": 6.3,
+          "gains": 154.45,
+          "losses": 114.275,
+          "remote": 1449.6,
+          "probes": 1536,
+          "accuracy": 0.449792,
+          "U": -16.9625,
+          "net01": -46.8185
+        },
+        "ttl": {
+          "correct": 881,
+          "noMatch": 7,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.430176,
+          "U": 0,
+          "net01": -15.36
+        },
+        "prefix": {
+          "correct": 903.375,
+          "noMatch": 6.3,
+          "gains": 149.6,
+          "losses": 127.225,
+          "remote": 1419.2,
+          "probes": 1536,
+          "accuracy": 0.441101,
+          "U": -41.2375,
+          "net01": -70.7895
+        },
+        "adaptive": {
+          "correct": 890.475,
+          "noMatch": 7,
+          "gains": 68.15,
+          "losses": 58.675,
+          "remote": 691.2,
+          "probes": 1536,
+          "accuracy": 0.434802,
+          "U": -19.8625,
+          "net01": -42.1345
+        }
+      },
+      "contrasts": {
+        "ipw-biased": {
+          "delta": 6.6625,
+          "wins": 25,
+          "ties": 0,
+          "min": -38,
+          "max": 45.5,
+          "net01": 8.2385
+        },
+        "ipw-mix": {
+          "delta": 3.2,
+          "wins": 21,
+          "ties": 1,
+          "min": -20,
+          "max": 30.5,
+          "net01": 4.12
+        },
+        "mix-biased": {
+          "delta": 3.4625,
+          "wins": 22,
+          "ties": 1,
+          "min": -26,
+          "max": 27.5,
+          "net01": 4.1185
+        },
+        "ipw-uniform": {
+          "delta": -2.0125,
+          "wins": 19,
+          "ties": 1,
+          "min": -35,
+          "max": 39,
+          "net01": -4.8845
+        },
+        "ipw-bounded": {
+          "delta": -9.825,
+          "wins": 16,
+          "ties": 1,
+          "min": -59,
+          "max": 44,
+          "net01": -17.537
+        },
+        "ttl-ipw": {
+          "delta": 16.9625,
+          "wins": 33,
+          "ties": 0,
+          "min": -26.5,
+          "max": 52,
+          "net01": 31.4585
+        },
+        "arrival-ipw": {
+          "delta": 0,
+          "wins": 0,
+          "ties": 40,
+          "min": 0,
+          "max": 0,
+          "net01": 0
+        },
+        "adaptive-ipw": {
+          "delta": -2.9,
+          "wins": 18,
+          "ties": 0,
+          "min": -36.5,
+          "max": 43.5,
+          "net01": 4.684
+        },
+        "adaptive-local": {
+          "delta": -19.8625,
+          "wins": 5,
+          "ties": 0,
+          "min": -71,
+          "max": 18.5,
+          "net01": -42.1345
+        },
+        "adaptive-ttl": {
+          "delta": -19.8625,
+          "wins": 5,
+          "ties": 0,
+          "min": -71,
+          "max": 18.5,
+          "net01": -26.7745
+        },
+        "adaptive-random": {
+          "delta": -0.125,
+          "wins": 19,
+          "ties": 0,
+          "min": -72,
+          "max": 43.5,
+          "net01": -1.917
+        },
+        "adaptive-pooled": {
+          "delta": -8.35,
+          "wins": 16,
+          "ties": 0,
+          "min": -60.5,
+          "max": 29,
+          "net01": -30.622
+        },
+        "ipw-pooled": {
+          "delta": -5.45,
+          "wins": 15,
+          "ties": 0,
+          "min": -41,
+          "max": 39.5,
+          "net01": -35.306
+        },
+        "uniform-pooled": {
+          "delta": -3.4375,
+          "wins": 17,
+          "ties": 2,
+          "min": -49.5,
+          "max": 33.5,
+          "net01": -30.4215
+        },
+        "ttl-pooled": {
+          "delta": 11.5125,
+          "wins": 30,
+          "ties": 1,
+          "min": -16.5,
+          "max": 49,
+          "net01": -3.8475
+        },
+        "bounded-pooled": {
+          "delta": 4.375,
+          "wins": 23,
+          "ties": 2,
+          "min": -37,
+          "max": 60.5,
+          "net01": -17.769
+        }
+      }
+    },
+    "bank/rotate/jitter": {
+      "stats": {
+        "local": {
+          "correct": 881,
+          "noMatch": 7,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.430176,
+          "U": 0,
+          "net01": 0
+        },
+        "random": {
+          "correct": 940.125,
+          "noMatch": 3.1,
+          "gains": 216.85,
+          "losses": 157.725,
+          "remote": 2048,
+          "probes": 0,
+          "accuracy": 0.459045,
+          "U": -19.7375,
+          "net01": -40.2175
+        },
+        "pooled": {
+          "correct": 991.925,
+          "noMatch": 1,
+          "gains": 355.8,
+          "losses": 244.875,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.484338,
+          "U": -11.5125,
+          "net01": -11.5125
+        },
+        "biased": {
+          "correct": 932.325,
+          "noMatch": 4.95,
+          "gains": 187,
+          "losses": 135.675,
+          "remote": 1756,
+          "probes": 1536,
+          "accuracy": 0.455237,
+          "U": -16.5125,
+          "net01": -49.4325
+        },
+        "bounded": {
+          "correct": 928.7,
+          "noMatch": 5.925,
+          "gains": 97.075,
+          "losses": 49.375,
+          "remote": 813.6,
+          "probes": 1536,
+          "accuracy": 0.453467,
+          "U": 23.0125,
+          "net01": -0.4835
+        },
+        "mix": {
+          "correct": 940.75,
+          "noMatch": 5.05,
+          "gains": 183.775,
+          "losses": 124.025,
+          "remote": 1674.4,
+          "probes": 1536,
+          "accuracy": 0.459351,
+          "U": -2.2625,
+          "net01": -34.3665
+        },
+        "ipw": {
+          "correct": 938.75,
+          "noMatch": 5.075,
+          "gains": 171.725,
+          "losses": 113.975,
+          "remote": 1568,
+          "probes": 1536,
+          "accuracy": 0.458374,
+          "U": 0.7625,
+          "net01": -30.2775
+        },
+        "uniform": {
+          "correct": 930.325,
+          "noMatch": 5.5,
+          "gains": 141.875,
+          "losses": 92.55,
+          "remote": 1282.4,
+          "probes": 1536,
+          "accuracy": 0.45426,
+          "U": 3.05,
+          "net01": -25.134
+        },
+        "arrival": {
+          "correct": 939.1,
+          "noMatch": 5.15,
+          "gains": 173.45,
+          "losses": 115.35,
+          "remote": 1579.2,
+          "probes": 1536,
+          "accuracy": 0.458545,
+          "U": 0.425,
+          "net01": -30.727
+        },
+        "ttl": {
+          "correct": 930.6,
+          "noMatch": 5.175,
+          "gains": 128.225,
+          "losses": 78.625,
+          "remote": 1107.2,
+          "probes": 1536,
+          "accuracy": 0.454395,
+          "U": 10.2875,
+          "net01": -16.1445
+        },
+        "prefix": {
+          "correct": 917.45,
+          "noMatch": 5.175,
+          "gains": 164.4,
+          "losses": 127.95,
+          "remote": 1536,
+          "probes": 1536,
+          "accuracy": 0.447974,
+          "U": -27.525,
+          "net01": -58.245
+        },
+        "adaptive": {
+          "correct": 902.575,
+          "noMatch": 6.3,
+          "gains": 91.35,
+          "losses": 69.775,
+          "remote": 857.6,
+          "probes": 1536,
+          "accuracy": 0.44071,
+          "U": -13.3125,
+          "net01": -37.2485
+        }
+      },
+      "contrasts": {
+        "ipw-biased": {
+          "delta": 17.275,
+          "wins": 29,
+          "ties": 0,
+          "min": -30,
+          "max": 68,
+          "net01": 19.155
+        },
+        "ipw-mix": {
+          "delta": 3.025,
+          "wins": 22,
+          "ties": 0,
+          "min": -38.5,
+          "max": 36.5,
+          "net01": 4.089
+        },
+        "mix-biased": {
+          "delta": 14.25,
+          "wins": 30,
+          "ties": 0,
+          "min": -20.5,
+          "max": 44,
+          "net01": 15.066
+        },
+        "ipw-uniform": {
+          "delta": -2.2875,
+          "wins": 14,
+          "ties": 0,
+          "min": -42,
+          "max": 50,
+          "net01": -5.1435
+        },
+        "ipw-bounded": {
+          "delta": -22.25,
+          "wins": 8,
+          "ties": 0,
+          "min": -94,
+          "max": 20.5,
+          "net01": -29.794
+        },
+        "ttl-ipw": {
+          "delta": 9.525,
+          "wins": 26,
+          "ties": 0,
+          "min": -21,
+          "max": 56.5,
+          "net01": 14.133
+        },
+        "arrival-ipw": {
+          "delta": -0.3375,
+          "wins": 22,
+          "ties": 0,
+          "min": -32,
+          "max": 25.5,
+          "net01": -0.4495
+        },
+        "adaptive-ipw": {
+          "delta": -14.075,
+          "wins": 11,
+          "ties": 0,
+          "min": -81.5,
+          "max": 33.5,
+          "net01": -6.971
+        },
+        "adaptive-local": {
+          "delta": -13.3125,
+          "wins": 13,
+          "ties": 0,
+          "min": -93.5,
+          "max": 41,
+          "net01": -37.2485
+        },
+        "adaptive-ttl": {
+          "delta": -23.6,
+          "wins": 7,
+          "ties": 1,
+          "min": -74,
+          "max": 12,
+          "net01": -21.104
+        },
+        "adaptive-random": {
+          "delta": 6.425,
+          "wins": 22,
+          "ties": 0,
+          "min": -71,
+          "max": 73.5,
+          "net01": 2.969
+        },
+        "adaptive-pooled": {
+          "delta": -1.8,
+          "wins": 20,
+          "ties": 0,
+          "min": -56.5,
+          "max": 53,
+          "net01": -25.736
+        },
+        "ipw-pooled": {
+          "delta": 12.275,
+          "wins": 30,
+          "ties": 0,
+          "min": -45.5,
+          "max": 65.5,
+          "net01": -18.765
+        },
+        "uniform-pooled": {
+          "delta": 14.5625,
+          "wins": 27,
+          "ties": 0,
+          "min": -36.5,
+          "max": 76.5,
+          "net01": -13.6215
+        },
+        "ttl-pooled": {
+          "delta": 21.8,
+          "wins": 36,
+          "ties": 0,
+          "min": -14.5,
+          "max": 60.5,
+          "net01": -4.632
+        },
+        "bounded-pooled": {
+          "delta": 34.525,
+          "wins": 38,
+          "ties": 0,
+          "min": -3,
+          "max": 74.5,
+          "net01": 11.029
+        }
+      }
+    },
+    "letter/clean/1": {
+      "stats": {
+        "local": {
+          "correct": 2356,
+          "noMatch": 0,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.589,
+          "U": 0,
+          "net01": 0
+        },
+        "random": {
+          "correct": 2787.7,
+          "noMatch": 0,
+          "gains": 569.45,
+          "losses": 137.75,
+          "remote": 4000,
+          "probes": 0,
+          "accuracy": 0.696925,
+          "U": 362.825,
+          "net01": 322.825
+        },
+        "pooled": {
+          "correct": 3158,
+          "noMatch": 0,
+          "gains": 948,
+          "losses": 146,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.7895,
+          "U": 729,
+          "net01": 729
+        },
+        "biased": {
+          "correct": 2737.6,
+          "noMatch": 0,
+          "gains": 503.8,
+          "losses": 122.2,
+          "remote": 3624,
+          "probes": 1536,
+          "accuracy": 0.6844,
+          "U": 320.5,
+          "net01": 268.9
+        },
+        "bounded": {
+          "correct": 2673.475,
+          "noMatch": 0,
+          "gains": 411.75,
+          "losses": 94.275,
+          "remote": 2920.05,
+          "probes": 1536,
+          "accuracy": 0.668369,
+          "U": 270.3375,
+          "net01": 225.777
+        },
+        "mix": {
+          "correct": 2729.825,
+          "noMatch": 0,
+          "gains": 487.95,
+          "losses": 114.125,
+          "remote": 3544.95,
+          "probes": 1536,
+          "accuracy": 0.682456,
+          "U": 316.7625,
+          "net01": 265.953
+        },
+        "ipw": {
+          "correct": 2717.3,
+          "noMatch": 0,
+          "gains": 471.8,
+          "losses": 110.5,
+          "remote": 3428.6,
+          "probes": 1536,
+          "accuracy": 0.679325,
+          "U": 306.05,
+          "net01": 256.404
+        },
+        "uniform": {
+          "correct": 2682.225,
+          "noMatch": 0,
+          "gains": 426.85,
+          "losses": 100.625,
+          "remote": 3088.925,
+          "probes": 1536,
+          "accuracy": 0.670556,
+          "U": 275.9125,
+          "net01": 229.66325
+        },
+        "arrival": {
+          "correct": 2717.3,
+          "noMatch": 0,
+          "gains": 471.8,
+          "losses": 110.5,
+          "remote": 3428.6,
+          "probes": 1536,
+          "accuracy": 0.679325,
+          "U": 306.05,
+          "net01": 256.404
+        },
+        "ttl": {
+          "correct": 2717.3,
+          "noMatch": 0,
+          "gains": 471.8,
+          "losses": 110.5,
+          "remote": 3428.6,
+          "probes": 1536,
+          "accuracy": 0.679325,
+          "U": 306.05,
+          "net01": 256.404
+        },
+        "prefix": {
+          "correct": 2727.4,
+          "noMatch": 0,
+          "gains": 489.025,
+          "losses": 117.625,
+          "remote": 3558.35,
+          "probes": 1536,
+          "accuracy": 0.68185,
+          "U": 312.5875,
+          "net01": 261.644
+        },
+        "adaptive": {
+          "correct": 2639.375,
+          "noMatch": 0,
+          "gains": 366.075,
+          "losses": 82.7,
+          "remote": 2675.375,
+          "probes": 1536,
+          "accuracy": 0.659844,
+          "U": 242.025,
+          "net01": 199.91125
+        }
+      },
+      "contrasts": {
+        "ipw-biased": {
+          "delta": -14.45,
+          "wins": 8,
+          "ties": 1,
+          "min": -42.5,
+          "max": 17.5,
+          "net01": -12.496
+        },
+        "ipw-mix": {
+          "delta": -10.7125,
+          "wins": 4,
+          "ties": 1,
+          "min": -30.5,
+          "max": 9.5,
+          "net01": -9.549
+        },
+        "mix-biased": {
+          "delta": -3.7375,
+          "wins": 13,
+          "ties": 0,
+          "min": -37.5,
+          "max": 21,
+          "net01": -2.947
+        },
+        "ipw-uniform": {
+          "delta": 30.1375,
+          "wins": 37,
+          "ties": 2,
+          "min": -10,
+          "max": 89,
+          "net01": 26.74075
+        },
+        "ipw-bounded": {
+          "delta": 35.7125,
+          "wins": 37,
+          "ties": 0,
+          "min": -9,
+          "max": 80.5,
+          "net01": 30.627
+        },
+        "ttl-ipw": {
+          "delta": 0,
+          "wins": 0,
+          "ties": 40,
+          "min": 0,
+          "max": 0,
+          "net01": 0
+        },
+        "arrival-ipw": {
+          "delta": 0,
+          "wins": 0,
+          "ties": 40,
+          "min": 0,
+          "max": 0,
+          "net01": 0
+        },
+        "adaptive-ipw": {
+          "delta": -64.025,
+          "wins": 0,
+          "ties": 0,
+          "min": -140,
+          "max": -27,
+          "net01": -56.49275
+        },
+        "adaptive-local": {
+          "delta": 242.025,
+          "wins": 40,
+          "ties": 0,
+          "min": 177.5,
+          "max": 286.5,
+          "net01": 199.91125
+        },
+        "adaptive-ttl": {
+          "delta": -64.025,
+          "wins": 0,
+          "ties": 0,
+          "min": -140,
+          "max": -27,
+          "net01": -56.49275
+        },
+        "adaptive-random": {
+          "delta": -120.8,
+          "wins": 0,
+          "ties": 0,
+          "min": -191.5,
+          "max": -58.5,
+          "net01": -122.91375
+        },
+        "adaptive-pooled": {
+          "delta": -486.975,
+          "wins": 0,
+          "ties": 0,
+          "min": -551.5,
+          "max": -442.5,
+          "net01": -529.08875
+        },
+        "ipw-pooled": {
+          "delta": -422.95,
+          "wins": 0,
+          "ties": 0,
+          "min": -455.5,
+          "max": -386.5,
+          "net01": -472.596
+        },
+        "uniform-pooled": {
+          "delta": -453.0875,
+          "wins": 0,
+          "ties": 0,
+          "min": -513.5,
+          "max": -419.5,
+          "net01": -499.33675
+        },
+        "ttl-pooled": {
+          "delta": -422.95,
+          "wins": 0,
+          "ties": 0,
+          "min": -455.5,
+          "max": -386.5,
+          "net01": -472.596
+        },
+        "bounded-pooled": {
+          "delta": -458.6625,
+          "wins": 0,
+          "ties": 0,
+          "min": -485,
+          "max": -426.5,
+          "net01": -503.223
+        }
+      }
+    },
+    "letter/clean/3": {
+      "stats": {
+        "local": {
+          "correct": 2356,
+          "noMatch": 0,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.589,
+          "U": 0,
+          "net01": 0
+        },
+        "random": {
+          "correct": 2787.7,
+          "noMatch": 0,
+          "gains": 569.45,
+          "losses": 137.75,
+          "remote": 4000,
+          "probes": 0,
+          "accuracy": 0.696925,
+          "U": 362.825,
+          "net01": 322.825
+        },
+        "pooled": {
+          "correct": 3158,
+          "noMatch": 0,
+          "gains": 948,
+          "losses": 146,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.7895,
+          "U": 729,
+          "net01": 729
+        },
+        "biased": {
+          "correct": 2690.1,
+          "noMatch": 0,
+          "gains": 432,
+          "losses": 97.9,
+          "remote": 3187,
+          "probes": 1536,
+          "accuracy": 0.672525,
+          "U": 285.15,
+          "net01": 237.92
+        },
+        "bounded": {
+          "correct": 2646.1,
+          "noMatch": 0,
+          "gains": 372.9,
+          "losses": 82.8,
+          "remote": 2669.05,
+          "probes": 1536,
+          "accuracy": 0.661525,
+          "U": 248.7,
+          "net01": 206.6495
+        },
+        "mix": {
+          "correct": 2692.925,
+          "noMatch": 0,
+          "gains": 433.125,
+          "losses": 96.2,
+          "remote": 3131.2,
+          "probes": 1536,
+          "accuracy": 0.673231,
+          "U": 288.825,
+          "net01": 242.153
+        },
+        "ipw": {
+          "correct": 2683.425,
+          "noMatch": 0,
+          "gains": 420.2,
+          "losses": 92.775,
+          "remote": 3033.55,
+          "probes": 1536,
+          "accuracy": 0.670856,
+          "U": 281.0375,
+          "net01": 235.342
+        },
+        "uniform": {
+          "correct": 2650.55,
+          "noMatch": 0,
+          "gains": 383.35,
+          "losses": 88.8,
+          "remote": 2793.375,
+          "probes": 1536,
+          "accuracy": 0.662637,
+          "U": 250.15,
+          "net01": 206.85625
+        },
+        "arrival": {
+          "correct": 2683.425,
+          "noMatch": 0,
+          "gains": 420.2,
+          "losses": 92.775,
+          "remote": 3033.55,
+          "probes": 1536,
+          "accuracy": 0.670856,
+          "U": 281.0375,
+          "net01": 235.342
+        },
+        "ttl": {
+          "correct": 2356,
+          "noMatch": 0,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.589,
+          "U": 0,
+          "net01": -15.36
+        },
+        "prefix": {
+          "correct": 2671.5,
+          "noMatch": 0,
+          "gains": 412.425,
+          "losses": 96.925,
+          "remote": 3061.45,
+          "probes": 1536,
+          "accuracy": 0.667875,
+          "U": 267.0375,
+          "net01": 221.063
+        },
+        "adaptive": {
+          "correct": 2549.675,
+          "noMatch": 0,
+          "gains": 249.875,
+          "losses": 56.2,
+          "remote": 1868.5,
+          "probes": 1536,
+          "accuracy": 0.637419,
+          "U": 165.575,
+          "net01": 131.53
+        }
+      },
+      "contrasts": {
+        "ipw-biased": {
+          "delta": -4.1125,
+          "wins": 17,
+          "ties": 0,
+          "min": -39.5,
+          "max": 25,
+          "net01": -2.578
+        },
+        "ipw-mix": {
+          "delta": -7.7875,
+          "wins": 14,
+          "ties": 4,
+          "min": -32.5,
+          "max": 18,
+          "net01": -6.811
+        },
+        "mix-biased": {
+          "delta": 3.675,
+          "wins": 25,
+          "ties": 3,
+          "min": -20,
+          "max": 21.5,
+          "net01": 4.233
+        },
+        "ipw-uniform": {
+          "delta": 30.8875,
+          "wins": 39,
+          "ties": 0,
+          "min": -16.5,
+          "max": 84.5,
+          "net01": 28.48575
+        },
+        "ipw-bounded": {
+          "delta": 32.3375,
+          "wins": 37,
+          "ties": 0,
+          "min": -7.5,
+          "max": 72.5,
+          "net01": 28.6925
+        },
+        "ttl-ipw": {
+          "delta": -281.0375,
+          "wins": 0,
+          "ties": 0,
+          "min": -307,
+          "max": -247,
+          "net01": -250.702
+        },
+        "arrival-ipw": {
+          "delta": 0,
+          "wins": 0,
+          "ties": 40,
+          "min": 0,
+          "max": 0,
+          "net01": 0
+        },
+        "adaptive-ipw": {
+          "delta": -115.4625,
+          "wins": 0,
+          "ties": 0,
+          "min": -170,
+          "max": -64.5,
+          "net01": -103.812
+        },
+        "adaptive-local": {
+          "delta": 165.575,
+          "wins": 40,
+          "ties": 0,
+          "min": 116,
+          "max": 203,
+          "net01": 131.53
+        },
+        "adaptive-ttl": {
+          "delta": 165.575,
+          "wins": 40,
+          "ties": 0,
+          "min": 116,
+          "max": 203,
+          "net01": 146.89
+        },
+        "adaptive-random": {
+          "delta": -197.25,
+          "wins": 0,
+          "ties": 0,
+          "min": -257.5,
+          "max": -157.5,
+          "net01": -191.295
+        },
+        "adaptive-pooled": {
+          "delta": -563.425,
+          "wins": 0,
+          "ties": 0,
+          "min": -613,
+          "max": -526,
+          "net01": -597.47
+        },
+        "ipw-pooled": {
+          "delta": -447.9625,
+          "wins": 0,
+          "ties": 0,
+          "min": -482,
+          "max": -422,
+          "net01": -493.658
+        },
+        "uniform-pooled": {
+          "delta": -478.85,
+          "wins": 0,
+          "ties": 0,
+          "min": -542,
+          "max": -445,
+          "net01": -522.14375
+        },
+        "ttl-pooled": {
+          "delta": -729,
+          "wins": 0,
+          "ties": 0,
+          "min": -729,
+          "max": -729,
+          "net01": -744.36
+        },
+        "bounded-pooled": {
+          "delta": -480.3,
+          "wins": 0,
+          "ties": 0,
+          "min": -505.5,
+          "max": -450.5,
+          "net01": -522.3505
+        }
+      }
+    },
+    "letter/clean/jitter": {
+      "stats": {
+        "local": {
+          "correct": 2356,
+          "noMatch": 0,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.589,
+          "U": 0,
+          "net01": 0
+        },
+        "random": {
+          "correct": 2787.7,
+          "noMatch": 0,
+          "gains": 569.45,
+          "losses": 137.75,
+          "remote": 4000,
+          "probes": 0,
+          "accuracy": 0.696925,
+          "U": 362.825,
+          "net01": 322.825
+        },
+        "pooled": {
+          "correct": 3158,
+          "noMatch": 0,
+          "gains": 948,
+          "losses": 146,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.7895,
+          "U": 729,
+          "net01": 729
+        },
+        "biased": {
+          "correct": 2726.975,
+          "noMatch": 0,
+          "gains": 486.375,
+          "losses": 115.4,
+          "remote": 3433.3,
+          "probes": 1536,
+          "accuracy": 0.681744,
+          "U": 313.275,
+          "net01": 263.582
+        },
+        "bounded": {
+          "correct": 2658.8,
+          "noMatch": 0,
+          "gains": 393.675,
+          "losses": 90.875,
+          "remote": 2786.4,
+          "probes": 1536,
+          "accuracy": 0.6647,
+          "U": 257.3625,
+          "net01": 214.1385
+        },
+        "mix": {
+          "correct": 2720.65,
+          "noMatch": 0,
+          "gains": 474.375,
+          "losses": 109.725,
+          "remote": 3366.65,
+          "probes": 1536,
+          "accuracy": 0.680163,
+          "U": 309.7875,
+          "net01": 260.761
+        },
+        "ipw": {
+          "correct": 2710.1,
+          "noMatch": 0,
+          "gains": 459.3,
+          "losses": 105.2,
+          "remote": 3254.95,
+          "probes": 1536,
+          "accuracy": 0.677525,
+          "U": 301.5,
+          "net01": 253.5905
+        },
+        "uniform": {
+          "correct": 2667.425,
+          "noMatch": 0,
+          "gains": 407.925,
+          "losses": 96.5,
+          "remote": 2922.975,
+          "probes": 1536,
+          "accuracy": 0.666856,
+          "U": 263.175,
+          "net01": 218.58525
+        },
+        "arrival": {
+          "correct": 2703.875,
+          "noMatch": 0,
+          "gains": 450.85,
+          "losses": 102.975,
+          "remote": 3178.575,
+          "probes": 1536,
+          "accuracy": 0.675969,
+          "U": 296.3875,
+          "net01": 249.24175
+        },
+        "ttl": {
+          "correct": 2606.075,
+          "noMatch": 0,
+          "gains": 328.625,
+          "losses": 78.55,
+          "remote": 2368.3,
+          "probes": 1536,
+          "accuracy": 0.651519,
+          "U": 210.8,
+          "net01": 171.757
+        },
+        "prefix": {
+          "correct": 2708.1,
+          "noMatch": 0,
+          "gains": 461.8,
+          "losses": 109.7,
+          "remote": 3367.6,
+          "probes": 1536,
+          "accuracy": 0.677025,
+          "U": 297.25,
+          "net01": 248.214
+        },
+        "adaptive": {
+          "correct": 2592.475,
+          "noMatch": 0,
+          "gains": 303.675,
+          "losses": 67.2,
+          "remote": 2204.375,
+          "probes": 1536,
+          "accuracy": 0.648119,
+          "U": 202.875,
+          "net01": 165.47125
+        }
+      },
+      "contrasts": {
+        "ipw-biased": {
+          "delta": -11.775,
+          "wins": 11,
+          "ties": 1,
+          "min": -52,
+          "max": 27,
+          "net01": -9.9915
+        },
+        "ipw-mix": {
+          "delta": -8.2875,
+          "wins": 9,
+          "ties": 1,
+          "min": -44,
+          "max": 25.5,
+          "net01": -7.1705
+        },
+        "mix-biased": {
+          "delta": -3.4875,
+          "wins": 17,
+          "ties": 0,
+          "min": -37,
+          "max": 29.5,
+          "net01": -2.821
+        },
+        "ipw-uniform": {
+          "delta": 38.325,
+          "wins": 38,
+          "ties": 0,
+          "min": -5.5,
+          "max": 103,
+          "net01": 35.00525
+        },
+        "ipw-bounded": {
+          "delta": 44.1375,
+          "wins": 39,
+          "ties": 0,
+          "min": -4.5,
+          "max": 96,
+          "net01": 39.452
+        },
+        "ttl-ipw": {
+          "delta": -90.7,
+          "wins": 0,
+          "ties": 0,
+          "min": -167,
+          "max": -27,
+          "net01": -81.8335
+        },
+        "arrival-ipw": {
+          "delta": -5.1125,
+          "wins": 11,
+          "ties": 0,
+          "min": -45.5,
+          "max": 29.5,
+          "net01": -4.34875
+        },
+        "adaptive-ipw": {
+          "delta": -98.625,
+          "wins": 0,
+          "ties": 0,
+          "min": -149.5,
+          "max": -28,
+          "net01": -88.11925
+        },
+        "adaptive-local": {
+          "delta": 202.875,
+          "wins": 40,
+          "ties": 0,
+          "min": 155.5,
+          "max": 265.5,
+          "net01": 165.47125
+        },
+        "adaptive-ttl": {
+          "delta": -7.925,
+          "wins": 14,
+          "ties": 1,
+          "min": -73.5,
+          "max": 63,
+          "net01": -6.28575
+        },
+        "adaptive-random": {
+          "delta": -159.95,
+          "wins": 0,
+          "ties": 0,
+          "min": -218,
+          "max": -90,
+          "net01": -157.35375
+        },
+        "adaptive-pooled": {
+          "delta": -526.125,
+          "wins": 0,
+          "ties": 0,
+          "min": -573.5,
+          "max": -463.5,
+          "net01": -563.52875
+        },
+        "ipw-pooled": {
+          "delta": -427.5,
+          "wins": 0,
+          "ties": 0,
+          "min": -501.5,
+          "max": -358.5,
+          "net01": -475.4095
+        },
+        "uniform-pooled": {
+          "delta": -465.825,
+          "wins": 0,
+          "ties": 0,
+          "min": -519,
+          "max": -406,
+          "net01": -510.41475
+        },
+        "ttl-pooled": {
+          "delta": -518.2,
+          "wins": 0,
+          "ties": 0,
+          "min": -602.5,
+          "max": -453.5,
+          "net01": -557.243
+        },
+        "bounded-pooled": {
+          "delta": -471.6375,
+          "wins": 0,
+          "ties": 0,
+          "min": -518,
+          "max": -422,
+          "net01": -514.8615
+        }
+      }
+    },
+    "letter/fixed/1": {
+      "stats": {
+        "local": {
+          "correct": 2356,
+          "noMatch": 0,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.589,
+          "U": 0,
+          "net01": 0
+        },
+        "random": {
+          "correct": 2374.625,
+          "noMatch": 0,
+          "gains": 404.125,
+          "losses": 385.5,
+          "remote": 4000,
+          "probes": 0,
+          "accuracy": 0.593656,
+          "U": -174.125,
+          "net01": -214.125
+        },
+        "pooled": {
+          "correct": 2444.55,
+          "noMatch": 0,
+          "gains": 666.05,
+          "losses": 577.5,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.611138,
+          "U": -200.2,
+          "net01": -200.2
+        },
+        "biased": {
+          "correct": 2545.15,
+          "noMatch": 0,
+          "gains": 411.175,
+          "losses": 222.025,
+          "remote": 3507.775,
+          "probes": 1536,
+          "accuracy": 0.636288,
+          "U": 78.1375,
+          "net01": 27.69975
+        },
+        "bounded": {
+          "correct": 2607.95,
+          "noMatch": 0,
+          "gains": 351.2,
+          "losses": 99.25,
+          "remote": 2582.725,
+          "probes": 1536,
+          "accuracy": 0.651987,
+          "U": 202.325,
+          "net01": 161.13775
+        },
+        "mix": {
+          "correct": 2602.5,
+          "noMatch": 0,
+          "gains": 418.375,
+          "losses": 171.875,
+          "remote": 3354.325,
+          "probes": 1536,
+          "accuracy": 0.650625,
+          "U": 160.5625,
+          "net01": 111.65925
+        },
+        "ipw": {
+          "correct": 2577.175,
+          "noMatch": 0,
+          "gains": 386.175,
+          "losses": 165,
+          "remote": 3122.4,
+          "probes": 1536,
+          "accuracy": 0.644294,
+          "U": 138.675,
+          "net01": 92.091
+        },
+        "uniform": {
+          "correct": 2554.525,
+          "noMatch": 0,
+          "gains": 333.275,
+          "losses": 134.75,
+          "remote": 2646.55,
+          "probes": 1536,
+          "accuracy": 0.638631,
+          "U": 131.15,
+          "net01": 89.3245
+        },
+        "arrival": {
+          "correct": 2577.175,
+          "noMatch": 0,
+          "gains": 386.175,
+          "losses": 165,
+          "remote": 3122.4,
+          "probes": 1536,
+          "accuracy": 0.644294,
+          "U": 138.675,
+          "net01": 92.091
+        },
+        "ttl": {
+          "correct": 2577.175,
+          "noMatch": 0,
+          "gains": 386.175,
+          "losses": 165,
+          "remote": 3122.4,
+          "probes": 1536,
+          "accuracy": 0.644294,
+          "U": 138.675,
+          "net01": 92.091
+        },
+        "prefix": {
+          "correct": 2643.55,
+          "noMatch": 0,
+          "gains": 430.325,
+          "losses": 142.775,
+          "remote": 3299.525,
+          "probes": 1536,
+          "accuracy": 0.660888,
+          "U": 216.1625,
+          "net01": 167.80725
+        },
+        "adaptive": {
+          "correct": 2549.1,
+          "noMatch": 0,
+          "gains": 299.675,
+          "losses": 106.575,
+          "remote": 2363.525,
+          "probes": 1536,
+          "accuracy": 0.637275,
+          "U": 139.8125,
+          "net01": 100.81725
+        }
+      },
+      "contrasts": {
+        "ipw-biased": {
+          "delta": 60.5375,
+          "wins": 32,
+          "ties": 0,
+          "min": -72,
+          "max": 197,
+          "net01": 64.39125
+        },
+        "ipw-mix": {
+          "delta": -21.8875,
+          "wins": 10,
+          "ties": 0,
+          "min": -73.5,
+          "max": 44.5,
+          "net01": -19.56825
+        },
+        "mix-biased": {
+          "delta": 82.425,
+          "wins": 37,
+          "ties": 0,
+          "min": -26.5,
+          "max": 210.5,
+          "net01": 83.9595
+        },
+        "ipw-uniform": {
+          "delta": 7.525,
+          "wins": 26,
+          "ties": 0,
+          "min": -79.5,
+          "max": 157,
+          "net01": 2.7665
+        },
+        "ipw-bounded": {
+          "delta": -63.65,
+          "wins": 4,
+          "ties": 0,
+          "min": -190,
+          "max": 38.5,
+          "net01": -69.04675
+        },
+        "ttl-ipw": {
+          "delta": 0,
+          "wins": 0,
+          "ties": 40,
+          "min": 0,
+          "max": 0,
+          "net01": 0
+        },
+        "arrival-ipw": {
+          "delta": 0,
+          "wins": 0,
+          "ties": 40,
+          "min": 0,
+          "max": 0,
+          "net01": 0
+        },
+        "adaptive-ipw": {
+          "delta": 1.1375,
+          "wins": 18,
+          "ties": 0,
+          "min": -70.5,
+          "max": 77.5,
+          "net01": 8.72625
+        },
+        "adaptive-local": {
+          "delta": 139.8125,
+          "wins": 40,
+          "ties": 0,
+          "min": 46.5,
+          "max": 251,
+          "net01": 100.81725
+        },
+        "adaptive-ttl": {
+          "delta": 1.1375,
+          "wins": 18,
+          "ties": 0,
+          "min": -70.5,
+          "max": 77.5,
+          "net01": 8.72625
+        },
+        "adaptive-random": {
+          "delta": 313.9375,
+          "wins": 40,
+          "ties": 0,
+          "min": 210.5,
+          "max": 414.5,
+          "net01": 314.94225
+        },
+        "adaptive-pooled": {
+          "delta": 340.0125,
+          "wins": 40,
+          "ties": 0,
+          "min": 220,
+          "max": 431,
+          "net01": 301.01725
+        },
+        "ipw-pooled": {
+          "delta": 338.875,
+          "wins": 40,
+          "ties": 0,
+          "min": 222.5,
+          "max": 440,
+          "net01": 292.291
+        },
+        "uniform-pooled": {
+          "delta": 331.35,
+          "wins": 40,
+          "ties": 0,
+          "min": 233.5,
+          "max": 441.5,
+          "net01": 289.5245
+        },
+        "ttl-pooled": {
+          "delta": 338.875,
+          "wins": 40,
+          "ties": 0,
+          "min": 222.5,
+          "max": 440,
+          "net01": 292.291
+        },
+        "bounded-pooled": {
+          "delta": 402.525,
+          "wins": 40,
+          "ties": 0,
+          "min": 331,
+          "max": 491,
+          "net01": 361.33775
+        }
+      }
+    },
+    "letter/fixed/3": {
+      "stats": {
+        "local": {
+          "correct": 2356,
+          "noMatch": 0,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.589,
+          "U": 0,
+          "net01": 0
+        },
+        "random": {
+          "correct": 2374.625,
+          "noMatch": 0,
+          "gains": 404.125,
+          "losses": 385.5,
+          "remote": 4000,
+          "probes": 0,
+          "accuracy": 0.593656,
+          "U": -174.125,
+          "net01": -214.125
+        },
+        "pooled": {
+          "correct": 2444.55,
+          "noMatch": 0,
+          "gains": 666.05,
+          "losses": 577.5,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.611138,
+          "U": -200.2,
+          "net01": -200.2
+        },
+        "biased": {
+          "correct": 2524.425,
+          "noMatch": 0,
+          "gains": 364.2,
+          "losses": 195.775,
+          "remote": 3094.025,
+          "probes": 1536,
+          "accuracy": 0.631106,
+          "U": 70.5375,
+          "net01": 24.23725
+        },
+        "bounded": {
+          "correct": 2573.225,
+          "noMatch": 0,
+          "gains": 307.625,
+          "losses": 90.4,
+          "remote": 2361.175,
+          "probes": 1536,
+          "accuracy": 0.643306,
+          "U": 172.025,
+          "net01": 133.05325
+        },
+        "mix": {
+          "correct": 2563.475,
+          "noMatch": 0,
+          "gains": 369.9,
+          "losses": 162.425,
+          "remote": 3014.975,
+          "probes": 1536,
+          "accuracy": 0.640869,
+          "U": 126.2625,
+          "net01": 80.75275
+        },
+        "ipw": {
+          "correct": 2536.475,
+          "noMatch": 0,
+          "gains": 340.35,
+          "losses": 159.875,
+          "remote": 2812.75,
+          "probes": 1536,
+          "accuracy": 0.634119,
+          "U": 100.5375,
+          "net01": 57.05
+        },
+        "uniform": {
+          "correct": 2514.45,
+          "noMatch": 0,
+          "gains": 293,
+          "losses": 134.55,
+          "remote": 2410,
+          "probes": 1536,
+          "accuracy": 0.628613,
+          "U": 91.175,
+          "net01": 51.715
+        },
+        "arrival": {
+          "correct": 2536.475,
+          "noMatch": 0,
+          "gains": 340.35,
+          "losses": 159.875,
+          "remote": 2812.75,
+          "probes": 1536,
+          "accuracy": 0.634119,
+          "U": 100.5375,
+          "net01": 57.05
+        },
+        "ttl": {
+          "correct": 2356,
+          "noMatch": 0,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.589,
+          "U": 0,
+          "net01": -15.36
+        },
+        "prefix": {
+          "correct": 2583.825,
+          "noMatch": 0,
+          "gains": 359.35,
+          "losses": 131.525,
+          "remote": 2844.475,
+          "probes": 1536,
+          "accuracy": 0.645956,
+          "U": 162.0625,
+          "net01": 118.25775
+        },
+        "adaptive": {
+          "correct": 2475.9,
+          "noMatch": 0,
+          "gains": 198.25,
+          "losses": 78.35,
+          "remote": 1621.125,
+          "probes": 1536,
+          "accuracy": 0.618975,
+          "U": 80.725,
+          "net01": 49.15375
+        }
+      },
+      "contrasts": {
+        "ipw-biased": {
+          "delta": 30,
+          "wins": 25,
+          "ties": 0,
+          "min": -129.5,
+          "max": 211,
+          "net01": 32.81275
+        },
+        "ipw-mix": {
+          "delta": -25.725,
+          "wins": 8,
+          "ties": 0,
+          "min": -90,
+          "max": 45,
+          "net01": -23.70275
+        },
+        "mix-biased": {
+          "delta": 55.725,
+          "wins": 33,
+          "ties": 0,
+          "min": -58,
+          "max": 221,
+          "net01": 56.5155
+        },
+        "ipw-uniform": {
+          "delta": 9.3625,
+          "wins": 25,
+          "ties": 0,
+          "min": -112,
+          "max": 141,
+          "net01": 5.335
+        },
+        "ipw-bounded": {
+          "delta": -71.4875,
+          "wins": 2,
+          "ties": 0,
+          "min": -201,
+          "max": 23,
+          "net01": -76.00325
+        },
+        "ttl-ipw": {
+          "delta": -100.5375,
+          "wins": 1,
+          "ties": 1,
+          "min": -215.5,
+          "max": 36,
+          "net01": -72.41
+        },
+        "arrival-ipw": {
+          "delta": 0,
+          "wins": 0,
+          "ties": 40,
+          "min": 0,
+          "max": 0,
+          "net01": 0
+        },
+        "adaptive-ipw": {
+          "delta": -19.8125,
+          "wins": 12,
+          "ties": 0,
+          "min": -74,
+          "max": 75,
+          "net01": -7.89625
+        },
+        "adaptive-local": {
+          "delta": 80.725,
+          "wins": 40,
+          "ties": 0,
+          "min": 2,
+          "max": 158.5,
+          "net01": 49.15375
+        },
+        "adaptive-ttl": {
+          "delta": 80.725,
+          "wins": 40,
+          "ties": 0,
+          "min": 2,
+          "max": 158.5,
+          "net01": 64.51375
+        },
+        "adaptive-random": {
+          "delta": 254.85,
+          "wins": 40,
+          "ties": 0,
+          "min": 162,
+          "max": 335.5,
+          "net01": 263.27875
+        },
+        "adaptive-pooled": {
+          "delta": 280.925,
+          "wins": 40,
+          "ties": 0,
+          "min": 196,
+          "max": 390,
+          "net01": 249.35375
+        },
+        "ipw-pooled": {
+          "delta": 300.7375,
+          "wins": 40,
+          "ties": 0,
+          "min": 182.5,
+          "max": 424,
+          "net01": 257.25
+        },
+        "uniform-pooled": {
+          "delta": 291.375,
+          "wins": 40,
+          "ties": 0,
+          "min": 196.5,
+          "max": 405,
+          "net01": 251.915
+        },
+        "ttl-pooled": {
+          "delta": 200.2,
+          "wins": 40,
+          "ties": 0,
+          "min": 117,
+          "max": 284,
+          "net01": 184.84
+        },
+        "bounded-pooled": {
+          "delta": 372.225,
+          "wins": 40,
+          "ties": 0,
+          "min": 301,
+          "max": 457,
+          "net01": 333.25325
+        }
+      }
+    },
+    "letter/fixed/jitter": {
+      "stats": {
+        "local": {
+          "correct": 2356,
+          "noMatch": 0,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.589,
+          "U": 0,
+          "net01": 0
+        },
+        "random": {
+          "correct": 2374.625,
+          "noMatch": 0,
+          "gains": 404.125,
+          "losses": 385.5,
+          "remote": 4000,
+          "probes": 0,
+          "accuracy": 0.593656,
+          "U": -174.125,
+          "net01": -214.125
+        },
+        "pooled": {
+          "correct": 2444.55,
+          "noMatch": 0,
+          "gains": 666.05,
+          "losses": 577.5,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.611138,
+          "U": -200.2,
+          "net01": -200.2
+        },
+        "biased": {
+          "correct": 2527.075,
+          "noMatch": 0,
+          "gains": 390.5,
+          "losses": 219.425,
+          "remote": 3323.275,
+          "probes": 1536,
+          "accuracy": 0.631769,
+          "U": 61.3625,
+          "net01": 12.76975
+        },
+        "bounded": {
+          "correct": 2587.45,
+          "noMatch": 0,
+          "gains": 323.025,
+          "losses": 91.575,
+          "remote": 2410.5,
+          "probes": 1536,
+          "accuracy": 0.646862,
+          "U": 185.6625,
+          "net01": 146.1975
+        },
+        "mix": {
+          "correct": 2577.6,
+          "noMatch": 0,
+          "gains": 397.525,
+          "losses": 175.925,
+          "remote": 3207.025,
+          "probes": 1536,
+          "accuracy": 0.6444,
+          "U": 133.6375,
+          "net01": 86.20725
+        },
+        "ipw": {
+          "correct": 2554.8,
+          "noMatch": 0,
+          "gains": 366.375,
+          "losses": 167.575,
+          "remote": 2962.7,
+          "probes": 1536,
+          "accuracy": 0.6387,
+          "U": 115.0125,
+          "net01": 70.0255
+        },
+        "uniform": {
+          "correct": 2529.025,
+          "noMatch": 0,
+          "gains": 307.6,
+          "losses": 134.575,
+          "remote": 2468.225,
+          "probes": 1536,
+          "accuracy": 0.632256,
+          "U": 105.7375,
+          "net01": 65.69525
+        },
+        "arrival": {
+          "correct": 2546.875,
+          "noMatch": 0,
+          "gains": 361.375,
+          "losses": 170.5,
+          "remote": 2923.725,
+          "probes": 1536,
+          "accuracy": 0.636719,
+          "U": 105.625,
+          "net01": 61.02775
+        },
+        "ttl": {
+          "correct": 2481.275,
+          "noMatch": 0,
+          "gains": 257.8,
+          "losses": 132.525,
+          "remote": 2140.1,
+          "probes": 1536,
+          "accuracy": 0.620319,
+          "U": 59.0125,
+          "net01": 22.2515
+        },
+        "prefix": {
+          "correct": 2619.575,
+          "noMatch": 0,
+          "gains": 403.45,
+          "losses": 139.875,
+          "remote": 3119.625,
+          "probes": 1536,
+          "accuracy": 0.654894,
+          "U": 193.6375,
+          "net01": 147.08125
+        },
+        "adaptive": {
+          "correct": 2490.425,
+          "noMatch": 0,
+          "gains": 228.05,
+          "losses": 93.625,
+          "remote": 1851.475,
+          "probes": 1536,
+          "accuracy": 0.622606,
+          "U": 87.6125,
+          "net01": 53.73775
+        }
+      },
+      "contrasts": {
+        "ipw-biased": {
+          "delta": 53.65,
+          "wins": 31,
+          "ties": 0,
+          "min": -103.5,
+          "max": 228.5,
+          "net01": 57.25575
+        },
+        "ipw-mix": {
+          "delta": -18.625,
+          "wins": 10,
+          "ties": 0,
+          "min": -85,
+          "max": 48,
+          "net01": -16.18175
+        },
+        "mix-biased": {
+          "delta": 72.275,
+          "wins": 34,
+          "ties": 0,
+          "min": -60.5,
+          "max": 250,
+          "net01": 73.4375
+        },
+        "ipw-uniform": {
+          "delta": 9.275,
+          "wins": 23,
+          "ties": 0,
+          "min": -110.5,
+          "max": 109,
+          "net01": 4.33025
+        },
+        "ipw-bounded": {
+          "delta": -70.65,
+          "wins": 5,
+          "ties": 0,
+          "min": -211.5,
+          "max": 28,
+          "net01": -76.172
+        },
+        "ttl-ipw": {
+          "delta": -56,
+          "wins": 4,
+          "ties": 0,
+          "min": -198.5,
+          "max": 63,
+          "net01": -47.774
+        },
+        "arrival-ipw": {
+          "delta": -9.3875,
+          "wins": 12,
+          "ties": 0,
+          "min": -88.5,
+          "max": 74.5,
+          "net01": -8.99775
+        },
+        "adaptive-ipw": {
+          "delta": -27.4,
+          "wins": 14,
+          "ties": 0,
+          "min": -124.5,
+          "max": 72,
+          "net01": -16.28775
+        },
+        "adaptive-local": {
+          "delta": 87.6125,
+          "wins": 39,
+          "ties": 0,
+          "min": -24,
+          "max": 190,
+          "net01": 53.73775
+        },
+        "adaptive-ttl": {
+          "delta": 28.6,
+          "wins": 29,
+          "ties": 0,
+          "min": -66.5,
+          "max": 142,
+          "net01": 31.48625
+        },
+        "adaptive-random": {
+          "delta": 261.7375,
+          "wins": 40,
+          "ties": 0,
+          "min": 168.5,
+          "max": 347.5,
+          "net01": 267.86275
+        },
+        "adaptive-pooled": {
+          "delta": 287.8125,
+          "wins": 40,
+          "ties": 0,
+          "min": 185.5,
+          "max": 402,
+          "net01": 253.93775
+        },
+        "ipw-pooled": {
+          "delta": 315.2125,
+          "wins": 40,
+          "ties": 0,
+          "min": 163.5,
+          "max": 445.5,
+          "net01": 270.2255
+        },
+        "uniform-pooled": {
+          "delta": 305.9375,
+          "wins": 40,
+          "ties": 0,
+          "min": 190.5,
+          "max": 412,
+          "net01": 265.89525
+        },
+        "ttl-pooled": {
+          "delta": 259.2125,
+          "wins": 40,
+          "ties": 0,
+          "min": 136,
+          "max": 400,
+          "net01": 222.4515
+        },
+        "bounded-pooled": {
+          "delta": 385.8625,
+          "wins": 40,
+          "ties": 0,
+          "min": 295.5,
+          "max": 512,
+          "net01": 346.3975
+        }
+      }
+    },
+    "letter/rotate/1": {
+      "stats": {
+        "local": {
+          "correct": 2356,
+          "noMatch": 0,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.589,
+          "U": 0,
+          "net01": 0
+        },
+        "random": {
+          "correct": 2380.95,
+          "noMatch": 0,
+          "gains": 407.725,
+          "losses": 382.775,
+          "remote": 4000,
+          "probes": 0,
+          "accuracy": 0.595237,
+          "U": -166.4375,
+          "net01": -206.4375
+        },
+        "pooled": {
+          "correct": 2461.3,
+          "noMatch": 0,
+          "gains": 671.3,
+          "losses": 566,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.615325,
+          "U": -177.7,
+          "net01": -177.7
+        },
+        "biased": {
+          "correct": 2526.875,
+          "noMatch": 0,
+          "gains": 421.25,
+          "losses": 250.375,
+          "remote": 3568.225,
+          "probes": 1536,
+          "accuracy": 0.631719,
+          "U": 45.6875,
+          "net01": -5.35475
+        },
+        "bounded": {
+          "correct": 2539.725,
+          "noMatch": 0,
+          "gains": 301.75,
+          "losses": 118.025,
+          "remote": 2398.55,
+          "probes": 1536,
+          "accuracy": 0.634931,
+          "U": 124.7125,
+          "net01": 85.367
+        },
+        "mix": {
+          "correct": 2559,
+          "noMatch": 0,
+          "gains": 410.375,
+          "losses": 207.375,
+          "remote": 3391.05,
+          "probes": 1536,
+          "accuracy": 0.63975,
+          "U": 99.3125,
+          "net01": 50.042
+        },
+        "ipw": {
+          "correct": 2549,
+          "noMatch": 0,
+          "gains": 388.075,
+          "losses": 195.075,
+          "remote": 3201.45,
+          "probes": 1536,
+          "accuracy": 0.63725,
+          "U": 95.4625,
+          "net01": 48.088
+        },
+        "uniform": {
+          "correct": 2522.7,
+          "noMatch": 0,
+          "gains": 323.625,
+          "losses": 156.925,
+          "remote": 2672.25,
+          "probes": 1536,
+          "accuracy": 0.630675,
+          "U": 88.2375,
+          "net01": 46.155
+        },
+        "arrival": {
+          "correct": 2549,
+          "noMatch": 0,
+          "gains": 388.075,
+          "losses": 195.075,
+          "remote": 3201.45,
+          "probes": 1536,
+          "accuracy": 0.63725,
+          "U": 95.4625,
+          "net01": 48.088
+        },
+        "ttl": {
+          "correct": 2549,
+          "noMatch": 0,
+          "gains": 388.075,
+          "losses": 195.075,
+          "remote": 3201.45,
+          "probes": 1536,
+          "accuracy": 0.63725,
+          "U": 95.4625,
+          "net01": 48.088
+        },
+        "prefix": {
+          "correct": 2367.7,
+          "noMatch": 0,
+          "gains": 317.3,
+          "losses": 305.6,
+          "remote": 3071.725,
+          "probes": 1536,
+          "accuracy": 0.591925,
+          "U": -141.1,
+          "net01": -187.17725
+        },
+        "adaptive": {
+          "correct": 2429.9,
+          "noMatch": 0,
+          "gains": 223,
+          "losses": 149.1,
+          "remote": 1971.375,
+          "probes": 1536,
+          "accuracy": 0.607475,
+          "U": -0.65,
+          "net01": -35.72375
+        }
+      },
+      "contrasts": {
+        "ipw-biased": {
+          "delta": 49.775,
+          "wins": 33,
+          "ties": 0,
+          "min": -113.5,
+          "max": 199.5,
+          "net01": 53.44275
+        },
+        "ipw-mix": {
+          "delta": -3.85,
+          "wins": 17,
+          "ties": 0,
+          "min": -74,
+          "max": 53.5,
+          "net01": -1.954
+        },
+        "mix-biased": {
+          "delta": 53.625,
+          "wins": 36,
+          "ties": 0,
+          "min": -88,
+          "max": 184,
+          "net01": 55.39675
+        },
+        "ipw-uniform": {
+          "delta": 7.225,
+          "wins": 21,
+          "ties": 0,
+          "min": -94,
+          "max": 118.5,
+          "net01": 1.933
+        },
+        "ipw-bounded": {
+          "delta": -29.25,
+          "wins": 10,
+          "ties": 0,
+          "min": -103,
+          "max": 75.5,
+          "net01": -37.279
+        },
+        "ttl-ipw": {
+          "delta": 0,
+          "wins": 0,
+          "ties": 40,
+          "min": 0,
+          "max": 0,
+          "net01": 0
+        },
+        "arrival-ipw": {
+          "delta": 0,
+          "wins": 0,
+          "ties": 40,
+          "min": 0,
+          "max": 0,
+          "net01": 0
+        },
+        "adaptive-ipw": {
+          "delta": -96.1125,
+          "wins": 0,
+          "ties": 0,
+          "min": -238,
+          "max": -26.5,
+          "net01": -83.81175
+        },
+        "adaptive-local": {
+          "delta": -0.65,
+          "wins": 16,
+          "ties": 0,
+          "min": -109.5,
+          "max": 119.5,
+          "net01": -35.72375
+        },
+        "adaptive-ttl": {
+          "delta": -96.1125,
+          "wins": 0,
+          "ties": 0,
+          "min": -238,
+          "max": -26.5,
+          "net01": -83.81175
+        },
+        "adaptive-random": {
+          "delta": 165.7875,
+          "wins": 39,
+          "ties": 0,
+          "min": -12.5,
+          "max": 277,
+          "net01": 170.71375
+        },
+        "adaptive-pooled": {
+          "delta": 177.05,
+          "wins": 40,
+          "ties": 0,
+          "min": 69.5,
+          "max": 292.5,
+          "net01": 141.97625
+        },
+        "ipw-pooled": {
+          "delta": 273.1625,
+          "wins": 40,
+          "ties": 0,
+          "min": 179,
+          "max": 401.5,
+          "net01": 225.788
+        },
+        "uniform-pooled": {
+          "delta": 265.9375,
+          "wins": 40,
+          "ties": 0,
+          "min": 122,
+          "max": 363,
+          "net01": 223.855
+        },
+        "ttl-pooled": {
+          "delta": 273.1625,
+          "wins": 40,
+          "ties": 0,
+          "min": 179,
+          "max": 401.5,
+          "net01": 225.788
+        },
+        "bounded-pooled": {
+          "delta": 302.4125,
+          "wins": 40,
+          "ties": 0,
+          "min": 199.5,
+          "max": 393,
+          "net01": 263.067
+        }
+      }
+    },
+    "letter/rotate/3": {
+      "stats": {
+        "local": {
+          "correct": 2356,
+          "noMatch": 0,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.589,
+          "U": 0,
+          "net01": 0
+        },
+        "random": {
+          "correct": 2380.95,
+          "noMatch": 0,
+          "gains": 407.725,
+          "losses": 382.775,
+          "remote": 4000,
+          "probes": 0,
+          "accuracy": 0.595237,
+          "U": -166.4375,
+          "net01": -206.4375
+        },
+        "pooled": {
+          "correct": 2461.3,
+          "noMatch": 0,
+          "gains": 671.3,
+          "losses": 566,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.615325,
+          "U": -177.7,
+          "net01": -177.7
+        },
+        "biased": {
+          "correct": 2434.95,
+          "noMatch": 0,
+          "gains": 347.65,
+          "losses": 268.7,
+          "remote": 3131.225,
+          "probes": 1536,
+          "accuracy": 0.608738,
+          "U": -55.4,
+          "net01": -102.07225
+        },
+        "bounded": {
+          "correct": 2408.475,
+          "noMatch": 0,
+          "gains": 243.95,
+          "losses": 191.475,
+          "remote": 2146,
+          "probes": 1536,
+          "accuracy": 0.602119,
+          "U": -43.2625,
+          "net01": -80.0825
+        },
+        "mix": {
+          "correct": 2451.25,
+          "noMatch": 0,
+          "gains": 340.4,
+          "losses": 245.15,
+          "remote": 3000.55,
+          "probes": 1536,
+          "accuracy": 0.612813,
+          "U": -27.325,
+          "net01": -72.6905
+        },
+        "ipw": {
+          "correct": 2433.55,
+          "noMatch": 0,
+          "gains": 316.85,
+          "losses": 239.3,
+          "remote": 2835.85,
+          "probes": 1536,
+          "accuracy": 0.608388,
+          "U": -42.1,
+          "net01": -85.8185
+        },
+        "uniform": {
+          "correct": 2404.275,
+          "noMatch": 0,
+          "gains": 267.05,
+          "losses": 218.775,
+          "remote": 2415.775,
+          "probes": 1536,
+          "accuracy": 0.601069,
+          "U": -61.1125,
+          "net01": -100.63025
+        },
+        "arrival": {
+          "correct": 2433.55,
+          "noMatch": 0,
+          "gains": 316.85,
+          "losses": 239.3,
+          "remote": 2835.85,
+          "probes": 1536,
+          "accuracy": 0.608388,
+          "U": -42.1,
+          "net01": -85.8185
+        },
+        "ttl": {
+          "correct": 2356,
+          "noMatch": 0,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 1536,
+          "accuracy": 0.589,
+          "U": 0,
+          "net01": -15.36
+        },
+        "prefix": {
+          "correct": 2251.325,
+          "noMatch": 0,
+          "gains": 241.6,
+          "losses": 346.275,
+          "remote": 2772.475,
+          "probes": 1536,
+          "accuracy": 0.562831,
+          "U": -277.8125,
+          "net01": -320.89725
+        },
+        "adaptive": {
+          "correct": 2353.25,
+          "noMatch": 0,
+          "gains": 147.325,
+          "losses": 150.075,
+          "remote": 1440.925,
+          "probes": 1536,
+          "accuracy": 0.588312,
+          "U": -77.7875,
+          "net01": -107.55675
+        }
+      },
+      "contrasts": {
+        "ipw-biased": {
+          "delta": 13.3,
+          "wins": 24,
+          "ties": 0,
+          "min": -89.5,
+          "max": 104,
+          "net01": 16.25375
+        },
+        "ipw-mix": {
+          "delta": -14.775,
+          "wins": 7,
+          "ties": 1,
+          "min": -76,
+          "max": 48.5,
+          "net01": -13.128
+        },
+        "mix-biased": {
+          "delta": 28.075,
+          "wins": 26,
+          "ties": 1,
+          "min": -57,
+          "max": 121,
+          "net01": 29.38175
+        },
+        "ipw-uniform": {
+          "delta": 19.0125,
+          "wins": 24,
+          "ties": 0,
+          "min": -87,
+          "max": 154,
+          "net01": 14.81175
+        },
+        "ipw-bounded": {
+          "delta": 1.1625,
+          "wins": 21,
+          "ties": 0,
+          "min": -102.5,
+          "max": 102,
+          "net01": -5.736
+        },
+        "ttl-ipw": {
+          "delta": 42.1,
+          "wins": 31,
+          "ties": 0,
+          "min": -19,
+          "max": 152,
+          "net01": 70.4585
+        },
+        "arrival-ipw": {
+          "delta": 0,
+          "wins": 0,
+          "ties": 40,
+          "min": 0,
+          "max": 0,
+          "net01": 0
+        },
+        "adaptive-ipw": {
+          "delta": -35.6875,
+          "wins": 8,
+          "ties": 0,
+          "min": -125.5,
+          "max": 81.5,
+          "net01": -21.73825
+        },
+        "adaptive-local": {
+          "delta": -77.7875,
+          "wins": 3,
+          "ties": 0,
+          "min": -180.5,
+          "max": 36,
+          "net01": -107.55675
+        },
+        "adaptive-ttl": {
+          "delta": -77.7875,
+          "wins": 3,
+          "ties": 0,
+          "min": -180.5,
+          "max": 36,
+          "net01": -92.19675
+        },
+        "adaptive-random": {
+          "delta": 88.65,
+          "wins": 38,
+          "ties": 0,
+          "min": -33,
+          "max": 246.5,
+          "net01": 98.88075
+        },
+        "adaptive-pooled": {
+          "delta": 99.9125,
+          "wins": 39,
+          "ties": 0,
+          "min": -38,
+          "max": 240,
+          "net01": 70.14325
+        },
+        "ipw-pooled": {
+          "delta": 135.6,
+          "wins": 40,
+          "ties": 0,
+          "min": 28,
+          "max": 249.5,
+          "net01": 91.8815
+        },
+        "uniform-pooled": {
+          "delta": 116.5875,
+          "wins": 39,
+          "ties": 0,
+          "min": -26,
+          "max": 214,
+          "net01": 77.06975
+        },
+        "ttl-pooled": {
+          "delta": 177.7,
+          "wins": 40,
+          "ties": 0,
+          "min": 91.5,
+          "max": 240,
+          "net01": 162.34
+        },
+        "bounded-pooled": {
+          "delta": 134.4375,
+          "wins": 40,
+          "ties": 0,
+          "min": 65.5,
+          "max": 204,
+          "net01": 97.6175
+        }
+      }
+    },
+    "letter/rotate/jitter": {
+      "stats": {
+        "local": {
+          "correct": 2356,
+          "noMatch": 0,
+          "gains": 0,
+          "losses": 0,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.589,
+          "U": 0,
+          "net01": 0
+        },
+        "random": {
+          "correct": 2380.95,
+          "noMatch": 0,
+          "gains": 407.725,
+          "losses": 382.775,
+          "remote": 4000,
+          "probes": 0,
+          "accuracy": 0.595237,
+          "U": -166.4375,
+          "net01": -206.4375
+        },
+        "pooled": {
+          "correct": 2461.3,
+          "noMatch": 0,
+          "gains": 671.3,
+          "losses": 566,
+          "remote": 0,
+          "probes": 0,
+          "accuracy": 0.615325,
+          "U": -177.7,
+          "net01": -177.7
+        },
+        "biased": {
+          "correct": 2516.575,
+          "noMatch": 0,
+          "gains": 403.425,
+          "losses": 242.85,
+          "remote": 3391.5,
+          "probes": 1536,
+          "accuracy": 0.629144,
+          "U": 39.15,
+          "net01": -10.125
+        },
+        "bounded": {
+          "correct": 2499.1,
+          "noMatch": 0,
+          "gains": 278.65,
+          "losses": 135.55,
+          "remote": 2240.4,
+          "probes": 1536,
+          "accuracy": 0.624775,
+          "U": 75.325,
+          "net01": 37.561
+        },
+        "mix": {
+          "correct": 2531.875,
+          "noMatch": 0,
+          "gains": 390.65,
+          "losses": 214.775,
+          "remote": 3243.725,
+          "probes": 1536,
+          "accuracy": 0.632969,
+          "U": 68.4875,
+          "net01": 20.69025
+        },
+        "ipw": {
+          "correct": 2520.325,
+          "noMatch": 0,
+          "gains": 366.825,
+          "losses": 202.5,
+          "remote": 3053.95,
+          "probes": 1536,
+          "accuracy": 0.630081,
+          "U": 63.075,
+          "net01": 17.1755
+        },
+        "uniform": {
+          "correct": 2475.7,
+          "noMatch": 0,
+          "gains": 294.425,
+          "losses": 174.725,
+          "remote": 2498.75,
+          "probes": 1536,
+          "accuracy": 0.618925,
+          "U": 32.3375,
+          "net01": -8.01
+        },
+        "arrival": {
+          "correct": 2510.95,
+          "noMatch": 0,
+          "gains": 354.575,
+          "losses": 199.625,
+          "remote": 2953.975,
+          "probes": 1536,
+          "accuracy": 0.627737,
+          "U": 55.1375,
+          "net01": 10.23775
+        },
+        "ttl": {
+          "correct": 2478.85,
+          "noMatch": 0,
+          "gains": 260.525,
+          "losses": 137.675,
+          "remote": 2189.025,
+          "probes": 1536,
+          "accuracy": 0.619713,
+          "U": 54.0125,
+          "net01": 16.76225
+        },
+        "prefix": {
+          "correct": 2318.975,
+          "noMatch": 0,
+          "gains": 287.6,
+          "losses": 324.625,
+          "remote": 2960.35,
+          "probes": 1536,
+          "accuracy": 0.579744,
+          "U": -199.3375,
+          "net01": -244.301
+        },
+        "adaptive": {
+          "correct": 2409.3,
+          "noMatch": 0,
+          "gains": 192.375,
+          "losses": 139.075,
+          "remote": 1735.975,
+          "probes": 1536,
+          "accuracy": 0.602325,
+          "U": -16.2375,
+          "net01": -48.95725
+        }
+      },
+      "contrasts": {
+        "ipw-biased": {
+          "delta": 23.925,
+          "wins": 22,
+          "ties": 1,
+          "min": -165.5,
+          "max": 185,
+          "net01": 27.3005
+        },
+        "ipw-mix": {
+          "delta": -5.4125,
+          "wins": 15,
+          "ties": 1,
+          "min": -56.5,
+          "max": 77,
+          "net01": -3.51475
+        },
+        "mix-biased": {
+          "delta": 29.3375,
+          "wins": 27,
+          "ties": 0,
+          "min": -135.5,
+          "max": 175,
+          "net01": 30.81525
+        },
+        "ipw-uniform": {
+          "delta": 30.7375,
+          "wins": 28,
+          "ties": 0,
+          "min": -112,
+          "max": 137.5,
+          "net01": 25.1855
+        },
+        "ipw-bounded": {
+          "delta": -12.25,
+          "wins": 17,
+          "ties": 0,
+          "min": -151.5,
+          "max": 138.5,
+          "net01": -20.3855
+        },
+        "ttl-ipw": {
+          "delta": -9.0625,
+          "wins": 14,
+          "ties": 1,
+          "min": -95,
+          "max": 102,
+          "net01": -0.41325
+        },
+        "arrival-ipw": {
+          "delta": -7.9375,
+          "wins": 18,
+          "ties": 0,
+          "min": -104,
+          "max": 52,
+          "net01": -6.93775
+        },
+        "adaptive-ipw": {
+          "delta": -79.3125,
+          "wins": 1,
+          "ties": 0,
+          "min": -217,
+          "max": 3.5,
+          "net01": -66.13275
+        },
+        "adaptive-local": {
+          "delta": -16.2375,
+          "wins": 15,
+          "ties": 0,
+          "min": -112.5,
+          "max": 91,
+          "net01": -48.95725
+        },
+        "adaptive-ttl": {
+          "delta": -70.25,
+          "wins": 3,
+          "ties": 0,
+          "min": -190,
+          "max": 19,
+          "net01": -65.7195
+        },
+        "adaptive-random": {
+          "delta": 150.2,
+          "wins": 40,
+          "ties": 0,
+          "min": 36.5,
+          "max": 253.5,
+          "net01": 157.48025
+        },
+        "adaptive-pooled": {
+          "delta": 161.4625,
+          "wins": 39,
+          "ties": 0,
+          "min": -10.5,
+          "max": 279.5,
+          "net01": 128.74275
+        },
+        "ipw-pooled": {
+          "delta": 240.775,
+          "wins": 40,
+          "ties": 0,
+          "min": 87,
+          "max": 388.5,
+          "net01": 194.8755
+        },
+        "uniform-pooled": {
+          "delta": 210.0375,
+          "wins": 40,
+          "ties": 0,
+          "min": 28,
+          "max": 375.5,
+          "net01": 169.69
+        },
+        "ttl-pooled": {
+          "delta": 231.7125,
+          "wins": 40,
+          "ties": 0,
+          "min": 99,
+          "max": 335,
+          "net01": 194.46225
+        },
+        "bounded-pooled": {
+          "delta": 253.025,
+          "wins": 40,
+          "ties": 0,
+          "min": 106,
+          "max": 314.5,
+          "net01": 215.261
+        }
+      }
+    }
+  }
+}

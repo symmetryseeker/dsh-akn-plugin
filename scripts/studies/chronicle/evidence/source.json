@@ -1,0 +1,1562 @@
+[
+  {
+    "id": "source/0/ai2_arc/0",
+    "key": "30c41a499190f04ea9921042967689986c77586b15a4d10bc02071d6469ebcaf",
+    "route": "completions",
+    "answer": [
+      "Analogous structures do not indicate close relation",
+      "Pressure makes the lower mantle denser",
+      "Begging behavior dogs learn from environment",
+      "Unclear records hinder result validation"
+    ],
+    "input": 408,
+    "output": 33,
+    "ms": 5787,
+    "received": false
+  },
+  {
+    "id": "source/0/ai2_arc/1",
+    "key": "b10d5dd0a69487674a02b0fa306953e651bea2a0df15f43475e451d6b807aa60",
+    "route": "completions",
+    "answer": [
+      "Sound energy causes windows to rattle during storms",
+      "Distance from Sun to Earth is about 500 light-seconds",
+      "Efficient logging changes land and water composition negatively",
+      "Harsh winters reduce deer populations beneficially"
+    ],
+    "input": 424,
+    "output": 43,
+    "ms": 4041,
+    "received": false
+  },
+  {
+    "id": "source/0/ai2_arc/10",
+    "key": "3048c3bc46372f63ba8e0aba5b48cd0023bb50bc12319a58889df0e9bf29c782",
+    "route": "completions",
+    "answer": [
+      "Water acts as a solvent when dissolving salt",
+      "Refrigerators contribute to environmental issues through discarded units",
+      "Solar energy reduces air pollution compared to fossil fuels",
+      "Weight can be zero in environments without gravity"
+    ],
+    "input": 388,
+    "output": 40,
+    "ms": 4075,
+    "received": false
+  },
+  {
+    "id": "source/0/ai2_arc/11",
+    "key": "4040ce54aa8f8a9320a3dbb85c43bf2d373fca80f84e03dc2f44e9c8d1390bc1",
+    "route": "completions",
+    "answer": [
+      "Cell walls provide structural support like skeletons",
+      "Leucine comes from digesting proteins in food",
+      "Energy transfers reduce usable energy over time",
+      "Squirrels store acorns, aiding nutrient cycling"
+    ],
+    "input": 394,
+    "output": 38,
+    "ms": 3913,
+    "received": false
+  },
+  {
+    "id": "source/0/ai2_arc/12",
+    "key": "07a2bb0da36d8e87cdc552ce99df2216749c3384f03c235409e98dd9f1eafd3f",
+    "route": "completions",
+    "answer": [
+      "Changing data misleads scientific understanding",
+      "Dams reduce habitats, not species, for river fish",
+      "Birds aid plant reproduction by dispersing seeds",
+      "An atom gaining an electron becomes negatively charged"
+    ],
+    "input": 448,
+    "output": 37,
+    "ms": 3983,
+    "received": false
+  },
+  {
+    "id": "source/0/ai2_arc/2",
+    "key": "34238ffbb8c40352ce28b445c8ae798e354ed96e121860391ef246699c07f5e4",
+    "route": "completions",
+    "answer": [
+      "Flammability requires a chemical change",
+      "Models evolve with new evidence",
+      "Skepticism ensures critical examination",
+      "Prey concentration affects alligator hunting"
+    ],
+    "input": 498,
+    "output": 29,
+    "ms": 3867,
+    "received": false
+  },
+  {
+    "id": "source/0/ai2_arc/3",
+    "key": "d12e125cb4e4bf391d2e4f5a2d61a1bb79584c5631f16f1d2634df79b3070d86",
+    "route": "completions",
+    "answer": [
+      "Light bulbs convert electricity into both light and heat energy",
+      "Dolphins can learn tricks like balancing balls, not innate behaviors",
+      "Diseases can disrupt an animal's ability to maintain stable internal conditions",
+      "After accidents, reporting to a teacher is crucial before cleaning up"
+    ],
+    "input": 372,
+    "output": 49,
+    "ms": 6183,
+    "received": false
+  },
+  {
+    "id": "source/0/ai2_arc/4",
+    "key": "10a9674717bea360be2bee2946855785fbbaf992c40d86f6aa01eb5838bcad31",
+    "route": "completions",
+    "answer": [
+      "Plant growth follows seed to young plant to mature plant",
+      "Freezing water changes state from liquid to solid",
+      "Underground mining preserves surface habitats better",
+      ""
+    ],
+    "input": 410,
+    "output": 40,
+    "ms": 4088,
+    "received": false
+  },
+  {
+    "id": "source/0/ai2_arc/5",
+    "key": "12394d54600847bd826bf07a0018100c47c556e28852eb6a2865b9a167c1789c",
+    "route": "completions",
+    "answer": [
+      "Sound and light both transport energy through mediums",
+      "Trade-offs mean gaining one feature means losing another",
+      "Cooking eggs creates a new material by altering their chemical structure",
+      "Sunrises happen daily making them the most frequent natural event"
+    ],
+    "input": 368,
+    "output": 44,
+    "ms": 4021,
+    "received": false
+  },
+  {
+    "id": "source/0/ai2_arc/6",
+    "key": "f560acbfa828adfe0cf2d2a80539e4ced97857c636921f837dba311cd0d185cd",
+    "route": "completions",
+    "answer": [
+      "Circulatory system transports nutrients and oxygen",
+      "Bowling balls transmit force as longitudinal waves",
+      "Prism experiments use observation to collect data",
+      "Puppy size varies due to differences in food intake"
+    ],
+    "input": 395,
+    "output": 35,
+    "ms": 3777,
+    "received": false
+  },
+  {
+    "id": "source/0/ai2_arc/7",
+    "key": "d4afa823c7eb21ee8e792c2ddc51a5d14f4c0e0cd8b53c6c476f81da9965e3f9",
+    "route": "completions",
+    "answer": [
+      "Ice melting into water demonstrates a phase transition",
+      "Atoms typically have no overall electrical charge",
+      "Chameleons changing colors does not help them survive cold winters",
+      "Earth's axial tilt causes seasonal changes throughout the year"
+    ],
+    "input": 385,
+    "output": 43,
+    "ms": 56056,
+    "received": false
+  },
+  {
+    "id": "source/0/ai2_arc/8",
+    "key": "9b6a91be814eee4be076fa94f345cfedadf24b92c787c0f2765f8f1218e61667",
+    "route": "completions",
+    "answer": [
+      "Multicellular organisms vary widely in their safety to humans",
+      "Light years measure cosmic distances too vast for AU",
+      "Testing designs improves structural safety in earthquakes",
+      "Falling objects gain kinetic energy proportional to height"
+    ],
+    "input": 441,
+    "output": 39,
+    "ms": 3979,
+    "received": false
+  },
+  {
+    "id": "source/0/ai2_arc/9",
+    "key": "f7de4179abb0b00f3be961c1928f3e87883b3e74b3f247c3b76bb621690a9f1b",
+    "route": "completions",
+    "answer": [
+      "Mass remains constant in chemical reactions without matter exchange",
+      "Potential energy depends on an object's position, not its motion speed",
+      "Sickle cell anemia shows incomplete dominance in genetic expression",
+      "Mass stays unchanged moving between Earth and Moon, weight varies"
+    ],
+    "input": 484,
+    "output": 48,
+    "ms": 6358,
+    "received": false
+  },
+  {
+    "id": "source/0/openbookqa/0",
+    "key": "b5e281e6886a4ece46e91b83bda18c82e56d3e586a45e2aeae2aedf0ee8ca083",
+    "route": "completions",
+    "answer": [
+      "Deserts receive lots of sunlight daily",
+      "Oxygen deficiency causes animals to lose consciousness quickly",
+      "Turbine produced electricity comes from renewable sources",
+      "Plant cells perform photosynthesis to produce energy"
+    ],
+    "input": 282,
+    "output": 35,
+    "ms": 4890,
+    "received": false
+  },
+  {
+    "id": "source/0/openbookqa/1",
+    "key": "ac3d1207dddb9c86550dcee7f3280138673fab45fa497a08c193c3fcd2a9068e",
+    "route": "completions",
+    "answer": [
+      "Elbows vary by genetics not passed directly",
+      "Oil leaks harm marine ecosystems directly",
+      "Humans thrive best in structured towns",
+      "Only mammals can urinate among given options"
+    ],
+    "input": 282,
+    "output": 33,
+    "ms": 5147,
+    "received": false
+  },
+  {
+    "id": "source/0/openbookqa/10",
+    "key": "6b6b3af92a93ce973084ac7e7ba8a85ee1a4fff21edb8e7f6bc89497dbb48ca5",
+    "route": "completions",
+    "answer": [
+      "Fossils form from organisms buried under sediment",
+      "The Grand Canyon was carved by continuous water erosion",
+      "Apples taste sweet, not sour",
+      "Radios transfer signals through airwaves"
+    ],
+    "input": 323,
+    "output": 36,
+    "ms": 3793,
+    "received": false
+  },
+  {
+    "id": "source/0/openbookqa/11",
+    "key": "2f675893cf6701ff82162b3c62196e7a9f3caa6326a560f28548ebc0bec74a11",
+    "route": "completions",
+    "answer": [
+      "Shale forms from water evaporation in mineral solutions",
+      "Earth revolves around an energy source, not the moon",
+      "Deserts are arid, parched, and sun-baked environments",
+      "Quartz ruins a TV screen more than other materials do"
+    ],
+    "input": 315,
+    "output": 49,
+    "ms": 4107,
+    "received": false
+  },
+  {
+    "id": "source/0/openbookqa/12",
+    "key": "683a9fcac7100fbab24f257808715c06f0c146dc250e3ad80b4cac3b4a81299b",
+    "route": "completions",
+    "answer": [
+      "Dogs eat large meals before working hard",
+      "Plants absorb water through their roots not branches",
+      "Tree rings show the age when the tree started growing",
+      "Bats use sound reflections to navigate at night"
+    ],
+    "input": 361,
+    "output": 39,
+    "ms": 3955,
+    "received": false
+  },
+  {
+    "id": "source/0/openbookqa/2",
+    "key": "e388b9d72bbe4eaa842ee7a2fe529aea32172a6e1785222d8235cbd4c6dcb592",
+    "route": "completions",
+    "answer": [
+      "Windmills generate clean energy with minimal pollution",
+      "Seasonal changes like grass turning brown can affect mood",
+      "Plucking strings creates musical notes and melodies",
+      "Mines are excavated under mountains for resources"
+    ],
+    "input": 363,
+    "output": 39,
+    "ms": 3940,
+    "received": false
+  },
+  {
+    "id": "source/0/openbookqa/3",
+    "key": "b16d3322c469c848253342bce56c3177726cdbe640a0dbea40c1b1b7e6a160ba",
+    "route": "completions",
+    "answer": [
+      "Stars appear dimmest despite being incredibly far away",
+      "Grass snakes prefer living among grass and similar habitats",
+      "Floods can make pesticide runoff poisonous",
+      "Electrical current traversing a wire causes it to heat up"
+    ],
+    "input": 304,
+    "output": 41,
+    "ms": 4809,
+    "received": false
+  },
+  {
+    "id": "source/0/openbookqa/4",
+    "key": "0cd1a5631ffdaa7e8e9fc8e1e69de70872df7bca20c4338910b1d59db26cc0c3",
+    "route": "completions",
+    "answer": [
+      "The Sun provides the closest plasma to Earth",
+      "Leaves produce nutrients through photosynthesis",
+      "Plants need suitable climates to survive and thrive",
+      "Solar panels convert sunlight into home electricity"
+    ],
+    "input": 315,
+    "output": 33,
+    "ms": 55858,
+    "received": false
+  },
+  {
+    "id": "source/0/openbookqa/5",
+    "key": "8c9673413d371a341a33a482ad372edce27d2387241422f7727c25d66086d231",
+    "route": "completions",
+    "answer": [
+      "Population growth spikes when birth rates surge",
+      "Moon phases reflect changing sunlight angles not cheese transformations",
+      "Quartz crystals form hexagonal structures naturally",
+      "Digestion completes when nutrients absorbed post meal"
+    ],
+    "input": 311,
+    "output": 35,
+    "ms": 5958,
+    "received": false
+  },
+  {
+    "id": "source/0/openbookqa/6",
+    "key": "9224f58085d691c63b4ba3cbde9c79e06ad23d05904dda0750f639aa14cc0a51",
+    "route": "completions",
+    "answer": [
+      "A pulley uses a wheel to change the direction of a force",
+      "Earthquakes can cause objects to fall over",
+      "Green parts absorb light for energy",
+      "Islands may appear due to hidden underwater volcanic activity"
+    ],
+    "input": 309,
+    "output": 41,
+    "ms": 3865,
+    "received": false
+  },
+  {
+    "id": "source/0/openbookqa/7",
+    "key": "bf7551a9707551625763182b315082830d959da3ae524c651ea177c89661ff5a",
+    "route": "completions",
+    "answer": [
+      "Plant roots anchor firmly, causing extraction resistance",
+      "Corn can be fermented into alcohol",
+      "Sledding occurs during winter when snow is present",
+      "Overpopulation stresses ecosystem resources, leading to potential decline"
+    ],
+    "input": 312,
+    "output": 38,
+    "ms": 3878,
+    "received": false
+  },
+  {
+    "id": "source/0/openbookqa/8",
+    "key": "cdd7b7197167f1b9245669c50c2a8dacca5ef1a1c1bbc8cd554a9af239503615",
+    "route": "completions",
+    "answer": [
+      "Rotavirus harms the body",
+      "Least pressure on a flying falcon",
+      "Sunlight evaporates water over time",
+      "Burning impairs reproduction in organisms"
+    ],
+    "input": 334,
+    "output": 29,
+    "ms": 3700,
+    "received": false
+  },
+  {
+    "id": "source/0/openbookqa/9",
+    "key": "3f68d4050ba55cf39431964611088eef228393ec9369fa1fca48bc1ba60fd959",
+    "route": "completions",
+    "answer": [
+      "Animals store more fat in polar areas than elsewhere",
+      "Satellites orbit around terrestrial bodies like Earth",
+      "Beak shapes help birds eat specific types of food",
+      "Heat turns fresh red beef into browned meat"
+    ],
+    "input": 280,
+    "output": 41,
+    "ms": 5479,
+    "received": false
+  },
+  {
+    "id": "source/1/ai2_arc/0",
+    "key": "543372012e9dabe2706dcacfb187ac7959ffb175eb734b65461339e135f838cb",
+    "route": "messages",
+    "answer": [
+      "Plants need to die and bury to form coal",
+      "Salt dissolves in water before filtering",
+      "Ice water stays at freezing point",
+      "Dew forms from air cooling and condensing"
+    ],
+    "input": 372,
+    "output": 39,
+    "ms": 2306,
+    "received": false
+  },
+  {
+    "id": "source/1/ai2_arc/1",
+    "key": "fcaff61a086097476aaa0ed116b6dff43be7178bb6b9094fd86a8583dfb6e29d",
+    "route": "messages",
+    "answer": [
+      "A mixture can be separated into original substances",
+      "Physical changes do not create new substances",
+      "Decomposers break down dead organisms",
+      "Reptiles rely on external sources for body heat"
+    ],
+    "input": 401,
+    "output": 40,
+    "ms": 2141,
+    "received": false
+  },
+  {
+    "id": "source/1/ai2_arc/10",
+    "key": "99023d523232cb37ccc9f6ea30147f47110b06c864da4c8bc4669c3529b098c1",
+    "route": "messages",
+    "answer": [
+      "Animals can learn behaviors from human interactions",
+      "Cells with nuclei have organized genetic material",
+      "Glass containers are safer for storing chemicals",
+      "Acids should be neutralized before disposal"
+    ],
+    "input": 390,
+    "output": 38,
+    "ms": 2649,
+    "received": false
+  },
+  {
+    "id": "source/1/ai2_arc/11",
+    "key": "c47a8e55c2a28ad0793ea8c1c3eee2168aefa252c7b5893265d71789f9c32b3a",
+    "route": "messages",
+    "answer": [
+      "Traits like scars aren't inherited",
+      "Heavier objects have more momentum",
+      "Nervous system controls body functions",
+      "More resistance reduces electric current"
+    ],
+    "input": 350,
+    "output": 32,
+    "ms": 2577,
+    "received": false
+  },
+  {
+    "id": "source/1/ai2_arc/12",
+    "key": "638420dc703ea1609e085c874c8df9608be5b2420752ae3ce99977f30dfa831d",
+    "route": "messages",
+    "answer": [
+      "The Sun's gravity keeps Earth in orbit",
+      "Earth's tilt causes seasonal temperature changes",
+      "Inertia and gravity maintain orbital motion",
+      "Safety protocols must be followed before starting experiments"
+    ],
+    "input": 342,
+    "output": 38,
+    "ms": 2423,
+    "received": false
+  },
+  {
+    "id": "source/1/ai2_arc/2",
+    "key": "0339b27ed85a098793b7b88da5095b306f4366cead59b53bc1c6ee15439991d2",
+    "route": "messages",
+    "answer": [
+      "A substance's volume doesn't depend on its container",
+      "Density relates mass to volume",
+      "Tree trunks provide structural support",
+      "Squeezing fruit juice is a physical change"
+    ],
+    "input": 311,
+    "output": 39,
+    "ms": 2112,
+    "received": false
+  },
+  {
+    "id": "source/1/ai2_arc/3",
+    "key": "dead202a64ee12ab0786cef7b26d96038e89deaa1fc73524e9d36a4ec14470ad",
+    "route": "messages",
+    "answer": [
+      "Average speed is distance divided by time",
+      "Folding plates create mountain ranges",
+      "Height ratio is calculated by dividing heights",
+      "Dominant trait masks recessive in offspring"
+    ],
+    "input": 433,
+    "output": 35,
+    "ms": 2279,
+    "received": false
+  },
+  {
+    "id": "source/1/ai2_arc/4",
+    "key": "5abf3dcf920cdb521eeccef9c89d7195c2b8ffe7f55945a4d3dd45a97be0f9a2",
+    "route": "messages",
+    "answer": [
+      "Fertilizers in ocean water boost algae growth",
+      "Smooth texture describes surface appearance",
+      "Volcanic ash blocks sunlight cooling Earth",
+      "Earthworms create air spaces for tree roots"
+    ],
+    "input": 417,
+    "output": 39,
+    "ms": 2681,
+    "received": false
+  },
+  {
+    "id": "source/1/ai2_arc/5",
+    "key": "76c92e574bb56860d9189af4567bec2dfb6665da857ba9c183690cd57fac601a",
+    "route": "messages",
+    "answer": [
+      "Water slows down and drops larger sediment particles first",
+      "Breathing out on cold days causes water vapor to condense into tiny droplets",
+      "Sunflowers use leaves to capture sunlight for photosynthesis",
+      "Gravity affects weight more than mass at higher altitudes"
+    ],
+    "input": 424,
+    "output": 53,
+    "ms": 3392,
+    "received": false
+  },
+  {
+    "id": "source/1/ai2_arc/6",
+    "key": "5e01963411b8dbdd17df18018b3a26e2fb7b2b3fc81d105ea5011de9e136dd76",
+    "route": "messages",
+    "answer": [
+      "Heat transfer by radiation does not require a medium.",
+      "Heart muscle cells work together in a coordinated way.",
+      "Desert animals avoid heat by being active at night.",
+      "Balanced equations have equal numbers of atoms on both sides."
+    ],
+    "input": 414,
+    "output": 49,
+    "ms": 2754,
+    "received": false
+  },
+  {
+    "id": "source/1/ai2_arc/7",
+    "key": "23f4c19b949579e609e8f24b865d15f6b10ca1c535a12d187c4de1ffd1652398",
+    "route": "messages",
+    "answer": [
+      "Air pressure increases with lower altitude",
+      "Decomposition rates depend on material type",
+      "Lightning is a common fire starter",
+      "Melting increases particle movement"
+    ],
+    "input": 392,
+    "output": 32,
+    "ms": 2428,
+    "received": false
+  },
+  {
+    "id": "source/1/ai2_arc/8",
+    "key": "f9d5ce14a0e32db8d5356f1144148c9c57277bab23f4eedc953182130a379036",
+    "route": "messages",
+    "answer": [
+      "A planet with a magnetic field likely has an iron core",
+      "Tectonic plate collisions create mountain ranges",
+      "Ozone layer protects against harmful UV radiation",
+      "More air in a ball increases bounce height"
+    ],
+    "input": 406,
+    "output": 43,
+    "ms": 2167,
+    "received": false
+  },
+  {
+    "id": "source/1/ai2_arc/9",
+    "key": "b08489b7e95cfdbdb2781a26247a041cf667cd0776f839edd352cecc88206f33",
+    "route": "messages",
+    "answer": [
+      "A single event doesn't define climate, only long-term patterns",
+      "Gravity pulls objects toward Earth's center",
+      "Ecosystems need balance to survive without human care",
+      "Organic materials break down faster than inorganic ones"
+    ],
+    "input": 390,
+    "output": 46,
+    "ms": 2233,
+    "received": false
+  },
+  {
+    "id": "source/1/openbookqa/0",
+    "key": "69a47161ca153923679a7397a67ed98308d71a225b0be8df327384f44493b1dd",
+    "route": "messages",
+    "answer": [
+      "The moon's gravity affects ocean tides",
+      "Air fills hollow objects like beach balls",
+      "Earth's tilt causes seasonal changes",
+      "Fire can start from lightning strikes"
+    ],
+    "input": 298,
+    "output": 35,
+    "ms": 2743,
+    "received": false
+  },
+  {
+    "id": "source/1/openbookqa/1",
+    "key": "c1db215877212491b2020e9719f7b42daccf4aec824e7a413c9ca939e5b66f5a",
+    "route": "messages",
+    "answer": [
+      "Animals give birth to live young",
+      "Eggs need water to survive",
+      "Bees are caught with beaks",
+      "Feeders attract animals"
+    ],
+    "input": 246,
+    "output": 31,
+    "ms": 2591,
+    "received": false
+  },
+  {
+    "id": "source/1/openbookqa/10",
+    "key": "dec56517d44eba849bfb27aea747ac63723069f74299b191981261e5fbac63dd",
+    "route": "messages",
+    "answer": [
+      "Plants convert light to energy",
+      "Frogs eat insects",
+      "Cold spreads from cooler to warmer",
+      "Recycling bins sort materials"
+    ],
+    "input": 267,
+    "output": 28,
+    "ms": 2314,
+    "received": false
+  },
+  {
+    "id": "source/1/openbookqa/11",
+    "key": "0cdae503b8e324369865ef9f1ec8dd6ae7a656fc458d8f247fb3804dead1ebaa",
+    "route": "messages",
+    "answer": [
+      "Animals need warmth to survive in cold environments",
+      "Plants use sunlight to make their food",
+      "Birds build nests in trees for safety",
+      "Earth's tilt causes seasonal changes"
+    ],
+    "input": 276,
+    "output": 37,
+    "ms": 2181,
+    "received": false
+  },
+  {
+    "id": "source/1/openbookqa/12",
+    "key": "5b1d6a7b59260cf58fa4a4690b3346cc7c3e0ff07e4f9bd979393e78f47ec088",
+    "route": "messages",
+    "answer": [
+      "Spinning motion can generate electricity.",
+      "Pollination helps plants spread seeds.",
+      "Magnets attract certain metals.",
+      "Wax and rubber both insulate heat."
+    ],
+    "input": 264,
+    "output": 36,
+    "ms": 2479,
+    "received": false
+  },
+  {
+    "id": "source/1/openbookqa/2",
+    "key": "26352523829a3f146eaf051fc45998bdb8fbdc5a33de8df96bbc8f1fbfdfaaf3",
+    "route": "messages",
+    "answer": [
+      "Organic remains in lakes can fossilize",
+      "Fire can combust items",
+      "Fastest four-legged mammal is the cheetah",
+      "Grey clouds bring falling water molecules"
+    ],
+    "input": 274,
+    "output": 37,
+    "ms": 2651,
+    "received": false
+  },
+  {
+    "id": "source/1/openbookqa/3",
+    "key": "c3c35aeaaea97bc4e3be6dafe6fba63d48cb21463a2429a08949cccf64ce08ca",
+    "route": "messages",
+    "answer": [
+      "A written message can be seen by the eye",
+      "Trees are the main material for notebooks",
+      "Soil contains tiny lifeforms",
+      "A stopwatch measures time intervals"
+    ],
+    "input": 291,
+    "output": 34,
+    "ms": 5463,
+    "received": false
+  },
+  {
+    "id": "source/1/openbookqa/4",
+    "key": "87985096b1b9e7f92b1de3b21dc7cbc015936ebcf1bc61889402bb89aa9942cf",
+    "route": "messages",
+    "answer": [
+      "Fans move air without heating it",
+      "Sound waves help navigate in darkness",
+      "Closed circuits allow electricity to flow",
+      "Camouflage helps animals avoid detection"
+    ],
+    "input": 354,
+    "output": 32,
+    "ms": 2491,
+    "received": false
+  },
+  {
+    "id": "source/1/openbookqa/5",
+    "key": "065bba4e2029f8c459dec2f761cbbebaa64ce5f613ef4576ffe7ca01c7cb9a8b",
+    "route": "messages",
+    "answer": [
+      "Photosynthesis nourishes plants with sunlight and water",
+      "Farms thrive in grassland areas",
+      "Moving objects have kinetic energy",
+      "Canyons are formed by erosion of rock"
+    ],
+    "input": 316,
+    "output": 37,
+    "ms": 2087,
+    "received": false
+  },
+  {
+    "id": "source/1/openbookqa/6",
+    "key": "20b18611ef13c015f4714e942a86c9370d99fa07c24dba2399a11e693fff9945",
+    "route": "messages",
+    "answer": [
+      "Conservation saves resources",
+      "Rainwater is safer to drink",
+      "January has more dead plants",
+      "Fragrance attracts more pollinators"
+    ],
+    "input": 263,
+    "output": 30,
+    "ms": 2263,
+    "received": false
+  },
+  {
+    "id": "source/1/openbookqa/7",
+    "key": "21e37b941757cc37df0492f37a89e356c8a72cce2884954f493ee555e265dd76",
+    "route": "messages",
+    "answer": [
+      "Crop rotation improves soil health",
+      "Trees provide habitat until cut",
+      "Water conducts electricity during storms",
+      "Wind erodes soil over time"
+    ],
+    "input": 340,
+    "output": 30,
+    "ms": 2561,
+    "received": false
+  },
+  {
+    "id": "source/1/openbookqa/8",
+    "key": "7079d4dcb677ddb208be0d237b7d08ae4423f5eb92af5590f68bc4cdd554a26d",
+    "route": "messages",
+    "answer": [
+      "Objects appear largest when viewed from the closest distance",
+      "Plants grow best in soil that is both malleable and nutritious",
+      "Energy is required for animals to move but not for plants",
+      "Lions do not live in trees as they are not arboreal animals"
+    ],
+    "input": 271,
+    "output": 54,
+    "ms": 3282,
+    "received": false
+  },
+  {
+    "id": "source/1/openbookqa/9",
+    "key": "c04a4af53ab9271031f3524a891f096f4bd05ab1c303c357b067d43ed6ad9eaa",
+    "route": "messages",
+    "answer": [
+      "Wind erodes stones into smaller particles over time",
+      "Pandas are kept in enclosures for conservation",
+      "Summer solstice occurs before October in the northern hemisphere",
+      "Plants need soil for strong growth"
+    ],
+    "input": 283,
+    "output": 42,
+    "ms": 5570,
+    "received": false
+  },
+  {
+    "id": "source/2/ai2_arc/0",
+    "key": "41673aa5f4ef51849370ff54cd5bb9ee53d1f7760bc8180855d86698deb8de15",
+    "route": "responses",
+    "answer": [
+      "Glaciers leave rocky debris as they move across landscapes",
+      "Landing humans on Mars remains a technological challenge",
+      "Equal forces in opposite directions result in no movement",
+      "The respiratory and circulatory systems remove cellular waste."
+    ],
+    "input": 377,
+    "output": 46,
+    "ms": 3189,
+    "received": false
+  },
+  {
+    "id": "source/2/ai2_arc/1",
+    "key": "92b4ae4e837e48a4211a647e59d7471a5a1a7bba69038c6ee3c029e5c357ea51",
+    "route": "responses",
+    "answer": [
+      "Ice floats because its density is less than water, displacing water equal to its submerged volume.",
+      "Rivers dry naturally due to lack of precipitation, not just human factors.",
+      "Prokaryotes lack chloroplasts, so scientists focus on structures like ribosomes and cell membranes.",
+      "Disease-causing single-celled organisms are mostly in Bacteria and Eukarya, not Archaea."
+    ],
+    "input": 412,
+    "output": 85,
+    "ms": 3383,
+    "received": false
+  },
+  {
+    "id": "source/2/ai2_arc/10",
+    "key": "198b83382ad7419669f0d78461e68280f7e1280639fc53e931715e623542db5e",
+    "route": "responses",
+    "answer": [
+      "A dissecting microscope best views larger soil particles.",
+      "",
+      "Wood slows heat transfer more than glass, metal, or water.",
+      "Earth rotates once every 24 hours."
+    ],
+    "input": 343,
+    "output": 52,
+    "ms": 3088,
+    "received": false
+  },
+  {
+    "id": "source/2/ai2_arc/11",
+    "key": "5006902071d6e33e6fabf7a3b110682648dbcd1086b07429081881bf921d30f9",
+    "route": "responses",
+    "answer": [
+      "Repeated testing confirmed DDT's harmful effects on birds.",
+      "Scientific investigations begin with asking a question.",
+      "Photosynthesis produces glucose as an energy source.",
+      "Suntan lotion protects against solar radiation during outdoor activities."
+    ],
+    "input": 373,
+    "output": 48,
+    "ms": 2872,
+    "received": false
+  },
+  {
+    "id": "source/2/ai2_arc/12",
+    "key": "6942e03d56dcc3eb9a9226a7c1e6ac0a4bf608dc42c1d408c5d39b6ca8490580",
+    "route": "responses",
+    "answer": [
+      "A jet-powered car can break the sound barrier on ground.",
+      "Recycling paper helps reduce the need to cut down trees.",
+      "A thermostat triggers the furnace to turn on when the temperature is too low.",
+      "Some animal behaviors are learned from observing their environment."
+    ],
+    "input": 428,
+    "output": 56,
+    "ms": 2362,
+    "received": false
+  },
+  {
+    "id": "source/2/ai2_arc/2",
+    "key": "9fa4c0da8388096ac240e2974992a8c8154017bdc295701ed8dcd7944887a479",
+    "route": "responses",
+    "answer": [
+      "Chemical changes occur when substances transform into new ones",
+      "Greywater from sinks and tubs can be reused for irrigation",
+      "Solving problems involves identifying, exploring, selecting, and evaluating solutions",
+      "Repeating experiments ensures results are reliable and valid"
+    ],
+    "input": 463,
+    "output": 55,
+    "ms": 3328,
+    "received": false
+  },
+  {
+    "id": "source/2/ai2_arc/3",
+    "key": "fa7bf66f562b9f8934a9367ce77f90a17b66c3c3ae0e18a731c860cc1d4fcd74",
+    "route": "responses",
+    "answer": [
+      "Asexual reproduction allows new organisms to grow from a single parent.",
+      "Fossils of aquatic life in deserts suggest past environmental changes.",
+      "Light-year measures vast distances in space for easier understanding.",
+      "Outdoor temperature can greatly affect energy usage and is hard to control."
+    ],
+    "input": 458,
+    "output": 59,
+    "ms": 2185,
+    "received": false
+  },
+  {
+    "id": "source/2/ai2_arc/4",
+    "key": "53024bd1a32d527b01a17b2c4976cbc46601759726102494fec81c71f8ed622a",
+    "route": "responses",
+    "answer": [
+      "Suspension bridges use cables to hold the deck.",
+      "Ducks and turtles both lay eggs to reproduce.",
+      "Decibel measurements help find the quietest study spot.",
+      "Power depends on how fast work is done."
+    ],
+    "input": 437,
+    "output": 48,
+    "ms": 2776,
+    "received": false
+  },
+  {
+    "id": "source/2/ai2_arc/5",
+    "key": "31831637ed516efe983b49b1d1abf47e8d1ad5e574230c4b0520da726bac7022",
+    "route": "responses",
+    "answer": [
+      "An atom is the smallest unit of an element.",
+      "Sexual reproduction increases genetic diversity in plants.",
+      "A balanced meal includes a variety of food groups.",
+      "Asexual reproduction allows plants to spread quickly."
+    ],
+    "input": 402,
+    "output": 46,
+    "ms": 2572,
+    "received": false
+  },
+  {
+    "id": "source/2/ai2_arc/6",
+    "key": "9220b6237ee19d7db298285e0cc412f40a0efcd0507664a102c53d5b602a7860",
+    "route": "responses",
+    "answer": [
+      "Binary stars help measure a star's mass.",
+      "Shelves maximize storage space in small areas.",
+      "Used motor oil does not cause acid rain.",
+      "Cooler temperatures enabled mammal diversification."
+    ],
+    "input": 358,
+    "output": 43,
+    "ms": 1866,
+    "received": false
+  },
+  {
+    "id": "source/2/ai2_arc/7",
+    "key": "65714ef964e3e134d99e95583c15ca50d041e2842cb6dc95a824037bf7c66c5b",
+    "route": "responses",
+    "answer": [
+      "Scientists investigate causes of atmospheric light changes.",
+      "Fish breathe oxygen dissolved in water as a solute.",
+      "Monitoring fish populations helps understand environmental impacts.",
+      "A substance can be ranked as the softest through scratching tests."
+    ],
+    "input": 500,
+    "output": 48,
+    "ms": 2975,
+    "received": false
+  },
+  {
+    "id": "source/2/ai2_arc/8",
+    "key": "30fef5e596304608d563a1d2dab483c2876a5605ad73f2bec5250277bee38112",
+    "route": "responses",
+    "answer": [
+      "Carbohydrates are made of saccharides forming polysaccharides",
+      "Forest destruction raises atmospheric carbon dioxide levels",
+      "Electrons are attracted to positive charges in atoms",
+      "Removing plants reduces nutrients for new growth."
+    ],
+    "input": 331,
+    "output": 46,
+    "ms": 1914,
+    "received": false
+  },
+  {
+    "id": "source/2/ai2_arc/9",
+    "key": "a066cde5fe857fe72efc1488699ba452d63156abe6368aa15b2659f974089afc",
+    "route": "responses",
+    "answer": [
+      "Daphnia migrate vertically in response to temperature changes.",
+      "",
+      "Mixtures and solutions both involve combining different substances.",
+      "Wearing a lab coat is necessary when adding salt to boiling water."
+    ],
+    "input": 343,
+    "output": 57,
+    "ms": 3730,
+    "received": false
+  },
+  {
+    "id": "source/2/openbookqa/0",
+    "key": "9a6f278da286a95f1d08f687011b957ea0e1b5aab1e9ad39d292a78217bebfcd",
+    "route": "responses",
+    "answer": [
+      "Animals shiver most in the Arctic Circle due to extreme cold.",
+      "Phloem transports nutrients in plants like blood in the body.",
+      "Nerves sense physical sensations like touch and warmth.",
+      "Saving money involves reducing unnecessary spending."
+    ],
+    "input": 339,
+    "output": 52,
+    "ms": 3047,
+    "received": false
+  },
+  {
+    "id": "source/2/openbookqa/1",
+    "key": "d25981c9453a55657aefbd17949832fb1c183a54a74c15747934e158834c8670",
+    "route": "responses",
+    "answer": [
+      "Heavy rain increases stress on dams",
+      "Hunting includes throwing spears at animals",
+      "Bears and people can eat berries",
+      "The sun's rays come from nuclear activity."
+    ],
+    "input": 284,
+    "output": 36,
+    "ms": 3102,
+    "received": false
+  },
+  {
+    "id": "source/2/openbookqa/10",
+    "key": "e23b874d05586f00a09e84713980289b9cb1ace0cbfa1896fad925c47578cee7",
+    "route": "responses",
+    "answer": [
+      "Dirt is mostly made of broken stones",
+      "Animals leave habitats that can't support them",
+      "Water becomes vapor only above its boiling point",
+      "Cactus stems store water for dry periods."
+    ],
+    "input": 295,
+    "output": 41,
+    "ms": 1758,
+    "received": false
+  },
+  {
+    "id": "source/2/openbookqa/11",
+    "key": "f1987d9cd447bf3a812f701f6f90ced410ee55f03a9fe139b8a76bcdd6213d89",
+    "route": "responses",
+    "answer": [
+      "Seals thrive in cold Arctic environments.",
+      "Touching an electrical transformer can cause serious injury.",
+      "Planting oaks benefits the environment.",
+      "Heat increases molecular movement in apples."
+    ],
+    "input": 304,
+    "output": 41,
+    "ms": 2865,
+    "received": false
+  },
+  {
+    "id": "source/2/openbookqa/12",
+    "key": "c3a89b75408c99defe49c028544575f2f178bb39cf4464108a064badf4dda890",
+    "route": "responses",
+    "answer": [
+      "The Grand Canyon was shaped by the Colorado River over millions of years.",
+      "A wooded area on former ocean land shows Earth's surface changes over time.",
+      "Erosion happens through weather processes like wind and water wearing away rock.",
+      "A spa trip can support better health by promoting relaxation and self-care."
+    ],
+    "input": 317,
+    "output": 66,
+    "ms": 2727,
+    "received": false
+  },
+  {
+    "id": "source/2/openbookqa/2",
+    "key": "2046c4e47ddf123dc56c32efc680e7ceefb046cf3086a9ca1e8aa15655054d68",
+    "route": "responses",
+    "answer": [
+      "Commercial planes transport the most mass",
+      "Predators eat prey like bunnies",
+      "Thermometers help track body temperature",
+      "Polar bears live in cold, frosty areas."
+    ],
+    "input": 259,
+    "output": 38,
+    "ms": 2598,
+    "received": false
+  },
+  {
+    "id": "source/2/openbookqa/3",
+    "key": "9a7beecf2d21afaaa152356a14413f99c177e52f55a60296e7fc1cbc702767f2",
+    "route": "responses",
+    "answer": [
+      "Snowy places have lots of frozen water",
+      "Vitamin D is not in gumdrops or water",
+      "Fog is common near wet areas like marshes",
+      "Deer leave an area if food sources disappear due to disease."
+    ],
+    "input": 291,
+    "output": 46,
+    "ms": 2479,
+    "received": false
+  },
+  {
+    "id": "source/2/openbookqa/4",
+    "key": "3969b9cde804f1093ad091f5331d6f2ceb2c29037ec08b12c3d75c2096ec3825",
+    "route": "responses",
+    "answer": [
+      "Jaguar dashboards typically display distance in kilometers",
+      "Ramen provides heat energy when consumed",
+      "Tuna mainly feed on spineless and gelatinous sea creatures",
+      "Honey-producing insects eat plant reproductive parts"
+    ],
+    "input": 299,
+    "output": 49,
+    "ms": 1918,
+    "received": false
+  },
+  {
+    "id": "source/2/openbookqa/5",
+    "key": "f7c950186b3704f8709ccb5f42b1088fa5e96516991c37f37d83fcfa96f6aa75",
+    "route": "responses",
+    "answer": [
+      "Solids form more easily in very cold conditions.",
+      "Staring at a solar eclipse can lead to dangerous distractions.",
+      "Landslides frequently involve large amounts of mud.",
+      "Coal is heated in power stations to generate energy."
+    ],
+    "input": 266,
+    "output": 51,
+    "ms": 1864,
+    "received": false
+  },
+  {
+    "id": "source/2/openbookqa/6",
+    "key": "a010267790b8a2940aeab57b9d1cc0ea99f5f83ec0d7401b93f567eb5250f818",
+    "route": "responses",
+    "answer": [
+      "Carpets reduce sound in apartments.",
+      "Frogs primarily eat insects.",
+      "Removing steak from freezer increases its temperature.",
+      ""
+    ],
+    "input": 295,
+    "output": 40,
+    "ms": 1856,
+    "received": false
+  },
+  {
+    "id": "source/2/openbookqa/7",
+    "key": "105f923052ec0f5c273fe84bd8bf8944d82989a8a6361d97fe32b207c791eba3",
+    "route": "responses",
+    "answer": [
+      "Sudden fog can reduce visibility to a foot in seconds.",
+      "Evaporation turns water into vapor, not solid forms like snow.",
+      "The Moon is the closest major celestial body to Earth.",
+      "Weather can erode materials, altering the size of statues over time."
+    ],
+    "input": 321,
+    "output": 58,
+    "ms": 3013,
+    "received": false
+  },
+  {
+    "id": "source/2/openbookqa/8",
+    "key": "10fa6c6747c6df2694781fdd70c04d12221ed7009a13399e93950e998939ec03",
+    "route": "responses",
+    "answer": [
+      "A decrease in diseases leads to fewer sick people",
+      "Boiling point is when a liquid turns to gas",
+      "Camouflage helps organisms blend into their surroundings",
+      "Melting turns a solid into a liquid."
+    ],
+    "input": 302,
+    "output": 44,
+    "ms": 1914,
+    "received": false
+  },
+  {
+    "id": "source/2/openbookqa/9",
+    "key": "30b83b19ba40ea0ab945571cf8267cddc689a233d05171589317ccfe6fa77082",
+    "route": "responses",
+    "answer": [
+      "Bees turn flower nectar into sweet grocery store syrup.",
+      "Medicine can help cure but might cause vomiting reactions.",
+      "Evaporation is nature's way of making water seem to vanish.",
+      "Storms can cause creek beds to overflow with water."
+    ],
+    "input": 290,
+    "output": 55,
+    "ms": 1987,
+    "received": false
+  },
+  {
+    "id": "source/3/ai2_arc/0",
+    "key": "ece70eb126a25fabd33354b660020dc4b11ae2d501d59719857f3324d679d7df",
+    "route": "native",
+    "answer": [
+      "Proper chemical disposal requires guidance from the teacher.",
+      "Equal travel times permit arithmetic averaging of speeds.",
+      "Different soil types may erode at different rates.",
+      "Rivers carry surface runoff toward the ocean."
+    ],
+    "input": 11416,
+    "output": 43,
+    "ms": 23826,
+    "received": false
+  },
+  {
+    "id": "source/3/ai2_arc/1",
+    "key": "8415118998ae932e2a9012f33d8960727e70fbc6dc4d14d928395af919a39a11",
+    "route": "native",
+    "answer": [
+      "Mass affects acceleration under a given force.",
+      "Diverging tectonic plates do not form trenches.",
+      "Sound waves and ocean waves both transfer energy.",
+      "Seasonal changes and food scarcity trigger animal migration."
+    ],
+    "input": 11306,
+    "output": 43,
+    "ms": 23548,
+    "received": false
+  },
+  {
+    "id": "source/3/ai2_arc/10",
+    "key": "6b109160a265065471ee949b7c4c59847abf7fc757e6b983888575a4d3a8bbbe",
+    "route": "native",
+    "answer": [
+      "Liquid water is essential for living organisms.",
+      "Sweat evaporation helps cool the body during exercise.",
+      "Hydraulic systems use liquids while pneumatic systems use gases.",
+      "All matter has mass and occupies space."
+    ],
+    "input": 11367,
+    "output": 42,
+    "ms": 16302,
+    "received": false
+  },
+  {
+    "id": "source/3/ai2_arc/11",
+    "key": "45b152537b421ef38d9aef20c6199ecb011abaeca972d6899793cfbbf1311f43",
+    "route": "native",
+    "answer": [
+      "",
+      "Comparable experiments require consistent equipment and procedures.",
+      "Like magnetic poles repel each other.",
+      "Meteorite impacts can create bowl-shaped craters."
+    ],
+    "input": 11401,
+    "output": 41,
+    "ms": 11808,
+    "received": false
+  },
+  {
+    "id": "source/3/ai2_arc/12",
+    "key": "fa26781eaa49e936f5b3ba0d752c14181104ea24435d536c282d06ba45a92e37",
+    "route": "native",
+    "answer": [
+      "Water molecules slow down as water begins freezing.",
+      "Endothermic reactions absorb energy from their surroundings.",
+      "Longshore currents transport sand and create sandbars.",
+      "Breaking objects into smaller pieces is a physical change."
+    ],
+    "input": 11392,
+    "output": 46,
+    "ms": 17249,
+    "received": false
+  },
+  {
+    "id": "source/3/ai2_arc/2",
+    "key": "99da17d4ee8b2933ad605973e3333dfd1e8560a8c291346114a35f261d1f478f",
+    "route": "native",
+    "answer": [
+      "Light changes wavelength and direction when entering water obliquely.",
+      "Bean plants provide compostable organic material for nutrient recycling.",
+      "Reduced turgor pressure causes nonwoody plant stems to wilt.",
+      "Zoo exhibits can model communities in natural habitats."
+    ],
+    "input": 11369,
+    "output": 54,
+    "ms": 10462,
+    "received": false
+  },
+  {
+    "id": "source/3/ai2_arc/3",
+    "key": "3085ba24d38c42b0ae0858eac2effa8e327e3dd98b166fd8b06b4d407e2dcd31",
+    "route": "native",
+    "answer": [
+      "Fair throwing tests use the same starting location.",
+      "Repeated investigations help verify the accuracy of results.",
+      "All chemical elements are pure substances.",
+      "Conduction transfers thermal energy through direct contact."
+    ],
+    "input": 11380,
+    "output": 42,
+    "ms": 23926,
+    "received": false
+  },
+  {
+    "id": "source/3/ai2_arc/4",
+    "key": "290047885ffff757dde444ddfd6e800e0b126f82c55f538823b3c85863f11e0e",
+    "route": "native",
+    "answer": [
+      "Evaporation can promote limestone formation through mineral precipitation.",
+      "Ocean basins develop over millions of years.",
+      "Forest fires reduce competition for soil nutrients.",
+      "Vocal expressions can convey confidence and emotional states."
+    ],
+    "input": 11352,
+    "output": 44,
+    "ms": 11921,
+    "received": false
+  },
+  {
+    "id": "source/3/ai2_arc/5",
+    "key": "b973f07861f883898adb1854eb4c5085bff924ca83e7890f0d9fcdf4f3e7e6ef",
+    "route": "native",
+    "answer": [
+      "Unlabeled chemical samples require safe disposal and replacement.",
+      "Water eventually reaches the surrounding room temperature.",
+      "Specialized tissues at stem tips enable upward growth.",
+      "Acid rain typically has a pH below 5.6."
+    ],
+    "input": 11400,
+    "output": 48,
+    "ms": 10274,
+    "received": false
+  },
+  {
+    "id": "source/3/ai2_arc/6",
+    "key": "9a4ac3fc5adfb329edd568332c5a6c8a9a676254e0dae3cbbcc43a08b69910fb",
+    "route": "native",
+    "answer": [
+      "Blue incandescence indicates higher temperatures than orange or red.",
+      "Plants use sunlight to produce sugars through photosynthesis.",
+      "Changing one experimental variable improves result reliability.",
+      "Rusting is a chemical change that produces new substances."
+    ],
+    "input": 11423,
+    "output": 48,
+    "ms": 12218,
+    "received": false
+  },
+  {
+    "id": "source/3/ai2_arc/7",
+    "key": "5cdfe9defeff5615e715db638b2b892a0caed568895d103986e76683b249e63b",
+    "route": "native",
+    "answer": [
+      "Hydrogen becomes positively charged after losing an electron.",
+      "Metals are generally good conductors of electricity.",
+      "Compass needles align with Earth's magnetic field.",
+      "Tinted sunglasses can reflect ultraviolet radiation."
+    ],
+    "input": 11343,
+    "output": 42,
+    "ms": 12541,
+    "received": false
+  },
+  {
+    "id": "source/3/ai2_arc/8",
+    "key": "07e87e98e105956cebba28e134b570f24461a0850b82ffad6875b2a5448c5965",
+    "route": "native",
+    "answer": [
+      "Declining beaver populations reduce pond habitats",
+      "Similar contemporaneous fossils suggest similar ancient environments",
+      "Strong tropical solar heating promotes hurricane formation",
+      "Growing plant roots cause mechanical weathering"
+    ],
+    "input": 11441,
+    "output": 37,
+    "ms": 12127,
+    "received": false
+  },
+  {
+    "id": "source/3/ai2_arc/9",
+    "key": "95d3291c78122c87dcdc7f6282f677206b49f4c3ebee7486d12ea3665ca2cbb9",
+    "route": "native",
+    "answer": [
+      "Squirrels help trees reproduce by burying seeds.",
+      "Stationary objects require external forces to begin moving.",
+      "Travel time equals distance divided by constant speed.",
+      "Polar summers experience the longest periods of daylight."
+    ],
+    "input": 11382,
+    "output": 46,
+    "ms": 9242,
+    "received": false
+  },
+  {
+    "id": "source/3/openbookqa/0",
+    "key": "9b06c17703b5a432220bbce727166c3112604f02d7106ad17c1355fe26528334",
+    "route": "native",
+    "answer": [
+      "Music travels through air as sound waves.",
+      "Strong floral aromas can attract pollinators.",
+      "Skills are acquired through learning and practice.",
+      "Ion movement in batteries enables electric motor operation."
+    ],
+    "input": 11246,
+    "output": 41,
+    "ms": 10311,
+    "received": false
+  },
+  {
+    "id": "source/3/openbookqa/1",
+    "key": "9c5ef85ea8f3b5251ffcf07d478fc777bc5bb976b62d844e2bc3a46fdcfef18a",
+    "route": "native",
+    "answer": [
+      "Photosynthesis requires carbon dioxide, water, and sunlight",
+      "Electron flow powers light emission in flashlights",
+      "Apples provide chemical energy when consumed",
+      "Heavy rainfall increases water levels in ponds"
+    ],
+    "input": 11297,
+    "output": 38,
+    "ms": 11517,
+    "received": false
+  },
+  {
+    "id": "source/3/openbookqa/10",
+    "key": "ce864d0b4ae552262a852e924f8bc8492dd070c51161badd0236056e72a56343",
+    "route": "native",
+    "answer": [
+      "Precipitation occurs when water falls from clouds.",
+      "Tadpoles develop into adult frogs through metamorphosis.",
+      "Humans typically have ten toenails throughout life.",
+      "Winter generally has shorter daylight hours than summer."
+    ],
+    "input": 11295,
+    "output": 47,
+    "ms": 22533,
+    "received": false
+  },
+  {
+    "id": "source/3/openbookqa/11",
+    "key": "54367b80134dcd1b501d65bafeaeb78f4e4f4f3a8ce72b2d53132280d3c82e18",
+    "route": "native",
+    "answer": [
+      "High temperatures can cause animals to shed fur.",
+      "Each lunar phase recurs approximately every 30 days.",
+      "Brick walls are generally poor conductors of electricity.",
+      "Resource scarcity encourages organisms to conserve available resources."
+    ],
+    "input": 11281,
+    "output": 46,
+    "ms": 9766,
+    "received": false
+  },
+  {
+    "id": "source/3/openbookqa/12",
+    "key": "8caf4a59436db40875c104acc757792c7a1bea28a26037bd4434dafed7027f87",
+    "route": "native",
+    "answer": [
+      "Force can increase speed when aligned with motion.",
+      "Conventional corn may contain pesticide residues.",
+      "Horned lizards are adapted to desert environments.",
+      "Average speed equals distance traveled divided by elapsed time."
+    ],
+    "input": 11299,
+    "output": 43,
+    "ms": 12285,
+    "received": false
+  },
+  {
+    "id": "source/3/openbookqa/2",
+    "key": "40f34d8e02274492116201417ed058843495ff9afc89103f72f6ea12a82928e5",
+    "route": "native",
+    "answer": [
+      "Tuna feed on fish such as Atlantic menhaden.",
+      "Cellular respiration releases energy from nutrients.",
+      "Coffee solidifies when it reaches its freezing point.",
+      "Airborne planes experience no friction with the ground."
+    ],
+    "input": 11271,
+    "output": 46,
+    "ms": 15795,
+    "received": false
+  },
+  {
+    "id": "source/3/openbookqa/3",
+    "key": "3b9a9ab008406432d3137ea7bdfade1dd82cefff845796579da92d2a26e2b2e2",
+    "route": "native",
+    "answer": [
+      "Female mosquitoes feed on blood to produce eggs.",
+      "Human activities can increase surface water runoff.",
+      "Magnetized iron can align with Earth's magnetic field.",
+      "Fallen leaves decompose and release nutrients."
+    ],
+    "input": 11267,
+    "output": 42,
+    "ms": 10212,
+    "received": false
+  },
+  {
+    "id": "source/3/openbookqa/4",
+    "key": "b2450199ecca8500cfe3ffafa7b9c9e732025e53867c061cd47d8e2efc3ebb18",
+    "route": "native",
+    "answer": [
+      "Cell membranes help maintain cellular integrity.",
+      "Approaching objects appear increasingly large.",
+      "Tearing separates materials into smaller pieces.",
+      "Diving suits facilitate underwater clam collection."
+    ],
+    "input": 11290,
+    "output": 36,
+    "ms": 9645,
+    "received": false
+  },
+  {
+    "id": "source/3/openbookqa/5",
+    "key": "d518b068b814863c205e0c82d785b0221655287113d37a03f09bbfbcb74389e8",
+    "route": "native",
+    "answer": [
+      "Tunnels help loosen compacted soil.",
+      "First quarter follows the waxing crescent phase.",
+      "Bees carry collected nectar to their hive.",
+      "Many lizards feed primarily on small invertebrates."
+    ],
+    "input": 11281,
+    "output": 43,
+    "ms": 9437,
+    "received": false
+  },
+  {
+    "id": "source/3/openbookqa/6",
+    "key": "7ebac0c54956baa81c8cfa00a8a640c3ed48bd6afe40bb216a87d63f3b98f50c",
+    "route": "native",
+    "answer": [
+      "Muscles move bones to wiggle the toes.",
+      "Electromagnets require a continuous flow of electric current.",
+      "A full moon typically occurs once per month.",
+      "Roasting a turkey requires adding thermal energy."
+    ],
+    "input": 11292,
+    "output": 47,
+    "ms": 10162,
+    "received": false
+  },
+  {
+    "id": "source/3/openbookqa/7",
+    "key": "6a9763ebcb0d4fb0bc52cec0b9765b774ff747ae375bd476cfcec197737e0b81",
+    "route": "native",
+    "answer": [
+      "Earthworm burrows create favorable conditions for root growth.",
+      "Ice melts and shrinks when heated by sunlight.",
+      "Electric cars and blenders use electrical energy.",
+      ""
+    ],
+    "input": 11274,
+    "output": 49,
+    "ms": 11328,
+    "received": false
+  },
+  {
+    "id": "source/3/openbookqa/8",
+    "key": "44d32b4eca04e3dca68b2f2c811f3c2a99cbb8cdcf9bf6b79f2d71a72e8ee9f4",
+    "route": "native",
+    "answer": [
+      "Running car engines can heat their hoods.",
+      "Many plants reproduce by producing seeds.",
+      "Wedges require mechanical energy to perform work.",
+      "Balloons expand as the gas inside warms."
+    ],
+    "input": 11262,
+    "output": 41,
+    "ms": 10484,
+    "received": false
+  },
+  {
+    "id": "source/3/openbookqa/9",
+    "key": "34404598b11814931940a70da1960024f2628663b1009933ff54952be2c67993",
+    "route": "native",
+    "answer": [
+      "Telephones transmit sound information using electrical signals.",
+      "Arctic foxes have white winter fur and bushy tails.",
+      "The heart is a highly muscular organ.",
+      "Objects appear larger as the viewing distance decreases."
+    ],
+    "input": 11291,
+    "output": 45,
+    "ms": 16838,
+    "received": false
+  }
+]

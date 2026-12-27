@@ -1,0 +1,154 @@
+{
+  "all": {
+    "n": 1024,
+    "none": 834,
+    "self": 844,
+    "peer": 823,
+    "governed": 845,
+    "vote": 961,
+    "agreementOnly": 947,
+    "gateOnly": 951,
+    "team": 944,
+    "expert": 944
+  },
+  "changes": {
+    "vote": {
+      "gains": 123,
+      "losses": 6
+    },
+    "agreementOnly": {
+      "gains": 103,
+      "losses": 0
+    },
+    "gateOnly": {
+      "gains": 107,
+      "losses": 0
+    },
+    "team": {
+      "gains": 100,
+      "losses": 0
+    }
+  },
+  "bothNotes": {
+    "n": 768,
+    "none": 635,
+    "self": 639,
+    "peer": 621,
+    "governed": 640,
+    "vote": 720,
+    "agreementOnly": 708,
+    "gateOnly": 711,
+    "team": 705,
+    "expert": 702
+  },
+  "allValid": {
+    "n": 968,
+    "none": 811,
+    "self": 815,
+    "peer": 804,
+    "governed": 818,
+    "vote": 909,
+    "agreementOnly": 902,
+    "gateOnly": 905,
+    "team": 899,
+    "expert": 899
+  },
+  "bothAndValid": {
+    "n": 720,
+    "none": 612,
+    "self": 618,
+    "peer": 602,
+    "governed": 621,
+    "vote": 676,
+    "agreementOnly": 671,
+    "gateOnly": 673,
+    "team": 668,
+    "expert": 665
+  },
+  "nodes": [
+    {
+      "n": 256,
+      "none": 157,
+      "self": 172,
+      "peer": 171,
+      "governed": 173,
+      "vote": 239,
+      "agreementOnly": 233,
+      "gateOnly": 239,
+      "team": 233,
+      "expert": 236
+    },
+    {
+      "n": 256,
+      "none": 201,
+      "self": 207,
+      "peer": 188,
+      "governed": 207,
+      "vote": 236,
+      "agreementOnly": 236,
+      "gateOnly": 236,
+      "team": 236,
+      "expert": 236
+    },
+    {
+      "n": 256,
+      "none": 237,
+      "self": 229,
+      "peer": 237,
+      "governed": 229,
+      "vote": 243,
+      "agreementOnly": 242,
+      "gateOnly": 240,
+      "team": 239,
+      "expert": 236
+    },
+    {
+      "n": 256,
+      "none": 239,
+      "self": 236,
+      "peer": 227,
+      "governed": 236,
+      "vote": 243,
+      "agreementOnly": 236,
+      "gateOnly": 236,
+      "team": 236,
+      "expert": 236
+    }
+  ],
+  "adopted": {
+    "n": 128,
+    "none": 81,
+    "self": 88,
+    "peer": 89,
+    "governed": 89,
+    "vote": 120,
+    "agreementOnly": 115,
+    "gateOnly": 120,
+    "team": 115,
+    "expert": 115
+  },
+  "adoptedAndValid": {
+    "n": 104,
+    "none": 74,
+    "self": 75,
+    "peer": 78,
+    "governed": 78,
+    "vote": 98,
+    "agreementOnly": 94,
+    "gateOnly": 98,
+    "team": 94,
+    "expert": 94
+  },
+  "rejected": {
+    "n": 896,
+    "none": 753,
+    "self": 756,
+    "peer": 734,
+    "governed": 756,
+    "vote": 841,
+    "agreementOnly": 832,
+    "gateOnly": 831,
+    "team": 829,
+    "expert": 829
+  }
+}
