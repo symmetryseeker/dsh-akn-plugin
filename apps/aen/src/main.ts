@@ -2,8 +2,8 @@
 import { Command } from 'commander'
 import { readFileSync } from 'node:fs'
 import { absCommand, parsePilotPreregistration, validatePilotPreregistration } from '@aen/evaluation'
-import { validateProtocolObject } from '@aen/protocol'
-import { LocalEvidenceStore, searchLocalExperiences } from '@aen/local-store'
+import { validateProtocolObject, type ExperienceRevision } from '@aen/protocol'
+import { LOCAL_NOTES, LocalEvidenceStore, RETESTED, searchLocalExperiences } from '@aen/local-store'
 import { recordNote } from './notes.js'
 import { defaultStore } from './paths.js'
 import { capabilityNames, capabilitySelectors } from '../../mcp/src/note-input.js'
@@ -35,20 +35,33 @@ program.command('pilot <file>').description('Check a frozen preregistration agai
     return result
   }))
 program.command('draft <file>').description('Record one private H0 note. Never imports a transcript.')
-  .action(file => local(store => ({ digest: recordNote(store,json(file)) })))
+  .option('--supersedes <digest>', 'Revise a local note using its latest digest')
+  .action((file, options) => local(store => {
+    const input = json(file)
+    if (options.supersedes !== undefined) {
+      if (input.supersedes && input.supersedes !== options.supersedes) throw new Error('Conflicting predecessor digests')
+      input.supersedes = options.supersedes
+    }
+    return {digest: recordNote(store,input)}
+  }))
 program.command('list').description('Inspect titles and decisions for local notes').action(() => local(store =>
-  store.listObjects('experience_revision').map(row => ({
-    title: store.getByDigest(row.digest)?.title, digest: row.digest, state: store.getExperienceReview(row.digest)?.state ?? 'draft',
-  }))))
+  store.listObjects('experience_revision').map(row => {
+    const experience = store.getByDigest(row.digest) as ExperienceRevision
+    return { title:experience.title, experienceId:row.refId, revision:row.revision, digest:row.digest,
+      state:store.getExperienceReview(row.digest)?.state ?? 'draft', superseded:store.isSupersededNote(experience),
+      warnings:store.localNoteWarnings(experience) }
+  })))
 program.command('show <digest>').action(digest => local(store => store.inspect(digest)?.object))
 for (const [command, state] of [['approve','approved_private'],['reject','rejected']] as const) {
-  program.command(command + ' <digest>').description('Record a local decision for one exact note digest')
-    .action(digest => local(store => {
-      if (!/^sha256:[0-9a-f]{64}$/.test(digest) || store.inspect(digest)?.object.namespace !== 'local.aen.notes') {
-        throw new Error('An exact local note digest is required')
-      }
-      return store.recordExperienceReview({selector:digest, state, reviewerActorId:'urn:aen:actor:local-editor'})
-    }))
+  const decision = program.command(command + ' <digest>').description('Record a local decision for one exact note digest')
+  if (command === 'approve') decision.option('--retested', 'Confirm you retested the changed strategy after an earlier rollback')
+  decision.action((digest, options) => local(store => {
+    if (!/^sha256:[0-9a-f]{64}$/.test(digest) || store.inspect(digest)?.object.namespace !== LOCAL_NOTES) {
+      throw new Error('An exact local note digest is required')
+    }
+    return store.recordExperienceReview({selector:digest, state, reviewerActorId:'urn:aen:actor:local-editor',
+      ...(options.retested && { note: RETESTED })})
+  }))
 }
 program.command('search [query]').description('Operator view, includes drafts')
   .option('--capabilities <names...>', 'Confirmed capability names for scoped notes')

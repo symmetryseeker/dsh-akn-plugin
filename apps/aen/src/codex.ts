@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 import { Command } from 'commander'
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
-import { LocalEvidenceStore, searchLocalExperiences } from '@aen/local-store'
+import { LOCAL_NOTES, LocalEvidenceStore, searchLocalExperiences } from '@aen/local-store'
 import { LocalStoreExperienceSource } from '@aen/client'
+import type { ExperienceRevision } from '@aen/protocol'
 import { ABS_PROFILES } from '@aen/evaluation'
 import { createAenMcpServer } from '../../mcp/src/server.js'
 import { note, recordNote } from './notes.js'
@@ -15,7 +16,7 @@ process.once('exit', () => store.close())
 const local = new LocalStoreExperienceSource(store)
 function approved(digest: string) {
   return store.getExperienceReview(digest)?.state === 'approved_private' &&
-    store.inspect(digest)?.object.namespace === 'local.aen.notes'
+    store.inspect(digest)?.object.namespace === LOCAL_NOTES
 }
 const server = createAenMcpServer({
   async search(request) {
@@ -29,7 +30,9 @@ const server = createAenMcpServer({
   },
   async read(ref, sections) {
     if (!approved(ref.digest) || sections.some(s => !['card','recipe'].includes(s))) throw new Error('Section unavailable')
-    return local.read(ref, sections)
+    const result = await local.read(ref, sections)
+    const localWarnings = store.localNoteWarnings(store.getByDigest(ref.digest) as ExperienceRevision)
+    return { ...result, provenance: { ...result.provenance, localWarnings } }
   },
   async readObject() { throw new Error('The local Codex profile does not expose host manifests') },
   async feedback(event) {
