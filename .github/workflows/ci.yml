@@ -54,6 +54,10 @@ jobs:
       - run: node --test scripts/studies/witness/check.mjs
       - run: node scripts/studies/witness/replay.mjs
       - run: python3 -B scripts/studies/witness/audit.py
+      - run: python3 -B scripts/studies/agreement/check.py
+      - run: node --test scripts/studies/agreement/check.mjs
+      - run: node scripts/studies/agreement/replay.mjs
+      - run: python3 -B scripts/studies/agreement/audit.py
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

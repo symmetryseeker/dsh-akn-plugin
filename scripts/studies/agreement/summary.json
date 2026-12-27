@@ -1,0 +1,1693 @@
+{
+  "historical": [
+    {
+      "level": "files",
+      "known": 81,
+      "different": 0
+    },
+    {
+      "level": "functions",
+      "known": 81,
+      "different": 42
+    },
+    {
+      "level": "regions",
+      "known": 81,
+      "different": 75
+    },
+    {
+      "level": "edits",
+      "known": 81,
+      "different": 81
+    }
+  ],
+  "trace": "695bf4ad57740f1fa84f226129923cb9ad034a4ab91e2f095313cdb2895eb65e",
+  "results": {
+    "same": {
+      "treated": "edits",
+      "control": "files",
+      "byNode": {
+        "OH": {
+          "local": {
+            "count": 207,
+            "before": 65,
+            "switches": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 65,
+            "accuracy": 0.314009662,
+            "queries": 0,
+            "checks": 0,
+            "U": 0,
+            "V": 0
+          },
+          "blind": {
+            "count": 207,
+            "before": 65,
+            "switches": 207,
+            "gains": 19,
+            "losses": 16,
+            "correct": 68,
+            "accuracy": 0.328502415,
+            "queries": 207,
+            "checks": 0,
+            "U": -5,
+            "V": -7.07
+          },
+          "files": {
+            "count": 207,
+            "before": 65,
+            "switches": 17,
+            "gains": 2,
+            "losses": 1,
+            "correct": 66,
+            "accuracy": 0.31884058,
+            "queries": 621,
+            "checks": 828,
+            "U": 0.5,
+            "V": -6.538
+          },
+          "functions": {
+            "count": 207,
+            "before": 65,
+            "switches": 27,
+            "gains": 4,
+            "losses": 1,
+            "correct": 68,
+            "accuracy": 0.328502415,
+            "queries": 621,
+            "checks": 828,
+            "U": 2.5,
+            "V": -4.538
+          },
+          "regions": {
+            "count": 207,
+            "before": 65,
+            "switches": 37,
+            "gains": 5,
+            "losses": 2,
+            "correct": 68,
+            "accuracy": 0.328502415,
+            "queries": 621,
+            "checks": 828,
+            "U": 2,
+            "V": -5.038
+          },
+          "edits": {
+            "count": 207,
+            "before": 65,
+            "switches": 40,
+            "gains": 5,
+            "losses": 2,
+            "correct": 68,
+            "accuracy": 0.328502415,
+            "queries": 621,
+            "checks": 828,
+            "U": 2,
+            "V": -5.038
+          },
+          "oneReviewer": {
+            "count": 207,
+            "before": 65,
+            "switches": 33.5,
+            "gains": 5,
+            "losses": 1.5,
+            "correct": 68.5,
+            "accuracy": 0.330917874,
+            "queries": 621,
+            "checks": 828,
+            "U": 2.75,
+            "V": -4.288
+          },
+          "matched": {
+            "count": 207,
+            "before": 65,
+            "switches": 40,
+            "gains": 3.708241113,
+            "losses": 3.114359877,
+            "correct": 65.593881236,
+            "accuracy": 0.316878653,
+            "queries": 621,
+            "checks": 828,
+            "U": -0.963298702,
+            "V": -8.001298702
+          }
+        },
+        "AC": {
+          "local": {
+            "count": 207,
+            "before": 68,
+            "switches": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 68,
+            "accuracy": 0.328502415,
+            "queries": 0,
+            "checks": 0,
+            "U": 0,
+            "V": 0
+          },
+          "blind": {
+            "count": 207,
+            "before": 68,
+            "switches": 207,
+            "gains": 16,
+            "losses": 19,
+            "correct": 65,
+            "accuracy": 0.314009662,
+            "queries": 207,
+            "checks": 0,
+            "U": -12.5,
+            "V": -14.57
+          },
+          "files": {
+            "count": 207,
+            "before": 68,
+            "switches": 3,
+            "gains": 0,
+            "losses": 0,
+            "correct": 68,
+            "accuracy": 0.328502415,
+            "queries": 621,
+            "checks": 828,
+            "U": 0,
+            "V": -7.038
+          },
+          "functions": {
+            "count": 207,
+            "before": 68,
+            "switches": 16,
+            "gains": 1,
+            "losses": 1,
+            "correct": 68,
+            "accuracy": 0.328502415,
+            "queries": 621,
+            "checks": 828,
+            "U": -0.5,
+            "V": -7.538
+          },
+          "regions": {
+            "count": 207,
+            "before": 68,
+            "switches": 19,
+            "gains": 1,
+            "losses": 1,
+            "correct": 68,
+            "accuracy": 0.328502415,
+            "queries": 621,
+            "checks": 828,
+            "U": -0.5,
+            "V": -7.538
+          },
+          "edits": {
+            "count": 207,
+            "before": 68,
+            "switches": 19,
+            "gains": 1,
+            "losses": 1,
+            "correct": 68,
+            "accuracy": 0.328502415,
+            "queries": 621,
+            "checks": 828,
+            "U": -0.5,
+            "V": -7.538
+          },
+          "oneReviewer": {
+            "count": 207,
+            "before": 68,
+            "switches": 18,
+            "gains": 1,
+            "losses": 2,
+            "correct": 67,
+            "accuracy": 0.323671498,
+            "queries": 621,
+            "checks": 828,
+            "U": -2,
+            "V": -9.038
+          },
+          "matched": {
+            "count": 207,
+            "before": 68,
+            "switches": 19,
+            "gains": 1.547273384,
+            "losses": 1.016816048,
+            "correct": 68.530457336,
+            "accuracy": 0.331065011,
+            "queries": 621,
+            "checks": 828,
+            "U": 0.022049312,
+            "V": -7.015950688
+          }
+        },
+        "AG": {
+          "local": {
+            "count": 207,
+            "before": 47,
+            "switches": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 47,
+            "accuracy": 0.22705314,
+            "queries": 0,
+            "checks": 0,
+            "U": 0,
+            "V": 0
+          },
+          "blind": {
+            "count": 207,
+            "before": 47,
+            "switches": 207,
+            "gains": 7,
+            "losses": 25,
+            "correct": 29,
+            "accuracy": 0.140096618,
+            "queries": 207,
+            "checks": 0,
+            "U": -30.5,
+            "V": -32.57
+          },
+          "files": {
+            "count": 207,
+            "before": 47,
+            "switches": 11,
+            "gains": 3,
+            "losses": 0,
+            "correct": 50,
+            "accuracy": 0.241545894,
+            "queries": 621,
+            "checks": 828,
+            "U": 3,
+            "V": -4.038
+          },
+          "functions": {
+            "count": 207,
+            "before": 47,
+            "switches": 16,
+            "gains": 3,
+            "losses": 1,
+            "correct": 49,
+            "accuracy": 0.236714976,
+            "queries": 621,
+            "checks": 828,
+            "U": 1.5,
+            "V": -5.538
+          },
+          "regions": {
+            "count": 207,
+            "before": 47,
+            "switches": 21,
+            "gains": 3,
+            "losses": 2,
+            "correct": 48,
+            "accuracy": 0.231884058,
+            "queries": 621,
+            "checks": 828,
+            "U": 0,
+            "V": -7.038
+          },
+          "edits": {
+            "count": 207,
+            "before": 47,
+            "switches": 21,
+            "gains": 3,
+            "losses": 2,
+            "correct": 48,
+            "accuracy": 0.231884058,
+            "queries": 621,
+            "checks": 828,
+            "U": 0,
+            "V": -7.038
+          },
+          "oneReviewer": {
+            "count": 207,
+            "before": 47,
+            "switches": 21.5,
+            "gains": 4,
+            "losses": 1.5,
+            "correct": 49.5,
+            "accuracy": 0.239130435,
+            "queries": 621,
+            "checks": 828,
+            "U": 1.75,
+            "V": -5.288
+          },
+          "matched": {
+            "count": 207,
+            "before": 47,
+            "switches": 21,
+            "gains": 0.898975672,
+            "losses": 2.465246022,
+            "correct": 45.433729651,
+            "accuracy": 0.219486617,
+            "queries": 621,
+            "checks": 828,
+            "U": -2.79889336,
+            "V": -9.83689336
+          }
+        },
+        "SG": {
+          "local": {
+            "count": 207,
+            "before": 29,
+            "switches": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 29,
+            "accuracy": 0.140096618,
+            "queries": 0,
+            "checks": 0,
+            "U": 0,
+            "V": 0
+          },
+          "blind": {
+            "count": 207,
+            "before": 29,
+            "switches": 207,
+            "gains": 25,
+            "losses": 7,
+            "correct": 47,
+            "accuracy": 0.22705314,
+            "queries": 207,
+            "checks": 0,
+            "U": 14.5,
+            "V": 12.43
+          },
+          "files": {
+            "count": 207,
+            "before": 29,
+            "switches": 17,
+            "gains": 2,
+            "losses": 0,
+            "correct": 31,
+            "accuracy": 0.149758454,
+            "queries": 621,
+            "checks": 828,
+            "U": 2,
+            "V": -5.038
+          },
+          "functions": {
+            "count": 207,
+            "before": 29,
+            "switches": 32,
+            "gains": 6,
+            "losses": 0,
+            "correct": 35,
+            "accuracy": 0.169082126,
+            "queries": 621,
+            "checks": 828,
+            "U": 6,
+            "V": -1.038
+          },
+          "regions": {
+            "count": 207,
+            "before": 29,
+            "switches": 41,
+            "gains": 6,
+            "losses": 1,
+            "correct": 34,
+            "accuracy": 0.164251208,
+            "queries": 621,
+            "checks": 828,
+            "U": 4.5,
+            "V": -2.538
+          },
+          "edits": {
+            "count": 207,
+            "before": 29,
+            "switches": 42,
+            "gains": 6,
+            "losses": 1,
+            "correct": 34,
+            "accuracy": 0.164251208,
+            "queries": 621,
+            "checks": 828,
+            "U": 4.5,
+            "V": -2.538
+          },
+          "oneReviewer": {
+            "count": 207,
+            "before": 29,
+            "switches": 34.5,
+            "gains": 5,
+            "losses": 1,
+            "correct": 33,
+            "accuracy": 0.15942029,
+            "queries": 621,
+            "checks": 828,
+            "U": 3.5,
+            "V": -3.538
+          },
+          "matched": {
+            "count": 207,
+            "before": 29,
+            "switches": 42,
+            "gains": 4.411600371,
+            "losses": 0.994366197,
+            "correct": 32.417234174,
+            "accuracy": 0.156604996,
+            "queries": 621,
+            "checks": 828,
+            "U": 2.920051076,
+            "V": -4.117948924
+          }
+        }
+      },
+      "pooled": {
+        "local": {
+          "before": 209,
+          "correct": 209,
+          "gains": 0,
+          "losses": 0,
+          "switches": 0,
+          "U": 0,
+          "V": 0,
+          "queries": 0,
+          "checks": 0,
+          "perDecision": 0
+        },
+        "blind": {
+          "before": 209,
+          "correct": 209,
+          "gains": 67,
+          "losses": 67,
+          "switches": 828,
+          "U": -33.5,
+          "V": -41.78,
+          "queries": 828,
+          "checks": 0,
+          "perDecision": -0.040458937
+        },
+        "files": {
+          "before": 209,
+          "correct": 215,
+          "gains": 7,
+          "losses": 1,
+          "switches": 48,
+          "U": 5.5,
+          "V": -22.652,
+          "queries": 2484,
+          "checks": 3312,
+          "perDecision": 0.006642512
+        },
+        "functions": {
+          "before": 209,
+          "correct": 220,
+          "gains": 14,
+          "losses": 3,
+          "switches": 91,
+          "U": 9.5,
+          "V": -18.652,
+          "queries": 2484,
+          "checks": 3312,
+          "perDecision": 0.01147343
+        },
+        "regions": {
+          "before": 209,
+          "correct": 218,
+          "gains": 15,
+          "losses": 6,
+          "switches": 118,
+          "U": 6,
+          "V": -22.152,
+          "queries": 2484,
+          "checks": 3312,
+          "perDecision": 0.007246377
+        },
+        "edits": {
+          "before": 209,
+          "correct": 218,
+          "gains": 15,
+          "losses": 6,
+          "switches": 122,
+          "U": 6,
+          "V": -22.152,
+          "queries": 2484,
+          "checks": 3312,
+          "perDecision": 0.007246377
+        },
+        "oneReviewer": {
+          "before": 209,
+          "correct": 218,
+          "gains": 15,
+          "losses": 6,
+          "switches": 107.5,
+          "U": 6,
+          "V": -22.152,
+          "queries": 2484,
+          "checks": 3312,
+          "perDecision": 0.007246377
+        },
+        "matched": {
+          "before": 209,
+          "correct": 211.975302397,
+          "gains": 10.56609054,
+          "losses": 7.590788144,
+          "switches": 122,
+          "U": -0.820091674,
+          "V": -28.972091674,
+          "queries": 2484,
+          "checks": 3312,
+          "perDecision": -0.000990449
+        }
+      },
+      "ready": 129,
+      "effects": {
+        "OH": {
+          "V": 1.5,
+          "added": 23,
+          "dropped": 0
+        },
+        "AC": {
+          "V": -0.5,
+          "added": 16,
+          "dropped": 0
+        },
+        "AG": {
+          "V": -3,
+          "added": 10,
+          "dropped": 0
+        },
+        "SG": {
+          "V": 2.5,
+          "added": 25,
+          "dropped": 0
+        }
+      },
+      "delta": 0.5,
+      "groups": {
+        "astropy/astropy": {
+          "size": 2,
+          "V": 0,
+          "without": 0.5
+        },
+        "django/django": {
+          "size": 71,
+          "V": -4,
+          "without": 4.5
+        },
+        "matplotlib/matplotlib": {
+          "size": 16,
+          "V": 0,
+          "without": 0.5
+        },
+        "mwaskom/seaborn": {
+          "size": 4,
+          "V": 0,
+          "without": 0.5
+        },
+        "pallets/flask": {
+          "size": 3,
+          "V": 0,
+          "without": 0.5
+        },
+        "psf/requests": {
+          "size": 5,
+          "V": 0,
+          "without": 0.5
+        },
+        "pydata/xarray": {
+          "size": 4,
+          "V": 0,
+          "without": 0.5
+        },
+        "pylint-dev/pylint": {
+          "size": 5,
+          "V": -0.5,
+          "without": 1
+        },
+        "pytest-dev/pytest": {
+          "size": 15,
+          "V": 2,
+          "without": -1.5
+        },
+        "scikit-learn/scikit-learn": {
+          "size": 14,
+          "V": 2,
+          "without": -1.5
+        },
+        "sphinx-doc/sphinx": {
+          "size": 13,
+          "V": 0,
+          "without": 0.5
+        },
+        "sympy/sympy": {
+          "size": 55,
+          "V": 1,
+          "without": -0.5
+        }
+      },
+      "worst": -1.5,
+      "pass": false
+    },
+    "next": {
+      "treated": "shared",
+      "control": "private",
+      "byNode": {
+        "OH": {
+          "local": {
+            "count": 157,
+            "before": 56,
+            "switches": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 56,
+            "accuracy": 0.356687898,
+            "queries": 0,
+            "checks": 0,
+            "U": 0,
+            "V": 0
+          },
+          "current": {
+            "count": 157,
+            "before": 56,
+            "switches": 27,
+            "gains": 3,
+            "losses": 2,
+            "correct": 57,
+            "accuracy": 0.363057325,
+            "queries": 471,
+            "checks": 628,
+            "U": 0,
+            "V": -5.338
+          },
+          "private": {
+            "count": 157,
+            "before": 56,
+            "switches": 12,
+            "gains": 2,
+            "losses": 2,
+            "correct": 56,
+            "accuracy": 0.356687898,
+            "queries": 471,
+            "checks": 628,
+            "U": -1,
+            "V": -6.338
+          },
+          "shared": {
+            "count": 157,
+            "before": 56,
+            "switches": 15,
+            "gains": 2,
+            "losses": 2,
+            "correct": 56,
+            "accuracy": 0.356687898,
+            "queries": 471,
+            "checks": 628,
+            "U": -1,
+            "V": -6.338
+          }
+        },
+        "AC": {
+          "local": {
+            "count": 157,
+            "before": 52,
+            "switches": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 52,
+            "accuracy": 0.331210191,
+            "queries": 0,
+            "checks": 0,
+            "U": 0,
+            "V": 0
+          },
+          "current": {
+            "count": 157,
+            "before": 52,
+            "switches": 16,
+            "gains": 1,
+            "losses": 1,
+            "correct": 52,
+            "accuracy": 0.331210191,
+            "queries": 471,
+            "checks": 628,
+            "U": -0.5,
+            "V": -5.838
+          },
+          "private": {
+            "count": 157,
+            "before": 52,
+            "switches": 6,
+            "gains": 0,
+            "losses": 1,
+            "correct": 51,
+            "accuracy": 0.324840764,
+            "queries": 471,
+            "checks": 628,
+            "U": -1.5,
+            "V": -6.838
+          },
+          "shared": {
+            "count": 157,
+            "before": 52,
+            "switches": 10,
+            "gains": 1,
+            "losses": 1,
+            "correct": 52,
+            "accuracy": 0.331210191,
+            "queries": 471,
+            "checks": 628,
+            "U": -0.5,
+            "V": -5.838
+          }
+        },
+        "AG": {
+          "local": {
+            "count": 157,
+            "before": 39,
+            "switches": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 39,
+            "accuracy": 0.248407643,
+            "queries": 0,
+            "checks": 0,
+            "U": 0,
+            "V": 0
+          },
+          "current": {
+            "count": 157,
+            "before": 39,
+            "switches": 19,
+            "gains": 3,
+            "losses": 2,
+            "correct": 40,
+            "accuracy": 0.25477707,
+            "queries": 471,
+            "checks": 628,
+            "U": 0,
+            "V": -5.338
+          },
+          "private": {
+            "count": 157,
+            "before": 39,
+            "switches": 2,
+            "gains": 0,
+            "losses": 1,
+            "correct": 38,
+            "accuracy": 0.242038217,
+            "queries": 471,
+            "checks": 628,
+            "U": -1.5,
+            "V": -6.838
+          },
+          "shared": {
+            "count": 157,
+            "before": 39,
+            "switches": 10,
+            "gains": 1,
+            "losses": 2,
+            "correct": 38,
+            "accuracy": 0.242038217,
+            "queries": 471,
+            "checks": 628,
+            "U": -2,
+            "V": -7.338
+          }
+        },
+        "SG": {
+          "local": {
+            "count": 157,
+            "before": 23,
+            "switches": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 23,
+            "accuracy": 0.146496815,
+            "queries": 0,
+            "checks": 0,
+            "U": 0,
+            "V": 0
+          },
+          "current": {
+            "count": 157,
+            "before": 23,
+            "switches": 31,
+            "gains": 4,
+            "losses": 1,
+            "correct": 26,
+            "accuracy": 0.165605096,
+            "queries": 471,
+            "checks": 628,
+            "U": 2.5,
+            "V": -2.838
+          },
+          "private": {
+            "count": 157,
+            "before": 23,
+            "switches": 17,
+            "gains": 2,
+            "losses": 1,
+            "correct": 24,
+            "accuracy": 0.152866242,
+            "queries": 471,
+            "checks": 628,
+            "U": 0.5,
+            "V": -4.838
+          },
+          "shared": {
+            "count": 157,
+            "before": 23,
+            "switches": 17,
+            "gains": 1,
+            "losses": 1,
+            "correct": 23,
+            "accuracy": 0.146496815,
+            "queries": 471,
+            "checks": 628,
+            "U": -0.5,
+            "V": -5.838
+          }
+        }
+      },
+      "pooled": {
+        "local": {
+          "before": 170,
+          "correct": 170,
+          "gains": 0,
+          "losses": 0,
+          "switches": 0,
+          "U": 0,
+          "V": 0,
+          "queries": 0,
+          "checks": 0,
+          "perDecision": 0
+        },
+        "current": {
+          "before": 170,
+          "correct": 175,
+          "gains": 11,
+          "losses": 6,
+          "switches": 93,
+          "U": 2,
+          "V": -19.352,
+          "queries": 1884,
+          "checks": 2512,
+          "perDecision": 0.003184713
+        },
+        "private": {
+          "before": 170,
+          "correct": 169,
+          "gains": 4,
+          "losses": 5,
+          "switches": 37,
+          "U": -3.5,
+          "V": -24.852,
+          "queries": 1884,
+          "checks": 2512,
+          "perDecision": -0.005573248
+        },
+        "shared": {
+          "before": 170,
+          "correct": 169,
+          "gains": 5,
+          "losses": 6,
+          "switches": 52,
+          "U": -4,
+          "V": -25.352,
+          "queries": 1884,
+          "checks": 2512,
+          "perDecision": -0.006369427
+        }
+      },
+      "ready": 93,
+      "effects": {
+        "OH": {
+          "V": 0,
+          "added": 3,
+          "dropped": 0
+        },
+        "AC": {
+          "V": 1,
+          "added": 4,
+          "dropped": 0
+        },
+        "AG": {
+          "V": -0.5,
+          "added": 8,
+          "dropped": 0
+        },
+        "SG": {
+          "V": -1,
+          "added": 3,
+          "dropped": 3
+        }
+      },
+      "delta": -0.5,
+      "groups": {
+        "django/django": {
+          "size": 66,
+          "V": -0.5,
+          "without": 0
+        },
+        "matplotlib/matplotlib": {
+          "size": 16,
+          "V": 0,
+          "without": -0.5
+        },
+        "mwaskom/seaborn": {
+          "size": 4,
+          "V": 0,
+          "without": -0.5
+        },
+        "pallets/flask": {
+          "size": 3,
+          "V": 0,
+          "without": -0.5
+        },
+        "pydata/xarray": {
+          "size": 4,
+          "V": 0,
+          "without": -0.5
+        },
+        "pylint-dev/pylint": {
+          "size": 5,
+          "V": 0,
+          "without": -0.5
+        },
+        "pytest-dev/pytest": {
+          "size": 14,
+          "V": 1,
+          "without": -1.5
+        },
+        "scikit-learn/scikit-learn": {
+          "size": 6,
+          "V": 0,
+          "without": -0.5
+        },
+        "sphinx-doc/sphinx": {
+          "size": 13,
+          "V": -1,
+          "without": 0.5
+        },
+        "sympy/sympy": {
+          "size": 26,
+          "V": 0,
+          "without": -0.5
+        }
+      },
+      "worst": -1.5,
+      "pass": false
+    },
+    "lag21": {
+      "treated": "shared",
+      "control": "private",
+      "byNode": {
+        "OH": {
+          "local": {
+            "count": 157,
+            "before": 56,
+            "switches": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 56,
+            "accuracy": 0.356687898,
+            "queries": 0,
+            "checks": 0,
+            "U": 0,
+            "V": 0
+          },
+          "current": {
+            "count": 157,
+            "before": 56,
+            "switches": 27,
+            "gains": 3,
+            "losses": 2,
+            "correct": 57,
+            "accuracy": 0.363057325,
+            "queries": 471,
+            "checks": 628,
+            "U": 0,
+            "V": -5.338
+          },
+          "private": {
+            "count": 157,
+            "before": 56,
+            "switches": 13,
+            "gains": 2,
+            "losses": 2,
+            "correct": 56,
+            "accuracy": 0.356687898,
+            "queries": 471,
+            "checks": 628,
+            "U": -1,
+            "V": -6.338
+          },
+          "shared": {
+            "count": 157,
+            "before": 56,
+            "switches": 15,
+            "gains": 2,
+            "losses": 2,
+            "correct": 56,
+            "accuracy": 0.356687898,
+            "queries": 471,
+            "checks": 628,
+            "U": -1,
+            "V": -6.338
+          }
+        },
+        "AC": {
+          "local": {
+            "count": 157,
+            "before": 52,
+            "switches": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 52,
+            "accuracy": 0.331210191,
+            "queries": 0,
+            "checks": 0,
+            "U": 0,
+            "V": 0
+          },
+          "current": {
+            "count": 157,
+            "before": 52,
+            "switches": 16,
+            "gains": 1,
+            "losses": 1,
+            "correct": 52,
+            "accuracy": 0.331210191,
+            "queries": 471,
+            "checks": 628,
+            "U": -0.5,
+            "V": -5.838
+          },
+          "private": {
+            "count": 157,
+            "before": 52,
+            "switches": 5,
+            "gains": 0,
+            "losses": 1,
+            "correct": 51,
+            "accuracy": 0.324840764,
+            "queries": 471,
+            "checks": 628,
+            "U": -1.5,
+            "V": -6.838
+          },
+          "shared": {
+            "count": 157,
+            "before": 52,
+            "switches": 10,
+            "gains": 1,
+            "losses": 1,
+            "correct": 52,
+            "accuracy": 0.331210191,
+            "queries": 471,
+            "checks": 628,
+            "U": -0.5,
+            "V": -5.838
+          }
+        },
+        "AG": {
+          "local": {
+            "count": 157,
+            "before": 39,
+            "switches": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 39,
+            "accuracy": 0.248407643,
+            "queries": 0,
+            "checks": 0,
+            "U": 0,
+            "V": 0
+          },
+          "current": {
+            "count": 157,
+            "before": 39,
+            "switches": 19,
+            "gains": 3,
+            "losses": 2,
+            "correct": 40,
+            "accuracy": 0.25477707,
+            "queries": 471,
+            "checks": 628,
+            "U": 0,
+            "V": -5.338
+          },
+          "private": {
+            "count": 157,
+            "before": 39,
+            "switches": 2,
+            "gains": 0,
+            "losses": 1,
+            "correct": 38,
+            "accuracy": 0.242038217,
+            "queries": 471,
+            "checks": 628,
+            "U": -1.5,
+            "V": -6.838
+          },
+          "shared": {
+            "count": 157,
+            "before": 39,
+            "switches": 11,
+            "gains": 2,
+            "losses": 2,
+            "correct": 39,
+            "accuracy": 0.248407643,
+            "queries": 471,
+            "checks": 628,
+            "U": -1,
+            "V": -6.338
+          }
+        },
+        "SG": {
+          "local": {
+            "count": 157,
+            "before": 23,
+            "switches": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 23,
+            "accuracy": 0.146496815,
+            "queries": 0,
+            "checks": 0,
+            "U": 0,
+            "V": 0
+          },
+          "current": {
+            "count": 157,
+            "before": 23,
+            "switches": 31,
+            "gains": 4,
+            "losses": 1,
+            "correct": 26,
+            "accuracy": 0.165605096,
+            "queries": 471,
+            "checks": 628,
+            "U": 2.5,
+            "V": -2.838
+          },
+          "private": {
+            "count": 157,
+            "before": 23,
+            "switches": 16,
+            "gains": 2,
+            "losses": 1,
+            "correct": 24,
+            "accuracy": 0.152866242,
+            "queries": 471,
+            "checks": 628,
+            "U": 0.5,
+            "V": -4.838
+          },
+          "shared": {
+            "count": 157,
+            "before": 23,
+            "switches": 19,
+            "gains": 1,
+            "losses": 1,
+            "correct": 23,
+            "accuracy": 0.146496815,
+            "queries": 471,
+            "checks": 628,
+            "U": -0.5,
+            "V": -5.838
+          }
+        }
+      },
+      "pooled": {
+        "local": {
+          "before": 170,
+          "correct": 170,
+          "gains": 0,
+          "losses": 0,
+          "switches": 0,
+          "U": 0,
+          "V": 0,
+          "queries": 0,
+          "checks": 0,
+          "perDecision": 0
+        },
+        "current": {
+          "before": 170,
+          "correct": 175,
+          "gains": 11,
+          "losses": 6,
+          "switches": 93,
+          "U": 2,
+          "V": -19.352,
+          "queries": 1884,
+          "checks": 2512,
+          "perDecision": 0.003184713
+        },
+        "private": {
+          "before": 170,
+          "correct": 169,
+          "gains": 4,
+          "losses": 5,
+          "switches": 36,
+          "U": -3.5,
+          "V": -24.852,
+          "queries": 1884,
+          "checks": 2512,
+          "perDecision": -0.005573248
+        },
+        "shared": {
+          "before": 170,
+          "correct": 170,
+          "gains": 6,
+          "losses": 6,
+          "switches": 55,
+          "U": -3,
+          "V": -24.352,
+          "queries": 1884,
+          "checks": 2512,
+          "perDecision": -0.00477707
+        }
+      },
+      "ready": 93,
+      "effects": {
+        "OH": {
+          "V": 0,
+          "added": 2,
+          "dropped": 0
+        },
+        "AC": {
+          "V": 1,
+          "added": 5,
+          "dropped": 0
+        },
+        "AG": {
+          "V": 0.5,
+          "added": 9,
+          "dropped": 0
+        },
+        "SG": {
+          "V": -1,
+          "added": 4,
+          "dropped": 1
+        }
+      },
+      "delta": 0.5,
+      "groups": {
+        "django/django": {
+          "size": 66,
+          "V": -0.5,
+          "without": 1
+        },
+        "matplotlib/matplotlib": {
+          "size": 16,
+          "V": 0,
+          "without": 0.5
+        },
+        "mwaskom/seaborn": {
+          "size": 4,
+          "V": 1,
+          "without": -0.5
+        },
+        "pallets/flask": {
+          "size": 3,
+          "V": 0,
+          "without": 0.5
+        },
+        "pydata/xarray": {
+          "size": 4,
+          "V": 0,
+          "without": 0.5
+        },
+        "pylint-dev/pylint": {
+          "size": 5,
+          "V": 0,
+          "without": 0.5
+        },
+        "pytest-dev/pytest": {
+          "size": 14,
+          "V": 1,
+          "without": -0.5
+        },
+        "scikit-learn/scikit-learn": {
+          "size": 6,
+          "V": 0,
+          "without": 0.5
+        },
+        "sphinx-doc/sphinx": {
+          "size": 13,
+          "V": -1,
+          "without": 1.5
+        },
+        "sympy/sympy": {
+          "size": 26,
+          "V": 0,
+          "without": 0.5
+        }
+      },
+      "worst": -0.5,
+      "pass": false
+    },
+    "frozen": {
+      "treated": "shared",
+      "control": "private",
+      "byNode": {
+        "OH": {
+          "local": {
+            "count": 157,
+            "before": 56,
+            "switches": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 56,
+            "accuracy": 0.356687898,
+            "queries": 0,
+            "checks": 0,
+            "U": 0,
+            "V": 0
+          },
+          "current": {
+            "count": 157,
+            "before": 56,
+            "switches": 27,
+            "gains": 3,
+            "losses": 2,
+            "correct": 57,
+            "accuracy": 0.363057325,
+            "queries": 471,
+            "checks": 628,
+            "U": 0,
+            "V": -5.338
+          },
+          "private": {
+            "count": 157,
+            "before": 56,
+            "switches": 18,
+            "gains": 2,
+            "losses": 1,
+            "correct": 57,
+            "accuracy": 0.363057325,
+            "queries": 471,
+            "checks": 628,
+            "U": 0.5,
+            "V": -4.838
+          },
+          "shared": {
+            "count": 157,
+            "before": 56,
+            "switches": 18,
+            "gains": 2,
+            "losses": 1,
+            "correct": 57,
+            "accuracy": 0.363057325,
+            "queries": 471,
+            "checks": 628,
+            "U": 0.5,
+            "V": -4.838
+          }
+        },
+        "AC": {
+          "local": {
+            "count": 157,
+            "before": 52,
+            "switches": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 52,
+            "accuracy": 0.331210191,
+            "queries": 0,
+            "checks": 0,
+            "U": 0,
+            "V": 0
+          },
+          "current": {
+            "count": 157,
+            "before": 52,
+            "switches": 16,
+            "gains": 1,
+            "losses": 1,
+            "correct": 52,
+            "accuracy": 0.331210191,
+            "queries": 471,
+            "checks": 628,
+            "U": -0.5,
+            "V": -5.838
+          },
+          "private": {
+            "count": 157,
+            "before": 52,
+            "switches": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 52,
+            "accuracy": 0.331210191,
+            "queries": 471,
+            "checks": 628,
+            "U": 0,
+            "V": -5.338
+          },
+          "shared": {
+            "count": 157,
+            "before": 52,
+            "switches": 8,
+            "gains": 1,
+            "losses": 1,
+            "correct": 52,
+            "accuracy": 0.331210191,
+            "queries": 471,
+            "checks": 628,
+            "U": -0.5,
+            "V": -5.838
+          }
+        },
+        "AG": {
+          "local": {
+            "count": 157,
+            "before": 39,
+            "switches": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 39,
+            "accuracy": 0.248407643,
+            "queries": 0,
+            "checks": 0,
+            "U": 0,
+            "V": 0
+          },
+          "current": {
+            "count": 157,
+            "before": 39,
+            "switches": 19,
+            "gains": 3,
+            "losses": 2,
+            "correct": 40,
+            "accuracy": 0.25477707,
+            "queries": 471,
+            "checks": 628,
+            "U": 0,
+            "V": -5.338
+          },
+          "private": {
+            "count": 157,
+            "before": 39,
+            "switches": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 39,
+            "accuracy": 0.248407643,
+            "queries": 471,
+            "checks": 628,
+            "U": 0,
+            "V": -5.338
+          },
+          "shared": {
+            "count": 157,
+            "before": 39,
+            "switches": 9,
+            "gains": 2,
+            "losses": 1,
+            "correct": 40,
+            "accuracy": 0.25477707,
+            "queries": 471,
+            "checks": 628,
+            "U": 0.5,
+            "V": -4.838
+          }
+        },
+        "SG": {
+          "local": {
+            "count": 157,
+            "before": 23,
+            "switches": 0,
+            "gains": 0,
+            "losses": 0,
+            "correct": 23,
+            "accuracy": 0.146496815,
+            "queries": 0,
+            "checks": 0,
+            "U": 0,
+            "V": 0
+          },
+          "current": {
+            "count": 157,
+            "before": 23,
+            "switches": 31,
+            "gains": 4,
+            "losses": 1,
+            "correct": 26,
+            "accuracy": 0.165605096,
+            "queries": 471,
+            "checks": 628,
+            "U": 2.5,
+            "V": -2.838
+          },
+          "private": {
+            "count": 157,
+            "before": 23,
+            "switches": 19,
+            "gains": 3,
+            "losses": 1,
+            "correct": 25,
+            "accuracy": 0.159235669,
+            "queries": 471,
+            "checks": 628,
+            "U": 1.5,
+            "V": -3.838
+          },
+          "shared": {
+            "count": 157,
+            "before": 23,
+            "switches": 19,
+            "gains": 3,
+            "losses": 1,
+            "correct": 25,
+            "accuracy": 0.159235669,
+            "queries": 471,
+            "checks": 628,
+            "U": 1.5,
+            "V": -3.838
+          }
+        }
+      },
+      "pooled": {
+        "local": {
+          "before": 170,
+          "correct": 170,
+          "gains": 0,
+          "losses": 0,
+          "switches": 0,
+          "U": 0,
+          "V": 0,
+          "queries": 0,
+          "checks": 0,
+          "perDecision": 0
+        },
+        "current": {
+          "before": 170,
+          "correct": 175,
+          "gains": 11,
+          "losses": 6,
+          "switches": 93,
+          "U": 2,
+          "V": -19.352,
+          "queries": 1884,
+          "checks": 2512,
+          "perDecision": 0.003184713
+        },
+        "private": {
+          "before": 170,
+          "correct": 173,
+          "gains": 5,
+          "losses": 2,
+          "switches": 37,
+          "U": 2,
+          "V": -19.352,
+          "queries": 1884,
+          "checks": 2512,
+          "perDecision": 0.003184713
+        },
+        "shared": {
+          "before": 170,
+          "correct": 174,
+          "gains": 8,
+          "losses": 4,
+          "switches": 54,
+          "U": 2,
+          "V": -19.352,
+          "queries": 1884,
+          "checks": 2512,
+          "perDecision": 0.003184713
+        }
+      },
+      "ready": 93,
+      "effects": {
+        "OH": {
+          "V": 0,
+          "added": 0,
+          "dropped": 0
+        },
+        "AC": {
+          "V": -0.5,
+          "added": 8,
+          "dropped": 0
+        },
+        "AG": {
+          "V": 0.5,
+          "added": 9,
+          "dropped": 0
+        },
+        "SG": {
+          "V": 0,
+          "added": 0,
+          "dropped": 0
+        }
+      },
+      "delta": 0,
+      "groups": {
+        "django/django": {
+          "size": 66,
+          "V": -3,
+          "without": 3
+        },
+        "matplotlib/matplotlib": {
+          "size": 16,
+          "V": 0,
+          "without": 0
+        },
+        "mwaskom/seaborn": {
+          "size": 4,
+          "V": 1,
+          "without": -1
+        },
+        "pallets/flask": {
+          "size": 3,
+          "V": 0,
+          "without": 0
+        },
+        "pydata/xarray": {
+          "size": 4,
+          "V": 1,
+          "without": -1
+        },
+        "pylint-dev/pylint": {
+          "size": 5,
+          "V": 0,
+          "without": 0
+        },
+        "pytest-dev/pytest": {
+          "size": 14,
+          "V": 1,
+          "without": -1
+        },
+        "scikit-learn/scikit-learn": {
+          "size": 6,
+          "V": 0,
+          "without": 0
+        },
+        "sphinx-doc/sphinx": {
+          "size": 13,
+          "V": 0,
+          "without": 0
+        },
+        "sympy/sympy": {
+          "size": 26,
+          "V": 0,
+          "without": 0
+        }
+      },
+      "worst": -1,
+      "pass": false
+    }
+  }
+}
