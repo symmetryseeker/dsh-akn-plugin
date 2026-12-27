@@ -2,7 +2,7 @@
 import { Command } from 'commander'
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
 import { LOCAL_NOTES, LocalEvidenceStore, searchLocalExperiences } from '@aen/local-store'
-import { LocalStoreExperienceSource } from '@aen/client'
+import { decideReuse, LocalStoreExperienceSource } from '@aen/client'
 import { canonicalJson, sha256, type ExperienceRevision, type FeedbackEvent, type SearchRequest } from '@aen/protocol'
 import { ABS_PROFILES } from '@aen/evaluation'
 import { createAenMcpServer } from '../../mcp/src/server.js'
@@ -10,6 +10,7 @@ import { draftInput, recordNote } from './notes.js'
 import { defaultStore } from './paths.js'
 import { registerLearnTool } from './learn.js'
 import { PeerReader } from './peer.js'
+import { LocalAttempt } from './acceptance.js'
 import { hasPriorInjection, saveFeedback } from './outcomes.js'
 
 // No network or automatic learning unless configured by the operator.
@@ -21,13 +22,15 @@ const store = new LocalEvidenceStore(options.store)
 process.once('exit', () => store.close())
 const local = new LocalStoreExperienceSource(store)
 const peer = options.peer ? new PeerReader(store, options.peer) : undefined
+const attempt = new LocalAttempt()
 function approved(digest: string) {
   return store.getExperienceReview(digest)?.state === 'approved_private' &&
     store.inspect(digest)?.object.namespace === LOCAL_NOTES
 }
-function localCards(request: SearchRequest, intent?: string) {
+function localCards(request: SearchRequest, intent?: string, eligible?: (e: ExperienceRevision) => boolean) {
   return searchLocalExperiences(store, { ...request, policy: { ...request.policy, visibility: ['private'] } },
-    new Date(), e => approved(e.digest), intent).cards.map(c => ({ ...c, availableSections: ['card','recipe'] }))
+    new Date(), e => approved(e.digest) && (!eligible || eligible(e)), intent)
+    .cards.map(c => ({ ...c, availableSections: ['card','recipe'] }))
 }
 async function validateLocal(event: FeedbackEvent) {
   const ref = await local.resolveRevision(event.experienceRef.experienceId, event.experienceRef.revision)
@@ -35,14 +38,17 @@ async function validateLocal(event: FeedbackEvent) {
 }
 const server = createAenMcpServer({
   search: async request => localCards(request),
-  async searchTask(request, { abstractIntent, allowPeer }) {
+  async searchTask(request, { abstractIntent, allowPeer, peerBudget, retry }) {
     peer?.beginTask()
-    const cards = localCards(request, abstractIntent)
-    if (!peer || !allowPeer || !request.query || cards.some(c =>
-      ['exact', 'compatible'].includes(c.compatibility) && !c.contestedClaimIds?.length)) {
-      return { route: 'local', cards }
+    const task = attempt.start(request, abstractIntent, peerBudget, retry)
+    const cards = localCards(request, abstractIntent, task.eligible)
+    const usable = cards.filter(card => !['reject', 'abstain'].includes(
+      decideReuse(card, retry?.checksByDigest[card.digest]).decision))
+    if (usable.length || !peer || !allowPeer || !task.budget || !request.query) {
+      return { route: 'local', cards, ...task.remember(usable.map(card => card.digest)) }
     }
-    const result = await peer.search({ ...request, policy: { ...request.policy, visibility: ['private'] } }, abstractIntent)
+    const result = await peer.search({ ...request, policy: { ...request.policy, visibility: ['private'] } },
+      abstractIntent, task.failed)
     return { route: result.route, cards: [...result.cards, ...cards].slice(0, request.limit ?? 3) }
   },
   async resolveRevision(id, revision) {

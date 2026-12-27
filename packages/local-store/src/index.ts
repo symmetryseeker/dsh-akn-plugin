@@ -796,8 +796,8 @@ export class LocalEvidenceStore {
           LEFT JOIN experience_reviews r ON r.object_digest = o.digest
           WHERE ${SEARCHABLE_REVISION}
             AND COALESCE(r.state, 'draft') <> 'rejected'
-          ORDER BY hits.primary_hit + hits.secondary_hit DESC,
-                   MAX(hits.primary_hit, hits.secondary_hit) DESC, hits.primary_hit DESC,
+          ORDER BY (hits.primary_hit > 0) DESC, (hits.secondary_hit > 0) DESC,
+                   hits.primary_hit DESC, hits.secondary_hit DESC,
                    hits.score, o.revision DESC, o.digest LIMIT ? OFFSET ?
         `).all(...match.params, limit, offset)) as unknown as ExperienceSearchRow[]
     return rows.map((row) => {

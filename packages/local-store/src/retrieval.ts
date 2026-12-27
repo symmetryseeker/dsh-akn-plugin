@@ -8,6 +8,7 @@ import {
 } from '@aen/protocol'
 import type { LocalEvidenceStore } from './index.js'
 import { LOCAL_NOTES } from './note-history.js'
+import { repeatConflict } from './query.js'
 
 const LEVEL = { H0: 0, H1: 1, H2: 2, H3: 3, H4: 4 } as const
 const RISK = { read_only: 0, reversible_write: 1, external_write: 2, destructive: 3 } as const
@@ -163,6 +164,7 @@ export function searchLocalExperiences(
 ): LocalSearchResult {
   const limit = Math.min(3, request.responseBudget?.maxCards ?? request.limit ?? 3)
   const accepted: MvpRankCandidate[] = []
+  const conflicts = repeatConflict(request.query ?? '', secondaryQuery)
   const state = localState(store)
   const reasons = new Map<string, string>()
   const budget = Math.max(limit * 20, 20)
@@ -172,6 +174,7 @@ export function searchLocalExperiences(
       const object = store.getByDigest(candidate.digest)
       if (object === undefined) continue
       const experience = asExperience(object)
+      if (conflicts && (conflicts(experience.title) || conflicts(experience.recipe?.strategy ?? experience.summary))) continue
       if (allow && !allow(experience)) continue
       if (request.policy?.visibility && !request.policy.visibility.includes(experience.governance.visibility)) continue
       const match = eligible(store, state, experience, request, now, request.query, secondaryQuery)

@@ -20,7 +20,7 @@ await build({
   tsconfig: 'tsconfig.json', platform: 'node', target: 'node22', format: 'cjs', bundle: true, outfile: bundle,
 })
 const { LocalEvidenceStore, createFeedbackEvent, finalizeProtocolObject: finalize, validateProtocolObject,
-  sha256, withMeasurement, saveFeedback, reuseReport } = createRequire(import.meta.url)(bundle)
+  sha256, withMeasurement, saveFeedback, reuseReport, hasPriorInjection } = createRequire(import.meta.url)(bundle)
 
 const now = '2026-08-20T00:00:00Z'
 const experienceRef = { experienceId: 'urn:example:note', revision: 1, digest: sha256('note') }
@@ -77,11 +77,14 @@ test('local feedback separates adoption, unique injected receipts, paired result
   saveFeedback(store, event({ decision: 'rolled_back' }))
   saveFeedback(store, event({ experienceRef: secondRef }))
   const report = reuseReport(store, experienceRef.digest)
+  const summary = { total: 2, paired: 1, unobserved: 1, corrected: 1, regressed: 0, unchangedPass: 0,
+    unchangedFail: 0, rollbacks: 1, missingRollback: 1, observedCost: 0.5, missingCost: 1 }
   assert.deepEqual(report, {
     feedback: 5, adopted: 1, injected: 1, adoptedWithInjection: 1, harmful: 1, rolledBack: 2,
     peerFeedback: 0, peerHelpful: 0, peerHarmful: 0, peerRolledBack: 0, measuredRuns: 2, duplicateRuns: 0,
-    summary: { total: 2, paired: 1, unobserved: 1, corrected: 1, regressed: 0, unchangedPass: 0,
-      unchangedFail: 0, rollbacks: 1, missingRollback: 1, observedCost: 0.5, missingCost: 1 },
+    stages: { measured: 2, fetched: 1, injected: 1, adopted: 1, retained: 1, rolledBack: 1 },
+    summary, taskSummary: summary,
+    withoutAdoptionSummary: { ...summary, total: 1, paired: 0, corrected: 0, missingRollback: 0, observedCost: 0 },
   })
   assert.equal(reuseReport(store).feedback, 6)
   assert.equal(reuseReport(store, secondRef.digest).measuredRuns, 0)
@@ -120,12 +123,16 @@ test('conflicting runs cannot double count even with a direct import', t => {
     { runId: runId.toUpperCase(), before: true, after: false, extraCost: 2 })
   assert.throws(() => saveFeedback(store, conflict, receipt), /Duplicate/)
   assert.equal(store.getByDigest(receipt.digest), undefined)
-  assert.equal(reuseReport(store).summary.corrected, 1)
+  assert.equal(reuseReport(store).taskSummary.corrected, 1)
+  assert.equal(reuseReport(store).summary.corrected, 0)
   put(store, conflict)
   const report = reuseReport(store)
   assert.equal(report.duplicateRuns, 1)
   assert.equal(report.summary.total, 0)
   assert.equal(report.summary.observedCost, 0)
+  assert.equal(report.taskSummary.total, 0)
+  assert.equal(report.withoutAdoptionSummary.total, 0)
+  assert.equal(report.stages.measured, 0)
   assert.equal(reuseReport(store, experienceRef.digest).duplicateRuns, 1)
   assert.equal(reuseReport(store, secondRef.digest).measuredRuns, 0)
 })
@@ -146,6 +153,94 @@ test('peer and aggregate feedback never contribute local observations or outcome
     assert.equal(report[field], 0)
   }
   assert.equal(report.summary.total, 0)
+})
+
+test('only verified retained adoption contributes acceptance pairs, including regressions', t => {
+  const store = database(t)
+  let sequence = 0
+  function measure(decision, injectedSections, checks = { before:false, after:true }) {
+    const id = runId.replace(/1$/, String(++sequence))
+    const injectionObservation = injectedSections && observation({
+      injectedSections, injectionId: 'urn:read:' + sequence,
+    })
+    const source = event({ decision, injectionObservation })
+    saveFeedback(store, withMeasurement(source, { runId:id, ...checks, extraCost:1 }), injectionObservation)
+  }
+  measure('rejected')
+  measure('viewed')
+  measure('viewed', [])
+  assert.equal(hasPriorInjection(store, event()), false)
+  measure('viewed', ['card'])
+  measure('rejected', ['card'])
+  assert.equal(hasPriorInjection(store, event()), true)
+  const unused = reuseReport(store)
+  assert.deepEqual(unused.stages, { measured:5, fetched:3, injected:2, adopted:0, retained:0, rolledBack:0 })
+  assert.equal(unused.summary.corrected, 0)
+  assert.equal(unused.summary.unobserved, 5)
+  assert.equal(unused.taskSummary.corrected, 5)
+  assert.deepEqual(unused.withoutAdoptionSummary, unused.taskSummary)
+
+  measure('adopted', ['card'])
+  measure('adopted', ['card'], { before:true, after:false })
+  measure('adopted', ['card'], { before:false })
+  const report = reuseReport(store)
+  assert.deepEqual(report.stages, { measured:8, fetched:6, injected:5, adopted:3, retained:3, rolledBack:0 })
+  assert.equal(report.summary.total, 8)
+  assert.equal(report.summary.paired, 2)
+  assert.equal(report.summary.corrected, 1)
+  assert.equal(report.summary.regressed, 1)
+  assert.equal(report.summary.unobserved, 6)
+  assert.equal(report.summary.observedCost, 8)
+  assert.equal(report.taskSummary.corrected, 6)
+  assert.equal(report.taskSummary.regressed, 1)
+  assert.equal(report.taskSummary.unobserved, 1)
+  assert.deepEqual(report.withoutAdoptionSummary, unused.taskSummary)
+})
+
+test('a task that still succeeds after a rollback is no longer a retained adoption', t => {
+  const store = database(t)
+  const receipt = observation()
+  const adopted = event({ decision:'adopted', injectionObservation:receipt })
+  saveFeedback(store, withMeasurement(adopted, { runId, before:false, after:true, extraCost:1 }), receipt)
+  const rollback = withMeasurement(event({ decision:'rolled_back' }), { runId, after:true, extraCost:3 })
+  saveFeedback(store, rollback)
+  saveFeedback(store, rollback)
+  saveFeedback(store, withMeasurement(event({experienceRef:secondRef}), {
+    runId:runId.replace(/1$/, '2'), before:false, after:true, extraCost:5,
+  }))
+  const report = reuseReport(store, experienceRef.digest)
+  assert.deepEqual(report.stages, { measured:1, fetched:1, injected:1, adopted:1, retained:0, rolledBack:1 })
+  assert.equal(report.summary.corrected, 0)
+  assert.equal(report.summary.rollbacks, 1)
+  assert.equal(report.summary.observedCost, 3)
+  assert.equal(report.taskSummary.corrected, 1)
+  assert.equal(report.initialSummary.corrected, 1)
+  assert.equal(report.initialSummary.observedCost, 1)
+  assert.equal(report.withoutAdoptionSummary.total, 0)
+  const other = reuseReport(store, secondRef.digest)
+  assert.deepEqual(other.stages, { measured:1, fetched:0, injected:0, adopted:0, retained:0, rolledBack:0 })
+  assert.equal(other.withoutAdoptionSummary.corrected, 1)
+  assert.equal(other.initialSummary, undefined)
+})
+
+test('an imported adoption with an orphan marker gets no credit from a separate receipt', t => {
+  const store = database(t)
+  const adoption = event({ decision:'adopted', injectionObservation:observation() })
+  const unrelated = observation({ injectionId:'urn:other' })
+  put(store, withMeasurement(adoption, { runId, before:false, after:true }))
+  saveFeedback(store, event({ injectionObservation:unrelated }), unrelated)
+  const report = reuseReport(store)
+  assert.equal(report.injected, 1)
+  assert.equal(report.adopted, 1)
+  assert.equal(report.adoptedWithInjection, 0)
+  assert.deepEqual(report.stages, { measured:1, fetched:0, injected:0, adopted:0, retained:0, rolledBack:0 })
+  assert.equal(report.summary.corrected, 0)
+  assert.equal(report.withoutAdoptionSummary.corrected, 1)
+  const rollback = event({ decision:'rolled_back', injectionObservation:unrelated })
+  saveFeedback(store, withMeasurement(rollback, {runId, after:false}), unrelated)
+  assert.deepEqual(reuseReport(store).stages, {
+    measured:1, fetched:1, injected:1, adopted:0, retained:0, rolledBack:1,
+  })
 })
 
 test('one terminal rollback replaces only the final result, even with a missing follow-up check', t => {

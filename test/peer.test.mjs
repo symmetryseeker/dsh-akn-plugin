@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { randomUUID } from 'node:crypto'
 import { once } from 'node:events'
+import { createServer } from 'node:http'
 import { execFileSync, spawn } from 'node:child_process'
 import { mkdtempSync, existsSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
@@ -177,7 +178,8 @@ test('one-hop recovery from a reviewed draft needs two permissions, confirmed ca
   assert.equal(final.injected,1)
   assert.equal(final.initialSummary.corrected,1)
   assert.equal(final.summary.corrected,0)
-  assert.equal(final.summary.unchangedFail,1)
+  assert.equal(final.taskSummary.unchangedFail,1)
+  assert.equal(final.summary.paired,0)
   assert.equal(final.summary.rollbacks,1)
   assert.equal(final.summary.observedCost,2)
   assert.equal(final.measuredRuns,1)
@@ -266,4 +268,145 @@ test('a past peer read permits only exact local adverse follow-up, without grant
   assert.equal(b('outcomes').rolledBack,1)
   assert.equal(b('outcomes').measuredRuns,0)
   await assert.rejects(local.readResource({uri:resource(ref,'recipe')}))
+})
+
+test('a lexical match without the requested checks does not suppress a qualified peer', async t => {
+  const { a,b,receiver,search,start,digest,read } = await pair(t)
+  a('approve',digest)
+  const peer = await start()
+  const { digest:weak } = await call(receiver, 'experience_draft', {
+    family:task.taxonomy[0],title:task.query,strategy:'记录超时发生的时间，供统计使用。',
+    avoid:'无法取得时间时停止。',riskClass:'read_only',requiredCapabilities:[],
+  })
+  b('approve',weak)
+  const explicit = { abstractIntent:'查询服务端状态', acceptanceTraits:['服务端成功记录数 = 1'] }
+  assert.equal((await search()).cards[0].digest,weak)
+  const result = await search(explicit)
+  assert.equal(result.route,'peer')
+  assert.deepEqual(result.cards.map(c => c.digest),[peer.digest])
+  assert.equal(result.decisions[0].decision,'verify')
+  assert.ok((await read(peer)).content.checkpoints[0].required)
+  assert.equal(result.retryToken,undefined)
+  for (const opts of [{allowPeer:false},{peerBudget:0},{capabilities:[]},
+    {acceptanceTraits:['服务端成功记录数 = 10']},{acceptanceTraits:[...explicit.acceptanceTraits,'还需复核']}]) {
+    assert.deepEqual((await search({...explicit,...opts})).cards,[])
+  }
+  // A suitable local note can win a single slot even behind the short exact title.
+  const {digest:local} = b('learn','examples/learning.json')
+  b('approve',local)
+  const found = await search({ ...explicit,acceptanceTraits:['服务端成功记录数=1'] })
+  assert.equal(found.route,'local')
+  assert.deepEqual(found.cards.map(c=>c.digest),[local])
+  // A rejected strategy cannot come right back through another source.
+  const retry = {token:found.retryToken,checksByDigest:{[local]:{localChecks:'failed'}}}
+  const repeated = await search({ ...explicit,acceptanceTraits:['服务端成功记录数=1'],retry })
+  assert.equal(repeated.route,'blocked')
+  assert.deepEqual(repeated.cards,[])
+  assert.equal((await search(explicit)).cards[0].digest,local) // failure was task-local
+})
+
+test('one scoped retry after local failure respects permission, budget and exact revisions', async t => {
+  const { a,b,receiver,search,start,digest,connect,invite } = await pair(t)
+  a('approve',digest)
+  const peer = await start()
+  // Count actual peer lookups. The listener returns the author's reviewed
+  // projection, so checking it never needs task text, host checks or a retry ID.
+  const calls = []
+  const {preview} = a('share',digest)
+  const listener = createServer(async (req,res) => {
+    let body = ''
+    for await (const part of req) body += part
+    calls.push({url:req.url,body})
+    res.end(JSON.stringify(preview))
+  })
+  listener.listen(0,'127.0.0.1')
+  await once(listener,'listening')
+  t.after(() => listener.close())
+  const grant = JSON.parse(readFileSync(invite,'utf8'))
+  writeFileSync(invite,JSON.stringify({...grant,port:listener.address().port}))
+  const learner = await connect('receiver','--learn')
+  const alternative = structuredClone(run)
+  alternative.events.at(-2).action = '通过本地历史记录核对提交结果'
+  const {digest:local} = await call(learner,'experience_learn',alternative)
+  b('approve',local)
+  const traits = ['服务端成功记录数 = 1']
+  const request = { acceptanceTraits:traits,modelProvider:'fixture',modelId:'test' }
+  const first = async (args={}) => {
+    const r = await search({...request,...args})
+    assert.equal(r.route,'local')
+    assert.equal(r.cards[0].digest,local)
+    assert.ok(r.retryToken)
+    return r
+  }
+  const failed = {localChecks:'failed',failedTraits:traits}
+  const checksByDigest = { [local]:failed }
+  const resume = (r, checks=checksByDigest) => ({ token:r.retryToken,checksByDigest:checks })
+  const invalid = async args => {
+    const res = await receiver.callTool({name:'experience_search',arguments:{...task,...request,allowPeer:true,...args}})
+    assert.equal(res.isError,true)
+  }
+  const good = await search({...request,retry:resume(await first(),{[local]:{localChecks:'passed'}})})
+  assert.equal(good.route,'local')
+  assert.equal(good.cards[0].digest,local)
+  for (const [before,after] of [[{peerBudget:0},{}],[{},{peerBudget:0}],[{},{allowPeer:false}]]) {
+    const skipped = await search({...request,...after,retry:resume(await first(before))})
+    assert.equal(skipped.route,'local')
+    assert.deepEqual(skipped.cards,[])
+    assert.equal(skipped.retryToken,undefined)
+  }
+  await invalid({ retry:resume(await first(),{ [peer.digest]:failed }) })
+  await invalid({ retry:resume(await first(),{ [local]:{ ...failed,failedTraits:['different'] } }) })
+  await invalid({ retry:resume(await first()),query:'另一任务' })
+  await invalid({ retry:resume(await first()),riskClass:'external_write' })
+  await invalid({ retry:resume(await first()),capabilities:[] })
+  const original = await first()
+  const retry = resume(original)
+  assert.deepEqual(calls,[])
+  const alternativeResult = await search({ ...request,retry })
+  assert.equal(alternativeResult.route,'peer')
+  assert.deepEqual(alternativeResult.cards.map(c=>c.digest),[peer.digest])
+  assert.equal(alternativeResult.retryToken,undefined)
+  const capsule = createTaskCapsule({ ...request, taxonomy:task.taxonomy,riskClass:task.riskClass,
+    abstractIntent:task.query,constraints:[],omittedSensitiveFields:['rawPrompt'] })
+  const plan = createContextPlan(capsule,[...original.cards,...alternativeResult.cards],
+    {maxExperiences:1,estimatedMaxTokens:4096,checksByDigest})
+  assert.deepEqual(plan.selections.map(s=>s.experienceRef.digest),[peer.digest])
+  await invalid({retry})
+  const last = await first()
+  b('reject',local)
+  const revoked = await search({...request,retry:resume(last,{[local]:{localChecks:'passed'}})})
+  assert.equal(revoked.route,'local')
+  assert.deepEqual(revoked.cards,[])
+  assert.deepEqual(calls,[{url:'/lesson',body:''}])
+  assert.equal(b('outcomes').feedback,0)
+})
+
+test('a check name may itself begin with the verification prefix', async t => {
+  const {b,connect,search} = await pair(t)
+  const learner = await connect('receiver','--learn')
+  const input = structuredClone(run)
+  input.check.name = '核验次数'
+  input.events.at(-1).check = input.check.name
+  const {digest} = await call(learner,'experience_learn',input)
+  b('approve',digest)
+  for (const trait of ['核验次数 = 1','核验核验次数=1']) {
+    const result = await search({allowPeer:false,acceptanceTraits:[trait]})
+    assert.deepEqual(result.cards.map(c=>c.digest),[digest])
+  }
+  assert.deepEqual((await search({allowPeer:false,acceptanceTraits:['次数=1']})).cards,[])
+})
+
+test('rejecting an unread note never credits the later independent task improvement to reuse', async t => {
+  const { b,receiver } = await pair(t)
+  const {digest} = b('draft','examples/timeout.json')
+  b('approve',digest)
+  const [{experienceId,revision}] = b('list')
+  await call(receiver, 'experience_feedback', { experienceId,revision,digest,decision:'rejected',outcome:'neutral',
+    measurement:{runId:randomUUID(),before:false,after:true,extraCost:2} })
+  const report = b('outcomes',digest)
+  assert.deepEqual(report.stages,{measured:1,fetched:0,injected:0,adopted:0,retained:0,rolledBack:0})
+  assert.equal(report.taskSummary.corrected,1)
+  assert.equal(report.withoutAdoptionSummary.corrected,1)
+  assert.equal(report.summary.corrected,0)
+  assert.equal(report.summary.observedCost,2)
 })

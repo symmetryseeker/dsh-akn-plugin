@@ -3,9 +3,11 @@ import { z } from 'zod'
 
 const checksSchema = z.strictObject({
   localChecks: z.enum(['passed', 'failed', 'unknown']).optional(),
+  failedTraits: z.array(z.string().min(1)).min(1).max(30).optional(),
   needsAdaptation: z.boolean().optional(),
   adverse: z.boolean().optional(),
-})
+}).refine(checks => !checks.failedTraits || checks.localChecks === 'failed',
+  'Failed acceptance traits require a failed local check')
 export type ReuseChecks = z.infer<typeof checksSchema>
 
 export interface ReuseDecision {

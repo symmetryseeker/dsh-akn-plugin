@@ -10,6 +10,9 @@ const capsule = createTaskCapsule({
 function card(id, overrides = {}) {
   return {
     experienceId: 'urn:aen:example:' + id, revision: 1, digest: 'sha256:' + id.repeat(64),
+    title: 'Timeout', summary: 'Read the status.', intendedUseSummary: ['Timeout'],
+    outOfScopeSummary: [], knownFailureSummary: [], safetyLabels: [], sourceSummary: 'fixture',
+    taskFamilies: ['software-engineering'], scoreExplanation: ['Matched'],
     compatibility: 'compatible', maxEvidenceLevel: 'H0',
     availableSections: ['card'], estimatedSectionTokens: { card: 10 }, ...overrides,
   }
@@ -70,4 +73,34 @@ test('required negative cases stay with their card or the entire card is skipped
   assert.equal(picked.maxEstimatedTokens, 15)
   assert.deepEqual(selected(cards, { estimatedMaxTokens: 14 }), [fallback.digest])
   assert.deepEqual(selected(cards, { estimatedMaxTokens: 9 }), [])
+})
+
+test('host checks govern both verification and adoption before assigning a scarce slot', () => {
+  const failed = card('f', { maxEvidenceLevel: 'H4', compatibility: 'exact' })
+  const pending = card('a')
+  const confirmed = card('b', { maxEvidenceLevel: 'H2' })
+  const checksByDigest = {
+    [failed.digest]: { localChecks: 'failed' },
+    [pending.digest]: { localChecks: 'passed' },
+    [confirmed.digest]: { localChecks: 'passed' },
+  }
+  const inspect = plan([failed, pending], { maxExperiences: 1, checksByDigest })
+  assert.equal(inspect.selections[0].experienceRef.digest, pending.digest)
+  assert.ok(inspect.selections[0].reasonCodes.includes('VERIFICATION_ONLY'))
+  assert.deepEqual(selected([failed, pending], { purpose: 'adopt', checksByDigest }), [])
+  assert.deepEqual(selected([confirmed], { purpose: 'adopt' }), [])
+  const action = plan([failed, pending, confirmed], { purpose: 'adopt', maxExperiences: 1, checksByDigest })
+  assert.equal(action.selections.length, 1)
+  assert.equal(action.selections[0].experienceRef.digest, confirmed.digest)
+  assert.ok(action.selections[0].reasonCodes.includes('LOCAL_CHECKS_PASSED'))
+  assert.notEqual(action.policyDigest, inspect.policyDigest)
+  for (const checks of [{ adverse:true }, { needsAdaptation:true }, { localChecks:'unknown' }]) {
+    assert.deepEqual(selected([confirmed], { purpose:'adopt', checksByDigest:{
+      [confirmed.digest]: { localChecks:'passed', ...checks },
+    } }), [])
+  }
+  assert.throws(() => plan([pending], { purpose:'execute' }))
+  assert.throws(() => plan([pending], { checksByDigest:{ [pending.digest]: {
+    localChecks:'passed', failedTraits:['status'],
+  } } }))
 })
