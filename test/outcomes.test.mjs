@@ -147,3 +147,53 @@ test('peer and aggregate feedback never contribute local observations or outcome
   }
   assert.equal(report.summary.total, 0)
 })
+
+test('one terminal rollback replaces only the final result, even with a missing follow-up check', t => {
+  const store = database(t)
+  const initial = withMeasurement(event(), { runId, before:false, after:true, extraCost:3 })
+  const rollback = withMeasurement(event({ decision:'rolled_back' }), { runId, extraCost:4 })
+  saveFeedback(store, initial)
+  for (const conflict of [
+    withMeasurement(event({ decision:'rolled_back',experienceRef:secondRef }), { runId }),
+    withMeasurement(event({ decision:'rolled_back' }), { runId, before:true }),
+    withMeasurement(event(), { runId, after:false }),
+  ]) assert.throws(() => saveFeedback(store, conflict), /Duplicate/)
+  saveFeedback(store, rollback)
+  const retry = withMeasurement(event({ decision:'rolled_back', now:'2026-08-21T00:00:00Z' }),
+    { runId: runId.toUpperCase(), rolledBack:true, extraCost:4 })
+  assert.deepEqual(saveFeedback(store, retry), { feedbackDigest:rollback.digest, duplicate:true })
+  assert.throws(() => saveFeedback(store, withMeasurement(event({decision:'rolled_back'}), {runId, after:true})), /Duplicate/)
+  assert.equal(saveFeedback(store, initial).duplicate,true)
+  const report = reuseReport(store)
+  assert.equal(report.feedback,2)
+  assert.equal(report.rolledBack,1)
+  assert.equal(report.initialSummary.corrected,1)
+  assert.equal(report.summary.total,1)
+  assert.equal(report.summary.paired,0)
+  assert.equal(report.summary.unobserved,1)
+  assert.equal(report.summary.corrected,0)
+  assert.equal(report.summary.rollbacks,1)
+  assert.equal(report.summary.observedCost,4)
+  assert.equal(store.getByDigest(initial.digest).digest,initial.digest)
+})
+
+test('legacy standalone rollback remains terminal and conflicting imports stay out of scoped reports', t => {
+  const store = database(t)
+  const initial = withMeasurement(event(), { runId, before:false, after:true })
+  const rollback = withMeasurement(event({decision:'rolled_back'}), { runId })
+  const { digest, ...draft } = rollback
+  const legacy = finalize({ ...draft, feedbackId:initial.feedbackId })
+  put(store,legacy)
+  assert.equal(saveFeedback(store,rollback).feedbackDigest,legacy.digest)
+  assert.equal(reuseReport(store).summary.rollbacks,1)
+  assert.throws(() => saveFeedback(store,initial))
+  const otherId = runId.replace(/1$/,'2')
+  const conflict = withMeasurement(event({decision:'rolled_back',experienceRef:secondRef}),{runId:otherId})
+  put(store, conflict, withMeasurement(event(), {runId:otherId,before:false,after:true}))
+  for (const filter of [undefined,experienceRef.digest,secondRef.digest]) {
+    const report = reuseReport(store,filter)
+    assert.equal(report.duplicateRuns,1)
+    assert.equal(report.summary.corrected,0)
+    assert.equal(report.measuredRuns,filter === secondRef.digest ? 0 : 1)
+  }
+})
