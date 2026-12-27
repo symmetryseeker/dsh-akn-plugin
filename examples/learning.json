@@ -1,0 +1,24 @@
+{
+  "family": "software-engineering",
+  "task": "提交超时后确认处理结果",
+  "completed": true,
+  "check": { "name": "服务端成功记录数", "expected": 1 },
+  "events": [
+    { "type": "failure", "action": "查看本地提交回执", "signal": "客户端超时且回执缺失" },
+    { "type": "failure", "action": "刷新本地回执列表", "signal": "客户端超时且回执缺失" },
+    { "type": "failure", "action": "重新打开本地回执", "signal": "客户端超时且回执缺失" },
+    {
+      "type": "correction",
+      "action": "使用原请求的幂等标识查询服务端状态，不重复提交",
+      "riskClass": "read_only",
+      "requiredCapabilities": ["status.read"]
+    },
+    {
+      "type": "verification",
+      "target": 4,
+      "check": "服务端成功记录数",
+      "actual": 1,
+      "passed": true
+    }
+  ]
+}

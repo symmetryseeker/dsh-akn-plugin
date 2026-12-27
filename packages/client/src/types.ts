@@ -35,7 +35,7 @@ export interface ExperienceSectionRead {
   experienceRef: ExperienceRevisionRef
   sections: JsonRecord
   provenance: {
-    source: 'local' | 'public_hub'
+    source: 'local' | 'public_hub' | 'peer'
     untrusted: true
     contentDigest: Digest
   }

@@ -3,32 +3,56 @@ import { Command } from 'commander'
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
 import { LOCAL_NOTES, LocalEvidenceStore, searchLocalExperiences } from '@aen/local-store'
 import { LocalStoreExperienceSource } from '@aen/client'
-import type { ExperienceRevision } from '@aen/protocol'
+import { canonicalJson, sha256, type ExperienceRevision, type FeedbackEvent, type SearchRequest } from '@aen/protocol'
 import { ABS_PROFILES } from '@aen/evaluation'
 import { createAenMcpServer } from '../../mcp/src/server.js'
 import { note, recordNote } from './notes.js'
 import { defaultStore } from './paths.js'
+import { registerLearnTool } from './learn.js'
+import { PeerReader } from './peer.js'
+import { saveFeedback } from './outcomes.js'
 
-// Codex is deliberately offline. Only an operator can make an authored note visible.
-const options = new Command().name('aen-codex').option('--store <file>', 'Private SQLite store',defaultStore).parse().opts()
+// No network or automatic learning unless configured by the operator.
+const options = new Command().name('aen-codex').option('--store <file>', 'Private SQLite store',defaultStore)
+  .option('--learn', 'Allow drafting from structured completion events')
+  .option('--peer <invitation>', 'Allow one-hop lookup on explicit request after a local miss')
+  .parse().opts()
 const store = new LocalEvidenceStore(options.store)
 process.once('exit', () => store.close())
 const local = new LocalStoreExperienceSource(store)
+const peer = options.peer ? new PeerReader(store, options.peer) : undefined
 function approved(digest: string) {
   return store.getExperienceReview(digest)?.state === 'approved_private' &&
     store.inspect(digest)?.object.namespace === LOCAL_NOTES
 }
+function localCards(request: SearchRequest, intent?: string) {
+  return searchLocalExperiences(store, { ...request, policy: { ...request.policy, visibility: ['private'] } },
+    new Date(), e => approved(e.digest), intent).cards.map(c => ({ ...c, availableSections: ['card','recipe'] }))
+}
+async function validateLocal(event: FeedbackEvent) {
+  const ref = await local.resolveRevision(event.experienceRef.experienceId, event.experienceRef.revision)
+  if (!approved(ref.digest) || ref.digest !== event.experienceRef.digest) throw new Error('Feedback requires an approved note')
+}
 const server = createAenMcpServer({
-  async search(request) {
-    return searchLocalExperiences(store, { ...request, policy: { ...request.policy, visibility: ['private'] } },
-      new Date(), e => approved(e.digest)).cards.map(c => ({ ...c, availableSections: ['card','recipe'] }))
+  search: async request => localCards(request),
+  async searchTask(request, { abstractIntent, allowPeer }) {
+    peer?.beginTask()
+    const cards = localCards(request, abstractIntent)
+    if (!peer || !allowPeer || !request.query || cards.some(c =>
+      ['exact', 'compatible'].includes(c.compatibility) && !c.contestedClaimIds?.length)) {
+      return { route: 'local', cards }
+    }
+    const result = await peer.search({ ...request, policy: { ...request.policy, visibility: ['private'] } }, abstractIntent)
+    return { route: result.route, cards: [...result.cards, ...cards].slice(0, request.limit ?? 3) }
   },
   async resolveRevision(id, revision) {
+    if (peer && id.startsWith('urn:aen:peer:')) return peer.resolve(id, revision)
     const ref = await local.resolveRevision(id, revision)
     if (!approved(ref.digest)) throw new Error('Not an approved local note')
     return ref
   },
   async read(ref, sections) {
+    if (peer && ref.experienceId.startsWith('urn:aen:peer:')) return peer.read(ref, sections)
     if (!approved(ref.digest) || sections.some(s => !['card','recipe'].includes(s))) throw new Error('Section unavailable')
     const result = await local.read(ref, sections)
     const localWarnings = store.localNoteWarnings(store.getByDigest(ref.digest) as ExperienceRevision)
@@ -36,11 +60,26 @@ const server = createAenMcpServer({
   },
   async readObject() { throw new Error('The local Codex profile does not expose host manifests') },
   async feedback(event) {
-    const ref = await local.resolveRevision(event.experienceRef.experienceId, event.experienceRef.revision)
-    if (!approved(ref.digest) || ref.digest !== event.experienceRef.digest) throw new Error('Feedback requires an approved note')
+    await validateLocal(event)
     await local.feedback(event)
   },
-}, { localNotes: true })
+  async recordFeedback(event, share, injection) {
+    if (peer && event.experienceRef.experienceId.startsWith('urn:aen:peer:')) return peer.feedback(event, share, injection)
+    if (share) throw new Error('A local note has no peer recipient')
+    await validateLocal(event)
+    if (injection) {
+      const parts = injection.fetchedSections
+      if (parts.some(k => !['card','recipe'].includes(k))) throw new Error('Unsupported note section')
+      const { sections } = await local.read(event.experienceRef, parts)
+      if (parts.some((k,i) => sha256(canonicalJson(sections[k])) !== injection.contentDigests[i])) {
+        throw new Error('Receipt differs from the local note')
+      }
+    }
+    saveFeedback(store, event, injection)
+    return 'local'
+  },
+}, { localNotes: true, peer: !!peer })
+if (options.learn) registerLearnTool(server, store)
 server.registerTool('experience_draft', {
   title: 'Save a private AEN draft',
   description: 'Only when explicitly asked to remember a reusable lesson. Write a short de-identified H0 note for operator review. Never copy a prompt, path, identifier, credential, source text or transcript. No publication or automatic approval. Families: ' + ABS_PROFILES.map(p => p[1]).join(', '),
