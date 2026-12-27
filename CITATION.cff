@@ -8,8 +8,5 @@ authors:
   - given-names: "Jiaoyang"
     family-names: "Li"
     website: "https://github.com/jiaoyangli-shadow7day"
-repository-code: "https://github.com/symmetryseeker/aen"
+repository-code: "https://github.com/symmetryseeker/dsh-akn-plugin"
 license: Apache-2.0
-version: "0.1.0-preview.1"
-date-released: "2026-12-26"
-commit: "cd85cb25bef6728540068d4b7d3cbee7594ac325"

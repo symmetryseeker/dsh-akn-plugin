@@ -2,7 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { checkRevision, RevisionBudget } from '../packages/client/src/governance.ts'
 import { fit, combine, plurality, revisionGate } from '../scripts/studies/science/policy.mjs'
-import { governanceKey, injectGovernedRevision } from '../dist/client.js'
+import { createFeedbackEvent, governanceKey, injectContextPlan, injectGovernedRevision } from '../dist/client.js'
 const v={scope:'ARC',subject:'rule',revision:1,content:'Use conservation',digest:'v1'}
 const a={...v,witness:'a',upstream:'A',validUntil:5,withdrawn:false}
 const b={...a,witness:'b',upstream:'B'}
@@ -64,7 +64,7 @@ test('plurality ties preserve the recipient, validation selects routes without r
   assert.deepEqual(fit([...dev,poisoned],[]),fit(dev,[]))
 })
 
-test('built client checks the actual context immediately before injection and reserves loss capacity', async()=>{
+function governedFixture() {
   const ref={experienceId:'urn:aen:example',revision:1,digest:'sha256:'+'1'.repeat(64)}
   const scope='science', key=governanceKey(scope,ref)
   const sections={recipe:'review'}
@@ -83,6 +83,11 @@ test('built client checks the actual context immediately before injection and re
   ledger.register(key)
   const policy={scope,ledger,exposureId:'first',maximumLoss:2,values:{correction:1,regression:3},
     async lookup(k){assert.equal(k,key);return {receipts,blocks}}}
+  return {input, policy, blocks, delivered, observed, ledger, key, sections}
+}
+
+test('built client checks the actual context immediately before injection and reserves loss capacity', async()=>{
+  const {input, policy, delivered, observed, ledger, key, sections} = governedFixture()
   await injectGovernedRevision(input,policy)
   assert.equal(delivered.length,1)
   assert.equal(observed.length,1)
@@ -94,4 +99,97 @@ test('built client checks the actual context immediately before injection and re
   assert.equal(ledger.available,2)
   assert.equal(ledger.canUse(key),false)
   assert.equal(delivered.length,1)
+})
+
+test('governed injection counts overlapping history once, including indirect overlap', async () => {
+  const {input, policy, blocks, delivered, ledger, key} = governedFixture()
+  blocks[0].exposures = ['first']
+  blocks[1].exposures = ['second']
+  blocks.push({...blocks[0], blockId: 'bridge', exposures: ['first', 'second']})
+  await assert.rejects(injectGovernedRevision(input, policy), /matched \/ shadow/)
+  assert.equal(ledger.canUse(key), false)
+  assert.equal(ledger.available, 2)
+  assert.equal(delivered.length, 0)
+
+  // An explicitly isolated block adds independent support.
+  blocks[2].exposures = []
+  await injectGovernedRevision(input, policy)
+  assert.equal(delivered.length, 1)
+  ledger.settle('first', 0, false)
+  blocks[2].exposures = ['']
+  await assert.rejects(injectGovernedRevision(input, {...policy, exposureId: 'again'}), /Invalid exposure ID/)
+  assert.equal(ledger.canUse(key), false)
+  assert.equal(delivered.length, 1)
+})
+
+test('partial exposure data closes a prior admission and cannot mask a hard failure', async () => {
+  const {input, policy, blocks, delivered, ledger, key} = governedFixture()
+  ledger.review(key, 'matched', 'eligible')
+  blocks[0].exposures = ['history']
+  await assert.rejects(injectGovernedRevision(input, policy), /matched \/ shadow/)
+  assert.equal(ledger.canUse(key), false)
+  blocks[1].hardFailure = true
+  await assert.rejects(injectGovernedRevision(input, policy), /matched \/ rollback/)
+  assert.equal(ledger.available, 2)
+  assert.equal(delivered.length, 0)
+})
+
+function twoRevisions() {
+  const refs = [1, 2].map(revision => ({
+    experienceId: 'urn:aen:example', revision, digest: 'sha256:' + String(revision).repeat(64),
+  }))
+  const recorded = []
+  const input = {
+    plan: {
+      planId: 'plan', digest: 'sha256:' + '3'.repeat(64), totalBudget: {estimatedMaxTokens: 100},
+      selections: refs.map((experienceRef, i) => ({
+        experienceRef, sections: i ? ['recipe'] : ['card', 'recipe'], maxEstimatedTokens: 50,
+      })),
+    },
+    source: {
+      async read(experienceRef, names) {
+        return {experienceRef, sections: Object.fromEntries(names.map(name => [name, name + experienceRef.revision]))}
+      },
+    },
+    record(o) { recorded.push(o) },
+  }
+  return {input, refs, recorded}
+}
+
+test('receipts bind sections and actual tokens to the revision that entered context', async () => {
+  const {input, refs: [first, second], recorded} = twoRevisions()
+  const run = byDigest => injectContextPlan({...input, inject: async () => ({byDigest})})
+  const [used, skipped] = await run({[first.digest]: {injectedSections: ['recipe'], actualTokens: 5}})
+  assert.deepEqual(recorded, [used, skipped])
+  assert.deepEqual(used.injectedSections, ['recipe'])
+  assert.equal(used.actualTokens, 5)
+  assert.deepEqual(skipped.fetchedSections, ['recipe'])
+  assert.deepEqual(skipped.injectedSections, [])
+  assert.equal(skipped.estimatedTokens, 0)
+  assert.equal(skipped.actualTokens, undefined)
+  assert.throws(() => createFeedbackEvent({
+    experienceRef: second, decision: 'adopted', injectionObservation: skipped,
+  }), /actually injected/)
+
+  const both = await run({
+    [second.digest]: {injectedSections: ['recipe'], actualTokens: 8},
+    [first.digest]: {injectedSections: ['card'], actualTokens: 3},
+  })
+  assert.deepEqual(both.map(o => [o.injectedSections, o.actualTokens]), [[['card'], 3], [['recipe'], 8]])
+  assert.notEqual(both[0].injectionId, used.injectionId)
+})
+
+test('ambiguous, mixed or out-of-plan receipts record no delivery evidence', async () => {
+  const {input, refs: [first, second], recorded} = twoRevisions()
+  const run = result => injectContextPlan({...input, inject: async () => result})
+  const receipt = {injectedSections: ['recipe']}
+  await assert.rejects(run(receipt), /byDigest/)
+  await assert.rejects(run({byDigest: {}, actualTokens: 12}), /byDigest/)
+  await assert.rejects(run({byDigest: {}, ...receipt}), /byDigest/)
+  await assert.rejects(run({byDigest: {other: receipt}}), /outside the Context Plan/)
+  await assert.rejects(run({byDigest: {
+    [first.digest]: receipt, [second.digest]: {injectedSections: ['card']},
+  }}), /unplanned sections/)
+  await assert.rejects(run({byDigest: {[first.digest]: {...receipt, actualTokens: -1}}}), /token count/)
+  assert.deepEqual(recorded, [])
 })

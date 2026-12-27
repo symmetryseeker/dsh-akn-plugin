@@ -1,5 +1,6 @@
 import {
   canonicalJson,
+  coversTrialPlan,
   assertUniqueTrials,
   assertBenchmarkCriteria,
   evidenceCounts,
@@ -168,6 +169,10 @@ function comparisonEligibility(
   const allBenchmarks = [...baseline.rows, ...treatment.rows].map((row) => row.benchmark)
   const benchmarkDigests = new Set(allBenchmarks.map((benchmark) => benchmark.digest))
   if (benchmarkDigests.size !== 1) reasons.push('MULTIPLE_BENCHMARKS_MIXED')
+  else if ([baseline, treatment].some(cell =>
+    !coversTrialPlan(cell.rows.map(row => row.trial.trialIndex), allBenchmarks[0]!.trialPlan.repetitions))) {
+    reasons.push('BENCHMARK_REPETITIONS_MISMATCH')
+  }
   if (allBenchmarks.some((benchmark) => benchmark.validity.status !== 'validated')) {
     reasons.push('BENCHMARK_NOT_VALIDATED')
   }

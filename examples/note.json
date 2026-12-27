@@ -1,5 +1,6 @@
 {
   "family": "software-engineering",
+  "riskClass": "reversible_write",
   "title": "Verify both boundaries before changing range checks",
   "strategy": "Add tests for both endpoints and their nearest excluded neighbours. Run the existing regression suite.",
   "avoid": "Do not assume that the upper endpoint is inclusive when the specification is ambiguous.",

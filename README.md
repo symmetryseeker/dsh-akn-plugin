@@ -7,11 +7,13 @@
 
 # Agent Experience Network
 
-[![CI](https://github.com/symmetryseeker/aen/actions/workflows/ci.yml/badge.svg)](https://github.com/symmetryseeker/aen/actions/workflows/ci.yml)
+[![CI](https://github.com/symmetryseeker/dsh-akn-plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/symmetryseeker/dsh-akn-plugin/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](./LICENSE)
-[![Preview](https://img.shields.io/badge/status-Draft%20%2F%20Pilot-546a86)](https://github.com/symmetryseeker/aen/releases)
+[![Preview](https://img.shields.io/badge/status-Draft%20%2F%20Pilot-546a86)](#安装并接入-codex)
 
-**一个智能体从失败中学到的做法，另一个智能体在什么条件下值得采用？** AEN 让接收方同时看到做法、证据和失败边界，并保留拒绝、复测和撤回的能力。
+**让 Codex 和 MCP 客户端在本地复用经过审阅的经验。** 你可以保存一条做法，写清它需要的能力、可能的副作用和停止条件。下次遇到相似任务，Agent 能检索相关卡片，查看适用范围，并记录采用或回滚的结果。私人笔记默认留在本机。
+
+例如，提交请求超时后，先查询服务端状态可以避免重复提交。若这条经验要求 `status.read`，没有确认查询能力的客户端就不会收到它。[试用这条经验](./examples/timeout.json) · [安装并接入 Codex](#安装并接入-codex) · [旧版 DSH 插件源码](https://github.com/symmetryseeker/dsh-akn-plugin/tree/377031cfe2339d7b498782164eb5a68eb0f790a9)
 
 *Agent Experience Network lets agents exchange what worked, where it failed, and how to test whether it transfers.* [Technical brief and test cases in English](./docs/interoperability.md)
 
@@ -21,7 +23,7 @@
 
 **共进化指导自进化。** 每个智能体在自己的任务里积累成功和失败。共享网络让其他智能体少走弯路，也让它们能用新证据指出原有经验的局限。是否采纳、何时停用、哪些内容可以离开本机，始终由接收方和数据所有者决定。
 
-例如，一次请求超时后，先查询服务端状态再重试，可能避免重复提交。另一台主机如果没有查询权限，就缺少这条策略的前提。若操作还会产生不可撤销的副作用，接收方应停止重试并请人核实。**这条经验中最值得传递的，可能正是停止条件。**
+**一个智能体从失败中学到的做法，另一个智能体在什么条件下值得采用？** 即使能够查询状态，遇到不可撤销的副作用，接收方也应停止重试并请人核实。
 
 判断一条经验要同时看 `Task × Model × Harness × Environment`。任务规定怎样算成功，模型影响推理和工具选择，Harness 决定工具、权限、提示与重试策略，环境还会改变依赖和服务行为。同一模型在两个宿主上得到的结果可能不同。
 
@@ -35,7 +37,7 @@
 
 ### 一条经验如何流转
 
-1. **留在本机。** Codex 接受主动编写的私人草稿。DSH 适配器还能从任务轨迹中选择片段并记录宿主配置。缺失的证据保留为未知。
+1. **留在本机。** Codex 接受主动编写的私人草稿。缺失的证据保留为未知。
 2. **决定可见范围。** 本机批准只让私人笔记进入本机检索。公开流程另行脱敏、审阅、确认许可并签名，生成独立的公开修订。原始会话默认留在本地。
 3. **按条件复用。** 先看卡片，再按需读策略和证据。共享客户端默认优先匹配宿主和任务，自动选择时跳过兼容性未知或有争议的卡片。远端内容不带执行权限。
 4. **用结果修正。** 记录采用、拒绝和回滚。收到反例后可以提出争议、收窄下一版的适用范围或撤回旧版。单次“有帮助”反馈不会提高证据等级。
@@ -239,11 +241,11 @@
 
 ## 安装并接入 Codex
 
-建议使用 Node.js 24。可下载 [GitHub 预览包和 SHA256SUMS](https://github.com/symmetryseeker/aen/releases)，核对摘要后运行 `npm install -g ./symmetryseeker-aen-0.1.0-preview.1.tgz`，再运行 `codex mcp add aen -- aen-codex`。该入口所在目录需在 Codex 的 PATH 内。也可直接从源码启动，以下为 PowerShell 示例。
+建议使用 Node.js 24 和 pnpm 11。当前版本从本仓库根目录构建，以下为 PowerShell 示例。历史预览包不含本次更新。
 
 ```powershell
-git clone https://github.com/symmetryseeker/aen.git
-Set-Location aen
+git clone https://github.com/symmetryseeker/dsh-akn-plugin.git
+Set-Location dsh-akn-plugin
 pnpm install --frozen-lockfile
 pnpm build
 codex mcp add aen -- (Get-Command node).Source (Resolve-Path dist/codex.js).Path
@@ -272,6 +274,24 @@ node dist/aen.js reject $digest
 - `experience_feedback` 记录本地使用反馈。采纳事件需提供对应注入记录。反馈与审批均不会提升证据等级。撤回后检索和资源读取立即失效，历史记录仍保留。
 - Windows 默认库在 `%LOCALAPPDATA%\AEN\codex.sqlite`，其他系统默认在 `~/.local/share/AEN/codex.sqlite`。SQLite 文件未加密，请使用受保护的本机目录。CLI 与 MCP 可通过 `--store` 指向同一独立库。命令行属于本机操作者权限范围，审批不能隔离拥有同一系统账户写权限的程序。
 
+### 用超时场景验证适用条件
+
+按上面的步骤审阅并批准 [超时查询示例](./examples/timeout.json)，再用 `experience_search` 传入以下参数。
+
+```json
+{"taxonomy":["software-engineering"],"query":"超时","riskClass":"read_only","capabilities":["status.read"]}
+```
+
+| 输入或反馈 | 这条经验如何处理 |
+| --- | --- |
+| 确认有 `status.read` 能力 | 可检索到查询建议。它仍是未经验证的 H0 笔记 |
+| 省略能力、传空数组，或只在 `constraints` 写“有权限” | 不返回这条笔记 |
+| 记录 `rolled_back` 或 `harmful` | 这版卡片显示 `local-rollback-or-harm` 和 `unknown`，需人工复核 |
+
+笔记的 `riskClass` 写策略中风险最高的一步。Codex 检索时，同名参数表示本次允许的风险上限。超限的笔记不返回。没有明确声明风险的旧笔记按 `unknown` 展示。能力名由调用方提供，只用于匹配。实际权限由宿主检查，停止条件仍需人工或 Agent 对照任务判断。操作者也可用 `node dist/aen.js search 超时 --capabilities status.read` 检查草稿。
+
+**升级提醒**　首次打开旧版 v3 SQLite 库时，会升级到 v4 并重建检索索引。原始对象、摘要和审批保持不变。旧客户端无法打开 v4 库，升级前请关闭相关进程并备份本地库。
+
 ## 测试与评测
 
 ```sh
@@ -284,14 +304,18 @@ node dist/aen.js abs report benchmarks/abs/example-synthetic.json
 
 `abs template T01` 生成任务和评分器草稿，`abs validate FILE --formal` 检查正式运行所需的元数据。`check FILE` 校验单个 AEXP 对象，`pilot FILE` 对照本机库检查预注册。合成检查不能计为真实试验。当前版本不自动推断 H4 或 universal。详见 [ABS 准入要求](./spec/ABS-0.1.md)。
 
+矩阵的重复次数必须与基准任务一致。`interleaved_cells` 逐轮交错执行，`none` 逐组执行。暂不支持 `random_order` 和 `blocked`，运行前会明确报错。H3 必须能核对被测策略。历史试验缺少策略摘要时，需能读取被测原修订。
+
+宿主一次注入多张卡片时，按 `byDigest` 分别回传实际注入的章节与 token 数。未确认的卡片只记录已读取，不能据此标记为已采用。[回执类型](./packages/client/src/types.ts) · [覆盖部分注入和关联样本的测试](./test/governance.test.mjs)
+
 ## 组件边界
 
 `aen-codex` 仅连接本机私有库。通用 `aen-mcp` 保留两个工具，可另行指定 `--hub` 连接公开索引，务必与私人库分开使用。`aen-hub` 提供 verify、migrate、rebuild、serve，使用前需自行配置 PostgreSQL、签名贡献与授权公钥。本项目不会自动启动 Hub 或上传私有记录。
 
-本仓库从 [dsh-akn-plugin](https://github.com/symmetryseeker/dsh-akn-plugin) 提取共享实现，保留 [来源与许可说明](./NOTICE)。DSH 安装、宿主适配、完整矩阵执行和协议一致性样本仍在原仓库维护。两者同源，不能当作两套独立协议实现。
+当前主分支基于 [AEN 独立版源码](https://github.com/symmetryseeker/aen/tree/1ea04305729d67ad6bd495a44c339c5f74bdf47e)。原 [DSH 插件、宿主适配器与一致性样本](https://github.com/symmetryseeker/dsh-akn-plugin/tree/377031cfe2339d7b498782164eb5a68eb0f790a9) 可从历史提交获取。请勿再用主分支安装 DSH 插件。两者共享实现来源，详见[许可说明](./NOTICE)。
 
 ## 来源与引用
 
 2026 年 8 月 20 日，[AEXP 0.1 草案及首批实现](https://github.com/symmetryseeker/dsh-akn-plugin/tree/2b9cd6609463c6a009cb022813620d04bcbf125f) 已包含经验修订、反馈、撤回和对照评测。2026 年 12 月 26 日发布了 [Codex 独立预览版](https://github.com/symmetryseeker/aen/releases/tag/v0.1.0-preview.1)。引用时请区分早期协议和当前软件版本。
 
-[推荐引用信息](./CITATION.cff) · [历史样本与互操作测试提案](./docs/interoperability.md) · [参与讨论](https://github.com/symmetryseeker/aen/issues)
+[推荐引用信息](./CITATION.cff) · [历史样本与互操作测试提案](./docs/interoperability.md) · [参与讨论](https://github.com/symmetryseeker/dsh-akn-plugin/issues)

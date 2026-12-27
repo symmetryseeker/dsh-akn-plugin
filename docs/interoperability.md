@@ -26,7 +26,7 @@ We invite a second implementation to read the same synthetic revision and compar
 | Supply a required host configuration but omit a separately required snapshot | Report unknown compatibility and exclude the item from automatic selection. A conflicting snapshot must exclude the item. |
 | Withdraw the revision after discovery | Block subsequent reads through the participating service. A definitive withdrawal must not trigger a fallback to a cached copy. |
 
-The first case has portable files below. The remaining cases have [host compatibility tests](https://github.com/symmetryseeker/dsh-akn-plugin/blob/eb9a0d65d52fbb22b118b7fbe893a0a2fbd2aa86/packages/hub/test/postgres.integration.test.ts) and [MCP fallback tests](https://github.com/symmetryseeker/dsh-akn-plugin/blob/eb9a0d65d52fbb22b118b7fbe893a0a2fbd2aa86/apps/mcp/test/backend.test.ts). A useful joint deliverable would be a shared set of inputs, expected decisions and any differences found by independent readers. We welcome [technical review and test proposals](https://github.com/symmetryseeker/aen/issues).
+The first case has portable files below. The remaining cases have [host compatibility tests](https://github.com/symmetryseeker/dsh-akn-plugin/blob/eb9a0d65d52fbb22b118b7fbe893a0a2fbd2aa86/packages/hub/test/postgres.integration.test.ts) and [MCP fallback tests](https://github.com/symmetryseeker/dsh-akn-plugin/blob/eb9a0d65d52fbb22b118b7fbe893a0a2fbd2aa86/apps/mcp/test/backend.test.ts). A useful joint deliverable would be a shared set of inputs, expected decisions and any differences found by independent readers. We welcome [technical review and test proposals](https://github.com/symmetryseeker/dsh-akn-plugin/issues).
 
 ### Reproduce the first case
 
@@ -42,7 +42,7 @@ node dist/aen.js check test/fixtures/aexp-20260820/experience_revision-digest-mi
 Expect exit 0 followed by exit 1 with `digest.mismatch`. A digest check alone cannot authenticate an issuer. For the complete historical replay, point [the optional checker](../scripts/check-august.mjs) at a local Git clone containing the original commit. It reads that commit's test data and uses the current protocol library, including separate attestation verification with the fixture public key.
 
 ```sh
-node scripts/check-august.mjs ../dsh-akn-plugin
+node scripts/check-august.mjs .
 ```
 
 The replay accepted 19 valid objects, rejected 23 invalid examples and matched all 19 reference digests. This checks compatibility across releases of the same codebase. Independent implementations and real-world transfer performance remain open tests.

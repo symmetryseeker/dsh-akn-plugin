@@ -1,4 +1,4 @@
-import { canonicalJson, type JsonRecord } from './digest.js'
+import { canonicalJson, sha256, type JsonRecord } from './digest.js'
 import { matchScope } from './applicability.js'
 import type { BenchmarkTask, EvaluationAggregate, EvaluationTrial, ExperienceRevision, GraderDefinition, RunObservation } from './schemas.js'
 
@@ -45,13 +45,42 @@ function wilsonBound(p: number, n: number, sign: number) {
 const modeKey = 'https://aen.dev/extensions/aen/evaluation-execution-mode'
 type Lookup = (digest: string) => JsonRecord | undefined
 
+export const TREATMENT_STRATEGY_KEY = 'https://aen.dev/extensions/aen/treatment-strategy-v1'
+
+/** Evidence references change during promotion. The actions and decision rules must not change. */
+export function treatmentStrategyDigest(experience: ExperienceRevision) {
+  const { recipe, summary, intendedUses, outOfScopeUses, knownFailureModes } = experience
+  const strategy = recipe === undefined
+    ? { summary, intendedUses, outOfScopeUses, knownFailureModes }
+    : { ...recipe, steps: recipe.steps.map(({ evidenceRefs: _refs, ...step }) => step) }
+  return sha256(canonicalJson({ kind: experience.kind, strategy }))
+}
+
+/** Count scheduled positions including excluded outcomes, never retries as new repetitions. */
+export function coversTrialPlan(indices: number[], repetitions: number): boolean {
+  return indices.length === repetitions && new Set(indices).size === repetitions &&
+    indices.every(i => Number.isSafeInteger(i) && i >= 0 && i < repetitions)
+}
+
 /** Bind each causal claim to an actual treatment and its prior public revision (ADR-0013). */
 export function claimSupport(experience: ExperienceRevision, lookup: Lookup) {
   const supported = new Set<string>()
   const transfers = new Map<string, Set<string>>()
   const negative = new Set<string>()
   const claims = experience.claims.filter(c => c.evidenceLevel === 'H3')
-  if (!claims.length) return { supported, transfers, negative }
+  const prior = experience.supersedes
+  if (!claims.length || !prior || prior.experienceId !== experience.experienceId || prior.revision >= experience.revision) {
+    return { supported, transfers, negative }
+  }
+  const strategy = treatmentStrategyDigest(experience)
+  // A promoted contribution can reference an earlier public revision outside its own graph.
+  // If it is locally available, check it too and allow older trials without the strategy marker.
+  const predecessor = lookup(prior.digest) as ExperienceRevision | undefined
+  if (predecessor && (predecessor.objectType !== 'experience_revision' ||
+      predecessor.digest !== prior.digest || predecessor.revision !== prior.revision ||
+      predecessor.experienceId !== prior.experienceId || treatmentStrategyDigest(predecessor) !== strategy)) {
+    return { supported, transfers, negative }
+  }
   for (const link of experience.relations) {
     if (link.type !== 'evaluated_on' || link.target.objectType !== 'evaluation_aggregate') continue
     const a = lookup(link.target.digest) as EvaluationAggregate | undefined
@@ -75,17 +104,17 @@ export function claimSupport(experience: ExperienceRevision, lookup: Lookup) {
       const baseline = a.cellSummaries.find(c => c.cellId === comparison.baselineCellId)
       const treatment = a.cellSummaries.find(c => c.cellId === comparison.treatmentCellId)
       if (baseline?.treatment !== 'baseline' || treatment?.treatment !== 'experience_applied') continue
-      const prior = experience.supersedes
-      if (!prior) continue
       const configurations = new Set<string>()
       const applied: RunObservation[] = []
       const rates: number[] = []
       const valid = [baseline, treatment].every(cell => {
         if (!cell.validTrials || cell.totalTrials !== cell.trialRefs.length) return false
+        const indices: number[] = []
         let validCount = 0, successes = 0
         const resolved = cell.trialRefs.every(ref => {
           const t = all.find(x => x.digest === ref.digest)
           if (!t || t.cellId !== cell.cellId || t.experimentId !== a.experimentId) return false
+          indices.push(t.trialIndex)
           const o = lookup(t.runObservationRef.digest) as RunObservation | undefined
           const mode = t.extensions?.[modeKey]
           if (!o || o.objectType !== 'observation' || !['recorded_run','live'].includes(String(mode)) ||
@@ -101,11 +130,14 @@ export function claimSupport(experience: ExperienceRevision, lookup: Lookup) {
           const { capturedAt, ...environment } = o.configurationCell.environment
           configurations.add(canonicalJson([model, o.configurationCell.harnessConfigurationDigest, environment]))
           if (cell === baseline) return o.experienceRef === undefined
+          const measured = t.extensions?.[TREATMENT_STRATEGY_KEY]
+          if (measured === undefined ? !predecessor : measured !== strategy) return false
           applied.push(o)
           return o.experienceRef?.digest === prior.digest && o.experienceRef.revision === prior.revision &&
             o.experienceRef.experienceId === prior.experienceId
         })
-        if (!resolved || validCount !== cell.validTrials || successes !== cell.successes) return false
+        if (!resolved || !coversTrialPlan(indices, b.trialPlan.repetitions) ||
+            validCount !== cell.validTrials || successes !== cell.successes) return false
         rates.push(successes / validCount)
         return true
       })

@@ -43,7 +43,7 @@ function localState(store: LocalEvidenceStore) {
     (store.getByDigest(row.digest) as Revocation).affectedDigests))
   const disputes = store.listObjects('contention').map(row => store.getByDigest(row.digest) as Contention)
     .filter(c => !c.resolvedAt && c.contradicting.length && !revoked.has(c.digest))
-  return { revoked, disputes }
+  return { revoked, disputes, warnings: new Map<string, string[]>() }
 }
 
 function eligible(store: LocalEvidenceStore, state: ReturnType<typeof localState>, experience: ExperienceRevision,
@@ -51,14 +51,33 @@ function eligible(store: LocalEvidenceStore, state: ReturnType<typeof localState
   if (state.revoked.has(experience.digest) || experience.evidenceRefs.some(ref => state.revoked.has(ref.digest))) return undefined
   const evidence = claimSupport(experience, digest => state.revoked.has(digest as Revocation['digest'])
     ? undefined : store.getByDigest(digest as Revocation['digest']))
-  return evaluateCandidate(experience, {
+  const match = evaluateCandidate(experience, {
     ...(request.context && { context: request.context }),
     ...(request.task?.taxonomy && { taskFamilies: request.task.taxonomy }),
   }, now, assessment(evidence), state.disputes.filter(c => c.claimRef.experienceRef.digest === experience.digest)
     .map(c => c.claimRef.claimId), request.policy?.minGenerality)
+  if (!match || experience.namespace !== 'local.aen.notes') return match
+
+  // Older notes included tags as families and unconditionally claimed read_only.
+  // Keep them discoverable, but never treat either default as a verified match.
+  const family = experience.task.taxonomy[0]
+  if (!family || (request.task?.taxonomy && !request.task.taxonomy.includes(family))) return undefined
+  const risk = experience.task.riskClass
+  const declared = experience.governance.safetyLabels.includes('declared-risk:' + risk)
+  const ceiling = request.task?.riskClass ?? request.policy?.maxRiskClass
+  if (declared && ceiling && riskRank(risk) > riskRank(ceiling)) return undefined
+  const warnings: string[] = []
+  if (!request.task?.taxonomy) warnings.push('family-unspecified')
+  if (!declared) warnings.push('risk-unspecified')
+  if (!ceiling) warnings.push('risk-ceiling-unspecified')
+  if (store.hasAdverseLocalFeedback(experience)) warnings.push('local-rollback-or-harm')
+  if (!warnings.length) return match
+  state.warnings.set(experience.digest, warnings)
+  return { ...match, compatibility: 'unknown' as const }
 }
 
-function card(store: LocalEvidenceStore, candidate: MvpRankCandidate, rankingExplanation: string[] = []): ExperienceCard {
+function card(store: LocalEvidenceStore, candidate: MvpRankCandidate, rankingExplanation: string[] = [],
+  warnings: string[] = []): ExperienceCard {
   const { experience, compatibility: compatibilityValue, evidence, verifiedGenerality, contestedClaimIds } = candidate
   const sections = ['card', 'claims', 'applicability', 'task', 'governance']
   if (experience.recipe !== undefined) sections.push('recipe')
@@ -85,7 +104,7 @@ function card(store: LocalEvidenceStore, candidate: MvpRankCandidate, rankingExp
       positiveCaseSummary: experience.cases[0].positive.outcomeSummary,
       negativeCaseSummary: experience.cases[0].negative.outcomeSummary,
     }),
-    safetyLabels: experience.governance.safetyLabels,
+    safetyLabels: [...new Set([...experience.governance.safetyLabels, ...warnings])],
     sourceSummary: `${experience.publisher.actorId}; ${experience.governance.visibility}; ${experience.namespace}`,
     availableSections: sections,
     estimatedSectionTokens: Object.fromEntries(sections.map((section) => [
@@ -96,6 +115,7 @@ function card(store: LocalEvidenceStore, candidate: MvpRankCandidate, rankingExp
       'Local SQLite FTS match over title, summary, task, recipe, and cases.',
       `Model × Harness compatibility: ${compatibilityValue}.`,
       `Applicable claim evidence: ${evidence}.`,
+      ...warnings.map(reason => `Manual review required (${reason}).`),
       ...rankingExplanation,
     ],
   }
@@ -171,7 +191,7 @@ export function searchLocalExperiences(
   }
   return {
     cards: selectMvpExperienceCandidates(accepted, limit, now)
-      .map((ranked) => card(store, ranked, ranked.scoreExplanation)),
+      .map((ranked) => card(store, ranked, ranked.scoreExplanation, state.warnings.get(ranked.experience.digest))),
   }
 }
 

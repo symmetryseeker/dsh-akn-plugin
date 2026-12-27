@@ -3,7 +3,7 @@
   "version": "0.1.0-preview.1",
   "description": "Local-first Agent Experience Network for Codex and MCP clients. AEXP exchange, ABS benchmarks and verified retrieval.",
   "license": "Apache-2.0",
-  "repository": "github:symmetryseeker/aen",
+  "repository": "github:symmetryseeker/dsh-akn-plugin",
   "type": "module",
   "engines": {
     "node": ">=22.18.0"
@@ -29,7 +29,7 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "typecheck": "tsc --noEmit",
-    "test": "pnpm build && node --test test/integration.test.mjs test/route.test.mjs test/relay.test.mjs test/consensus.test.mjs test/demand.test.mjs test/governance.test.mjs test/history.test.mjs",
+    "test": "pnpm build && node --test \"test/*.test.mjs\"",
     "abs": "node dist/aen.js abs",
     "start": "node dist/mcp.js"
   },

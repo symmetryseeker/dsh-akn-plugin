@@ -6,6 +6,7 @@ import { validateProtocolObject } from '@aen/protocol'
 import { LocalEvidenceStore, searchLocalExperiences } from '@aen/local-store'
 import { recordNote } from './notes.js'
 import { defaultStore } from './paths.js'
+import { capabilityNames, capabilitySelectors } from '../../mcp/src/note-input.js'
 
 const program = new Command().name('aen').description('Agent Experience Network · local-first preview')
   .option('--store <file>', 'Local AEN SQLite file', defaultStore)
@@ -49,8 +50,12 @@ for (const [command, state] of [['approve','approved_private'],['reject','reject
       return store.recordExperienceReview({selector:digest, state, reviewerActorId:'urn:aen:actor:local-editor'})
     }))
 }
-program.command('search [query]').description('Operator view, includes drafts').action(query =>
-  local(store => searchLocalExperiences(store,{query:query ?? ''})))
+program.command('search [query]').description('Operator view, includes drafts')
+  .option('--capabilities <names...>', 'Confirmed capability names for scoped notes')
+  .action((query, options) => local(store => searchLocalExperiences(store, {
+    query: query ?? '',
+    ...(options.capabilities && { context: { capabilities: capabilitySelectors(capabilityNames.parse(options.capabilities)) } }),
+  })))
 try { await program.parseAsync() } catch (error) {
   console.error((error as Error).message)
   process.exitCode = 1

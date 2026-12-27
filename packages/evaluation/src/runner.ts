@@ -1,12 +1,15 @@
 import {
   canonicalJson,
   assertBenchmarkCriteria,
+  TREATMENT_STRATEGY_KEY,
+  treatmentStrategyDigest,
   finalizeProtocolObject,
   sha256,
   toObjectRef,
   validateProtocolObject,
   type BenchmarkTask,
   type EvaluationTrial,
+  type ExperienceRevision,
   type JsonRecord,
   type RunObservation,
 } from '@aen/protocol'
@@ -15,6 +18,7 @@ import { assertAbsIfDeclared } from './abs.js'
 import { aggregateExperiment } from './aggregate.js'
 import { factorialCoverage } from './coverage.js'
 import {
+  assertBenchmarkSchedule,
   assertEvaluationMatrixPlanSemantics,
   comparisonsForBenchmark,
   resolveMatrixCellForBenchmark,
@@ -55,6 +59,10 @@ function validateDriverResult(
     observation.experiment.trialIndex !== input.trialIndex ||
     observation.experiment.attemptIndex !== input.attemptIndex
   ) throw new Error('driver observation coordinates do not match the scheduled trial')
+  if (observation.experiment.randomization !== undefined &&
+      observation.experiment.randomization !== input.benchmark.trialPlan.randomization) {
+    throw new Error('driver observation disagrees with the scheduled randomization')
+  }
   if (observation.taskRef !== input.benchmark.benchmarkId) throw new Error('driver observation targets another benchmark')
   if (observation.treatment !== input.cell.treatment) throw new Error('driver observation treatment label disagrees with the cell')
   if (!sameModel(observation.configurationCell.model, input.cell.model)) throw new Error('driver changed the scheduled Model configuration')
@@ -74,6 +82,19 @@ function validateDriverResult(
   }
 }
 
+function* schedule(cells: MatrixCell[], task: BenchmarkTask) {
+  const { repetitions, randomization } = task.trialPlan
+  if (randomization === 'interleaved_cells') {
+    for (let trialIndex = 0; trialIndex < repetitions; trialIndex++) {
+      for (const cell of cells) yield { cell, trialIndex }
+    }
+  } else {
+    for (const cell of cells) {
+      for (let trialIndex = 0; trialIndex < repetitions; trialIndex++) yield { cell, trialIndex }
+    }
+  }
+}
+
 export async function runEvaluationMatrix(
   store: LocalEvidenceStore,
   plan: EvaluationMatrixPlan,
@@ -86,8 +107,10 @@ export async function runEvaluationMatrix(
   }
   for (const { task } of benchmarks) {
     assertBenchmarkCriteria(task)
+    assertBenchmarkSchedule(task, plan.repetitions)
     assertAbsIfDeclared(task, digest => store.getByDigest(digest), driver.executionMode !== 'synthetic_test')
   }
+  const strategies = new Map<string, string>()
   for (const cell of plan.cells) {
     const manifest = store.getByDigest(cell.harnessManifestDigest)
     if (manifest?.objectType !== 'harness_manifest') throw new Error(`HarnessManifest missing for cell ${cell.cellId}`)
@@ -103,59 +126,59 @@ export async function runEvaluationMatrix(
           experience.experienceId !== resolved.experienceRef.experienceId ||
           experience.revision !== resolved.experienceRef.revision
         ) throw new Error(`ExperienceRevision missing or mismatched for cell ${cell.cellId} and benchmark ${selector}`)
+        strategies.set(resolved.experienceRef.digest, treatmentStrategyDigest(experience as ExperienceRevision))
       }
     }
   }
   const trials: EvaluationTrial[] = []
   const observations: RunObservation[] = []
   for (const { selector, task } of benchmarks) {
-    for (const plannedCell of plan.cells) {
-      const cell = resolveMatrixCellForBenchmark(plannedCell, selector)
-      for (let trialIndex = 0; trialIndex < plan.repetitions; trialIndex += 1) {
-        const input = {
-          experimentId: plan.experimentId,
-          benchmark: task,
-          cell,
-          trialIndex,
-          attemptIndex: 0,
-        }
-        const result = await driver.run(input)
-        validateDriverResult(result, input, driver.executionMode)
-        const observation = result.observation
-        store.putBatch({ objects: [
-          ...(result.transcript === undefined ? [] : [{ object: result.transcript as unknown as JsonRecord, role: 'evaluation_transcript' }]),
-          { object: observation as unknown as JsonRecord, role: 'evaluation_observation' },
-        ] })
-        const trial = finalizeProtocolObject<EvaluationTrial>({
-          protocolVersion: '0.1',
-          objectType: 'evaluation_trial',
-          trialId: `urn:aen:evaluation:trial:${sha256(canonicalJson({
-            experimentId: plan.experimentId,
-            benchmark: task.digest,
-            cell: cell.cellId,
-            trialIndex,
-            attemptIndex: 0,
-          })).slice(7, 31)}`,
-          experimentId: plan.experimentId,
-          benchmarkRef: toObjectRef(task as unknown as JsonRecord),
-          cellId: cell.cellId,
-          runObservationRef: toObjectRef(observation as unknown as JsonRecord),
-          ...(result.transcript === undefined ? {} : {
-            transcriptRef: toObjectRef(result.transcript as unknown as JsonRecord),
-          }),
-          attemptIndex: 0,
-          trialIndex,
-          status: result.status,
-          graderResults: result.graderResults,
-          extensions: {
-            'https://aen.dev/extensions/aen/evaluation-driver': driver.name,
-            'https://aen.dev/extensions/aen/evaluation-execution-mode': driver.executionMode,
-          },
-        })
-        store.putBatch({ objects: [{ object: trial as unknown as JsonRecord, role: 'evaluation_trial' }] })
-        trials.push(trial)
-        observations.push(observation)
+    const cells = plan.cells.map(cell => resolveMatrixCellForBenchmark(cell, selector))
+    for (const { cell, trialIndex } of schedule(cells, task)) {
+      const input = {
+        experimentId: plan.experimentId,
+        benchmark: task,
+        cell,
+        trialIndex,
+        attemptIndex: 0,
       }
+      const result = await driver.run(input)
+      validateDriverResult(result, input, driver.executionMode)
+      const observation = result.observation
+      store.putBatch({ objects: [
+        ...(result.transcript === undefined ? [] : [{ object: result.transcript as unknown as JsonRecord, role: 'evaluation_transcript' }]),
+        { object: observation as unknown as JsonRecord, role: 'evaluation_observation' },
+      ] })
+      const trial = finalizeProtocolObject<EvaluationTrial>({
+        protocolVersion: '0.1',
+        objectType: 'evaluation_trial',
+        trialId: `urn:aen:evaluation:trial:${sha256(canonicalJson({
+          experimentId: plan.experimentId,
+          benchmark: task.digest,
+          cell: cell.cellId,
+          trialIndex,
+          attemptIndex: 0,
+        })).slice(7, 31)}`,
+        experimentId: plan.experimentId,
+        benchmarkRef: toObjectRef(task as unknown as JsonRecord),
+        cellId: cell.cellId,
+        runObservationRef: toObjectRef(observation as unknown as JsonRecord),
+        ...(result.transcript === undefined ? {} : {
+          transcriptRef: toObjectRef(result.transcript as unknown as JsonRecord),
+        }),
+        attemptIndex: 0,
+        trialIndex,
+        status: result.status,
+        graderResults: result.graderResults,
+        extensions: {
+          'https://aen.dev/extensions/aen/evaluation-driver': driver.name,
+          'https://aen.dev/extensions/aen/evaluation-execution-mode': driver.executionMode,
+          ...(cell.experienceRef && { [TREATMENT_STRATEGY_KEY]: strategies.get(cell.experienceRef.digest)! }),
+        },
+      })
+      store.putBatch({ objects: [{ object: trial as unknown as JsonRecord, role: 'evaluation_trial' }] })
+      trials.push(trial)
+      observations.push(observation)
     }
   }
   const aggregateOptions = {
