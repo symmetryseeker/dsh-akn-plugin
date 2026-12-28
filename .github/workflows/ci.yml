@@ -76,9 +76,20 @@ jobs:
         run: |
           python3 -B scripts/studies/clocks/check.py
           python3 -B scripts/studies/clocks/replay.py
+          python3 -B scripts/studies/clocks/categories.py
           node scripts/studies/clocks/check.mjs
           python3 -B scripts/studies/clocks/figure.py
           git diff --exit-code -- scripts/studies/clocks assets/clocks-33*.svg
+      - name: Verify subject splits, template transfer and source substitution
+        run: |
+          python3 -B scripts/studies/prompts/train.py
+          python3 -B scripts/studies/prompts/replay.py
+          python3 -B scripts/studies/prompts/sources.py
+          python3 -B scripts/studies/prompts/bounds.py
+          python3 -B scripts/studies/prompts/test_panel.py
+          node scripts/studies/prompts/check.mjs
+          python3 -B scripts/studies/prompts/figure.py
+          git diff --exit-code -- scripts/studies/prompts assets/prompts-35*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

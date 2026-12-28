@@ -1,5 +1,7 @@
 # Study 33 · Delayed evidence, staggered cutoffs and one-hop repair
 
+[Study 34](../../../docs/transfer-study-34-36.md) reuses the same panel. The category replay adds twelve combinations of information scope, updating, feedback delay and routing objective. The independent Node check verifies all twelve over each order and both evaluation windows.
+
 [Plan frozen before scoring](../../../docs/study-33-plan.md) · [Findings and derivation](../../../docs/clocks-study-33.md) · [Source manifest](./source.json) · [Results](./summary.json)
 
 Run from the repository root with Python 3.12 and Node 22+. No inference services, network access or extra packages are needed for the default replay.
@@ -7,6 +9,7 @@ Run from the repository root with Python 3.12 and Node 22+. No inference service
 ```sh
 python -B scripts/studies/clocks/check.py
 python -B scripts/studies/clocks/replay.py
+python -B scripts/studies/clocks/categories.py
 node scripts/studies/clocks/check.mjs
 python -B scripts/studies/clocks/figure.py
 git diff --exit-code -- scripts/studies/clocks assets/clocks-33.svg assets/clocks-33-dark.svg

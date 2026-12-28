@@ -105,3 +105,54 @@ for (const offset of categories.keys()) {
   }
 }
 console.log('Verified all 19 policies across 5 orders, including graph metrics and transitions.');
+
+// Study 34. Increment a global table and a table per category only on release.
+const extension = JSON.parse(read('categories.json'));
+const totals = { overall: {}, transition: {} };
+const add = (a,b) => a.map((x,j)=>x+b[j]);
+const update = (a,b) => ({
+  totals: add(a.totals,b.totals),
+  util: a.util.map((row,i)=>add(row,b.util[i]))
+});
+const value = a => a[0]/(4000*a[8]);
+const close = (actual,expected) => assert.ok(Math.abs(actual-expected)<5.01e-9);
+for (const offset of categories.keys()) {
+  const order = categories.slice(offset).concat(categories.slice(0,offset));
+  const stream = order.flatMap(c=>data.get(c).slice(1).map(row=>[c,row]));
+  for (const name of Object.keys(extension.overall)) {
+    const [scope,mode,kind] = name.split('_');
+    const bank = Object.fromEntries(categories.map(c=>[c,data.get(c)[0]]));
+    bank.global = warm.reduce(update);
+    const lag = mode==='fixed' ? Infinity : Number(kind.at(-1));
+    assert.ok([1,4,Infinity].includes(lag));
+    let total = Array(9).fill(0), changed = total.slice();
+    for (const [t,[category,batch]] of stream.entries()) {
+      if (t>=lag) {
+        const [c,row] = stream[t-lag];
+        bank[c] = update(bank[c],row);
+        bank.global = update(bank.global,row);
+      }
+      const visible = bank[scope==='global' ? 'global' : category];
+      const action = kind.startsWith('pair') ? ranking(visible.util) : ids.map(()=>largest(visible.totals));
+      const stats = count(action,batch);
+      assert.equal(stats[6],0);
+      total = add(total,stats);
+      if (t>=10 && t%10<2) changed = add(changed,stats);
+    }
+    close(value(total),extension.byStart[order[0]][name]);
+    for (const [key,stats] of [['overall',total],['transition',changed]]) {
+      totals[key][name] = add(totals[key][name] ?? Array(9).fill(0),stats);
+    }
+  }
+}
+for (const [key,table] of Object.entries(totals)) {
+  assert.equal(Object.keys(table).length,12);
+  for (const [name,a] of Object.entries(table)) {
+    const x = extension[key][name];
+    close(value(a),x.V);
+    close(a[2]/(1000*a[8]),x.gain);
+    close(a[3]/(1000*a[8]),x.loss);
+    close(a[4]/a[8],x.rate);
+  }
+}
+console.log('Verified 12 category controls across all 5 orders, including transitions.');

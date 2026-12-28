@@ -1,0 +1,46 @@
+{
+  "H1": {
+    "delta_pp": -0.046212736,
+    "utility_per_1000": -16.042535656,
+    "breakEvenPenalty": 0.9851696,
+    "minLossReductionKeepAll": 0.343220266,
+    "minLossReductionKeep90": 0.40889824,
+    "receiver_pp": 0.100753351,
+    "subjectReceiver_pp": 0.37248496,
+    "receiver_utility": 0.0,
+    "subjectReceiver_utility": 0.837382394
+  },
+  "H2": {
+    "delta_pp": -0.089657342,
+    "utility_per_1000": -10.308889788,
+    "breakEvenPenalty": 0.952372329,
+    "minLossReductionKeepAll": 0.365085114,
+    "minLossReductionKeep90": 0.428576603,
+    "receiver_pp": 0.023279034,
+    "subjectReceiver_pp": 0.186920315,
+    "receiver_utility": 0.0,
+    "subjectReceiver_utility": 0.407752596
+  },
+  "same_local": {
+    "delta_pp": 0.326135593,
+    "utility_per_1000": -11.882674106,
+    "breakEvenPenalty": 1.10767794,
+    "minLossReductionKeepAll": 0.26154804,
+    "minLossReductionKeep90": 0.335393236,
+    "receiver_pp": 0.349028487,
+    "subjectReceiver_pp": 0.667998122,
+    "receiver_utility": 0.0,
+    "subjectReceiver_utility": 2.184861392
+  },
+  "near_local": {
+    "delta_pp": 0.015535105,
+    "utility_per_1000": -14.543007782,
+    "breakEvenPenalty": 1.005284639,
+    "minLossReductionKeepAll": 0.32981024,
+    "minLossReductionKeep90": 0.396829216,
+    "receiver_pp": 0.07051756,
+    "subjectReceiver_pp": 0.316757128,
+    "receiver_utility": 0.0,
+    "subjectReceiver_utility": 0.573021374
+  }
+}

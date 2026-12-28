@@ -1,0 +1,189 @@
+{
+  "exploratory": true,
+  "fingerprint": "b8766a888966c298154ea058c90bc0aaa1b35039e8565ea2bac7b59c7e8a0ba3",
+  "graph": {
+    "codellama_codellama_34b_instruct": [
+      11,
+      5,
+      4
+    ],
+    "google_flan_t5_xl": [
+      3,
+      10,
+      2
+    ],
+    "google_flan_t5_xxl": [
+      13,
+      14,
+      0
+    ],
+    "google_flan_ul2": [
+      1,
+      12,
+      8
+    ],
+    "google_gemma_7b": [
+      11,
+      5,
+      0
+    ],
+    "google_gemma_7b_it": [
+      11,
+      0,
+      4
+    ],
+    "ibm_mistralai_merlinite_7b": [
+      11,
+      0,
+      5
+    ],
+    "meta_llama_llama_3_70b_instruct": [
+      8,
+      12,
+      10
+    ],
+    "meta_llama_llama_3_8b": [
+      12,
+      10,
+      7
+    ],
+    "meta_llama_llama_3_8b_instruct": [
+      10,
+      5,
+      11
+    ],
+    "mistralai_mistral_7b_instruct_v0_2": [
+      12,
+      11,
+      8
+    ],
+    "mistralai_mistral_7b_v0_1": [
+      0,
+      6,
+      5
+    ],
+    "mistralai_mixtral_8x7b_instruct_v01": [
+      8,
+      10,
+      0
+    ],
+    "tiiuae_falcon_180b": [
+      14,
+      0,
+      2
+    ],
+    "tiiuae_falcon_40b": [
+      13,
+      10,
+      5
+    ]
+  },
+  "skipped": [
+    202,
+    3194
+  ],
+  "overall": {
+    "local": 62.12295464028932,
+    "cold": 62.07674190402624,
+    "same": 62.449090233099824,
+    "sameEqual": 62.54782961936741,
+    "near": 62.13848974572554,
+    "cycle": 62.136329415957405,
+    "same_local_delta_pp": 0.3261355928105012,
+    "same_local_corrected_pp": 3.354941599596065,
+    "same_local_regressed_pp": 3.0288060067855636,
+    "same_local_utility_per_1000": -11.882674105822808,
+    "same_cold_delta_pp": 0.3723483290735797,
+    "same_cold_corrected_pp": 3.5957233308287933,
+    "same_cold_regressed_pp": 3.2233750017552136,
+    "same_cold_utility_per_1000": -12.39339171804027,
+    "near_local_delta_pp": 0.015535105436226848,
+    "near_local_corrected_pp": 2.9552068727489536,
+    "near_local_regressed_pp": 2.9396717673127273,
+    "near_local_utility_per_1000": -14.543007782201364,
+    "near_cold_delta_pp": 0.0617478416993053,
+    "near_cold_corrected_pp": 3.1247397966605246,
+    "near_cold_regressed_pp": 3.062991954961219,
+    "near_cold_utility_per_1000": -14.697481357813043,
+    "near_cycle_delta_pp": 0.002160329768146608,
+    "near_cycle_corrected_pp": 2.9518512782062363,
+    "near_cycle_regressed_pp": 2.949690948438089,
+    "near_cycle_utility_per_1000": -14.72685144450898,
+    "withinRho": 0.0613418272090979,
+    "betweenRho": 0.014691383230563838
+  },
+  "same_local": {
+    "positive": 36,
+    "negative": 9,
+    "sd_pp": 0.377522194370586,
+    "CI95_pp": [
+      0.21885958664599398,
+      0.4383802308056931
+    ],
+    "leaveOneOut_pp": [
+      0.30359984870770956,
+      0.34247411907532005
+    ],
+    "tail": 0,
+    "p": 4.9999750001249995e-06,
+    "holm": 9.999950000249999e-06,
+    "significant": true,
+    "practical": false,
+    "modelDeltas_pp": {
+      "codellama_codellama_34b_instruct": 0.2468949248118952,
+      "google_flan_t5_xl": 0.2946951516003105,
+      "google_flan_t5_xxl": 0.17835884102303926,
+      "google_flan_ul2": -0.10271157710006025,
+      "google_gemma_7b": 0.0345621747262244,
+      "google_gemma_7b_it": 0.4367797155240379,
+      "ibm_mistralai_merlinite_7b": 0.4382292273995249,
+      "meta_llama_llama_3_70b_instruct": 0.6128623747161754,
+      "meta_llama_llama_3_8b": 0.14463561751751805,
+      "meta_llama_llama_3_8b_instruct": 0.6315219385822585,
+      "mistralai_mistral_7b_instruct_v0_2": 0.7539008708454447,
+      "mistralai_mistral_7b_v0_1": 0.7085912884610015,
+      "mistralai_mixtral_8x7b_instruct_v01": 0.057812201868899765,
+      "tiiuae_falcon_180b": -0.24068184053994518,
+      "tiiuae_falcon_40b": 0.6965829827211938
+    },
+    "positiveModels": 13,
+    "negativeModels": 2
+  },
+  "same_cold": {
+    "positive": 42,
+    "negative": 3,
+    "sd_pp": 0.34601368303819297,
+    "CI95_pp": [
+      0.27604319221331536,
+      0.47709753947354583
+    ],
+    "leaveOneOut_pp": [
+      0.34695662443131253,
+      0.3882623559265932
+    ],
+    "tail": 0,
+    "p": 4.9999750001249995e-06,
+    "holm": 9.999950000249999e-06,
+    "significant": true,
+    "practical": false,
+    "modelDeltas_pp": {
+      "codellama_codellama_34b_instruct": 0.3783514856533037,
+      "google_flan_t5_xl": 0.31735203377745835,
+      "google_flan_t5_xxl": 0.04039225443902861,
+      "google_flan_ul2": -0.17633255255674354,
+      "google_gemma_7b": 0.2791551115511868,
+      "google_gemma_7b_it": 1.3544430657382764,
+      "ibm_mistralai_merlinite_7b": 0.42046700721593927,
+      "meta_llama_llama_3_70b_instruct": 0.04001812928379651,
+      "meta_llama_llama_3_8b": 0.3280941337463154,
+      "meta_llama_llama_3_8b_instruct": 0.3496389511421656,
+      "mistralai_mistral_7b_instruct_v0_2": 0.5672869470785491,
+      "mistralai_mistral_7b_v0_1": 0.8554673159291839,
+      "mistralai_mixtral_8x7b_instruct_v01": 0.18382523064653553,
+      "tiiuae_falcon_180b": 0.19109216717511227,
+      "tiiuae_falcon_40b": 0.4559736552835868
+    },
+    "positiveModels": 14,
+    "negativeModels": 1
+  }
+}
