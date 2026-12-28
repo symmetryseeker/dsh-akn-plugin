@@ -134,6 +134,14 @@ jobs:
           node scripts/studies/margins/replay.mjs
           python3 -B scripts/studies/margins/verify.py
           git diff --exit-code -- scripts/studies/margins
+      - name: Verify local retention and the paired UCI panel
+        run: |
+          python3 -B scripts/studies/retention/origin.py
+          python3 -B scripts/studies/retention/test_retention.py
+          python3 -B scripts/studies/retention/grade.py
+          node scripts/studies/retention/verify.mjs
+          python3 -B scripts/studies/retention/figure.py
+          git diff --exit-code -- scripts/studies/retention assets/retention-47*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
