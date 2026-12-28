@@ -12,7 +12,12 @@ const [first, second, third, correction, verification] = example.events
 
 function workspace(t) {
   const dir = mkdtempSync(join(tmpdir(), 'aen-learn-'))
-  t.after(() => rmSync(dir, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 }))
+  const clients = []
+  t.after(async () => {
+    // On Windows, a child holding the SQLite file open prevents directory removal.
+    await Promise.all(clients.map(client => client.close()))
+    rmSync(dir, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 })
+  })
   const store = join(dir, 'notes.sqlite')
   const cli = (...args) => JSON.parse(execFileSync(process.execPath, ['dist/aen.js', '--store', store, ...args],
     { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }))
@@ -21,16 +26,15 @@ function workspace(t) {
     writeFileSync(file, JSON.stringify(input))
     return cli('learn', file)
   }
-  return { cli, learn, store }
-}
-
-async function codex(t, store, ...flags) {
-  const client = new Client({ name: 'learning-test', version: '0.1' })
-  await client.connect(new StdioClientTransport({
-    command: process.execPath, args: ['dist/codex.js', '--store', store, ...flags], stderr: 'inherit',
-  }))
-  t.after(() => client.close())
-  return client
+  async function codex(...flags) {
+    const client = new Client({ name: 'learning-test', version: '0.1' })
+    clients.push(client)
+    await client.connect(new StdioClientTransport({
+      command: process.execPath, args: ['dist/codex.js', '--store', store, ...flags], stderr: 'inherit',
+    }))
+    return client
+  }
+  return { cli, learn, store, codex }
 }
 
 test('a reported recovery produces traceable private H0 guidance with checks, never a measured outcome', t => {
@@ -114,8 +118,8 @@ function recovery(before, after, previous = before) {
 }
 
 test('legacy actions distinguish settings from attempt labels and equivalent durations', async t => {
-  const { store, cli } = workspace(t)
-  const client = await codex(t, store, '--learn')
+  const { codex, cli } = workspace(t)
+  const client = await codex('--learn')
   async function compare(before, after) {
     const response = await client.callTool({
       name: 'experience_learn', arguments: recovery({ action: before }, { action: after }),
@@ -149,8 +153,8 @@ test('legacy actions distinguish settings from attempt labels and equivalent dur
 })
 
 test('structured actions require a comparable change and preserve only the successful settings', async t => {
-  const { store, cli, learn } = workspace(t)
-  const client = await codex(t, store, '--learn')
+  const { codex, cli, learn } = workspace(t)
+  const client = await codex('--learn')
   const flag = { name: 'cached', value: false }
   const timeout = { name: 'timeout', value: 1, unit: 's' }
   const prior = { action: '读取状态', attempt: 2, parameters: [timeout, flag] }
@@ -183,10 +187,10 @@ test('structured actions require a comparable change and preserve only the succe
 })
 
 test('Codex learning is opt-in and rejects raw content, unauthorized edits and mismatched verification', async t => {
-  const { store, cli, learn } = workspace(t)
-  const normal = await codex(t, store)
+  const { codex, cli, learn } = workspace(t)
+  const normal = await codex()
   assert.ok(!(await normal.listTools()).tools.some(tool => tool.name === 'experience_learn'))
-  const client = await codex(t, store, '--learn')
+  const client = await codex('--learn')
   const submit = input => client.callTool({ name: 'experience_learn', arguments: input })
   const bad = [
     { completed: false }, { transcript: 'raw' }, { approve: true }, { publish: true },

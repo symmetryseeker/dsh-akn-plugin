@@ -34,7 +34,7 @@ async function receive(request: IncomingMessage) {
   return signal.parse(JSON.parse(body))
 }
 
-async function serve(store: LocalEvidenceStore, digest: string, file: string, seconds: number) {
+async function serve(store: LocalEvidenceStore, digest: string, file: string, seconds: number, stopOnEof: boolean) {
   const { lesson, ref, epoch } = approved(store, digest)
   const token = randomBytes(32).toString('hex')
   const expires = Date.now() + seconds * 1000
@@ -69,12 +69,22 @@ async function serve(store: LocalEvidenceStore, digest: string, file: string, se
     writeFileSync(file, invitation, { mode: 0o600, flag: 'wx' })
     process.once('SIGINT', stop)
     process.once('SIGTERM', stop)
+    // A supervising process can close its pipe without forcibly terminating a
+    // Windows child and bypassing the invitation cleanup below.
+    if (stopOnEof) {
+      process.stdin.once('end', stop)
+      process.stdin.resume()
+    }
     console.log(JSON.stringify({ ready: true, expires, projection: peerRef(lesson) }))
     await once(server, 'close')
   } finally {
     clearTimeout(timer)
     process.off('SIGINT', stop)
     process.off('SIGTERM', stop)
+    if (stopOnEof) {
+      process.stdin.off('end', stop)
+      process.stdin.pause()
+    }
     if (server.listening) stop()
     try { if (readFileSync(file, 'utf8') === invitation) unlinkSync(file) } catch { /* already removed */ }
   }
@@ -85,6 +95,7 @@ export function registerShareCommand(program: Command) {
     .option('--invite <file>', 'New private invitation file for the receiver')
     .option('--consent', 'I reviewed the projection and authorize this one-hop share')
     .option('--ttl <seconds>', 'Lifetime in seconds, maximum 3600', '900')
+    .option('--stop-on-eof', 'End the invitation when a supervising process closes stdin', false)
     .action(async (digest, options) => {
       const store = new LocalEvidenceStore(program.opts().store)
       try {
@@ -95,7 +106,7 @@ export function registerShareCommand(program: Command) {
         if (!options.invite || !options.consent) throw new Error('Sharing requires --invite and --consent')
         const ttl = Number(options.ttl)
         if (!Number.isSafeInteger(ttl) || ttl < 1 || ttl > 3600) throw new Error('Invalid invitation lifetime')
-        await serve(store, digest, options.invite, ttl)
+        await serve(store, digest, options.invite, ttl, options.stopOnEof)
       } finally { store.close() }
     })
 }

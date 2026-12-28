@@ -39,8 +39,9 @@ async function pair(t, defaults={}) {
   async function stop() {
     if (server?.exitCode === null && !server.signalCode) {
       const exited = once(server, 'exit')
-      server.kill('SIGTERM')
-      await exited
+      server.stdin.end()
+      const [code] = await exited
+      assert.equal(code, 0)
     }
   }
   t.after(async () => {
@@ -63,8 +64,8 @@ async function pair(t, defaults={}) {
   const read = async (ref, key='recipe') =>
     JSON.parse((await receiver.readResource({uri:resource(ref,key)})).contents[0].text)
   async function start(selected = digest) {
-    server = spawn(process.execPath,['dist/aen.js','--store',db('author'),'share',selected,'--consent','--invite',invite],
-      { stdio: ['ignore','pipe','pipe'] })
+    server = spawn(process.execPath,['dist/aen.js','--store',db('author'),'share',selected,'--consent','--invite',invite,'--stop-on-eof'],
+      { stdio: ['pipe','pipe','pipe'] })
     const first = await Promise.race([
       once(server.stdout, 'data').then(([data]) => JSON.parse(data.toString())),
       once(server,'exit').then(() => ({ready:false})),

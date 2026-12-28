@@ -1,0 +1,5 @@
+# These experiment locks hash source text byte for byte. Keep a Windows
+# checkout equivalent to the published LF files, including replay patches.
+hard/** text eol=lf
+live/** text eol=lf
+private/** text eol=lf
