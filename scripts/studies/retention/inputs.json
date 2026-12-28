@@ -1,0 +1,284 @@
+{
+  "inputs": {
+    "balance": {
+      "uci": 12,
+      "url": "https://archive.ics.uci.edu/static/public/12/balance+scale.zip",
+      "members": {
+        "balance-scale.data": "5611187ef7345d807aa8ae22615945ade52a190537c0b1434bd44c3e877c5bb4"
+      },
+      "rows": 625,
+      "duplicates": 0,
+      "train": 313,
+      "test": 312,
+      "classes": 3,
+      "features": 4,
+      "k": 6,
+      "visible": "a5277c133670dd2ca0fa5bad56bd2b1c8789909c529d814d02d7fe311fbb81b5"
+    },
+    "car": {
+      "uci": 19,
+      "url": "https://archive.ics.uci.edu/static/public/19/car+evaluation.zip",
+      "members": {
+        "car.data": "b703a9ac69f11e64ce8c223c0a40de4d2e9d769f7fb20be5f8f2e8a619893d83"
+      },
+      "rows": 1728,
+      "duplicates": 0,
+      "train": 865,
+      "test": 863,
+      "classes": 4,
+      "features": 21,
+      "k": 6,
+      "visible": "3a4888344d82a5acd3619b7c15b2b594fbfbb4b1a0eecfbacc8e9bc53e6fc567"
+    },
+    "chess": {
+      "uci": 22,
+      "url": "https://archive.ics.uci.edu/static/public/22/chess+king+rook+vs+king+pawn.zip",
+      "members": {
+        "kr-vs-kp.data": "70a5540902b4063d3977d3e820ac5b9fe5624eb5d93709eee5d50d7a94fca205"
+      },
+      "rows": 3196,
+      "duplicates": 0,
+      "train": 1599,
+      "test": 1597,
+      "classes": 2,
+      "features": 72,
+      "k": 6,
+      "visible": "b4a2acf68b7a30b9a7ce5d31b18c4fd0949d140c1faa6d161bbf05048c3b38fd"
+    },
+    "glass": {
+      "uci": 42,
+      "url": "https://archive.ics.uci.edu/static/public/42/glass+identification.zip",
+      "members": {
+        "glass.data": "dd67373f4baf2807345df02cbfef2093d342e61ad0d82a4fb79af43ef8ce449d"
+      },
+      "rows": 214,
+      "duplicates": 1,
+      "train": 109,
+      "test": 104,
+      "classes": 6,
+      "features": 9,
+      "k": 1,
+      "visible": "7855183ecc867f601c955d9cf88453e79bf24015bfd3fe6a0a7dbe948b84dd2f"
+    },
+    "segment": {
+      "uci": 50,
+      "url": "https://archive.ics.uci.edu/static/public/50/image+segmentation.zip",
+      "members": {
+        "segmentation.data": "ed5b5aee8081bbe875357149f73f50d7085e22cc0897f5b52eb7b52fea969a5b",
+        "segmentation.test": "2e9e966479d54c6aaec309059376dd9c89c1b46bf3a23aceeefb36d20d93a189"
+      },
+      "rows": 2310,
+      "duplicates": 224,
+      "train": 210,
+      "test": 1876,
+      "classes": 7,
+      "features": 19,
+      "k": 6,
+      "visible": "444150f7313c20bf799e7911f9d24b740434a07b6ab71bb3734dd071f4313a49"
+    },
+    "ionosphere": {
+      "uci": 52,
+      "url": "https://archive.ics.uci.edu/static/public/52/ionosphere.zip",
+      "members": {
+        "ionosphere.data": "46d52186b84e20be52918adb93e8fb9926b34795ff7504c24350ae0616a04bbd"
+      },
+      "rows": 351,
+      "duplicates": 1,
+      "train": 176,
+      "test": 174,
+      "classes": 2,
+      "features": 34,
+      "k": 6,
+      "visible": "3ced97829eaa931b6e0648b2dd4be0b5aace09d0823699762f0bc40a1d74abbb"
+    },
+    "iris": {
+      "uci": 53,
+      "url": "https://archive.ics.uci.edu/static/public/53/iris.zip",
+      "members": {
+        "bezdekIris.data": "0fed2a99db77ec533a62dc66894d3ec6df3b58b6a8f3cf4a6b47e4086b7f97dc"
+      },
+      "rows": 150,
+      "duplicates": 1,
+      "train": 75,
+      "test": 74,
+      "classes": 3,
+      "features": 4,
+      "k": 6,
+      "visible": "1caaaaaef2b1d34d1b54708f68c6875e59f36f62a7084c53d677ddedbd1d5c14"
+    },
+    "spam": {
+      "uci": 94,
+      "url": "https://archive.ics.uci.edu/static/public/94/spambase.zip",
+      "members": {
+        "spambase.data": "b1ef93de71f97714d3d7d4f58fc9f718da7bbc8ac8a150eff2778616a8097b12"
+      },
+      "rows": 4601,
+      "duplicates": 394,
+      "train": 2104,
+      "test": 2103,
+      "classes": 2,
+      "features": 57,
+      "k": 6,
+      "visible": "6abdbb0d64331bde082de1f7c662eb65ee6b99262838f9bec3fa28de4b1686a2"
+    },
+    "wine": {
+      "uci": 109,
+      "url": "https://archive.ics.uci.edu/static/public/109/wine.zip",
+      "members": {
+        "wine.data": "6be6b1203f3d51df0b553a70e57b8a723cd405683958204f96d23d7cd6aea659"
+      },
+      "rows": 178,
+      "duplicates": 0,
+      "train": 90,
+      "test": 88,
+      "classes": 3,
+      "features": 13,
+      "k": 6,
+      "visible": "16b796535d59915124e3a0e73354e4fb4851dbb9bdf1cc6e22baac2909398cee"
+    },
+    "vehicle": {
+      "uci": 149,
+      "url": "https://archive.ics.uci.edu/static/public/149/statlog+vehicle+silhouettes.zip",
+      "members": {
+        "xaa.dat": "091ec73ae54031aea8432d00caaef101a445eae13196039db9079b0eac13331d",
+        "xab.dat": "3fbc55ac03592425521df18d59ba2ed7ddca626b22f84f5fc3253ebda6b82145",
+        "xac.dat": "43536f3aadb2a285fa2ba6e13dacc7013c2298fbd728f011e88669bb44856b8d",
+        "xad.dat": "371b0de9ba3564d8220d8ad17c5f2f886bafebd2c486de1b0273ceb0c24d3035",
+        "xae.dat": "503f9c87feb46dfaab6e3c4275e121640a39c0b30b29f120e679ce8e3fbc7be2",
+        "xaf.dat": "460e14ec4746a1464d7a03671e09310695c348d6831452cb53172734a6a70531",
+        "xag.dat": "c279f285c353beaa661168e68feeac726cd446f076f717662635267d89006601",
+        "xah.dat": "467735394d1a058e15da81d51fd8e1147d425e7f53392ac6b8e730a34a02049e",
+        "xai.dat": "feba2f3aad6db050bc7acbd224cd4e0d32846865ab5cfc53cc59baea2e1ff484"
+      },
+      "rows": 846,
+      "duplicates": 0,
+      "train": 424,
+      "test": 422,
+      "classes": 4,
+      "features": 18,
+      "k": 6,
+      "visible": "bf50247efb9bb56fdaf524d0572612041f819e571ccfa6d56bbfb675fa5e5b64"
+    },
+    "sonar": {
+      "uci": 151,
+      "url": "https://archive.ics.uci.edu/static/public/151/connectionist+bench+sonar+mines+vs+rocks.zip",
+      "members": {
+        "sonar.all-data": "e90434cdbf00fcf93ffa911fe447ae25606979658e60f1d32e155c3b5240234d"
+      },
+      "rows": 208,
+      "duplicates": 0,
+      "train": 105,
+      "test": 103,
+      "classes": 2,
+      "features": 60,
+      "k": 6,
+      "visible": "e37f51dc9947c5c712044381342b26db66f0ae634d1312d944318d172d0c86da"
+    },
+    "telescope": {
+      "uci": 159,
+      "url": "https://archive.ics.uci.edu/static/public/159/magic+gamma+telescope.zip",
+      "members": {
+        "magic04.data": "e9314b7ebd4b4b59a3b3d65f7316663963777b16a46786877651dbbaa640b36a"
+      },
+      "rows": 19020,
+      "duplicates": 115,
+      "train": 9453,
+      "test": 9452,
+      "classes": 2,
+      "features": 10,
+      "k": 6,
+      "visible": "a79dca19b100bd97343fa360cc9d5b3266dcf4805bb0ad9a84c5c5ca11e8f07b"
+    },
+    "wall": {
+      "uci": 194,
+      "url": "https://archive.ics.uci.edu/static/public/194/wall+following+robot+navigation+data.zip",
+      "members": {
+        "sensor_readings_24.data": "6e9728dedef8b35e31ba0be11aea85aa53bd248ab33652777df81b95a4cc8c00"
+      },
+      "rows": 5456,
+      "duplicates": 0,
+      "train": 2729,
+      "test": 2727,
+      "classes": 4,
+      "features": 24,
+      "k": 6,
+      "visible": "7e628de9983de46ff9438791e22776c9140d6c9367cfb2c08d0436c2e46fcf1c"
+    },
+    "steel": {
+      "uci": 198,
+      "url": "https://archive.ics.uci.edu/static/public/198/steel+plates+faults.zip",
+      "members": {
+        "Faults.NNA": "08994f5b0185a8e6cc22afe9910fd36834990fb1ca30852ed79012a832fbff55"
+      },
+      "rows": 1941,
+      "duplicates": 0,
+      "train": 972,
+      "test": 969,
+      "classes": 7,
+      "features": 27,
+      "k": 6,
+      "visible": "0d2d284b4115d5a1535f084238ee4c633da7a58db5a623ce237b097397b8d6a9"
+    },
+    "seeds": {
+      "uci": 236,
+      "url": "https://archive.ics.uci.edu/static/public/236/seeds.zip",
+      "members": {
+        "seeds_dataset.txt": "1f3f83c0d8485ae9148061389d19628607e3f5660e3d6f40ec9102fb398bb12f"
+      },
+      "rows": 210,
+      "duplicates": 0,
+      "train": 105,
+      "test": 105,
+      "classes": 3,
+      "features": 7,
+      "k": 6,
+      "visible": "eee6256e7d28de71d0fc7619dc71d18375ced2dfbc776ef4b696ca18ebd5101e"
+    },
+    "climate": {
+      "uci": 252,
+      "url": "https://archive.ics.uci.edu/static/public/252/climate+model+simulation+crashes.zip",
+      "members": {
+        "pop_failures.dat": "8a892cbb056072e84749aed7409d6f17c7b4a1c899fc98ce52dc2af8b727ff9c"
+      },
+      "rows": 540,
+      "duplicates": 0,
+      "train": 270,
+      "test": 270,
+      "classes": 2,
+      "features": 18,
+      "k": 5,
+      "visible": "d0a200c53f04a9a73acd07c7f8fc3b8943eba5ac502a8e184f0487f17adf8c59"
+    },
+    "banknote": {
+      "uci": 267,
+      "url": "https://archive.ics.uci.edu/static/public/267/banknote+authentication.zip",
+      "members": {
+        "data_banknote_authentication.txt": "d0539aaed2139ba7a587b3e34fb345ce503ff7d5d33dbf9912d8e195ce425cb9"
+      },
+      "rows": 1372,
+      "duplicates": 24,
+      "train": 674,
+      "test": 674,
+      "classes": 2,
+      "features": 4,
+      "k": 6,
+      "visible": "7f3b1c78259462092de7c97b60bfe5c932b54a224bf105c01d55a2b90c930a2a"
+    },
+    "wifi": {
+      "uci": 422,
+      "url": "https://archive.ics.uci.edu/static/public/422/wireless+indoor+localization.zip",
+      "members": {
+        "wifi_localization.txt": "2ae62faa28071e47b875d6bb64175238574a8d1366d1b64ab355bc1c87220294"
+      },
+      "rows": 2000,
+      "duplicates": 0,
+      "train": 1000,
+      "test": 1000,
+      "classes": 4,
+      "features": 7,
+      "k": 6,
+      "visible": "bae5120c0e6310468c8213dbfe7762f596b4bd9cd7632b42affa5170c67c7ab7"
+    }
+  },
+  "targetSHA256": "d61772770d119870a8dfcb21774618104d303ecde9c89f8ca27f35f692ab2990"
+}
