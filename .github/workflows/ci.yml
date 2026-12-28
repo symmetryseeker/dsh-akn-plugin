@@ -91,6 +91,16 @@ jobs:
           node scripts/studies/prompts/check.mjs
           python3 -B scripts/studies/prompts/figure.py
           git diff --exit-code -- scripts/studies/prompts assets/prompts-35*.svg
+      - name: Verify historical static checks, candidate coverage and paired acceptance
+        run: |
+          python3 -B scripts/studies/static_checks/test_replay.py
+          python3 -B scripts/studies/static_checks/replay.py
+          python3 -B scripts/studies/static_checks/frontier.py
+          python3 -B scripts/studies/static_checks/filtering.py
+          node scripts/studies/static_checks/check.mjs
+          node scripts/studies/static_checks/verify_filter.mjs
+          python3 -B scripts/studies/static_checks/figure.py
+          git diff --exit-code -- scripts/studies/static_checks assets/checks-37*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
