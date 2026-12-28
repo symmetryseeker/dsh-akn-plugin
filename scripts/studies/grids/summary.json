@@ -1,0 +1,404 @@
+{
+  "repeat": {
+    "positions": 6400,
+    "arms": {
+      "P1": {
+        "accuracy": 1.453125,
+        "attempts": 1.0,
+        "fallback": 0.98515625
+      },
+      "P4": {
+        "accuracy": 2.4375,
+        "attempts": 3.94234375,
+        "fallback": 0.9753125
+      },
+      "P8": {
+        "accuracy": 2.734375,
+        "attempts": 7.83984375,
+        "fallback": 0.97203125
+      },
+      "P16": {
+        "accuracy": 3.96875,
+        "attempts": 15.57109375,
+        "fallback": 0.95828125
+      },
+      "P32": {
+        "accuracy": 5.5625,
+        "attempts": 30.7740625,
+        "fallback": 0.93921875
+      },
+      "S1": {
+        "accuracy": 3.0625,
+        "attempts": 1.0,
+        "fallback": 0.969375
+      },
+      "S4": {
+        "accuracy": 5.9375,
+        "attempts": 3.86125,
+        "fallback": 0.94
+      },
+      "S8": {
+        "accuracy": 6.6875,
+        "attempts": 7.601875,
+        "fallback": 0.9325
+      },
+      "S16": {
+        "accuracy": 6.6875,
+        "attempts": 15.061875,
+        "fallback": 0.9325
+      },
+      "S32": {
+        "accuracy": 6.9375,
+        "attempts": 29.955,
+        "fallback": 0.92625
+      },
+      "static": {
+        "accuracy": 1.6875,
+        "attempts": 7.9525,
+        "fallback": 0.9825
+      },
+      "unchecked": {
+        "accuracy": 3.5,
+        "attempts": 1.03,
+        "fallback": 0.0
+      },
+      "provisional": {
+        "accuracy": 7.0,
+        "attempts": 7.58125,
+        "fallback": 0.925625
+      },
+      "frequency": {
+        "accuracy": 3.4375,
+        "attempts": 7.85,
+        "fallback": 0.965
+      },
+      "central": {
+        "accuracy": 6.6875,
+        "attempts": 7.601875,
+        "fallback": 0.9325
+      },
+      "exhaustive": {
+        "accuracy": 7.4375,
+        "attempts": 256.133125,
+        "fallback": 0.916875
+      },
+      "exclude": {
+        "accuracy": 2.6875,
+        "attempts": 7.859375,
+        "fallback": 0.9725
+      }
+    },
+    "pairs": {
+      "S1-P1": {
+        "gain": 147,
+        "loss": 44,
+        "change": 192,
+        "deltaPP": 1.609375,
+        "unpriced": 12.65625,
+        "V": 11.35625
+      },
+      "S4-P4": {
+        "gain": 240,
+        "loss": 16,
+        "change": 259,
+        "deltaPP": 3.5,
+        "unpriced": 33.75,
+        "V": 32.42640625
+      },
+      "S8-P8": {
+        "gain": 254,
+        "loss": 1,
+        "change": 256,
+        "deltaPP": 3.953125,
+        "unpriced": 39.453125,
+        "V": 38.29109375
+      },
+      "S16-P16": {
+        "gain": 178,
+        "loss": 4,
+        "change": 190,
+        "deltaPP": 2.71875,
+        "unpriced": 26.875,
+        "V": 26.08734375
+      },
+      "S32-P32": {
+        "gain": 88,
+        "loss": 0,
+        "change": 92,
+        "deltaPP": 1.375,
+        "unpriced": 13.75,
+        "V": 13.4253125
+      },
+      "S8-static": {
+        "gain": 324,
+        "loss": 4,
+        "change": 328,
+        "deltaPP": 5.0,
+        "unpriced": 49.6875,
+        "V": 48.525625
+      },
+      "S8-unchecked": {
+        "gain": 204,
+        "loss": 0,
+        "change": 5092,
+        "deltaPP": 3.1875,
+        "unpriced": 31.875,
+        "V": 17.346875
+      },
+      "S8-provisional": {
+        "gain": 0,
+        "loss": 20,
+        "change": 40,
+        "deltaPP": -0.3125,
+        "unpriced": -4.6875,
+        "V": -4.770625
+      },
+      "S8-frequency": {
+        "gain": 208,
+        "loss": 0,
+        "change": 208,
+        "deltaPP": 3.25,
+        "unpriced": 32.5,
+        "V": 32.423125
+      },
+      "S8-exclude": {
+        "gain": 256,
+        "loss": 0,
+        "change": 260,
+        "deltaPP": 4.0,
+        "unpriced": 40.0,
+        "V": 39.85125
+      },
+      "S8-exhaustive": {
+        "gain": 0,
+        "loss": 48,
+        "change": 96,
+        "deltaPP": -0.75,
+        "unpriced": -11.25,
+        "V": 236.13125
+      }
+    },
+    "primary": {
+      "n": 400,
+      "positive": 28,
+      "negative": 372,
+      "sd": 152.88105280625754,
+      "interval95": [
+        23.80234375,
+        54.00703125
+      ],
+      "dropOne": [
+        36.515507518796994,
+        38.38956766917293
+      ],
+      "tail": 0,
+      "p": 4.9999750001249995e-06,
+      "wins": 28,
+      "losses": 0,
+      "holm": 9.999950000249999e-06,
+      "positiveSignificant": true,
+      "practical": true
+    }
+  },
+  "transfer": {
+    "positions": 1600,
+    "arms": {
+      "P1": {
+        "accuracy": 0.25,
+        "attempts": 1.0,
+        "fallback": 0.9975
+      },
+      "P4": {
+        "accuracy": 0.25,
+        "attempts": 3.9925,
+        "fallback": 0.9975
+      },
+      "P8": {
+        "accuracy": 0.25,
+        "attempts": 7.9825,
+        "fallback": 0.9975
+      },
+      "P16": {
+        "accuracy": 0.6875,
+        "attempts": 15.955625,
+        "fallback": 0.993125
+      },
+      "P32": {
+        "accuracy": 1.0,
+        "attempts": 31.815,
+        "fallback": 0.99
+      },
+      "S1": {
+        "accuracy": 0.5,
+        "attempts": 1.0,
+        "fallback": 0.995
+      },
+      "S4": {
+        "accuracy": 0.75,
+        "attempts": 3.9825,
+        "fallback": 0.9925
+      },
+      "S8": {
+        "accuracy": 0.75,
+        "attempts": 7.9525,
+        "fallback": 0.9925
+      },
+      "S16": {
+        "accuracy": 0.75,
+        "attempts": 15.8925,
+        "fallback": 0.9925
+      },
+      "S32": {
+        "accuracy": 1.0,
+        "attempts": 31.76,
+        "fallback": 0.99
+      },
+      "static": {
+        "accuracy": 0.0,
+        "attempts": 8.0,
+        "fallback": 1.0
+      },
+      "unchecked": {
+        "accuracy": 0.5,
+        "attempts": 1.0,
+        "fallback": 0.0
+      },
+      "provisional": {
+        "accuracy": 0.75,
+        "attempts": 7.9525,
+        "fallback": 0.9925
+      },
+      "frequency": {
+        "accuracy": 0.5,
+        "attempts": 7.975,
+        "fallback": 0.995
+      },
+      "central": {
+        "accuracy": 0.75,
+        "attempts": 7.9525,
+        "fallback": 0.9925
+      },
+      "exhaustive": {
+        "accuracy": 3.25,
+        "attempts": 269.1225,
+        "fallback": 0.9675
+      },
+      "exclude": {
+        "accuracy": 0.75,
+        "attempts": 7.9525,
+        "fallback": 0.9925
+      }
+    },
+    "pairs": {
+      "S1-P1": {
+        "gain": 5,
+        "loss": 1,
+        "change": 6,
+        "deltaPP": 0.25,
+        "unpriced": 2.1875,
+        "V": 1.15
+      },
+      "S4-P4": {
+        "gain": 8,
+        "loss": 0,
+        "change": 8,
+        "deltaPP": 0.5,
+        "unpriced": 5.0,
+        "V": 3.96
+      },
+      "S8-P8": {
+        "gain": 8,
+        "loss": 0,
+        "change": 8,
+        "deltaPP": 0.5,
+        "unpriced": 5.0,
+        "V": 3.98
+      },
+      "S16-P16": {
+        "gain": 3,
+        "loss": 2,
+        "change": 5,
+        "deltaPP": 0.0625,
+        "unpriced": 0.0,
+        "V": -0.968125
+      },
+      "S32-P32": {
+        "gain": 0,
+        "loss": 0,
+        "change": 0,
+        "deltaPP": 0.0,
+        "unpriced": 0.0,
+        "V": -0.945
+      },
+      "S8-static": {
+        "gain": 12,
+        "loss": 0,
+        "change": 12,
+        "deltaPP": 0.75,
+        "unpriced": 7.5,
+        "V": 6.4725
+      },
+      "S8-unchecked": {
+        "gain": 4,
+        "loss": 0,
+        "change": 1292,
+        "deltaPP": 0.25,
+        "unpriced": 2.5,
+        "V": -12.5275
+      },
+      "S8-provisional": {
+        "gain": 0,
+        "loss": 0,
+        "change": 0,
+        "deltaPP": 0.0,
+        "unpriced": 0.0,
+        "V": 0.0
+      },
+      "S8-frequency": {
+        "gain": 4,
+        "loss": 0,
+        "change": 4,
+        "deltaPP": 0.25,
+        "unpriced": 2.5,
+        "V": 2.4975
+      },
+      "S8-exclude": {
+        "gain": 0,
+        "loss": 0,
+        "change": 0,
+        "deltaPP": 0.0,
+        "unpriced": 0.0,
+        "V": 0.0
+      },
+      "S8-exhaustive": {
+        "gain": 0,
+        "loss": 40,
+        "change": 40,
+        "deltaPP": -2.5,
+        "unpriced": -37.5,
+        "V": 222.42
+      }
+    },
+    "primary": {
+      "n": 400,
+      "positive": 3,
+      "negative": 397,
+      "sd": 58.2505007669376,
+      "interval95": [
+        -1.0,
+        10.21125
+      ],
+      "dropOne": [
+        2.1184210526315788,
+        3.992481203007519
+      ],
+      "tail": 49984,
+      "p": 0.2499237503812481,
+      "wins": 3,
+      "losses": 0,
+      "holm": 0.2499237503812481,
+      "positiveSignificant": false,
+      "practical": false
+    }
+  }
+}
