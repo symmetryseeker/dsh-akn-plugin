@@ -1,0 +1,265 @@
+{
+  "Chinatown": {
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/Chinatown.zip",
+    "hashes": [
+      "18f9ba2c5bfe16c6288432245d61a7c9b8347eaee63c1d7a64580afe8ad952f7",
+      "a41c6f3aba534115daf473ea3285dc8b89b323ee2148ad2c7dae326416630cd0"
+    ],
+    "train": 20,
+    "test": 343,
+    "uniqueTest": 343,
+    "usableTrain": 20,
+    "length": 24,
+    "counts": {
+      "1": 10,
+      "2": 10
+    }
+  },
+  "Coffee": {
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/Coffee.zip",
+    "hashes": [
+      "8895cbfd605adfa65b155b9ff81beb81c238ca4151abd4e964538c9c5fedc1ec",
+      "914a553a055b913859a4e0d80aa7fb080166b33e06cdbcb4f1e5ed80f10417e6"
+    ],
+    "train": 28,
+    "test": 28,
+    "uniqueTest": 28,
+    "usableTrain": 28,
+    "length": 286,
+    "counts": {
+      "0": 14,
+      "1": 14
+    }
+  },
+  "DistalPhalanxOutlineCorrect": {
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/DistalPhalanxOutlineCorrect.zip",
+    "hashes": [
+      "fb5b488b8a2d651ed208a64756ceaf20249d877857a852a3efb428f33c14532a",
+      "d8b41efbffdc673017befed2a2538f286c906eb3ca7e9edc08993bf3da8165f4"
+    ],
+    "train": 600,
+    "test": 276,
+    "uniqueTest": 276,
+    "usableTrain": 600,
+    "length": 80,
+    "counts": {
+      "0": 222,
+      "1": 378
+    }
+  },
+  "ECG200": {
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/ECG200.zip",
+    "hashes": [
+      "6b855dbcbae2d968937c2416d22bdc2dc74be90d5ce6345f56950fa7e754b3fe",
+      "526d18e133ea51ac13dc528fa2bb13f63b4f93473bc329f0fb8a03d4ec92c235"
+    ],
+    "train": 100,
+    "test": 100,
+    "uniqueTest": 100,
+    "usableTrain": 100,
+    "length": 96,
+    "counts": {
+      "-1": 31,
+      "1": 69
+    }
+  },
+  "Earthquakes": {
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/Earthquakes.zip",
+    "hashes": [
+      "87ba4d664dceced7cf7aa55e6d98ab5e6306fd53d578a4366823f71884bc8cb9",
+      "0a474de00135797087448af3b9f212f80282a15bce676d591d078a5deed704ca"
+    ],
+    "train": 322,
+    "test": 139,
+    "uniqueTest": 139,
+    "usableTrain": 322,
+    "length": 512,
+    "counts": {
+      "0": 264,
+      "1": 58
+    }
+  },
+  "GunPoint": {
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/GunPoint.zip",
+    "hashes": [
+      "f842401779fd9800d247d8b33121a1a4643710a19b24917dbdd9a060ca8630d5",
+      "79332750788a6227b325b96bd0d70130c8eb707b9731f8d7dec62b7a7d36017e"
+    ],
+    "train": 50,
+    "test": 150,
+    "uniqueTest": 150,
+    "usableTrain": 50,
+    "length": 150,
+    "counts": {
+      "1": 24,
+      "2": 26
+    }
+  },
+  "Ham": {
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/Ham.zip",
+    "hashes": [
+      "65aa90184caf3b0bf7bed78c17f8aa3b184fba0d3e94f0dba979ff364ee407fc",
+      "9417a9349212d222650361592fa082a8a0cc34a5032bad516176fe85dc585c17"
+    ],
+    "train": 109,
+    "test": 105,
+    "uniqueTest": 105,
+    "usableTrain": 109,
+    "length": 431,
+    "counts": {
+      "1": 52,
+      "2": 57
+    }
+  },
+  "Herring": {
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/Herring.zip",
+    "hashes": [
+      "170efaae470620ecbd8680ca6078220a285618cce632e3309a419e4cd272daab",
+      "69f5c87985a96386c64313e0682780f8e240a81295bff826b4e300e10101ab0d"
+    ],
+    "train": 64,
+    "test": 64,
+    "uniqueTest": 64,
+    "usableTrain": 64,
+    "length": 512,
+    "counts": {
+      "1": 39,
+      "2": 25
+    }
+  },
+  "ItalyPowerDemand": {
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/ItalyPowerDemand.zip",
+    "hashes": [
+      "341269cb7e6cef96846b30e774580beec79addb93848ba360145219115a74b7c",
+      "26122451f87dd0387ef90b18bc8a86c041371b8a1c068004922b939971247144"
+    ],
+    "train": 67,
+    "test": 1029,
+    "uniqueTest": 1029,
+    "usableTrain": 67,
+    "length": 24,
+    "counts": {
+      "1": 34,
+      "2": 33
+    }
+  },
+  "Lightning2": {
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/Lightning2.zip",
+    "hashes": [
+      "e52c127f3c83d98325e4c6c29d39df72e244633996ca1a5c75e8e36fe1f7ad46",
+      "0e68d9d11b9b2000d4e16bbc3064a5a98be12a23cf1f38e26b073d2488fd3a87"
+    ],
+    "train": 60,
+    "test": 61,
+    "uniqueTest": 61,
+    "usableTrain": 60,
+    "length": 637,
+    "counts": {
+      "-1": 20,
+      "1": 40
+    }
+  },
+  "Plane": {
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/Plane.zip",
+    "hashes": [
+      "75f51b8698b3594dd7b3735db528398d0888dc519f5dfa70c5113c783ca8762f",
+      "63cb3549529f3f64f0b60bf9d4f4a36f87783de9fd7e3ba7152849a4a19e0410"
+    ],
+    "train": 105,
+    "test": 105,
+    "uniqueTest": 105,
+    "usableTrain": 105,
+    "length": 144,
+    "counts": {
+      "1": 15,
+      "2": 14,
+      "3": 9,
+      "4": 16,
+      "5": 13,
+      "6": 18,
+      "7": 20
+    }
+  },
+  "SonyAIBORobotSurface2": {
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/SonyAIBORobotSurface2.zip",
+    "hashes": [
+      "c34a4ebc0d5267cd8a402ae2d497a705541ce89eb6f4f8df1897cd1eb03f5cd0",
+      "d26fa3dba6dbef0f726c7387385ad236d928aedd94c5722b5d83b8a7334add9d"
+    ],
+    "train": 27,
+    "test": 953,
+    "uniqueTest": 953,
+    "usableTrain": 27,
+    "length": 65,
+    "counts": {
+      "1": 11,
+      "2": 16
+    }
+  },
+  "Trace": {
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/Trace.zip",
+    "hashes": [
+      "02122cf1b5bc030639f53a9e17b1212f737628802bf0a598f33a3c8de2dc45f9",
+      "044189ec6df2ac9ad9f30b546d38ee748fbf499c274f01a76fcc10ae1a54e5ac"
+    ],
+    "train": 100,
+    "test": 100,
+    "uniqueTest": 100,
+    "usableTrain": 100,
+    "length": 275,
+    "counts": {
+      "1": 26,
+      "2": 21,
+      "3": 22,
+      "4": 31
+    }
+  },
+  "Wafer": {
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/Wafer.zip",
+    "hashes": [
+      "5950e49f7c6619d25c2ee123579560bf2a60dc6e01620793bc117acf620291ac",
+      "afe988718ce5fe21b2fafe0c1f49a153d5e02dc15997e1d60846918e5c08a250"
+    ],
+    "train": 1000,
+    "test": 6164,
+    "uniqueTest": 6164,
+    "usableTrain": 1000,
+    "length": 152,
+    "counts": {
+      "-1": 97,
+      "1": 903
+    }
+  },
+  "WormsTwoClass": {
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/WormsTwoClass.zip",
+    "hashes": [
+      "353a40c1fc2f9c38a898babeacf9d4870d728524da41cf05720338bc8437bdda",
+      "ecf7b07e5d25ed6db8ed8e644fc313698ef3259b2ca23909962d2db6888fdbbe"
+    ],
+    "train": 181,
+    "test": 77,
+    "uniqueTest": 77,
+    "usableTrain": 148,
+    "length": 900,
+    "counts": {
+      "1": 76,
+      "2": 72
+    }
+  },
+  "Yoga": {
+    "url": "https://www.timeseriesclassification.com/aeon-toolkit/Yoga.zip",
+    "hashes": [
+      "321c229665c6a1445e343272ca5b2575a52723e715f9119b7529e3fd8f7113e3",
+      "0283e2474b7fe65ddd956150822208395cde45ee499e1649aea588eb4e3c0cf4"
+    ],
+    "train": 300,
+    "test": 3000,
+    "uniqueTest": 3000,
+    "usableTrain": 300,
+    "length": 426,
+    "counts": {
+      "1": 137,
+      "2": 163
+    }
+  }
+}
