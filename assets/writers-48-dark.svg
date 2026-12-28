@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 636" role="img" aria-labelledby="t d">
+<title id="t">同量复核资料对手写字符决策的影响</title>
+<desc id="d">新书写者保留有本地支持的首答时，跨节点复核的平均增量为 6.22，未通过主检验。直接采用复核时增量为 17.82，次项通过。原书写者的保护式共享低于私人复核。</desc>
+<rect width="1100" height="636" fill="#101e2c" rx="16"/>
+<g font-family="Segoe UI, Noto Sans CJK SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="30" y="43" fill="#f1f5fa" font-weight="700" font-size="28" text-anchor="start">同样追加 32 条经验，何时值得向同伴借？</text>
+<text x="30" y="76" fill="#becfdf" font-weight="400" font-size="17" text-anchor="start">Federated EMNIST   /   160 个书写者互不重叠的历史池   /   四种分类器   /   每千次判断的效用差</text>
+<line x1="30" y1="97" x2="1070" y2="97" stroke="#385064" stroke-width="1" stroke-dasharray="none"/>
+<text x="30" y="131" fill="#becfdf" font-weight="600" font-size="16" text-anchor="start">采用方式与对照</text>
+<text x="883" y="131" fill="#becfdf" font-weight="600" font-size="16" text-anchor="end">均值</text>
+<text x="979" y="131" fill="#becfdf" font-weight="600" font-size="16" text-anchor="end">超过 +10</text>
+<text x="1070" y="131" fill="#becfdf" font-weight="600" font-size="16" text-anchor="end">检验</text>
+<rect x="22" y="181" width="1056" height="49" rx="6" fill="#1f364c"/>
+<text x="364.0" y="131" fill="#becfdf" font-weight="400" font-size="15" text-anchor="middle">-40</text>
+<line x1="364.0" y1="145" x2="364.0" y2="525" stroke="#385064" stroke-width="1" stroke-dasharray="none"/>
+<text x="429.5" y="131" fill="#becfdf" font-weight="400" font-size="15" text-anchor="middle">-30</text>
+<line x1="429.5" y1="145" x2="429.5" y2="525" stroke="#385064" stroke-width="1" stroke-dasharray="none"/>
+<text x="495.0" y="131" fill="#becfdf" font-weight="400" font-size="15" text-anchor="middle">-20</text>
+<line x1="495.0" y1="145" x2="495.0" y2="525" stroke="#385064" stroke-width="1" stroke-dasharray="none"/>
+<text x="560.5" y="131" fill="#becfdf" font-weight="400" font-size="15" text-anchor="middle">-10</text>
+<line x1="560.5" y1="145" x2="560.5" y2="525" stroke="#385064" stroke-width="1" stroke-dasharray="none"/>
+<text x="626.0" y="131" fill="#becfdf" font-weight="400" font-size="15" text-anchor="middle">0</text>
+<line x1="626.0" y1="145" x2="626.0" y2="525" stroke="#becfdf" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="691.5" y="131" fill="#becfdf" font-weight="600" font-size="15" text-anchor="middle">+10</text>
+<line x1="691.5" y1="145" x2="691.5" y2="525" stroke="#9abffa" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="757.0" y="131" fill="#becfdf" font-weight="400" font-size="15" text-anchor="middle">+20</text>
+<line x1="757.0" y1="145" x2="757.0" y2="525" stroke="#385064" stroke-width="1" stroke-dasharray="none"/>
+<text x="822.5" y="131" fill="#becfdf" font-weight="400" font-size="15" text-anchor="middle">+30</text>
+<line x1="822.5" y1="145" x2="822.5" y2="525" stroke="#385064" stroke-width="1" stroke-dasharray="none"/>
+<text x="30" y="168" fill="#9abffa" font-weight="700" font-size="15" text-anchor="start">新书写者   /   第一行为主项</text>
+<text x="30" y="468" fill="#9abffa" font-weight="700" font-size="15" text-anchor="start">原书写者   /   次项</text>
+<text x="33" y="211" fill="#f1f5fa" font-weight="650" font-size="16" text-anchor="start">同伴复核 − 私人复核，均保护</text>
+<line x1="656.81" y1="205" x2="676.56" y2="205" stroke="#9abffa" stroke-width="3" stroke-dasharray="none"/>
+<line x1="656.81" y1="199" x2="656.81" y2="211" stroke="#9abffa" stroke-width="2" stroke-dasharray="none"/>
+<line x1="676.56" y1="199" x2="676.56" y2="211" stroke="#9abffa" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="666.77" cy="205" r="5.7" fill="#9abffa"/>
+<text x="883" y="211" fill="#9abffa" font-weight="650" font-size="17" text-anchor="end">+6.22</text>
+<text x="979" y="211" fill="#f1f5fa" font-weight="500" font-size="16" text-anchor="end">54/160</text>
+<text x="1070" y="211" fill="#becfdf" font-weight="600" font-size="16" text-anchor="end">未通过</text>
+<text x="33" y="265" fill="#f1f5fa" font-weight="400" font-size="16" text-anchor="start">同伴复核 − 私人复核，均直接用</text>
+<line x1="721.45" y1="259" x2="764.38" y2="259" stroke="#65dac6" stroke-width="3" stroke-dasharray="none"/>
+<line x1="721.45" y1="253" x2="721.45" y2="265" stroke="#65dac6" stroke-width="2" stroke-dasharray="none"/>
+<line x1="764.38" y1="253" x2="764.38" y2="265" stroke="#65dac6" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="742.75" cy="259" r="5.7" fill="#65dac6"/>
+<text x="883" y="265" fill="#65dac6" font-weight="650" font-size="17" text-anchor="end">+17.82</text>
+<text x="979" y="265" fill="#f1f5fa" font-weight="500" font-size="16" text-anchor="end">99/160</text>
+<text x="1070" y="265" fill="#65dac6" font-weight="600" font-size="16" text-anchor="end">通过</text>
+<text x="33" y="319" fill="#f1f5fa" font-weight="400" font-size="16" text-anchor="start">保护首答 − 直接用同伴复核</text>
+<line x1="526.64" y1="313" x2="558.82" y2="313" stroke="#ffa07d" stroke-width="3" stroke-dasharray="none"/>
+<line x1="526.64" y1="307" x2="526.64" y2="319" stroke="#ffa07d" stroke-width="2" stroke-dasharray="none"/>
+<line x1="558.82" y1="307" x2="558.82" y2="319" stroke="#ffa07d" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="542.61" cy="313" r="5.7" fill="#ffa07d"/>
+<text x="883" y="319" fill="#ffa07d" font-weight="650" font-size="17" text-anchor="end">−12.73</text>
+<text x="979" y="319" fill="#f1f5fa" font-weight="500" font-size="16" text-anchor="end">13/160</text>
+<text x="1070" y="319" fill="#becfdf" font-weight="600" font-size="16" text-anchor="end">未通过</text>
+<text x="33" y="373" fill="#f1f5fa" font-weight="400" font-size="16" text-anchor="start">三位同伴 − 一位同伴，均保护</text>
+<line x1="630.37" y1="367" x2="644.05" y2="367" stroke="#9abffa" stroke-width="3" stroke-dasharray="none"/>
+<line x1="630.37" y1="361" x2="630.37" y2="373" stroke="#9abffa" stroke-width="2" stroke-dasharray="none"/>
+<line x1="644.05" y1="361" x2="644.05" y2="373" stroke="#9abffa" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="637.19" cy="367" r="5.7" fill="#9abffa"/>
+<text x="883" y="373" fill="#9abffa" font-weight="650" font-size="17" text-anchor="end">+1.71</text>
+<text x="979" y="373" fill="#f1f5fa" font-weight="500" font-size="16" text-anchor="end">19/160</text>
+<text x="1070" y="373" fill="#becfdf" font-weight="600" font-size="16" text-anchor="end">未通过</text>
+<text x="33" y="427" fill="#f1f5fa" font-weight="400" font-size="16" text-anchor="start">保护式共享 − 仅首答</text>
+<line x1="765.42" y1="421" x2="787.2" y2="421" stroke="#65dac6" stroke-width="3" stroke-dasharray="none"/>
+<line x1="765.42" y1="415" x2="765.42" y2="427" stroke="#65dac6" stroke-width="2" stroke-dasharray="none"/>
+<line x1="787.2" y1="415" x2="787.2" y2="427" stroke="#65dac6" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="776.27" cy="421" r="5.7" fill="#65dac6"/>
+<text x="883" y="427" fill="#65dac6" font-weight="650" font-size="17" text-anchor="end">+22.94</text>
+<text x="979" y="427" fill="#f1f5fa" font-weight="500" font-size="16" text-anchor="end">144/160</text>
+<text x="1070" y="427" fill="#65dac6" font-weight="600" font-size="16" text-anchor="end">通过</text>
+<text x="33" y="508" fill="#f1f5fa" font-weight="400" font-size="16" text-anchor="start">同伴复核 − 私人复核，均保护</text>
+<line x1="369.06" y1="502" x2="428.34" y2="502" stroke="#ffa07d" stroke-width="3" stroke-dasharray="none"/>
+<line x1="369.06" y1="496" x2="369.06" y2="508" stroke="#ffa07d" stroke-width="2" stroke-dasharray="none"/>
+<line x1="428.34" y1="496" x2="428.34" y2="508" stroke="#ffa07d" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="398.64" cy="502" r="5.7" fill="#ffa07d"/>
+<text x="883" y="508" fill="#ffa07d" font-weight="650" font-size="17" text-anchor="end">−34.71</text>
+<text x="979" y="508" fill="#f1f5fa" font-weight="500" font-size="16" text-anchor="end">7/160</text>
+<text x="1070" y="508" fill="#becfdf" font-weight="600" font-size="16" text-anchor="end">未通过</text>
+<line x1="30" y1="545" x2="1070" y2="545" stroke="#385064" stroke-width="1" stroke-dasharray="none"/>
+<text x="30" y="578" fill="#becfdf" font-weight="400" font-size="16" text-anchor="start">点与线表示均值及按池重抽的 95% 区间。虚线标示实用门槛，右列检验超过门槛的池占比。</text>
+<text x="30" y="608" fill="#becfdf" font-weight="400" font-size="16" text-anchor="start">主项要求至少 91 池超过 +10。五项次要比较作 Holm 校正。原书写者与新书写者分别计分。</text>
+</g></svg>

@@ -142,6 +142,13 @@ jobs:
           node scripts/studies/retention/verify.mjs
           python3 -B scripts/studies/retention/figure.py
           git diff --exit-code -- scripts/studies/retention assets/retention-47*.svg
+      - name: Recompute equal-budget peer and private decisions on Federated EMNIST
+        run: |
+          python3 -B scripts/studies/writers/test_writers.py
+          python3 -B scripts/studies/writers/grade.py
+          node scripts/studies/writers/verify.mjs
+          python3 -B scripts/studies/writers/figure.py
+          git diff --exit-code -- scripts/studies/writers assets/writers-48*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
