@@ -86,6 +86,7 @@ jobs:
           python3 -B scripts/studies/prompts/replay.py
           python3 -B scripts/studies/prompts/sources.py
           python3 -B scripts/studies/prompts/bounds.py
+          python3 -B scripts/studies/prompts/power.py
           python3 -B scripts/studies/prompts/test_panel.py
           node scripts/studies/prompts/check.mjs
           python3 -B scripts/studies/prompts/figure.py

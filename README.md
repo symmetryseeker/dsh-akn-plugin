@@ -63,7 +63,7 @@
 
 把同样 56 道历史题换成接收模型自己的记录后，45 个学科中有 42 个优于原来的异构共享。这是复用同一批学科的探索性结果，不能证明 AEN 的线上收益。另在 LiveBench 回放中，按类别更新同伴选择提高了全程效用，但切换类别后的前两期仍落后。
 
-[计分前方案](./docs/study-34-35-plan.md) · [来源替换设计](./docs/study-36-plan.md) · [第 34–36 轮结果与收益上限](./docs/transfer-study-34-36.md) · [离线复核](./scripts/studies/prompts)
+[计分前方案](./docs/study-34-35-plan.md) · [来源替换设计](./docs/study-36-plan.md) · [第 34–36 轮结果与收益上限](./docs/transfer-study-34-36.md) · [样本量与功效](./docs/paired-power.md) · [离线复核](./scripts/studies/prompts)
 
 ### 反馈晚到时，错开读取还能减少损失吗？
 
