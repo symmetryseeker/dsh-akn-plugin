@@ -129,6 +129,11 @@ jobs:
           node scripts/studies/signals/verify.mjs
           python3 -B scripts/studies/signals/figure.py
           git diff --exit-code -- scripts/studies/signals assets/signals-45*.svg
+      - name: Regrade all three Codex panels and verify matched-control margins
+        run: |
+          node scripts/studies/margins/replay.mjs
+          python3 -B scripts/studies/margins/verify.py
+          git diff --exit-code -- scripts/studies/margins
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

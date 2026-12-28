@@ -1,0 +1,315 @@
+{
+  "privatePanel": {
+    "primary": {
+      "n": 32,
+      "base": 30,
+      "after": 31,
+      "wins": 2,
+      "losses": 1,
+      "extraBytes": 816,
+      "fee": 0,
+      "V": 14.6875,
+      "margin10": 4.6875,
+      "regressionLimit": 1.97
+    },
+    "templates": {
+      "archive": {
+        "n": 16,
+        "base": 16,
+        "after": 15,
+        "wins": 0,
+        "losses": 1,
+        "extraBytes": 384,
+        "fee": 0,
+        "V": -94.375,
+        "margin10": -104.375,
+        "regressionLimit": -0.01
+      },
+      "releases": {
+        "n": 16,
+        "base": 14,
+        "after": 16,
+        "wins": 2,
+        "losses": 0,
+        "extraBytes": 432,
+        "fee": 0,
+        "V": 123.75,
+        "margin10": 113.75,
+        "regressionLimit": null
+      }
+    },
+    "deleteOneRange": [
+      -94.375,
+      123.75
+    ],
+    "bootstrapMeans": [
+      -94.375,
+      14.6875,
+      14.6875,
+      123.75
+    ],
+    "exactPercentile95": [
+      -94.375,
+      123.75
+    ],
+    "allAgainstGeneric": {
+      "n": 64,
+      "base": 57,
+      "after": 63,
+      "wins": 7,
+      "losses": 1,
+      "extraBytes": 49672,
+      "fee": 0,
+      "V": 84.6875,
+      "margin10": 74.6875,
+      "regressionLimit": 6.92
+    },
+    "focusAgainstGeneric": {
+      "n": 32,
+      "base": 25,
+      "after": 31,
+      "wins": 7,
+      "losses": 1,
+      "extraBytes": 24832,
+      "fee": 0,
+      "V": 169.375,
+      "margin10": 159.375,
+      "regressionLimit": 6.92
+    },
+    "unobservedMethodCalls": 32,
+    "allWithHypotheticalM": [
+      {
+        "n": 64,
+        "base": 62,
+        "after": 63,
+        "wins": 2,
+        "losses": 1,
+        "extraBytes": null,
+        "fee": 0,
+        "V": 7.34375,
+        "margin10": -2.65625,
+        "regressionLimit": 1.97
+      },
+      {
+        "n": 64,
+        "base": 30,
+        "after": 63,
+        "wins": 34,
+        "losses": 1,
+        "extraBytes": null,
+        "fee": 0,
+        "V": 502.34375,
+        "margin10": 492.34375,
+        "regressionLimit": 33.65
+      }
+    ]
+  },
+  "recovery": {
+    "pilot": {
+      "n": 8,
+      "failed": 4,
+      "B-R": {
+        "n": 8,
+        "base": 6,
+        "after": 8,
+        "wins": 2,
+        "losses": 0,
+        "extraBytes": 3156,
+        "fee": 0,
+        "V": 247.5,
+        "margin10": 237.5,
+        "regressionLimit": null
+      },
+      "C-B": {
+        "n": 8,
+        "base": 8,
+        "after": 7,
+        "wins": 0,
+        "losses": 1,
+        "extraBytes": 3454,
+        "fee": 1,
+        "V": -189.75,
+        "margin10": -199.75,
+        "regressionLimit": -0.018
+      }
+    },
+    "holdout": {
+      "n": 8,
+      "failed": 5,
+      "B-R": {
+        "n": 8,
+        "base": 5,
+        "after": 6,
+        "wins": 1,
+        "losses": 0,
+        "extraBytes": 4050,
+        "fee": 0,
+        "V": 123.75,
+        "margin10": 113.75,
+        "regressionLimit": null
+      },
+      "C-B": {
+        "n": 8,
+        "base": 6,
+        "after": 5,
+        "wins": 0,
+        "losses": 1,
+        "extraBytes": 4409,
+        "fee": 1,
+        "V": -189.75,
+        "margin10": -199.75,
+        "regressionLimit": -0.018
+      }
+    },
+    "all": {
+      "n": 16,
+      "failed": 9,
+      "B-R": {
+        "n": 16,
+        "base": 11,
+        "after": 14,
+        "wins": 3,
+        "losses": 0,
+        "extraBytes": 7206,
+        "fee": 0,
+        "V": 185.625,
+        "margin10": 175.625,
+        "regressionLimit": null
+      },
+      "C-B": {
+        "n": 16,
+        "base": 14,
+        "after": 12,
+        "wins": 0,
+        "losses": 2,
+        "extraBytes": 7863,
+        "fee": 1,
+        "V": -189.75,
+        "margin10": -199.75,
+        "regressionLimit": -0.018
+      }
+    }
+  },
+  "first": {
+    "B-A": {
+      "n": 24,
+      "base": 23,
+      "after": 24,
+      "wins": 1,
+      "losses": 0,
+      "extraBytes": 18906,
+      "fee": 0,
+      "V": 41.25,
+      "margin10": 31.25,
+      "regressionLimit": null,
+      "samePromptFlips": 1,
+      "differentPromptNet": 0
+    },
+    "C-B": {
+      "n": 24,
+      "base": 24,
+      "after": 24,
+      "wins": 0,
+      "losses": 0,
+      "extraBytes": 10916,
+      "fee": 1,
+      "V": -1,
+      "margin10": -11,
+      "regressionLimit": null,
+      "samePromptFlips": 0,
+      "differentPromptNet": 0
+    }
+  },
+  "planning": [
+    {
+      "n": 1,
+      "critical": null,
+      "power": 0
+    },
+    {
+      "n": 2,
+      "critical": null,
+      "power": 0
+    },
+    {
+      "n": 3,
+      "critical": null,
+      "power": 0
+    },
+    {
+      "n": 4,
+      "critical": null,
+      "power": 0
+    },
+    {
+      "n": 5,
+      "critical": 5,
+      "power": 0.32768
+    },
+    {
+      "n": 6,
+      "critical": 6,
+      "power": 0.262144
+    },
+    {
+      "n": 7,
+      "critical": 7,
+      "power": 0.2097152
+    },
+    {
+      "n": 8,
+      "critical": 7,
+      "power": 0.50331648
+    },
+    {
+      "n": 9,
+      "critical": 8,
+      "power": 0.43620762
+    },
+    {
+      "n": 10,
+      "critical": 9,
+      "power": 0.37580964
+    },
+    {
+      "n": 11,
+      "critical": 9,
+      "power": 0.61740155
+    },
+    {
+      "n": 12,
+      "critical": 10,
+      "power": 0.55834575
+    },
+    {
+      "n": 13,
+      "critical": 10,
+      "power": 0.74732431
+    },
+    {
+      "n": 14,
+      "critical": 11,
+      "power": 0.69818988
+    },
+    {
+      "n": 15,
+      "critical": 12,
+      "power": 0.6481621
+    },
+    {
+      "n": 16,
+      "critical": 12,
+      "power": 0.79824544
+    },
+    {
+      "n": 17,
+      "critical": 13,
+      "power": 0.75822322
+    },
+    {
+      "n": 18,
+      "critical": 13,
+      "power": 0.86708367
+    }
+  ]
+}
