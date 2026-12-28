@@ -1,0 +1,8 @@
+# Grid data and attribution
+
+The compact panels derive from two pinned archives. Refer to [source.json](./source.json) for upstream SHA-256 digests and SHA-256 values over the decompressed, normalized panels. All grid values are original digits. Rows use a slash delimiter. No upstream Python programs are needed or executed.
+
+- François Chollet, [ARC-AGI-1](https://github.com/fchollet/ARC-AGI/tree/399030444e0ab0cc8b4e199870fb20b863846f34), [Apache License 2.0](../../../LICENSE). We use the public evaluation files, split each task into visible demonstrations and test inputs, and store the withheld outputs separately. See [On the Measure of Intelligence](https://arxiv.org/abs/1911.01547).
+- Michael Hodel, [RE-ARC](https://github.com/michaelhodel/re-arc/tree/e5b7f1d06362a76f9d3b8c25154ff1fafca897ce), [MIT license](./RE-ARC-LICENSE). We use 28 input-distinct examples per family from the released archive, selected by the hash order in the [study plan](../../../docs/study-40-41-plan.md). See [Addressing the Abstraction and Reasoning Corpus via Procedural Example Generation](https://arxiv.org/abs/2404.07353).
+
+The 3,200 private history inputs are distinct. No historical input appears as a query or demonstration in either evaluation panel. In the official evaluation set exactly one query is also a demonstration in another task. Tasks cannot access each other's demonstrations. Two synthetic examples in one family exceed the official 30-cell axis convention, one demonstration and one query. We keep both intact and allow a 40-cell bound for synthetic episodes and history. Official episodes retain the 30-cell bound. None of these observations was used to change task inclusion. The prior analysis plan and the blind decisions are separate commits.

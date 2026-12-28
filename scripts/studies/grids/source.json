@@ -1,0 +1,37 @@
+{
+  "sources": {
+    "arc": [
+      "https://codeload.github.com/fchollet/ARC-AGI/zip/399030444e0ab0cc8b4e199870fb20b863846f34",
+      "c57507f289aa398fc22547901ee05af61c8e71e4fe6795b73ee4dd5795bd8950"
+    ],
+    "rearc": [
+      "https://raw.githubusercontent.com/michaelhodel/re-arc/e5b7f1d06362a76f9d3b8c25154ff1fafca897ce/re_arc.zip",
+      "4a7c309499f450eb47c2117fa06f3c97fe741cf6e7912579c0b5b8cc759e9ac4"
+    ]
+  },
+  "omitted": {},
+  "overlap": {
+    "repeat": {
+      "families": 400,
+      "queries": 3200,
+      "uniqueQueries": 3200,
+      "queriesSeenInHistory": 0,
+      "queriesSeenInAnyDemo": 0,
+      "demosSeenInHistory": 0
+    },
+    "transfer": {
+      "families": 400,
+      "queries": 419,
+      "uniqueQueries": 419,
+      "queriesSeenInHistory": 0,
+      "queriesSeenInAnyDemo": 1,
+      "demosSeenInHistory": 0
+    }
+  },
+  "uniqueHistoryInputs": 3200,
+  "historyInputs": 3200,
+  "acrossPanelInputs": 0,
+  "history": "784efdc4b31f18ee002798e3a823222b1308bdcdf58f3dbf511afd59e255b074",
+  "queries": "85015f9cf9d532a9087e3a5a84917be1aa209707103de81ecb89ea842dcd3f42",
+  "labels": "57fe35b0e2229e0c3a16f988aabd1be331a588f67b69dbeba21b27bb0764b403"
+}
