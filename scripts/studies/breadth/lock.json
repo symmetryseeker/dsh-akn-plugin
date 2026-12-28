@@ -1,0 +1,74 @@
+{
+  "shape": {
+    "news": [
+      4,
+      4,
+      6,
+      7600
+    ],
+    "emotion": [
+      4,
+      4,
+      6,
+      1986
+    ],
+    "intent": [
+      4,
+      4,
+      6,
+      2970
+    ],
+    "domain": [
+      4,
+      4,
+      6,
+      2184
+    ],
+    "tweet": [
+      4,
+      4,
+      6,
+      3430
+    ],
+    "counter": [
+      4,
+      4,
+      6,
+      335
+    ],
+    "subjectivity": [
+      4,
+      4,
+      6,
+      2000
+    ],
+    "forum": [
+      4,
+      4,
+      6,
+      7296
+    ]
+  },
+  "models": [
+    "all-MiniLM-L6-v2",
+    "bge-small-en-v1.5",
+    "e5-small-v2",
+    "word-tfidf"
+  ],
+  "arms": [
+    "P",
+    "S",
+    "M",
+    "G",
+    "R",
+    "C"
+  ],
+  "bytes": 2668896,
+  "sha256": "c89fb8bbb7aaa23761f8dd54ce1bf3abec5bba4d83b1bba4e78f769a07719aa4",
+  "exchange": "f7b62117508b9a6be8efee8c841a508969eb800a97637ec0b23280fb2fcb95bb",
+  "versions": {
+    "flow.json": "e79ae75b9e2ea2a2358b833b899ecb392a21045f74600c61449c6b22ee9e869a",
+    "refs.json": "1dd9fc10bebe0e4a1650e1389f4ceb0093415e603936143313e8a8855d2cce14",
+    "exchange.json": "9a8eb6dc8cc72a4d4cb07c44c17b8f89c928eccb1fb90a8fc32e71bbf32d4686"
+  }
+}

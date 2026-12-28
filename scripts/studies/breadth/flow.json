@@ -1,0 +1,178 @@
+{
+  "news": {
+    "test": {
+      "raw": 7600,
+      "kept": 7600,
+      "empty": 0,
+      "blocked": 0,
+      "duplicate": 0
+    },
+    "alsoInEarlierTest": 0,
+    "train": {
+      "raw": 120000,
+      "kept": 119839,
+      "empty": 0,
+      "blocked": 10,
+      "duplicate": 151
+    },
+    "classes": 4,
+    "minTrain": 29919,
+    "historyPerRound": 128,
+    "uniqueHistory": 512,
+    "testOrder": "a5c17608b257f9226e74dd560643675c901c8f8496c8c465c023bfdf430a61b1"
+  },
+  "emotion": {
+    "test": {
+      "raw": 1986,
+      "kept": 1986,
+      "empty": 0,
+      "blocked": 0,
+      "duplicate": 0
+    },
+    "alsoInEarlierTest": 0,
+    "train": {
+      "raw": 15956,
+      "kept": 15956,
+      "empty": 0,
+      "blocked": 0,
+      "duplicate": 0
+    },
+    "classes": 6,
+    "minTrain": 568,
+    "historyPerRound": 192,
+    "uniqueHistory": 746,
+    "testOrder": "e9a5e8133538e7a1c0536144ab8b61f497371c6b94ba7d87a1658a66e7ab9420"
+  },
+  "intent": {
+    "test": {
+      "raw": 2974,
+      "kept": 2970,
+      "empty": 0,
+      "blocked": 0,
+      "duplicate": 4
+    },
+    "alsoInEarlierTest": 0,
+    "train": {
+      "raw": 11514,
+      "kept": 11441,
+      "empty": 0,
+      "blocked": 28,
+      "duplicate": 45
+    },
+    "classes": 60,
+    "minTrain": 4,
+    "historyPerRound": 1836,
+    "uniqueHistory": 4996,
+    "testOrder": "eded3e9822f0e02ed3b1046a023bc292f9cf4a522bf06962eb6caf0c11e49217"
+  },
+  "domain": {
+    "test": {
+      "raw": 2185,
+      "kept": 2184,
+      "empty": 0,
+      "blocked": 0,
+      "duplicate": 1
+    },
+    "alsoInEarlierTest": 2,
+    "train": {
+      "raw": 15346,
+      "kept": 15261,
+      "empty": 0,
+      "blocked": 24,
+      "duplicate": 61
+    },
+    "classes": 11,
+    "minTrain": 915,
+    "historyPerRound": 352,
+    "uniqueHistory": 1351,
+    "testOrder": "7b2defb726ca1c35a1878eff6a65a15699bd3836b583713be5c2c644f8328d90"
+  },
+  "tweet": {
+    "test": {
+      "raw": 3432,
+      "kept": 3430,
+      "empty": 0,
+      "blocked": 0,
+      "duplicate": 2
+    },
+    "alsoInEarlierTest": 0,
+    "train": {
+      "raw": 26732,
+      "kept": 26697,
+      "empty": 0,
+      "blocked": 17,
+      "duplicate": 18
+    },
+    "classes": 3,
+    "minTrain": 7663,
+    "historyPerRound": 96,
+    "uniqueHistory": 382,
+    "testOrder": "a0004ad44b5c96810a71d6a02acb8fdb6c32c543651e318f4ebbd0b94bfe0933"
+  },
+  "counter": {
+    "test": {
+      "raw": 335,
+      "kept": 335,
+      "empty": 0,
+      "blocked": 0,
+      "duplicate": 0
+    },
+    "alsoInEarlierTest": 0,
+    "train": {
+      "raw": 4018,
+      "kept": 4018,
+      "empty": 0,
+      "blocked": 0,
+      "duplicate": 0
+    },
+    "classes": 2,
+    "minTrain": 765,
+    "historyPerRound": 64,
+    "uniqueHistory": 246,
+    "testOrder": "c6c55febd12b7a47d08a3c2e0e7991ea8ba497c6b641b30208ad1d5502af596d"
+  },
+  "subjectivity": {
+    "test": {
+      "raw": 2000,
+      "kept": 2000,
+      "empty": 0,
+      "blocked": 0,
+      "duplicate": 0
+    },
+    "alsoInEarlierTest": 0,
+    "train": {
+      "raw": 8000,
+      "kept": 8000,
+      "empty": 0,
+      "blocked": 0,
+      "duplicate": 0
+    },
+    "classes": 2,
+    "minTrain": 3967,
+    "historyPerRound": 64,
+    "uniqueHistory": 254,
+    "testOrder": "edd6c0024ff499a09e180e0cf8d1acdee66f285b5544a28346b6e74c5ffa0710"
+  },
+  "forum": {
+    "test": {
+      "raw": 7532,
+      "kept": 7296,
+      "empty": 215,
+      "blocked": 0,
+      "duplicate": 21
+    },
+    "alsoInEarlierTest": 0,
+    "train": {
+      "raw": 11314,
+      "kept": 10957,
+      "empty": 300,
+      "blocked": 14,
+      "duplicate": 43
+    },
+    "classes": 20,
+    "minTrain": 360,
+    "historyPerRound": 640,
+    "uniqueHistory": 2330,
+    "testOrder": "1adbde3330da81e3c97fc5f8f6d054090322b726b6746882a9a0d4ac184463ec"
+  }
+}
