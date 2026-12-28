@@ -1,0 +1,15 @@
+{
+  "positions": 247662,
+  "predictionsSHA256": "4318e34f5458bbbb48a4fadc0043e28fe50a13b93270090a44c8add82bd6a9d3",
+  "inputsSHA256": "f7f7e9d9392ed373bff740a94cd8edcbcf435daac4da10cf37735c71555ce821",
+  "exchangeSHA256": "e5be2fcd6d06274531a7fe85c99a20fa353650f82c989df2422427b69356d798",
+  "classesTotal": [
+    12388,
+    18636,
+    18662,
+    18605,
+    18558,
+    18622
+  ],
+  "nodes": 640
+}
