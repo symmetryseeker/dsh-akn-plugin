@@ -101,6 +101,16 @@ jobs:
           node scripts/studies/static_checks/verify_filter.mjs
           python3 -B scripts/studies/static_checks/figure.py
           git diff --exit-code -- scripts/studies/static_checks assets/checks-37*.svg
+      - name: Rebuild blind grid searches, paired tests and matched card removals
+        run: |
+          python3 -B scripts/studies/grids/blind.py
+          python3 -B scripts/studies/grids/ablate.py
+          python3 -B scripts/studies/grids/test_grids.py
+          python3 -B scripts/studies/grids/grade.py
+          python3 -B scripts/studies/grids/removals.py
+          node scripts/studies/grids/verify.mjs
+          python3 -B scripts/studies/grids/figure.py
+          git diff --exit-code -- scripts/studies/grids assets/grids-40*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

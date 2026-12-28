@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 504" width="1080" height="504" role="img" aria-labelledby="t d">
+<title id="t">同族经验复用与跨任务迁移</title>
+<desc id="d">同族新题正确率提高 3.95 个百分点，官方评测区提高 0.5 个百分点，后者未达到显著性。</desc>
+<rect width="1080" height="504" fill="#f8fafc"/>
+<g font-family="Inter,Segoe UI,Microsoft YaHei,PingFang SC,sans-serif">
+<text x="34" y="49" font-size="28" font-weight="700" fill="#12304b" text-anchor="start">同族新题上共享有效，跨任务收益仍待验证</text>
+<text x="34" y="85" font-size="18" font-weight="400" fill="#475f76" text-anchor="start">四个符号求解节点    /    每题最多尝试 8 条规则    /    本题全部示例通过后才采用</text>
+<text x="34" y="134" font-size="17" font-weight="600" fill="#475f76" text-anchor="start">评测范围</text>
+<text x="256" y="134" font-size="17" font-weight="600" fill="#475f76" text-anchor="start">私人 → 共享正确率</text>
+<text x="665" y="134" font-size="17" font-weight="600" fill="#475f76" text-anchor="middle">每千次净效用差及 95% 区间</text>
+<text x="945" y="134" font-size="17" font-weight="600" fill="#475f76" text-anchor="end">净效用差</text>
+<text x="1042" y="134" font-size="17" font-weight="600" fill="#475f76" text-anchor="end">校正 p</text>
+<path d="M34.00,150L1044.00,150" stroke="#cbd8e3" stroke-width="1"/>
+<path d="M496.00,164L496.00,316" stroke="#cbd8e3" stroke-width="1"/>
+<text x="496.0" y="341" font-size="16" font-weight="400" fill="#475f76" text-anchor="middle">-10</text>
+<path d="M550.00,164L550.00,316" stroke="#475f76" stroke-width="2"/>
+<text x="550.0" y="341" font-size="16" font-weight="400" fill="#475f76" text-anchor="middle">0</text>
+<path d="M604.00,164L604.00,316" stroke="#cbd8e3" stroke-width="1"/>
+<text x="604.0" y="341" font-size="16" font-weight="400" fill="#475f76" text-anchor="middle">10</text>
+<path d="M658.00,164L658.00,316" stroke="#cbd8e3" stroke-width="1"/>
+<text x="658.0" y="341" font-size="16" font-weight="400" fill="#475f76" text-anchor="middle">20</text>
+<path d="M712.00,164L712.00,316" stroke="#cbd8e3" stroke-width="1"/>
+<text x="712.0" y="341" font-size="16" font-weight="400" fill="#475f76" text-anchor="middle">30</text>
+<path d="M766.00,164L766.00,316" stroke="#cbd8e3" stroke-width="1"/>
+<text x="766.0" y="341" font-size="16" font-weight="400" fill="#475f76" text-anchor="middle">40</text>
+<path d="M820.00,164L820.00,316" stroke="#cbd8e3" stroke-width="1"/>
+<text x="820.0" y="341" font-size="16" font-weight="400" fill="#475f76" text-anchor="middle">50</text>
+<text x="34" y="196" font-size="21" font-weight="650" fill="#12304b" text-anchor="start">同族新样例</text>
+<text x="34" y="222" font-size="16" font-weight="400" fill="#475f76" text-anchor="start">RE-ARC · 400 族</text>
+<text x="256" y="206" font-size="20" font-weight="650" fill="#007662" text-anchor="start">2.73% → 6.69%</text>
+<path d="M678.53,200L841.64,200" stroke="#007662" stroke-width="4"/>
+<path d="M678.53,192L678.53,208" stroke="#007662" stroke-width="2"/>
+<path d="M841.64,192L841.64,208" stroke="#007662" stroke-width="2"/>
+<circle cx="756.77" cy="200" r="8" fill="#007662" stroke="#f8fafc" stroke-width="2"/>
+<text x="945" y="207" font-size="21" font-weight="700" fill="#007662" text-anchor="end">+38.29</text>
+<text x="1042" y="207" font-size="18" font-weight="600" fill="#12304b" text-anchor="end">&lt;0.001</text>
+<text x="34" y="280" font-size="21" font-weight="650" fill="#12304b" text-anchor="start">不同任务</text>
+<text x="34" y="306" font-size="16" font-weight="400" fill="#475f76" text-anchor="start">ARC-AGI-1 · 400 题</text>
+<text x="256" y="290" font-size="20" font-weight="650" fill="#275691" text-anchor="start">0.25% → 0.75%</text>
+<path d="M544.60,284L605.14,284" stroke="#275691" stroke-width="4"/>
+<path d="M544.60,276L544.60,292" stroke="#275691" stroke-width="2"/>
+<path d="M605.14,276L605.14,292" stroke="#275691" stroke-width="2"/>
+<circle cx="571.49" cy="284" r="8" fill="#275691" stroke="#f8fafc" stroke-width="2"/>
+<text x="945" y="291" font-size="21" font-weight="700" fill="#275691" text-anchor="end">+3.98</text>
+<text x="1042" y="291" font-size="18" font-weight="600" fill="#12304b" text-anchor="end">0.250</text>
+<rect x="34" y="365" width="1010" height="60" rx="8" fill="#e9f1f6"/>
+<text x="51" y="402" font-size="20" font-weight="600" fill="#12304b" text-anchor="start">同族改善集中于有复核记录的 28 个任务族。其余 372 族的平均正确率没有提高。</text>
+<text x="34" y="458" font-size="16" font-weight="400" fill="#475f76" text-anchor="start">区间按族或题重抽，未校正。p 值来自两项计费净效用检验，经 Holm 校正。</text>
+<text x="34" y="483" font-size="16" font-weight="400" fill="#475f76" text-anchor="start">程序化生成样例与官方公开评测题分开统计。费用为假设的效用单位。</text>
+</g>
+</svg>
