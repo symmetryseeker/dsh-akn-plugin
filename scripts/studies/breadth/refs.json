@@ -1,0 +1,227 @@
+{
+  "news": {
+    "repo": "fancyzhx/ag_news",
+    "revision": "eb185aade064a813bc0b7f42de02595523103ca4",
+    "model": false,
+    "files": {
+      "data/test-00000-of-00001.parquet": [
+        1234829,
+        "71de87ec66bc5737752a2502204dfa6d7fe9856ade3ea444dc6317789a4f13fb"
+      ],
+      "data/train-00000-of-00001.parquet": [
+        18585438,
+        "fc508d6d9868594e3da960a8cfeb63ab5a4746598b93428c224397080c1f52ee"
+      ]
+    }
+  },
+  "emotion": {
+    "repo": "mteb/emotion",
+    "revision": "13535ec7ed83ac3920c40db3c3fd4133af55cc06",
+    "model": false,
+    "files": {
+      "data/test-00000-of-00001.parquet": [
+        128983,
+        "f4e190046ada6f7281ad69918f55785bdde29c1f05f93dbb2e3e04089e2b1905"
+      ],
+      "data/train-00000-of-00001.parquet": [
+        1033896,
+        "9835e9bd07ec6baf83b8ba29e5164799c9a3935cb97704aba97a9dd3868664e1"
+      ]
+    }
+  },
+  "intent": {
+    "repo": "mteb/amazon_massive_intent",
+    "revision": "940fd47a81eaa7f2cc7b129674d945d618ac38c2",
+    "model": false,
+    "files": {
+      "test/en.json.gz": [
+        54111,
+        "6dd692a9c188f395956b0534b70486c8ed959fd6d7e50d26d419ff169d213894"
+      ],
+      "train/en.json.gz": [
+        187003,
+        "65e77f0f2596931671074e3d031a481bc798e5800daa2c886ce7aa26cc16cf22"
+      ]
+    }
+  },
+  "domain": {
+    "repo": "mteb/mtop_domain",
+    "revision": "b8451f34e224fe9b3b82ac712dba88dcdc9eb58f",
+    "model": false,
+    "files": {
+      "en/test-00000-of-00001.parquet": [
+        80752,
+        "bf2a182526985fb0f8b5907b9f4ea1dfbb99624dcef34082a7faf94f69c22bec"
+      ],
+      "en/train-00000-of-00001.parquet": [
+        550903,
+        "7f8b7d3d18ff108c4d8496a86872d7d4b5abcc2edd7d0fd009bcfbc4a82e9b17"
+      ]
+    }
+  },
+  "tweet": {
+    "repo": "mteb/tweet_sentiment_extraction",
+    "revision": "7261898ee3b9a739595e8dbf41df6b2332f429bb",
+    "model": false,
+    "files": {
+      "data/test-00000-of-00001.parquet": [
+        239511,
+        "97eaebcf51ee68ac4a1c0c1968474c5e66de9ac915968219db3166bc52ba9899"
+      ],
+      "data/train-00000-of-00001.parquet": [
+        1857755,
+        "28b47f8433a73db5cc9ffb3d73fd6eeeffe620d55d02ca7772c6f7747b9496fb"
+      ]
+    }
+  },
+  "counter": {
+    "repo": "mteb/amazon_counterfactual",
+    "revision": "b9867e02b01002698f60c07fb8efdce8c5020ee8",
+    "model": false,
+    "files": {
+      "en/test-00000-of-00001.parquet": [
+        27132,
+        "48e7abd9df9feaf3096861dc0862ebf9f52e7300d2d835d098c58f2d5524d0c7"
+      ],
+      "en/train-00000-of-00001.parquet": [
+        300639,
+        "28027bead33435aef992945ab1431076790502a579df108339ef969dec3fd16f"
+      ]
+    }
+  },
+  "subjectivity": {
+    "repo": "SetFit/subj",
+    "revision": "f3c1162e678417f664d76b21864fdb87b0615fcf",
+    "model": false,
+    "files": {
+      "test.jsonl": [
+        364282,
+        "fb413790792e530a3bdbc0858dd89a70b3992860"
+      ],
+      "train.jsonl": [
+        1447802,
+        "00cd835a4a521d28e0c5ce643fc63cd69d70236b"
+      ]
+    }
+  },
+  "forum": {
+    "repo": "SetFit/20_newsgroups",
+    "revision": "f1b91292074e7cfb69be58b642d583ec262f30ed",
+    "model": false,
+    "files": {
+      "test.jsonl": [
+        8906768,
+        "a0c1f20c01fa77f6b832fdb5e6218018660781e762f3e68ee3e6f279e7839bcc"
+      ],
+      "train.jsonl": [
+        14810848,
+        "b696a1d6a43a306b2ea21cdf20be62c1e56a04908053f24e606707454e84a728"
+      ]
+    }
+  },
+  "all-MiniLM-L6-v2": {
+    "repo": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "model": true,
+    "files": {
+      "1_Pooling/config.json": [
+        190,
+        "d1514c3162bbe87b343f565fadc62e6c06f04f03"
+      ],
+      "config.json": [
+        612,
+        "72b987fd805cfa2b58c4c8c952b274a11bfd5a00"
+      ],
+      "model.safetensors": [
+        90868376,
+        "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db"
+      ],
+      "special_tokens_map.json": [
+        112,
+        "e7b0375001f109a6b8873d756ad4f7bbb15fbaa5"
+      ],
+      "tokenizer.json": [
+        466247,
+        "cb202bfe2e3c98645018a6d12f182a434c9d3e02"
+      ],
+      "tokenizer_config.json": [
+        350,
+        "c79f2b6a0cea6f4b564fed1938984bace9d30ff0"
+      ],
+      "vocab.txt": [
+        231508,
+        "fb140275c155a9c7c5a3b3e0e77a9e839594a938"
+      ]
+    }
+  },
+  "bge-small-en-v1.5": {
+    "repo": "BAAI/bge-small-en-v1.5",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "model": true,
+    "files": {
+      "1_Pooling/config.json": [
+        190,
+        "1da070f0993788c8851a652170ff013aa54dd519"
+      ],
+      "config.json": [
+        743,
+        "3992bf890728a92476c700e6e657fd696eb94160"
+      ],
+      "model.safetensors": [
+        133466304,
+        "3c9f31665447c8911517620762200d2245a2518d6e7208acc78cd9db317e21ad"
+      ],
+      "special_tokens_map.json": [
+        125,
+        "a8b3208c2884c4efb86e49300fdd3dc877220cdf"
+      ],
+      "tokenizer.json": [
+        711396,
+        "688882a79f44442ddc1f60d70334a7ff5df0fb47"
+      ],
+      "tokenizer_config.json": [
+        366,
+        "37fca74771bc76a8e01178ce3a6055a0995f8093"
+      ],
+      "vocab.txt": [
+        231508,
+        "fb140275c155a9c7c5a3b3e0e77a9e839594a938"
+      ]
+    }
+  },
+  "e5-small-v2": {
+    "repo": "intfloat/e5-small-v2",
+    "revision": "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+    "model": true,
+    "files": {
+      "1_Pooling/config.json": [
+        200,
+        "acbd4014202bf4dbc6c03229bcbeef7c4feafb58"
+      ],
+      "config.json": [
+        615,
+        "c5aba64a4d8f4c631ef0beddc89704232d2e649d"
+      ],
+      "model.safetensors": [
+        133466304,
+        "45bfa60070649aae2244fbc9d508537779b93b6f353c17b0f95ceccb1c5116c1"
+      ],
+      "special_tokens_map.json": [
+        125,
+        "a8b3208c2884c4efb86e49300fdd3dc877220cdf"
+      ],
+      "tokenizer.json": [
+        711396,
+        "688882a79f44442ddc1f60d70334a7ff5df0fb47"
+      ],
+      "tokenizer_config.json": [
+        314,
+        "8046d4d4aff4529a10e0ad47043bdabd6304fb58"
+      ],
+      "vocab.txt": [
+        231508,
+        "fb140275c155a9c7c5a3b3e0e77a9e839594a938"
+      ]
+    }
+  }
+}
