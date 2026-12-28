@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 474" width="1080" height="474" role="img" aria-labelledby="t d">
+<title id="t">经验来自哪里，会改变模板选择的结果</title>
+<desc id="d">两项跨模型比较没有显著提升。探索性分析显示同模型历史提高了准确率，但四组净效用都小于零。</desc>
+<rect width="1080" height="474" fill="#0c1d2e"/>
+<g font-family="Inter,Segoe UI,Microsoft YaHei,PingFang SC,sans-serif">
+<text x="34" y="45" font-size="28" fill="#eef7fe" text-anchor="start" font-weight="700">同模型历史能改善模板选择，跨模型共享未见提升</text>
+<text x="34" y="79" font-size="18" fill="#bfd0dc" text-anchor="start" font-weight="400">PromptEval · MMLU    /    45 个检验学科    /    15 个接收模型    /    100 种模板</text>
+<text x="34" y="120" font-size="17" fill="#bfd0dc" text-anchor="start" font-weight="600">比较组减对照组</text>
+<text x="530" y="120" font-size="17" fill="#bfd0dc" text-anchor="middle" font-weight="600">准确率差及 95% 区间（百分点）</text>
+<text x="860" y="120" font-size="17" fill="#bfd0dc" text-anchor="end" font-weight="600">准确率差</text>
+<text x="1040" y="120" font-size="17" fill="#bfd0dc" text-anchor="end" font-weight="600">每千位置净效用</text>
+<path d="M34.00 134 L1042.00 134" stroke="#344d63" stroke-width="1"/>
+<path d="M34.00 250 L1042.00 250" stroke="#344d63" stroke-width="1"/>
+<path d="M320.00 145 L320.00 360" stroke="#344d63" stroke-width="1"/>
+<text x="320.0" y="387" font-size="16" fill="#bfd0dc" text-anchor="middle" font-weight="400">-0.2</text>
+<path d="M380.00 145 L380.00 360" stroke="#344d63" stroke-width="1"/>
+<text x="380.0" y="387" font-size="16" fill="#bfd0dc" text-anchor="middle" font-weight="400">-0.1</text>
+<path d="M440.00 145 L440.00 360" stroke="#bfd0dc" stroke-width="2"/>
+<text x="440.0" y="387" font-size="16" fill="#bfd0dc" text-anchor="middle" font-weight="400">0</text>
+<path d="M500.00 145 L500.00 360" stroke="#344d63" stroke-width="1"/>
+<text x="500.0" y="387" font-size="16" fill="#bfd0dc" text-anchor="middle" font-weight="400">+0.1</text>
+<path d="M560.00 145 L560.00 360" stroke="#344d63" stroke-width="1"/>
+<text x="560.0" y="387" font-size="16" fill="#bfd0dc" text-anchor="middle" font-weight="400">+0.2</text>
+<path d="M620.00 145 L620.00 360" stroke="#344d63" stroke-width="1"/>
+<text x="620.0" y="387" font-size="16" fill="#bfd0dc" text-anchor="middle" font-weight="400">+0.3</text>
+<path d="M680.00 145 L680.00 360" stroke="#344d63" stroke-width="1"/>
+<text x="680.0" y="387" font-size="16" fill="#bfd0dc" text-anchor="middle" font-weight="400">+0.4</text>
+<path d="M740.00 145 L740.00 360" stroke="#344d63" stroke-width="1"/>
+<text x="740.0" y="387" font-size="16" fill="#bfd0dc" text-anchor="middle" font-weight="400">+0.5</text>
+<text x="34" y="177" font-size="20" fill="#71bffc" text-anchor="start" font-weight="600">冷启动共享 − 仅本地</text>
+<path d="M367.94 171 L456.16 171" stroke="#71bffc" stroke-width="4"/>
+<path d="M367.94 163 L367.94 179" stroke="#71bffc" stroke-width="2"/>
+<path d="M456.16 163 L456.16 179" stroke="#71bffc" stroke-width="2"/>
+<circle cx="412.27" cy="171" r="8" fill="#71bffc" stroke="#0c1d2e" stroke-width="2"/>
+<text x="860" y="178" font-size="21" fill="#71bffc" text-anchor="end" font-weight="700">-0.046</text>
+<text x="1040" y="178" font-size="21" fill="#eef7fe" text-anchor="end" font-weight="600">-16.04</text>
+<text x="34" y="226" font-size="20" fill="#71bffc" text-anchor="start" font-weight="600">长期共享 − 私人策略</text>
+<path d="M336.75 220 L432.29 220" stroke="#71bffc" stroke-width="4"/>
+<path d="M336.75 212 L336.75 228" stroke="#71bffc" stroke-width="2"/>
+<path d="M432.29 212 L432.29 228" stroke="#71bffc" stroke-width="2"/>
+<circle cx="386.21" cy="220" r="8" fill="#71bffc" stroke="#0c1d2e" stroke-width="2"/>
+<text x="860" y="227" font-size="21" fill="#71bffc" text-anchor="end" font-weight="700">-0.090</text>
+<text x="1040" y="227" font-size="21" fill="#eef7fe" text-anchor="end" font-weight="600">-10.31</text>
+<text x="34" y="292" font-size="20" fill="#ffca82" text-anchor="start" font-weight="600">同模型历史 − 仅本地</text>
+<path d="M571.32 286 L703.03 286" stroke="#ffca82" stroke-width="4"/>
+<path d="M571.32 278 L571.32 294" stroke="#ffca82" stroke-width="2"/>
+<path d="M703.03 278 L703.03 294" stroke="#ffca82" stroke-width="2"/>
+<circle cx="635.68" cy="286" r="8" fill="#ffca82" stroke="#0c1d2e" stroke-width="2"/>
+<text x="860" y="293" font-size="21" fill="#ffca82" text-anchor="end" font-weight="700">+0.326</text>
+<text x="1040" y="293" font-size="21" fill="#eef7fe" text-anchor="end" font-weight="600">-11.88</text>
+<text x="34" y="341" font-size="20" fill="#ffca82" text-anchor="start" font-weight="600">同模型历史 − 异构共享</text>
+<path d="M605.63 335 L726.26 335" stroke="#ffca82" stroke-width="4"/>
+<path d="M605.63 327 L605.63 343" stroke="#ffca82" stroke-width="2"/>
+<path d="M726.26 327 L726.26 343" stroke="#ffca82" stroke-width="2"/>
+<circle cx="663.41" cy="335" r="8" fill="#ffca82" stroke="#0c1d2e" stroke-width="2"/>
+<text x="860" y="342" font-size="21" fill="#ffca82" text-anchor="end" font-weight="700">+0.372</text>
+<text x="1040" y="342" font-size="21" fill="#eef7fe" text-anchor="end" font-weight="600">-12.39</text>
+<text x="34" y="422" font-size="17" fill="#bfd0dc" text-anchor="start" font-weight="400">蓝色为计分前固定的主比较，橙色为同一批学科上的探索性分析。区间按学科重抽，未作多重校正。</text>
+<text x="34" y="451" font-size="17" fill="#bfd0dc" text-anchor="start" font-weight="400">每纠正一次计 +1，每退步一次计 −1.5，未扣通信成本。同模型副本来自存档模拟。</text>
+</g>
+</svg>

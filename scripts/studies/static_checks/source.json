@@ -1,0 +1,35 @@
+{
+  "revision": "79837278b7c58c64a17c90936207db25f977f414",
+  "sha256": {
+    "problems.json": "249962cce480a0fec60ca4f3484d05a4a8994b179efebc83386435e82cc5c510",
+    "all_outputs.json": "b8fa8293294ed03c607e4c0d861b50203bd6aee395414d8f5d9d7e9a7853acc9"
+  },
+  "models": [
+    "Claude-3-Haiku",
+    "Claude-3.5-Sonnet-20240620",
+    "Claude-3.5-Sonnet-20241022",
+    "Codestral-Latest",
+    "DeepSeek-R1-Lite-Preview",
+    "DeepSeek-R1-Preview",
+    "DeepSeek-V3",
+    "GPT-4-Turbo-2024-04-09",
+    "GPT-4O-2024-05-13",
+    "GPT-4O-2024-08-06",
+    "GPT-4O-mini-2024-07-18",
+    "Gemini-Flash-1.5-002",
+    "Gemini-Flash-2.0-Exp",
+    "Gemini-Flash-2.0-Thinking",
+    "Gemini-Pro-1.5-002",
+    "Mistral-Large"
+  ],
+  "excluded": [
+    "O1-2024-12-17 (N=1) (High)",
+    "O1-2024-12-17 (N=1) (Low)",
+    "O1-2024-12-17 (N=1) (Med)",
+    "O1-Mini-2024-09-12 (N=1)",
+    "O1-Preview-2024-09-12 (N=1)",
+    "QwQ-32B-Preview (N=1)"
+  ],
+  "checks": "464450d768567110d2f92324cbed70cc1780da9554ebd5652309b6b8bf338e4f",
+  "verdicts": "b41b65e33765a4a662f196ef716dfe5b440c30fd06f6e5e3ad0af0467c0329a5"
+}

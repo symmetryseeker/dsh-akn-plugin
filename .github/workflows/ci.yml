@@ -54,6 +54,81 @@ jobs:
       - run: node --test scripts/studies/witness/check.mjs
       - run: node scripts/studies/witness/replay.mjs
       - run: python3 -B scripts/studies/witness/audit.py
+      - run: python3 -B scripts/studies/agreement/check.py
+      - run: node --test scripts/studies/agreement/check.mjs
+      - run: node scripts/studies/agreement/replay.mjs
+      - run: python3 -B scripts/studies/agreement/audit.py
+      - run: |
+          python3 -B scripts/studies/bounds/replay.py
+          python3 -B scripts/studies/bounds/certificates.py
+          python3 -B scripts/studies/bounds/structure.py
+          python3 -B scripts/studies/bounds/equal_audits.py
+          node scripts/studies/bounds/check.mjs
+          node scripts/studies/bounds/messages.mjs
+          git diff --exit-code -- scripts/studies/bounds
+      - name: Verify the aligned-history experiment
+        run: |
+          python3 -B scripts/studies/alignment/replay.py
+          python3 -B scripts/studies/alignment/draws.py | node scripts/studies/alignment/check.mjs
+          python3 -B scripts/studies/alignment/figure.py
+          git diff --exit-code -- scripts/studies/alignment assets/alignment-32*.svg
+      - name: Verify causal cutoffs, staggered clocks and root repair
+        run: |
+          python3 -B scripts/studies/clocks/check.py
+          python3 -B scripts/studies/clocks/replay.py
+          python3 -B scripts/studies/clocks/categories.py
+          node scripts/studies/clocks/check.mjs
+          python3 -B scripts/studies/clocks/figure.py
+          git diff --exit-code -- scripts/studies/clocks assets/clocks-33*.svg
+      - name: Verify subject splits, template transfer and source substitution
+        run: |
+          python3 -B scripts/studies/prompts/train.py
+          python3 -B scripts/studies/prompts/replay.py
+          python3 -B scripts/studies/prompts/sources.py
+          python3 -B scripts/studies/prompts/bounds.py
+          python3 -B scripts/studies/prompts/power.py
+          python3 -B scripts/studies/prompts/test_panel.py
+          node scripts/studies/prompts/check.mjs
+          python3 -B scripts/studies/prompts/figure.py
+          git diff --exit-code -- scripts/studies/prompts assets/prompts-35*.svg
+      - name: Verify historical static checks, candidate coverage and paired acceptance
+        run: |
+          python3 -B scripts/studies/static_checks/test_replay.py
+          python3 -B scripts/studies/static_checks/replay.py
+          python3 -B scripts/studies/static_checks/frontier.py
+          python3 -B scripts/studies/static_checks/filtering.py
+          node scripts/studies/static_checks/check.mjs
+          node scripts/studies/static_checks/verify_filter.mjs
+          python3 -B scripts/studies/static_checks/figure.py
+          git diff --exit-code -- scripts/studies/static_checks assets/checks-37*.svg
+      - name: Rebuild blind grid searches, paired tests and matched card removals
+        run: |
+          python3 -B scripts/studies/grids/blind.py
+          python3 -B scripts/studies/grids/ablate.py
+          python3 -B scripts/studies/grids/test_grids.py
+          python3 -B scripts/studies/grids/grade.py
+          python3 -B scripts/studies/grids/removals.py
+          node scripts/studies/grids/verify.mjs
+          python3 -B scripts/studies/grids/figure.py
+          git diff --exit-code -- scripts/studies/grids assets/grids-40*.svg
+      - name: Recompute the breadth panel, cost sensitivity and receiver audits
+        run: |
+          python3 -B scripts/studies/breadth/test_stats.py
+          python3 -B scripts/studies/breadth/test_faults.py
+          python3 -B scripts/studies/breadth/grade.py
+          node scripts/studies/breadth/verify.mjs
+          python3 -B scripts/studies/breadth/robustness.py
+          python3 -B scripts/studies/breadth/faults.py
+          node scripts/studies/breadth/verify_faults.mjs
+          python3 -B scripts/studies/breadth/figure.py
+          git diff --exit-code -- scripts/studies/breadth assets/breadth-43*.svg
+      - name: Verify recipient screening transfer across UCR datasets
+        run: |
+          python3 -B scripts/studies/signals/test_signals.py
+          python3 -B scripts/studies/signals/grade.py
+          node scripts/studies/signals/verify.mjs
+          python3 -B scripts/studies/signals/figure.py
+          git diff --exit-code -- scripts/studies/signals assets/signals-45*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

@@ -17,6 +17,8 @@
 
 *Agent Experience Network lets agents exchange what worked, where it failed, and how to test whether it transfers.* [Technical brief and test cases in English](./docs/interoperability.md)
 
+**项目共创者**　[symmetryseeker](https://github.com/symmetryseeker) 与 Jiaoyang Li（[@jiaoyangli-shadow7day](https://github.com/jiaoyangli-shadow7day)） · [项目沿革与分工](./MAINTAINERS.md)
+
 **开始试用**　[接入 Codex](#安装并接入-codex) · [保存第一条经验](#第一条私人经验) · [核验失败后重查](#本地核验失败后如何再查一次) · [检查完整任务集](#怎样把没搜到经验的任务也算进去)
 
 **研究和协议**　[跨 Agent 消融](#跨-agent-消融) · [四节点实验](#四节点实验) · [错误成本](#什么时候采用同伴经验) · [网络设计](./docs/selective-exchange.md) · [八类任务标准](./spec/ABS-0.1.md) · [协议草案](./spec/AEXP-0.1.md) · [来源与引用](#来源与引用)
@@ -77,6 +79,112 @@
 包含优化复验在内共运行 96 次独立会话。留出集上，可选的 SDK 核验文本去重让私人组和同伴组注入的经验字节分别减少 48.9% 和 49.2%，两组在改动前后均通过 12/12。这一比例只适用于经验文本。
 
 [实验结果与失败样本](./docs/live-agent-study.md) · [方案](./scripts/studies/live/plan.md) · [逐题记录和复算方法](./scripts/studies/live)
+
+### 接入 AEN 后，哪些接收者能获益？
+
+四种检索分类器通过 AEN 共享训练阶段已核对的记录。每个接收者保留自己的历史，还能读取三个同伴的记录。**在八套公开英文分类数据的 27,801 条测试样本上，八库等权准确率从 62.00% 升至 70.55%，每千题净效用为 +53.46**（按数据集重抽的 95% 区间为 +36.99 至 +70.22，双侧符号翻转 p = 0.0078）。四个接收者各自跨库的净效用均通过 Holm 校正。单格只报告方向与大小。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/breadth-43-dark.svg">
+  <img src="./assets/breadth-43.svg" width="1080" alt="八库与四种接收者的32个组合准确率均提高。TF-IDF在Emotion和Tweet上净效用为负，其余30格为正。">
+</picture>
+
+**收益取决于能否增加可靠历史。** 保持记录数相同、用跨节点记录替换本地记录时，每千题净效用为 −62.08。把同一批记录集中处理，预测与完整共享逐题一致。这项少样本实验支持扩大已复核历史的价值，尚未证明协议独有优势或通用编程 Agent 的普遍提升。
+
+在同一批题目的探索性压力测试中，三个同伴有一个系统性标错时，全部接收的净效用为 −21.25，先用本地数据检查来源后为 +28.89。两个同伴标错时，筛选后仍为 −48.42。[事先公布的判据](./docs/study-43-plan.md) · [第 43–44 轮完整结果](./docs/breadth-study-43-44.md) · [复现数据和脚本](./scripts/studies/breadth/) · [通用 Agent 验证设计](./docs/general-agent-validation.md)
+
+### 换到新的时序任务，来源复核还有效吗？
+
+把上一轮的复核规则原样用于 16 套 UCR 时序数据，固定接收者和保留记录数。一个同伴整体错标时，复核相对等量随机选择的每千题净效用平均为 **+37.12**。其中 10 库超过预设的 +10，未达到要求的 12 库（单侧 p = 0.227）。改用同伴未经复核的真实首猜后，平均为 **−3.90**。这项结果限制了上一轮治理结论的适用范围。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/signals-45-dark.svg">
+  <img src="./assets/signals-45.svg" width="1080" alt="16 套时序任务的来源筛选对照，10 库超过实用门槛，2 库小幅为正，4 库为负。">
+</picture>
+
+这是本地分类程序在新数据上的实测，故障位置和网络选择由实验模拟。[计分前方案](./docs/study-45-plan.md) · [第 45 轮结果与盈亏条件](./docs/signals-study-45.md) · [离线复算](./scripts/studies/signals/)
+
+### 经验可以在接收端重新验证时，谁会受益？
+
+四个符号求解节点共享通过历史复核的网格变换规则。接收者每题最多尝试 8 条规则，要求本题的所有公开示例都通过。**在 RE-ARC 同族新样例上，整题正确率从 2.73% 提高到 6.69%，每千次计费净效用为 +38.29。** 提升集中在拥有复核记录的 28 个任务族。ARC-AGI-1 官方公开评测区只有 3 道题改善，跨任务收益未达显著。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/grids-40-dark.svg">
+  <img src="./assets/grids-40.svg" width="1080" alt="同族新题净效用为正，95% 区间为 23.80 到 54.01。跨任务为 3.98，区间跨零。">
+</picture>
+
+这是离线符号搜索实验。共享与等信息集中计算逐题一致。结果支持在固定搜索预算下复用同族规则，尚不能证明线上通用 Agent 的净收益。[计分前方案](./docs/study-40-41-plan.md) · [第 40–42 轮结果与删除对照](./docs/grids-study-40-42.md) · [离线复核](./scripts/studies/grids)
+
+### 同伴的检查经验能帮接收者选对自己写的代码吗？
+
+在 LiveCodeBench 的 16 个模型上，每次只从接收者自己的十份候选中选解。同伴传递过去检查的成败计数。**只在两个备选间切换时，共享比私人策略多通过 0.111 个百分点，但每千次计费净效用为 −5.19。** 放宽到十份候选后，另一套静态规则仍未胜过固定的结构中心策略。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/checks-37-dark.svg">
+  <img src="./assets/checks-37.svg" width="1080" alt="每千次选解有 68.83 次可纠正，49.81 次的正确解在原两个备选之外。十份全错的约有 548 次。">
+</picture>
+
+每千次最多有 68.83 次能用现有候选纠正，其中 72.4% 需要查看原两个备选之外的代码。该上限来自事后核算。题面与第 32 轮重合，本轮使用另一套逐候选记录。统计与检查均为离线回放。
+
+[计分前方案](./docs/study-37-plan.md) · [候选上限与模拟](./docs/study-38-plan.md) · [十解检查设计](./docs/study-39-plan.md) · [第 37–39 轮结果](./docs/checks-study-37-39.md) · [离线复核](./scripts/studies/static_checks)
+
+### 其他模型的经验，能帮原来的模型选对提示模板吗？
+
+在 [PromptEval 的 MMLU 记录](./scripts/studies/prompts/SOURCE.md)上固定答题模型，只交换每种模板在历史题上答对了几次。**两项事先固定的比较都没有发现显著提升。** 冷启动时共享比仅用本地记录低 0.046 个百分点。加入长期历史后，共享比私人策略低 0.090 个百分点。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/prompts-35-dark.svg">
+  <img src="./assets/prompts-35.svg" width="1080" alt="两项跨模型主比较为负。同模型历史比等量异构历史高 0.372 个百分点，探索性比较的净效用仍为负。">
+</picture>
+
+把同样 56 道历史题换成接收模型自己的记录后，45 个学科中有 42 个优于原来的异构共享。这是复用同一批学科的探索性结果，不能证明 AEN 的线上收益。另在 LiveBench 回放中，按类别更新同伴选择提高了全程效用，但切换类别后的前两期仍落后。
+
+[计分前方案](./docs/study-34-35-plan.md) · [来源替换设计](./docs/study-36-plan.md) · [第 34–36 轮结果与收益上限](./docs/transfer-study-34-36.md) · [样本量与功效](./docs/paired-power.md) · [离线复核](./scripts/studies/prompts)
+
+### 反馈晚到时，错开读取还能减少损失吗？
+
+用 LiveBench 的 41 个模型成绩模拟五种反馈时钟。各节点只看已抵达的最近两批记录。**错开时钟后，平均效用仍为 123.44，最差相位效用从 52.36 提高到 114.85。** 代价是 1,250 张推荐图中有 243 张出现环。回放只转交一次。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/clocks-33-dark.svg">
+  <img src="./assets/clocks-33.svg" width="1080" alt="近期历史错开后最差相位效用提高至 114.85，修复推荐环后降至 97.13。按类别固定选强者为 135.73。">
+</picture>
+
+强制回退可以消除环，却损失了部分下行保护。积累全部已到达的历史再错开，在这份面板上没有环。它仍低于提前知道任务类别的固定强者。顺序和延迟均为模拟，五种顺序共用同一批题。[计分前方案](./docs/study-33-plan.md) · [结果与理论边界](./docs/clocks-study-33.md) · [离线复核](./scripts/studies/clocks)
+
+### 同一组历史，需要全网同时使用吗？
+
+五个模型在 PACE 的跨任务评测区回放 1,421 道题。每名接收者用完全相同的历史批次选同伴，只改变各自用这些批次的顺序。**平均效用按设计保持不变，最差 5% 的平均效用从 132.07 升至 165.81。** 十个抽样块里只有六个同时降低了节点间退步的协方差，未达到预设的九块门槛。按全量历史固定选最强模型仍然更好。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/alignment-32-dark.svg">
+  <img src="./assets/alignment-32.svg" width="1080" alt="错开与同步的平均效用均为 255.25，最差 5% 分别为 165.81 和 132.07。固定历史最强模型为 275.06。">
+</picture>
+
+这些是公开模型成绩的回放。每 1,000 个接收位置的效用已扣假设转交成本，未测模型重新推理或真实网络延迟。[计分前方案](./docs/study-32-plan.md) · [共同失误和任务差异](./docs/alignment-study-32.md) · [双实现复算](./scripts/studies/alignment)
+
+### 选同伴需要交换多少历史信息？
+
+**在 SWE-bench Multilingual 的 11 个模型中，按需读取 17 个配对计数，复现了全查 110 个有向配对的选择。** 每个接收者先看成功总数，只在结果仍可能改变选择时查询谁曾把对题改错。查询节省限于这个接口。它没有测量带宽、延迟或生成费用。
+
+在留出的 21 个仓库上，共享配对相对本地纠正 168 次、引入 71 次错误。按预设代价，净效用为 +50.86 分，直接按历史成功率选同伴为 +47.30 分。差距仅 3.56 分，三项主比较均未达到显著性。七个转交方向都选了同一个模型，尚无多来源互补的证据。
+
+**为什么有的同伴会互相转交？** 同样的历史、相同的风险权重和转交成本、所有同伴都可直达时，精确最优选择一步就会停下。分开抽查不同题时，两个模型却各自判断转给对方更好。这个环出现在推荐关系中，回放只执行一次替换。
+
+**消除推荐环，能否避免全网一起选错？** 在每个方向只读 14 题的[事后抽样](./docs/alignment-pilot.md)中，共用同一批题消除了环，平均效用转正，但最差 5% 抽样的平均损失更大。这个现象需要在独立任务上验证。
+
+[计分前方案](./docs/study-30-31-plan.md) · [统计结果和通信模拟](./docs/bounds-study-30-31.md) · [一步转交与查询次数的证明](./docs/pair-query-theory.md) · [复算说明](./scripts/studies/bounds)
+
+### 比较同伴补丁时，要看多细？
+
+在 SWE-bench Lite 排除与前轮重复的 93 题后，我们用其余 207 题测试跨模型的补丁一致性。**函数级规则纠正 14 次、退步 3 次。细化到完整编辑后，纠正 15 次、退步 6 次。** 按预先设定的费用，四种比较规则都低于只用本地。引入另一模型系列的历史也未超过私人历史。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/agreement-28-29-dark.svg">
+  <img src="./assets/agreement-28-29.svg" width="1000" alt="比较到函数时未计费效用为 9.5 分，完整编辑为 6 分。计入假设费用后均低于本地。">
+</picture>
+
+这是公开提交的静态分析和历史回放。129 道题能从四份候选中都提取有效改动。当前题的官方测试仅用于事后判分。[事前方案](./docs/study-28-29-plan.md) · [成本、历史迁移和限制](./docs/agreement-study-28-29.md) · [复算材料](./scripts/studies/agreement)
 
 ### 看不到当题的验收测试，历史文件路径还有用吗？
 
@@ -506,7 +614,7 @@ node dist/aen.js abs report benchmarks/abs/example-synthetic.json
 
 `aen-codex` 默认只连本机私有库，结构化提炼和本机邀请需分别开启。通用 `aen-mcp` 保留两个工具，建议使用独立的库。指定 `--hub` 后先查本地私人和团队内容。只有本地缺少合适候选、调用方明确提供已获准对外查询的脱敏 `abstractIntent` 时，才会向 Hub 发送该意图、任务族、风险上限和结果预算。不要把原始提示或私有标识写进这些字段。`query`、额外约束和宿主指纹不会随搜索发送。已缓存的公开修订仍由 Hub 裁决，明确撤回时不会回退到缓存。`aen-hub` 提供 verify、migrate、rebuild、serve，使用前需自行配置 PostgreSQL、签名贡献与授权公钥。本项目不会自动启动 Hub 或上传私有记录。
 
-当前主分支基于 [AEN 独立版源码](https://github.com/symmetryseeker/aen/tree/1ea04305729d67ad6bd495a44c339c5f74bdf47e)。原 [DSH 插件、宿主适配器与一致性样本](https://github.com/symmetryseeker/dsh-akn-plugin/tree/377031cfe2339d7b498782164eb5a68eb0f790a9) 可从历史提交获取。请勿再用主分支安装 DSH 插件。两者共享实现来源，详见[许可说明](./NOTICE)。
+后续开发和研究统一在 [symmetryseeker/dsh-akn-plugin](https://github.com/symmetryseeker/dsh-akn-plugin) 进行。这里保留了 [独立版的历史提交](https://github.com/symmetryseeker/aen/tree/18f62b4675c681425da902bd2584068420104b7b) 和协作者的本地复用、同伴查询与实测改进。原 [DSH 插件、宿主适配器与一致性样本](https://github.com/symmetryseeker/dsh-akn-plugin/tree/377031cfe2339d7b498782164eb5a68eb0f790a9) 可从历史提交获取。请勿再用主分支安装 DSH 插件。两者共享实现来源，详见[许可说明](./NOTICE)。
 
 ## 来源与引用
 

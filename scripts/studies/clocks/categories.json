@@ -1,0 +1,294 @@
+{
+  "overall": {
+    "global_fixed_mean": {
+      "V": 113.35203763,
+      "worst": 113.35203763,
+      "gain": 212.2353993,
+      "loss": 59.41817607,
+      "rate": 0.97560976,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "global_fixed_pair": {
+      "V": 119.77543776,
+      "worst": 119.77543776,
+      "gain": 202.08879797,
+      "loss": 49.02191494,
+      "rate": 0.87804878,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "category_fixed_mean": {
+      "V": 135.72633518,
+      "worst": 135.72633518,
+      "gain": 241.57167795,
+      "loss": 64.0594968,
+      "rate": 0.97560976,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "category_fixed_pair": {
+      "V": 132.48350151,
+      "worst": 132.48350151,
+      "gain": 229.59259762,
+      "loss": 58.57623231,
+      "rate": 0.92447476,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "global_update_mean1": {
+      "V": 132.667669,
+      "worst": 132.667669,
+      "gain": 239.96040957,
+      "loss": 65.02442867,
+      "rate": 0.97560976,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "global_update_pair1": {
+      "V": 131.20110139,
+      "worst": 131.20110139,
+      "gain": 220.67900973,
+      "loss": 53.91105505,
+      "rate": 0.86113258,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "category_update_mean1": {
+      "V": 150.99172375,
+      "worst": 150.99172375,
+      "gain": 250.82662977,
+      "loss": 60.05253897,
+      "rate": 0.97560976,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "category_update_pair1": {
+      "V": 154.97165769,
+      "worst": 154.97165769,
+      "gain": 242.26556656,
+      "loss": 52.07020472,
+      "rate": 0.91886018,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "global_update_mean4": {
+      "V": 129.26436413,
+      "worst": 129.26436413,
+      "gain": 237.23315668,
+      "loss": 65.47512999,
+      "rate": 0.97560976,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "global_update_pair4": {
+      "V": 125.12891891,
+      "worst": 125.12891891,
+      "gain": 214.34812093,
+      "loss": 53.75299292,
+      "rate": 0.85897126,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "category_update_mean4": {
+      "V": 140.52226766,
+      "worst": 140.52226766,
+      "gain": 247.1040531,
+      "loss": 64.55045858,
+      "rate": 0.97560976,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "category_update_pair4": {
+      "V": 141.59006792,
+      "worst": 141.59006792,
+      "gain": 237.54996867,
+      "loss": 57.80004009,
+      "rate": 0.92598406,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    }
+  },
+  "transition": {
+    "global_fixed_mean": {
+      "V": 115.96199742,
+      "worst": 115.96199742,
+      "gain": 215.29126148,
+      "loss": 59.71544433,
+      "rate": 0.97560976,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "global_fixed_pair": {
+      "V": 121.67366732,
+      "worst": 121.67366732,
+      "gain": 203.31592228,
+      "loss": 48.57451144,
+      "rate": 0.87804878,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "category_fixed_mean": {
+      "V": 166.5940656,
+      "worst": 166.5940656,
+      "gain": 262.66219967,
+      "loss": 57.54135767,
+      "rate": 0.97560976,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "category_fixed_pair": {
+      "V": 156.98202174,
+      "worst": 156.98202174,
+      "gain": 245.72361506,
+      "loss": 52.99734964,
+      "rate": 0.92455689,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "global_update_mean1": {
+      "V": 122.08168616,
+      "worst": 122.08168616,
+      "gain": 234.46687778,
+      "loss": 68.41939604,
+      "rate": 0.97560976,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "global_update_pair1": {
+      "V": 107.30042619,
+      "worst": 107.30042619,
+      "gain": 202.38679757,
+      "loss": 57.71071429,
+      "rate": 0.85203,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "category_update_mean1": {
+      "V": 160.41748387,
+      "worst": 160.41748387,
+      "gain": 258.99750598,
+      "loss": 59.2159497,
+      "rate": 0.97560976,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "category_update_pair1": {
+      "V": 156.0526958,
+      "worst": 156.0526958,
+      "gain": 247.06473004,
+      "loss": 54.51602666,
+      "rate": 0.92379942,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "global_update_mean4": {
+      "V": 128.86350157,
+      "worst": 128.86350157,
+      "gain": 234.84193641,
+      "loss": 64.14822485,
+      "rate": 0.97560976,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "global_update_pair4": {
+      "V": 104.25548182,
+      "worst": 104.25548182,
+      "gain": 196.92189892,
+      "loss": 56.15371603,
+      "rate": 0.84358431,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "category_update_mean4": {
+      "V": 166.5940656,
+      "worst": 166.5940656,
+      "gain": 262.66219967,
+      "loss": 57.54135767,
+      "rate": 0.97560976,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    },
+    "category_update_pair4": {
+      "V": 156.98202174,
+      "worst": 156.98202174,
+      "gain": 245.72361506,
+      "loss": 52.99734964,
+      "rate": 0.92455689,
+      "cycle": 0.0,
+      "nonterminal": 0.0
+    }
+  },
+  "byStart": {
+    "data_analysis": {
+      "global_fixed_mean": 113.35203763,
+      "global_fixed_pair": 119.77543776,
+      "category_fixed_mean": 135.72633518,
+      "category_fixed_pair": 132.48350151,
+      "global_update_mean1": 133.992423,
+      "global_update_pair1": 126.34972108,
+      "category_update_mean1": 150.99172375,
+      "category_update_pair1": 154.97165769,
+      "global_update_mean4": 131.86034148,
+      "global_update_pair4": 125.67737243,
+      "category_update_mean4": 140.52226766,
+      "category_update_pair4": 141.59006792
+    },
+    "instruction_following": {
+      "global_fixed_mean": 113.35203763,
+      "global_fixed_pair": 119.77543776,
+      "category_fixed_mean": 135.72633518,
+      "category_fixed_pair": 132.48350151,
+      "global_update_mean1": 137.60729075,
+      "global_update_pair1": 131.2777433,
+      "category_update_mean1": 150.99172375,
+      "category_update_pair1": 154.97165769,
+      "global_update_mean4": 127.31400328,
+      "global_update_pair4": 118.68077019,
+      "category_update_mean4": 140.52226766,
+      "category_update_pair4": 141.59006792
+    },
+    "language": {
+      "global_fixed_mean": 113.35203763,
+      "global_fixed_pair": 119.77543776,
+      "category_fixed_mean": 135.72633518,
+      "category_fixed_pair": 132.48350151,
+      "global_update_mean1": 125.87044775,
+      "global_update_pair1": 133.19680956,
+      "category_update_mean1": 150.99172375,
+      "category_update_pair1": 154.97165769,
+      "global_update_mean4": 131.56023525,
+      "global_update_pair4": 124.47092004,
+      "category_update_mean4": 140.52226766,
+      "category_update_pair4": 141.59006792
+    },
+    "math": {
+      "global_fixed_mean": 113.35203763,
+      "global_fixed_pair": 119.77543776,
+      "category_fixed_mean": 135.72633518,
+      "category_fixed_pair": 132.48350151,
+      "global_update_mean1": 132.51977767,
+      "global_update_pair1": 129.57422049,
+      "category_update_mean1": 150.99172375,
+      "category_update_pair1": 154.97165769,
+      "global_update_mean4": 119.5367399,
+      "global_update_pair4": 120.94398192,
+      "category_update_mean4": 140.52226766,
+      "category_update_pair4": 141.59006792
+    },
+    "reasoning": {
+      "global_fixed_mean": 113.35203763,
+      "global_fixed_pair": 119.77543776,
+      "category_fixed_mean": 135.72633518,
+      "category_fixed_pair": 132.48350151,
+      "global_update_mean1": 133.34840585,
+      "global_update_pair1": 135.6070125,
+      "category_update_mean1": 150.99172375,
+      "category_update_pair1": 154.97165769,
+      "global_update_mean4": 136.05050075,
+      "global_update_pair4": 135.87154999,
+      "category_update_mean4": 140.52226766,
+      "category_update_pair4": 141.59006792
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "ood_test": {
+    "counts": {
+      "raw": 1423,
+      "prior": 0,
+      "invalid": 0,
+      "duplicate": 2,
+      "kept": 1421
+    },
+    "tasks": {
+      "arenahard_math": 247,
+      "livecodebench": 1055,
+      "livemathbench": 119
+    }
+  },
+  "id_test": {
+    "counts": {
+      "raw": 290,
+      "prior": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "kept": 290
+    },
+    "tasks": {
+      "arenahard_creative_writing": 50,
+      "gpqa": 40,
+      "mmlupro_test_1000": 200
+    }
+  },
+  "train": {
+    "counts": {
+      "raw": 11579,
+      "prior": 1080,
+      "invalid": 0,
+      "duplicate": 11,
+      "kept": 10488
+    },
+    "tasks": {
+      "arenahard_creative_writing": 200,
+      "emorynlp": 696,
+      "finqa": 1138,
+      "gpqa": 158,
+      "humaneval": 163,
+      "kandk": 700,
+      "korbench": 1238,
+      "math500": 500,
+      "mathbench": 150,
+      "mbpp": 974,
+      "medqa": 1273,
+      "meld": 1231,
+      "mmlupro_test_1000": 800,
+      "winogrande_valid": 1267
+    }
+  }
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 486" width="1080" height="486" role="img" aria-labelledby="title desc">
+<title id="title">哪一份候选能纠正本地错解？</title>
+<desc id="desc">每千次约有 69 次存在正确替代，约 50 次的正确解在原先两个候选之外。上限使用了评测标签。</desc>
+<rect width="1080" height="486" fill="#0c1d2e"/>
+<g font-family="Inter,Segoe UI,Microsoft YaHei,PingFang SC,sans-serif">
+<text x="36" y="46" fill="#eef7fe" font-size="29" font-weight="700" text-anchor="start">正确解在哪里？</text>
+<text x="36" y="80" fill="#becfdd" font-size="18" font-weight="400" text-anchor="start">LiveCodeBench   /   554 道评测题   /   16 个模型   /   每题每模型 10 份候选   /   按日期等权</text>
+<text x="36" y="124" fill="#eef7fe" font-size="20" font-weight="650" text-anchor="start">每千次本地选解</text>
+<rect x="36.00" y="142" width="384.25" height="24" fill="#7eb9ff"/>
+<rect x="422.25" y="142" width="67.38" height="24" fill="#65deba"/>
+<rect x="491.63" y="142" width="550.37" height="24" fill="#839aae"/>
+<rect x="36.00" y="190" width="12.00" height="12" fill="#7eb9ff"/>
+<text x="57" y="203" fill="#7eb9ff" font-size="19" font-weight="650" text-anchor="start">私人策略已通过  383.18</text>
+<rect x="384.00" y="190" width="12.00" height="12" fill="#65deba"/>
+<text x="405" y="203" fill="#65deba" font-size="19" font-weight="650" text-anchor="start">另有正确解  68.83</text>
+<rect x="730.00" y="190" width="12.00" height="12" fill="#839aae"/>
+<text x="751" y="203" fill="#839aae" font-size="19" font-weight="650" text-anchor="start">十份全错  547.99</text>
+<rect x="36.00" y="230" width="1008.00" height="1" fill="#345066"/>
+<text x="36" y="265" fill="#eef7fe" font-size="20" font-weight="650" text-anchor="start">展开这 68.83 次纠错机会</text>
+<rect x="36.00" y="282" width="105.90" height="25" fill="#65deba"/>
+<rect x="143.90" y="282" width="168.60" height="25" fill="#7eb9ff"/>
+<rect x="314.50" y="282" width="727.50" height="25" fill="#ffd08c"/>
+<rect x="36.00" y="332" width="12.00" height="12" fill="#65deba"/>
+<text x="57" y="345" fill="#65deba" font-size="19" font-weight="650" text-anchor="start">共享规则已经纠正  7.37</text>
+<rect x="384.00" y="332" width="12.00" height="12" fill="#7eb9ff"/>
+<text x="405" y="345" fill="#7eb9ff" font-size="19" font-weight="650" text-anchor="start">原两解内还能纠正  11.65</text>
+<rect x="730.00" y="332" width="12.00" height="12" fill="#ffd08c"/>
+<text x="751" y="345" fill="#ffd08c" font-size="19" font-weight="650" text-anchor="start">必须看其余候选  49.81</text>
+<text x="36" y="388" fill="#eef7fe" font-size="21" font-weight="650" text-anchor="start">72.4% 的纠错机会需要查看原两解之外的候选。</text>
+<text x="36" y="427" fill="#becfdd" font-size="17" font-weight="400" text-anchor="start">第二条只展示可纠正的部分。上限由测试结果反推，未扣除退步与成本。</text>
+<text x="36" y="456" fill="#becfdd" font-size="17" font-weight="400" text-anchor="start">改用固定结构中心作为起点时，十解静态规则只拒绝了 35.31% 有正确替代的默认错解。</text>
+</g>
+</svg>

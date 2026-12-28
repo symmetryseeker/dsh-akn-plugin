@@ -1,0 +1,119 @@
+{
+  "hypothetical": true,
+  "alphaOneSided": 0.025,
+  "discordance": 0.04,
+  "maxDiscordances": 2400,
+  "scenarios": [
+    {
+      "winShare": 0.625,
+      "delta_pp": 1.0,
+      "utility_per_1000": 2.5,
+      "cases": [
+        {
+          "tasks": 1000,
+          "accuracyPower": 0.29794542,
+          "utilityPower": 0.03426779
+        },
+        {
+          "tasks": 2500,
+          "accuracyPower": 0.6758451,
+          "utilityPower": 0.05981653
+        },
+        {
+          "tasks": 5000,
+          "accuracyPower": 0.9373575,
+          "utilityPower": 0.09497525
+        },
+        {
+          "tasks": 10000,
+          "accuracyPower": 0.99878516,
+          "utilityPower": 0.16165778
+        },
+        {
+          "tasks": 20000,
+          "accuracyPower": 0.99999986,
+          "utilityPower": 0.29119573
+        },
+        {
+          "tasks": 40000,
+          "accuracyPower": 1.0,
+          "utilityPower": 0.52533506
+        }
+      ]
+    },
+    {
+      "winShare": 0.65,
+      "delta_pp": 1.2,
+      "utility_per_1000": 5.0,
+      "cases": [
+        {
+          "tasks": 1000,
+          "accuracyPower": 0.41826235,
+          "utilityPower": 0.06660761
+        },
+        {
+          "tasks": 2500,
+          "accuracyPower": 0.83435243,
+          "utilityPower": 0.148544
+        },
+        {
+          "tasks": 5000,
+          "accuracyPower": 0.98817556,
+          "utilityPower": 0.28098237
+        },
+        {
+          "tasks": 10000,
+          "accuracyPower": 0.99997591,
+          "utilityPower": 0.51986065
+        },
+        {
+          "tasks": 20000,
+          "accuracyPower": 1.0,
+          "utilityPower": 0.82140908
+        },
+        {
+          "tasks": 40000,
+          "accuracyPower": 1.0,
+          "utilityPower": 0.98409168
+        }
+      ]
+    },
+    {
+      "winShare": 0.7,
+      "delta_pp": 1.6,
+      "utility_per_1000": 10.0,
+      "cases": [
+        {
+          "tasks": 1000,
+          "accuracyPower": 0.67548491,
+          "utilityPower": 0.19998242
+        },
+        {
+          "tasks": 2500,
+          "accuracyPower": 0.97855504,
+          "utilityPower": 0.50655802
+        },
+        {
+          "tasks": 5000,
+          "accuracyPower": 0.99991303,
+          "utilityPower": 0.82310648
+        },
+        {
+          "tasks": 10000,
+          "accuracyPower": 1.0,
+          "utilityPower": 0.98571396
+        },
+        {
+          "tasks": 20000,
+          "accuracyPower": 1.0,
+          "utilityPower": 0.9999614
+        },
+        {
+          "tasks": 40000,
+          "accuracyPower": 1.0,
+          "utilityPower": 1.0
+        }
+      ]
+    }
+  ]
+}

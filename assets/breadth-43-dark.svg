@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="646" viewBox="0 0 1080 646" role="img" aria-labelledby="title desc">
+<title id="title">共享复核历史后，每千题净效用的变化</title>
+<desc id="desc">八套英文少样本分类任务，四种接收者。所有组合准确率上升，TF-IDF 在 Emotion 和 Tweet 上净效用下降。</desc>
+<rect width="1080" height="646" fill="#0b1e31"/>
+<g font-family="Inter,Segoe UI,Microsoft YaHei,PingFang SC,sans-serif">
+<text x="32" y="47" font-size="29" fill="#eef7ff" font-weight="700" text-anchor="start">共享已复核历史后，30 / 32 个组合获得正净收益</text>
+<text x="1046" y="46" font-size="18" fill="#92ecd8" font-weight="700" text-anchor="end">AEN   /   43</text>
+<text x="33" y="84" font-size="18" fill="#b8cbdd" font-weight="450" text-anchor="start">八套英文少样本分类任务  ·  每个接收者可用的复核记录增至原来的 4 倍  ·  每格为四次分配的均值</text>
+<text x="33" y="132" font-size="17" fill="#b8cbdd" font-weight="600" text-anchor="start">数据集</text>
+<text x="277" y="132" font-size="18" fill="#b8cbdd" font-weight="600" text-anchor="middle">MiniLM</text>
+<text x="413" y="132" font-size="18" fill="#b8cbdd" font-weight="600" text-anchor="middle">BGE</text>
+<text x="549" y="132" font-size="18" fill="#b8cbdd" font-weight="600" text-anchor="middle">E5</text>
+<text x="685" y="132" font-size="18" fill="#b8cbdd" font-weight="600" text-anchor="middle">TF-IDF</text>
+<text x="842" y="132" font-size="17" fill="#b8cbdd" font-weight="600" text-anchor="middle">平均净效用</text>
+<text x="1046" y="132" font-size="17" fill="#b8cbdd" font-weight="600" text-anchor="end">准确率变化</text>
+<path d="M32 147H1048" stroke="#334b62"/>
+<text x="33" y="179" font-size="18" fill="#eef7ff" font-weight="550" text-anchor="start">AG News</text>
+<rect x="212" y="154" width="130" height="38" rx="5" fill="#14404b"/>
+<text x="277" y="179" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+48.3</text>
+<rect x="348" y="154" width="130" height="38" rx="5" fill="#142e3f"/>
+<text x="413" y="179" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+22.7</text>
+<rect x="484" y="154" width="130" height="38" rx="5" fill="#14404b"/>
+<text x="549" y="179" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+43.2</text>
+<rect x="620" y="154" width="130" height="38" rx="5" fill="#14655d"/>
+<text x="685" y="179" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+142.1</text>
+<text x="842" y="179" font-size="20" fill="#eef7ff" font-weight="650" text-anchor="middle">+64.1</text>
+<text x="1046" y="179" font-size="18" fill="#eef7ff" font-weight="500" text-anchor="end">+8.81 pp</text>
+<text x="33" y="223" font-size="18" fill="#eef7ff" font-weight="550" text-anchor="start">Emotion</text>
+<rect x="212" y="198" width="130" height="38" rx="5" fill="#14404b"/>
+<text x="277" y="223" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+35.2</text>
+<rect x="348" y="198" width="130" height="38" rx="5" fill="#142e3f"/>
+<text x="413" y="223" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+22.1</text>
+<rect x="484" y="198" width="130" height="38" rx="5" fill="#125453"/>
+<text x="549" y="223" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+81.6</text>
+<rect x="620" y="198" width="130" height="38" rx="5" fill="#482d36"/>
+<text x="685" y="223" font-size="20" fill="#ffc4b6" font-weight="650" text-anchor="middle">−13.8</text>
+<text x="842" y="223" font-size="20" fill="#eef7ff" font-weight="650" text-anchor="middle">+31.3</text>
+<text x="1046" y="223" font-size="18" fill="#eef7ff" font-weight="500" text-anchor="end">+8.24 pp</text>
+<text x="33" y="267" font-size="18" fill="#eef7ff" font-weight="550" text-anchor="start">MASSIVE 意图</text>
+<rect x="212" y="242" width="130" height="38" rx="5" fill="#14404b"/>
+<text x="277" y="267" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+30.9</text>
+<rect x="348" y="242" width="130" height="38" rx="5" fill="#142e3f"/>
+<text x="413" y="267" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+19.5</text>
+<rect x="484" y="242" width="130" height="38" rx="5" fill="#14404b"/>
+<text x="549" y="267" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+40.8</text>
+<rect x="620" y="242" width="130" height="38" rx="5" fill="#14655d"/>
+<text x="685" y="267" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+133.1</text>
+<text x="842" y="267" font-size="20" fill="#eef7ff" font-weight="650" text-anchor="middle">+56.1</text>
+<text x="1046" y="267" font-size="18" fill="#eef7ff" font-weight="500" text-anchor="end">+7.55 pp</text>
+<text x="33" y="311" font-size="18" fill="#eef7ff" font-weight="550" text-anchor="start">MTOP 领域</text>
+<rect x="212" y="286" width="130" height="38" rx="5" fill="#142e3f"/>
+<text x="277" y="311" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+19.7</text>
+<rect x="348" y="286" width="130" height="38" rx="5" fill="#142e3f"/>
+<text x="413" y="311" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+18.1</text>
+<rect x="484" y="286" width="130" height="38" rx="5" fill="#142e3f"/>
+<text x="549" y="311" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+21.5</text>
+<rect x="620" y="286" width="130" height="38" rx="5" fill="#14655d"/>
+<text x="685" y="311" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+101.3</text>
+<text x="842" y="311" font-size="20" fill="#eef7ff" font-weight="650" text-anchor="middle">+40.2</text>
+<text x="1046" y="311" font-size="18" fill="#eef7ff" font-weight="500" text-anchor="end">+4.93 pp</text>
+<text x="33" y="355" font-size="18" fill="#eef7ff" font-weight="550" text-anchor="start">Tweet 情感</text>
+<rect x="212" y="330" width="130" height="38" rx="5" fill="#142e3f"/>
+<text x="277" y="355" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+25.4</text>
+<rect x="348" y="330" width="130" height="38" rx="5" fill="#142e3f"/>
+<text x="413" y="355" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+26.4</text>
+<rect x="484" y="330" width="130" height="38" rx="5" fill="#142e3f"/>
+<text x="549" y="355" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+25.1</text>
+<rect x="620" y="330" width="130" height="38" rx="5" fill="#482d36"/>
+<text x="685" y="355" font-size="20" fill="#ffc4b6" font-weight="650" text-anchor="middle">−17.3</text>
+<text x="842" y="355" font-size="20" fill="#eef7ff" font-weight="650" text-anchor="middle">+14.9</text>
+<text x="1046" y="355" font-size="18" fill="#eef7ff" font-weight="500" text-anchor="end">+6.81 pp</text>
+<text x="33" y="399" font-size="18" fill="#eef7ff" font-weight="550" text-anchor="start">Amazon 反事实</text>
+<rect x="212" y="374" width="130" height="38" rx="5" fill="#142e3f"/>
+<text x="277" y="399" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+29.4</text>
+<rect x="348" y="374" width="130" height="38" rx="5" fill="#125453"/>
+<text x="413" y="399" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+77.4</text>
+<rect x="484" y="374" width="130" height="38" rx="5" fill="#14655d"/>
+<text x="549" y="399" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+147.0</text>
+<rect x="620" y="374" width="130" height="38" rx="5" fill="#14655d"/>
+<text x="685" y="399" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+140.8</text>
+<text x="842" y="399" font-size="20" fill="#eef7ff" font-weight="650" text-anchor="middle">+98.7</text>
+<text x="1046" y="399" font-size="18" fill="#eef7ff" font-weight="500" text-anchor="end">+13.94 pp</text>
+<text x="33" y="443" font-size="18" fill="#eef7ff" font-weight="550" text-anchor="start">SUBJ 主观性</text>
+<rect x="212" y="418" width="130" height="38" rx="5" fill="#142e3f"/>
+<text x="277" y="443" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+29.1</text>
+<rect x="348" y="418" width="130" height="38" rx="5" fill="#125453"/>
+<text x="413" y="443" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+63.5</text>
+<rect x="484" y="418" width="130" height="38" rx="5" fill="#125453"/>
+<text x="549" y="443" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+85.9</text>
+<rect x="620" y="418" width="130" height="38" rx="5" fill="#14404b"/>
+<text x="685" y="443" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+45.1</text>
+<text x="842" y="443" font-size="20" fill="#eef7ff" font-weight="650" text-anchor="middle">+55.9</text>
+<text x="1046" y="443" font-size="18" fill="#eef7ff" font-weight="500" text-anchor="end">+8.31 pp</text>
+<text x="33" y="487" font-size="18" fill="#eef7ff" font-weight="550" text-anchor="start">20 Newsgroups</text>
+<rect x="212" y="462" width="130" height="38" rx="5" fill="#14404b"/>
+<text x="277" y="487" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+43.8</text>
+<rect x="348" y="462" width="130" height="38" rx="5" fill="#14404b"/>
+<text x="413" y="487" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+34.4</text>
+<rect x="484" y="462" width="130" height="38" rx="5" fill="#125453"/>
+<text x="549" y="487" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+75.2</text>
+<rect x="620" y="462" width="130" height="38" rx="5" fill="#14655d"/>
+<text x="685" y="487" font-size="20" fill="#92ecd8" font-weight="650" text-anchor="middle">+113.1</text>
+<text x="842" y="487" font-size="20" fill="#eef7ff" font-weight="650" text-anchor="middle">+66.6</text>
+<text x="1046" y="487" font-size="18" fill="#eef7ff" font-weight="500" text-anchor="end">+9.77 pp</text>
+<path d="M32 513H1048" stroke="#334b62"/>
+<text x="33" y="546" font-size="19" fill="#eef7ff" font-weight="700" text-anchor="start">八库等权</text>
+<text x="277" y="546" font-size="20" fill="#92ecd8" font-weight="700" text-anchor="middle">+32.7</text>
+<text x="413" y="546" font-size="20" fill="#92ecd8" font-weight="700" text-anchor="middle">+35.5</text>
+<text x="549" y="546" font-size="20" fill="#92ecd8" font-weight="700" text-anchor="middle">+65.1</text>
+<text x="685" y="546" font-size="20" fill="#92ecd8" font-weight="700" text-anchor="middle">+80.5</text>
+<text x="842" y="546" font-size="21" fill="#92ecd8" font-weight="700" text-anchor="middle">+53.5</text>
+<text x="1046" y="546" font-size="19" fill="#92ecd8" font-weight="700" text-anchor="end">+8.55 pp</text>
+<path d="M32 566H1048" stroke="#334b62"/>
+<text x="33" y="596" font-size="17" fill="#b8cbdd" font-weight="450" text-anchor="start">每千题净效用  =  纠正数  −  1.5 × 退步数  −  0.01 × 改判数  −  1      ·      pp 表示百分点</text>
+<text x="33" y="626" font-size="17" fill="#b8cbdd" font-weight="450" text-anchor="start">绿色为正，橙色为负。各格只表示效应大小。用同一批记录集中计算可得到完全相同的预测。</text>
+</g></svg>

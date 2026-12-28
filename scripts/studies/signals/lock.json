@@ -1,0 +1,20 @@
+{
+  "models": [
+    "center",
+    "1nn",
+    "5nn",
+    "ridge"
+  ],
+  "scenarios": [
+    "clean",
+    "shifted",
+    "forecast"
+  ],
+  "bytes": 11373824,
+  "sha256": "ef909d8d4bde0b312ffc2189ed883b15da969a5b44257b7bdd831cb5ad9f811b",
+  "versions": {
+    "reviews.json": "1e6d7ea90e6aeee6a9917553b3b2db2fffa42a558d2ff6397b9cc1c3b06495ce",
+    "exchange.json": "153f243debf79411b0d0cb94c5d3725298f5035b232ef980733a5b7535cee769",
+    "inputs.json": "9ecfd2d1d501435d7ea54b3007859a7f34d75eb9a6f871b635b857b93bf4dd0a"
+  }
+}

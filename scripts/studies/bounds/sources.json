@@ -1,0 +1,65 @@
+{
+  "files": {
+    "multi.parquet": {
+      "url": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Multilingual/resolve/846e647b9f33c0b51b739d005d13d85493c9af09/data/test-00000-of-00001.parquet",
+      "sha256": "92abca7cb527b41a9f66d03a26ce441ff7319e3a49f985998fd56be4bb9b08b2"
+    },
+    "claude-4-5-haiku.json": {
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/multilingual/20260213_mini-v2.0.0a0_claude-4-5-haiku/per_instance_details.json",
+      "sha256": "813ee9ec3b719f7c91d767531d608e8e0ea875a0207a3648e92449e6aa07e3d3"
+    },
+    "claude-4-5-opus.json": {
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/multilingual/20260213_mini-v2.0.0a0_claude-4-5-opus/per_instance_details.json",
+      "sha256": "b0263a1d831e7db3de8e8f376ed258a483fa9b9f5342a8bc06fd20f16a542dd7"
+    },
+    "claude-4-5-sonnet.json": {
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/multilingual/20260213_mini-v2.0.0a0_claude-4-5-sonnet/per_instance_details.json",
+      "sha256": "662ad07240cfff877076c5898e3bc06783980c6e3656781518500e5873687255"
+    },
+    "claude-4-6-opus.json": {
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/multilingual/20260213_mini-v2.0.0a0_claude-4-6-opus/per_instance_details.json",
+      "sha256": "d9d2704f964df64f1eeec13d8eb949fd6581a057802a905beeb937e6498be76a"
+    },
+    "deepseek-3-2.json": {
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/multilingual/20260213_mini-v2.0.0a0_deepseek-3-2/per_instance_details.json",
+      "sha256": "ce52adcae9f64a954d9775f3e044ff5475153a137a8cbb5d0c4c9b4d10d6a167"
+    },
+    "gemini-3-flash.json": {
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/multilingual/20260213_mini-v2.0.0a0_gemini-3-flash/per_instance_details.json",
+      "sha256": "c26bb972ed9aeedb3294c8f45131be2664b7473c3d0ac4b5db16d91981579da3"
+    },
+    "gemini-3-pro.json": {
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/multilingual/20260213_mini-v2.0.0a0_gemini-3-pro/per_instance_details.json",
+      "sha256": "e0feee92a56c228964de71071e9af638a499add375fb8929736bdfaddb78708d"
+    },
+    "glm-5.json": {
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/multilingual/20260213_mini-v2.0.0a0_glm-5/per_instance_details.json",
+      "sha256": "1a53d550f7910c4e2d29b7ed91e6c35db9cacfb785f5bcab7616e2b54253dd07"
+    },
+    "gpt-5-2-high.json": {
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/multilingual/20260213_mini-v2.0.0a0_gpt-5-2-high/per_instance_details.json",
+      "sha256": "0b7d2328b7792900d96a3113782d8bc124a85459ee89376bb09da1c8ef570d43"
+    },
+    "gpt-5-mini.json": {
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/multilingual/20260213_mini-v2.0.0a0_gpt-5-mini/per_instance_details.json",
+      "sha256": "93a5cee6563a9dc10621d6a870baedb307f73e8fa6955182867fb07e59aff497"
+    },
+    "kimi-k2-5.json": {
+      "url": "https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/multilingual/20260213_mini-v2.0.0a0_kimi-k2-5/per_instance_details.json",
+      "sha256": "4dca6d1dbe304b0b5436d8b98ae685a0c077984655d8713d358334b3bc058740"
+    }
+  },
+  "missing": {
+    "claude-4-5-haiku": [],
+    "claude-4-5-opus": [],
+    "claude-4-5-sonnet": [],
+    "claude-4-6-opus": [],
+    "deepseek-3-2": [],
+    "gemini-3-flash": [],
+    "gemini-3-pro": [],
+    "glm-5": [],
+    "gpt-5-2-high": [],
+    "gpt-5-mini": [],
+    "kimi-k2-5": []
+  }
+}

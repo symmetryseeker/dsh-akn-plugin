@@ -1,0 +1,75 @@
+{
+  "SP_deltaPP": {
+    "positiveTasks": 8,
+    "nonzero": 8,
+    "signP": 0.0078125,
+    "positiveCells": 32
+  },
+  "SP_V": {
+    "positiveTasks": 8,
+    "nonzero": 8,
+    "signP": 0.0078125,
+    "positiveCells": 30
+  },
+  "breakEvenPenalty": 2.444071,
+  "byTask": {
+    "news": 3.026277,
+    "emotion": 1.844219,
+    "intent": 3.223187,
+    "domain": 4.318727,
+    "tweet": 1.652295,
+    "counter": 2.838658,
+    "subjectivity": 2.643299,
+    "forum": 2.756764
+  },
+  "penalties": {
+    "1": {
+      "V": 81.775433,
+      "positiveTasks": 8,
+      "positiveCells": 32
+    },
+    "1.5": {
+      "V": 53.46123,
+      "positiveTasks": 8,
+      "positiveCells": 30
+    },
+    "2": {
+      "V": 25.147026,
+      "positiveTasks": 6,
+      "positiveCells": 24
+    },
+    "2.5": {
+      "V": -3.167178,
+      "positiveTasks": 6,
+      "positiveCells": 16
+    },
+    "3": {
+      "V": -31.481382,
+      "positiveTasks": 3,
+      "positiveCells": 11
+    }
+  },
+  "perAllocation": [
+    {
+      "allocation": 0,
+      "V": 48.041384,
+      "positiveCells": 28
+    },
+    {
+      "allocation": 1,
+      "V": 59.746132,
+      "positiveCells": 30
+    },
+    {
+      "allocation": 2,
+      "V": 53.879672,
+      "positiveCells": 31
+    },
+    {
+      "allocation": 3,
+      "V": 52.17773,
+      "positiveCells": 29
+    }
+  ],
+  "neuralOnlyV": 44.431729
+}
