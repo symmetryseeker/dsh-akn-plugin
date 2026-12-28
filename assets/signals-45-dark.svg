@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="820" viewBox="0 0 1080 820" role="img" aria-labelledby="t d">
+<title id="t">有一个同伴系统性错标时，按来源筛选能否迁移？</title>
+<desc id="d">筛选相对等量随机平均每千题效用增加 37.12。十个数据集超过十单位的门槛，未达到预先要求的十二个。</desc>
+<rect width="1080" height="820" fill="#0b1e31"/>
+<g font-family="Inter,Segoe UI,Microsoft YaHei,PingFang SC,sans-serif">
+<text x="30" y="46" fill="#f6faff" font-weight="700" font-size="29" text-anchor="start">来源复核在 10 / 16 套新任务上超过实用门槛</text>
+<text x="1048" y="45" fill="#66e3c7" font-weight="700" font-size="18" text-anchor="end">AEN   /   45</text>
+<text x="31" y="82" fill="#c2d2df" font-weight="450" font-size="18" text-anchor="start">UCR 时序分类   ·   三个同伴中一个系统性错标   ·   复核策略直接替换各对照的每千题净效用</text>
+<text x="31" y="123" fill="#c2d2df" font-weight="650" font-size="17" text-anchor="start">数据集</text>
+<text x="495" y="123" fill="#f6faff" font-weight="650" font-size="17" text-anchor="middle">相对等量随机保留</text>
+<text x="730" y="123" fill="#c2d2df" font-weight="650" font-size="17" text-anchor="end">主比较</text>
+<text x="878" y="123" fill="#c2d2df" font-weight="650" font-size="17" text-anchor="end">相对私有</text>
+<text x="1046" y="123" fill="#c2d2df" font-weight="650" font-size="17" text-anchor="end">相对得分前二</text>
+<path d="M31 136L1048 136" stroke="#375069" stroke-width="1" stroke-dasharray="none"/>
+<path d="M315.6 146L315.6 649" stroke="#375069" stroke-width="1" stroke-dasharray="none"/>
+<text x="315.6" y="671" fill="#c2d2df" font-weight="500" font-size="15" text-anchor="middle">−40</text>
+<path d="M398.0 146L398.0 649" stroke="#c2d2df" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="398.0" y="671" fill="#c2d2df" font-weight="500" font-size="15" text-anchor="middle">0</text>
+<path d="M501.0 146L501.0 649" stroke="#375069" stroke-width="1" stroke-dasharray="none"/>
+<text x="501.0" y="671" fill="#c2d2df" font-weight="500" font-size="15" text-anchor="middle">50</text>
+<path d="M604.0 146L604.0 649" stroke="#375069" stroke-width="1" stroke-dasharray="none"/>
+<text x="604.0" y="671" fill="#c2d2df" font-weight="500" font-size="15" text-anchor="middle">100</text>
+<path d="M418.6 146L418.6 649" stroke="#9ccaff" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="31" y="167.0" fill="#f6faff" font-weight="500" font-size="16" text-anchor="start">Plane</text>
+<path d="M398.0 162.0L661.55 162.0" stroke="#66e3c7" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="661.55" cy="162.0" r="5" fill="#66e3c7"/>
+<text x="730" y="167.0" fill="#66e3c7" font-weight="650" font-size="18" text-anchor="end">+127.9</text>
+<text x="878" y="167.0" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">+99.5</text>
+<text x="1046" y="167.0" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">0.0</text>
+<text x="31" y="198.4" fill="#f6faff" font-weight="500" font-size="16" text-anchor="start">ItalyPowerDemand</text>
+<path d="M398.0 193.4L619.23 193.4" stroke="#66e3c7" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="619.23" cy="193.4" r="5" fill="#66e3c7"/>
+<text x="730" y="198.4" fill="#66e3c7" font-weight="650" font-size="18" text-anchor="end">+107.4</text>
+<text x="878" y="198.4" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">+4.2</text>
+<text x="1046" y="198.4" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">0.0</text>
+<text x="31" y="229.8" fill="#f6faff" font-weight="500" font-size="16" text-anchor="start">Wafer</text>
+<path d="M398.0 224.8L598.7 224.8" stroke="#66e3c7" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="598.7" cy="224.8" r="5" fill="#66e3c7"/>
+<text x="730" y="229.8" fill="#66e3c7" font-weight="650" font-size="18" text-anchor="end">+97.4</text>
+<text x="878" y="229.8" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">+84.3</text>
+<text x="1046" y="229.8" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">0.0</text>
+<text x="31" y="261.2" fill="#f6faff" font-weight="500" font-size="16" text-anchor="start">Chinatown</text>
+<path d="M398.0 256.2L570.45 256.2" stroke="#66e3c7" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="570.45" cy="256.2" r="5" fill="#66e3c7"/>
+<text x="730" y="261.2" fill="#66e3c7" font-weight="650" font-size="18" text-anchor="end">+83.7</text>
+<text x="878" y="261.2" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">+28.5</text>
+<text x="1046" y="261.2" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">−219.6</text>
+<text x="31" y="292.6" fill="#f6faff" font-weight="500" font-size="16" text-anchor="start">Coffee</text>
+<path d="M398.0 287.6L566.82 287.6" stroke="#66e3c7" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="566.82" cy="287.6" r="5" fill="#66e3c7"/>
+<text x="730" y="292.6" fill="#66e3c7" font-weight="650" font-size="18" text-anchor="end">+82.0</text>
+<text x="878" y="292.6" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">+25.5</text>
+<text x="1046" y="292.6" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">+0.7</text>
+<text x="31" y="324.0" fill="#f6faff" font-weight="500" font-size="16" text-anchor="start">GunPoint</text>
+<path d="M398.0 319.0L552.48 319.0" stroke="#66e3c7" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="552.48" cy="319.0" r="5" fill="#66e3c7"/>
+<text x="730" y="324.0" fill="#66e3c7" font-weight="650" font-size="18" text-anchor="end">+75.0</text>
+<text x="878" y="324.0" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">+76.6</text>
+<text x="1046" y="324.0" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">−22.9</text>
+<text x="31" y="355.4" fill="#f6faff" font-weight="500" font-size="16" text-anchor="start">ECG200</text>
+<path d="M398.0 350.4L514.33 350.4" stroke="#66e3c7" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="514.33" cy="350.4" r="5" fill="#66e3c7"/>
+<text x="730" y="355.4" fill="#66e3c7" font-weight="650" font-size="18" text-anchor="end">+56.5</text>
+<text x="878" y="355.4" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">+12.6</text>
+<text x="1046" y="355.4" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">−2.3</text>
+<text x="31" y="386.79999999999995" fill="#f6faff" font-weight="500" font-size="16" text-anchor="start">SonyAIBORobotSurface2</text>
+<path d="M398.0 381.79999999999995L464.48 381.79999999999995" stroke="#66e3c7" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="464.48" cy="381.79999999999995" r="5" fill="#66e3c7"/>
+<text x="730" y="386.79999999999995" fill="#66e3c7" font-weight="650" font-size="18" text-anchor="end">+32.3</text>
+<text x="878" y="386.79999999999995" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">+8.3</text>
+<text x="1046" y="386.79999999999995" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">−57.1</text>
+<text x="31" y="418.2" fill="#f6faff" font-weight="500" font-size="16" text-anchor="start">Trace</text>
+<path d="M398.0 413.2L455.07 413.2" stroke="#66e3c7" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="455.07" cy="413.2" r="5" fill="#66e3c7"/>
+<text x="730" y="418.2" fill="#66e3c7" font-weight="650" font-size="18" text-anchor="end">+27.7</text>
+<text x="878" y="418.2" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">+4.7</text>
+<text x="1046" y="418.2" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">+1.1</text>
+<text x="31" y="449.59999999999997" fill="#f6faff" font-weight="500" font-size="16" text-anchor="start">Ham</text>
+<path d="M398.0 444.59999999999997L444.16 444.59999999999997" stroke="#66e3c7" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="444.16" cy="444.59999999999997" r="5" fill="#66e3c7"/>
+<text x="730" y="449.59999999999997" fill="#66e3c7" font-weight="650" font-size="18" text-anchor="end">+22.4</text>
+<text x="878" y="449.59999999999997" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">−42.3</text>
+<text x="1046" y="449.59999999999997" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">−16.6</text>
+<text x="31" y="481.0" fill="#f6faff" font-weight="500" font-size="16" text-anchor="start">DistalPhalanxOutlineCorrect</text>
+<path d="M398.0 476.0L411.66 476.0" stroke="#c2d2df" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="411.66" cy="476.0" r="5" fill="#c2d2df"/>
+<text x="730" y="481.0" fill="#c2d2df" font-weight="650" font-size="18" text-anchor="end">+6.6</text>
+<text x="878" y="481.0" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">−4.5</text>
+<text x="1046" y="481.0" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">−9.5</text>
+<text x="31" y="512.4" fill="#f6faff" font-weight="500" font-size="16" text-anchor="start">Lightning2</text>
+<path d="M398.0 507.4L402.43 507.4" stroke="#c2d2df" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="402.43" cy="507.4" r="5" fill="#c2d2df"/>
+<text x="730" y="512.4" fill="#c2d2df" font-weight="650" font-size="18" text-anchor="end">+2.2</text>
+<text x="878" y="512.4" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">−53.7</text>
+<text x="1046" y="512.4" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">−28.7</text>
+<text x="31" y="543.8" fill="#f6faff" font-weight="500" font-size="16" text-anchor="start">Herring</text>
+<path d="M398.0 538.8L341.96 538.8" stroke="#ffa792" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="341.96" cy="538.8" r="5" fill="#ffa792"/>
+<text x="730" y="543.8" fill="#ffa792" font-weight="650" font-size="18" text-anchor="end">−27.2</text>
+<text x="878" y="543.8" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">−62.2</text>
+<text x="1046" y="543.8" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">−25.2</text>
+<text x="31" y="575.2" fill="#f6faff" font-weight="500" font-size="16" text-anchor="start">Yoga</text>
+<path d="M398.0 570.2L338.81 570.2" stroke="#ffa792" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="338.81" cy="570.2" r="5" fill="#ffa792"/>
+<text x="730" y="575.2" fill="#ffa792" font-weight="650" font-size="18" text-anchor="end">−28.7</text>
+<text x="878" y="575.2" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">−29.4</text>
+<text x="1046" y="575.2" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">−51.1</text>
+<text x="31" y="606.5999999999999" fill="#f6faff" font-weight="500" font-size="16" text-anchor="start">WormsTwoClass</text>
+<path d="M398.0 601.5999999999999L326.7 601.5999999999999" stroke="#ffa792" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="326.7" cy="601.5999999999999" r="5" fill="#ffa792"/>
+<text x="730" y="606.5999999999999" fill="#ffa792" font-weight="650" font-size="18" text-anchor="end">−34.6</text>
+<text x="878" y="606.5999999999999" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">−66.3</text>
+<text x="1046" y="606.5999999999999" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">−21.9</text>
+<text x="31" y="638.0" fill="#f6faff" font-weight="500" font-size="16" text-anchor="start">Earthquakes</text>
+<path d="M398.0 633.0L322.68 633.0" stroke="#ffa792" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="322.68" cy="633.0" r="5" fill="#ffa792"/>
+<text x="730" y="638.0" fill="#ffa792" font-weight="650" font-size="18" text-anchor="end">−36.6</text>
+<text x="878" y="638.0" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">−60.1</text>
+<text x="1046" y="638.0" fill="#f6faff" font-weight="500" font-size="17" text-anchor="end">−31.4</text>
+<rect x="26" y="687" width="1028" height="48" rx="6" fill="#142e43"/>
+<text x="38" y="718" fill="#f6faff" font-weight="650" font-size="19" text-anchor="start">十六库等权均值</text>
+<text x="316" y="718" fill="#9ccaff" font-weight="500" font-size="17" text-anchor="start">蓝色虚线为预设门槛 +10</text>
+<text x="730" y="718" fill="#f6faff" font-weight="700" font-size="20" text-anchor="end">+37.1</text>
+<text x="878" y="718" fill="#f6faff" font-weight="700" font-size="20" text-anchor="end">+1.6</text>
+<text x="1046" y="718" fill="#f6faff" font-weight="700" font-size="20" text-anchor="end">−30.3</text>
+<text x="32" y="767" fill="#f6faff" font-weight="650" font-size="18" text-anchor="start">主检验要求至少 12 / 16 库超过 +10。本次单侧 p = 0.227，未通过。</text>
+<text x="32" y="797" fill="#c2d2df" font-weight="450" font-size="17" text-anchor="start">主比较均值的 95% 重抽区间为 [+11.57, +62.81]。区间描述均值，主检验衡量超过门槛的任务比例。</text>
+</g></svg>
