@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "wisdm": {
+      "source": [
+        "507/wisdm+smartphone+and+smartwatch+activity+and+biometrics+dataset",
+        "6e0147f181d8f5275918db65eeb9dc842a0185d37cb6b2f30cbf74ee6e205469"
+      ],
+      "cols": 20,
+      "vocabulary": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "hashes": {
+        "x": "08f07fda39c910966c9de4ceb5e3a66002b4c471dd6c78472270589aa3f393a8",
+        "y": "38e456a141d4cca54195777a85e3a993952538a708481bb46ac0a435b997835f",
+        "q": "6c84c0e8f29f5ac43220963ffb248ceff248ddea9f2ea53a6012889dafd5fb62"
+      }
+    },
+    "magic": {
+      "source": [
+        "159/magic+gamma+telescope",
+        "252e0a78333c108d0ea54537b61154aa781e95a15675e65ddf9b76993617191d"
+      ],
+      "cols": 10,
+      "vocabulary": [
+        "g",
+        "h"
+      ],
+      "hashes": {
+        "x": "4429aa7ddf773efff810c432a195c05b0b538a48ff2999eb00f7d18ccb8086fd",
+        "y": "72f2cc7cce0905d3b7c0c051a657065f98efed8aae37711073a94e3e3bb08375",
+        "q": "181fe11768820a8e706fdbe7891051422f8ab94defccddd7fda04932467cff19"
+      }
+    }
+  },
+  "pools": 48,
+  "queries": 64,
+  "truth": "f9b01b09b673928ed7bcead0aa798d433df9676a841bb302bdbca7e7036909b0"
+}
