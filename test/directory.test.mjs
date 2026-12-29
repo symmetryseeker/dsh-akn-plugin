@@ -10,6 +10,7 @@ import { build } from 'esbuild'
 import {
   LocalKnowledgeDirectory, createContextPlan, createTaskCapsule, prepareDirectoryEvidence, decideTaskSubscription,
   recommendationDecisionDigest, auditRecommendationLifecycle, auditStoredRecommendation, reserveTaskSubscription,
+  reviewTaskSubscriptions,
 } from '../dist/client.js'
 
 const dir = mkdtempSync(join(tmpdir(), 'aen-directory-'))
@@ -597,9 +598,9 @@ test('only a separate receipt counts as delivery and the ledger retains assigned
   assert.throws(() => auditStoredRecommendation(s.store, { ...checkpoint, assignments: assignments.slice(0, 2) }, access))
 })
 
-function metered(t, name, limits = {}) {
+function metered(t, name, limits = {}, updateRoot) {
   t.mock.timers.enable({ apis: ['Date'], now: Date.parse('2029-01-01T00:00:00Z') })
-  const s = setup(t, name)
+  const s = setup(t, name, updateRoot)
   const { input, host, grant, controller } = subscription(s)
   const { remainingOffers, recentSourceKeys, ...request } = input
   const { design, capsule } = request
@@ -798,4 +799,153 @@ test('two OS processes see the same available slot but only one can reserve it, 
   const restart = new LocalEvidenceStore(s.path)
   t.after(() => restart.close())
   assert.equal(restart.subscriptionCapacity(key(3)).remainingOffers, 0)
+})
+
+function stopReview(fixture, decisions) {
+  const { s, design, grant } = fixture
+  const access = {
+    scopeDigest: design.scopeDigest, receiverDigest: design.receiverDigest, directory: grant,
+    reviewable: new Set(decisions.filter(r => r.assignment.selected).map(r => r.decisionDigest)),
+  }
+  const request = { design, assignments: decisions.map(r => r.assignment) }
+  const run = (acknowledge = [], permissions = {}, db = s.store) =>
+    reviewTaskSubscriptions(db, { ...request, acknowledge }, { ...access, ...permissions })
+  return { request, access, run }
+}
+const clearReview = { suspended: [], pending: [] }
+
+test('a withdrawn common ancestor stops its taken descendant even at full quota, without inventing delivery', t => {
+  const f = metered(t, 'stop-late')
+  const { s, attempt, record, log, grant } = f
+  grant.roots = new Set([s.joined.digest])
+  const a = attempt(1)
+  const { plan } = a.offer.readOnce()
+  const quiet = attempt(2)
+  const control = attempt(3, { arm: 'pull' })
+  assert.equal(quiet.assignment.subscription.status, 'quota')
+  const roster = [a, quiet, control]
+  const { run } = stopReview(f, roster)
+  assert.deepEqual(run(), clearReview)
+  const before = log(roster, [])
+  const peer = new LocalEvidenceStore(s.path)
+  t.after(() => peer.close())
+  revoke(peer, s.root)
+  const stopped = run()
+  assert.deepEqual(stopped.suspended, [a.decisionDigest])
+  assert.equal(stopped.pending.length, 1)
+  const [notice] = stopped.pending
+  assert.deepEqual(Object.keys(notice).sort(), ['decisionDigest', 'noticeDigest'])
+  assert.equal(notice.decisionDigest, a.decisionDigest)
+  for (const hidden of [s.root.digest, s.joined.digest, plan.digest, 'statement-', 'check status'])
+    assert.ok(!JSON.stringify(stopped).includes(hidden))
+  assert.deepEqual(run([], {}, peer), stopped)
+  assert.deepEqual(log(roster, undefined), before)
+  assert.equal(before.result.counts.deliveryUnknown, 1)
+  assert.equal(before.result.counts.delivered, 0)
+  assert.deepEqual(run([notice.noticeDigest]), { suspended: [a.decisionDigest], pending: [] })
+  assert.equal(attempt(4).assignment.subscription.status, 'quota')
+  t.mock.timers.tick(1)
+  const delivered = log(roster, [record(a, plan)])
+  assert.equal(delivered.result.counts.delivered, 1)
+  assert.equal(delivered.result.counts.injected, 0)
+  assert.equal(delivered.result.evaluation.arms.push.missing, 2)
+  const late = run([notice.noticeDigest], {}, peer)
+  assert.equal(late.pending.length, 1)
+  assert.notEqual(late.pending[0].noticeDigest, notice.noticeDigest)
+  assert.throws(() => run([notice.noticeDigest]), /review unavailable/)
+  assert.deepEqual(run(), late)
+  const ack = [late.pending[0].noticeDigest]
+  assert.deepEqual(run(ack), { suspended: [a.decisionDigest], pending: [] })
+  assert.deepEqual(run(ack, {}, peer), run())
+  assert.deepEqual(log(roster, undefined), delivered)
+})
+
+test('a dispute stops only the affected receipt, and permission to review grants no body access', t => {
+  const f = metered(t, 'stop-dispute', { maxOffers: 2 })
+  const { s, attempt, record, log, grant } = f
+  const a = attempt(1), b = attempt(2)
+  const roster = [a, b]
+  log(roster, roster.map(d => record(d, d.offer.readOnce().plan)))
+  const { run, request, access } = stopReview(f, roster)
+  const affected = roster.find(d => d.assignment.selected.revisionDigest === s.root.digest)
+  put(s.store, [finalize({
+    protocolVersion, objectType: 'contention', contentionId: 'stop-conflict',
+    claimRef: { experienceRef: ref(s.root), claimId: s.root.claims[0].claimId },
+    supporting: [], contradicting: s.root.evidenceRefs, openedAt: new Date().toISOString(),
+  })])
+  for (const denied of [
+    { scopeDigest: sha256('wrong') }, { receiverDigest: sha256('wrong') }, { directory: undefined },
+    { directory: { ...grant, scopeDigest: sha256('other') } }, { reviewable: new Set([affected.decisionDigest]) },
+  ]) assert.throws(() => run([], denied), /review unavailable/)
+  const forged = structuredClone(request)
+  forged.assignments[0].opportunityId = 'abc01234-0000-4000-8000-000000000080'
+  const altered = recommendationDecisionDigest(f.design, forged.assignments[0])
+  assert.throws(() => reviewTaskSubscriptions(s.store, forged, {
+    ...access, reviewable: new Set([...access.reviewable, altered]),
+  }), /review unavailable/)
+  assert.deepEqual(run().suspended, [affected.decisionDigest])
+  const other = roster.find(d => d !== affected)
+  const restricted = stopReview(f, [other]).run([], { directory: null })
+  assert.deepEqual(restricted.suspended, [other.decisionDigest])
+  assert.equal(run().pending.length, 2)
+  assert.ok(roster.every(d => d.offer.readOnce() === null))
+})
+
+test('stop acknowledgements are atomic, cannot be preissued, and never restore prior copies', t => {
+  const f = metered(t, 'stop-ack', { maxOffers: 2 })
+  const roster = [f.attempt(1), f.attempt(2)]
+  for (const item of roster) assert.ok(item.offer.readOnce())
+  const { run } = stopReview(f, roster)
+  assert.throws(() => run([sha256('unknown')], { directory: null }), /review unavailable/)
+  assert.deepEqual(run(), clearReview)
+  const downgraded = { ...f.grant, maxDepth: 'L1' }
+  const blocked = run([], { directory: downgraded })
+  assert.deepEqual(blocked.suspended, roster.map(d => d.decisionDigest))
+  const ids = blocked.pending.map(n => n.noticeDigest)
+  assert.throws(() => run([ids[0], sha256('bad')]), /review unavailable/)
+  assert.throws(() => run([ids[0], ids[0]]), /review unavailable/)
+  assert.deepEqual(run(), blocked)
+  const acknowledged = run(ids)
+  assert.deepEqual(acknowledged, { suspended: blocked.suspended, pending: [] })
+  const restart = new LocalEvidenceStore(f.s.path)
+  t.after(() => restart.close())
+  assert.deepEqual(run([], {}, restart), acknowledged)
+})
+
+test('only exposed copies enter review, including exact source expiry but excluding unused reservations', t => {
+  const deadline = '2029-01-01T00:00:01Z'
+  const f = metered(t, 'stop-expiry', { maxOffers: 2 }, r => { r.claims[0].scope.expiresAt = deadline })
+  const { grant, attempt, s, log, record } = f
+  grant.roots = new Set([s.root.digest])
+  const a = attempt(1)
+  assert.ok(a.offer.readOnce())
+  grant.roots.add(s.other.digest)
+  const b = attempt(2)
+  assert.ok(b.offer)
+  const { run } = stopReview(f, [a, b])
+  t.mock.timers.tick(999)
+  assert.deepEqual(run(), clearReview)
+  t.mock.timers.tick(1)
+  assert.deepEqual(run().suspended, [a.decisionDigest])
+  const result = log([a, b], [record(b)])
+  assert.equal(result.result.counts.undelivered, 1)
+  assert.deepEqual(run([], { directory: null }).suspended, [a.decisionDigest])
+  assert.equal(b.offer.readOnce(), null)
+})
+
+test('lost control history fails review, while deleted evidence suspends even an old receipt beyond cooldown', t => {
+  const f = metered(t, 'stop-delete')
+  const { s, grant, attempt, record, log } = f
+  grant.roots = new Set([s.joined.digest])
+  const a = attempt(1)
+  log([a], [record(a, a.offer.readOnce().plan)])
+  const { run } = stopReview(f, [a])
+  t.mock.timers.tick(10000)
+  const revocation = revoke(s.store, s.other)
+  s.store.deleteObjectBody({ digest: revocation.digest, reason: 'incomplete control history' })
+  assert.throws(() => run(), /Incomplete directory governance/)
+  put(s.store, [revocation])
+  assert.deepEqual(run(), clearReview)
+  s.store.deleteObjectBody({ digest: s.a.trace.digest, reason: 'erase first source' })
+  assert.deepEqual(run().suspended, [a.decisionDigest])
 })

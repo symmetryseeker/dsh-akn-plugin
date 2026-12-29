@@ -16,6 +16,7 @@ import {
 
 import { ftsText, localQuery } from './query.js'
 import { checkpoint, type RecommendationCheckpoint, type RecommendationRecord } from './recommendation-log.js'
+import { reconcileStops, type SubscriptionStopRequest } from './subscription-stops.js'
 import {
   subscriptionCapacity, reserveSubscription, takeSubscription, type QuotaIdentity, type SubscriptionHold,
 } from './subscription-quota.js'
@@ -484,7 +485,11 @@ export class LocalEvidenceStore {
   /** Trusted local directory builder only. One consistent read across
    * revisions, denials and evidence, even with another WAL writer. */
   directorySnapshot(roots: ReadonlySet<Digest>, readable: ReadonlySet<Digest>) {
-    this.#db.exec('BEGIN')
+    return this.#directorySnapshot(roots, readable, true)
+  }
+
+  #directorySnapshot(roots: ReadonlySet<Digest>, readable: ReadonlySet<Digest>, standalone: boolean) {
+    if (standalone) this.#db.exec('BEGIN')
     try {
       const objects = new Map<Digest, DirectoryObject>()
       const blocked = new Set<Digest>()
@@ -537,8 +542,20 @@ export class LocalEvidenceStore {
       }
       return { objects, now }
     } finally {
-      this.#db.exec('ROLLBACK')
+      if (standalone) this.#db.exec('ROLLBACK')
     }
+  }
+
+  /** Trusted local adapter. Reconcile only nominated, already known decisions.
+   * Inspect is a synchronous directory projection, never a host callback. */
+  reconcileSubscriptionStops(
+    request: SubscriptionStopRequest, permitted: ReadonlySet<Digest>, readable: ReadonlySet<Digest>,
+    inspect: (snapshot: ReturnType<LocalEvidenceStore['directorySnapshot']>) => ReadonlySet<Digest>,
+  ) {
+    return this.#transaction(() => reconcileStops(this.#db, request, roots => {
+      const allowed = new Set([...roots].filter(d => permitted.has(d)))
+      return allowed.size ? inspect(this.#directorySnapshot(allowed, readable, false)) : new Set<Digest>()
+    }))
   }
 
   /** Trusted local adapter only. Capacity is advisory until the atomic reservation. */
