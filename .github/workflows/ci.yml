@@ -161,6 +161,14 @@ jobs:
           python3 -B scripts/studies/certify/test_bounds.py
           python3 -B scripts/studies/certify/replay.py
           node scripts/studies/certify/verify.mjs
+      - name: Rebuild certified routes and paired utilities on Fashion-MNIST
+        run: |
+          python3 -B scripts/studies/apparel/test_rules.py
+          node scripts/studies/apparel/verify.mjs --blind
+          python3 -B scripts/studies/apparel/grade.py
+          node scripts/studies/apparel/verify.mjs
+          python3 -B scripts/studies/apparel/figure.py
+          git diff --exit-code -- scripts/studies/apparel assets/apparel-51*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
