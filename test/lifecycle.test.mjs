@@ -12,6 +12,7 @@ import canonicalize from 'canonicalize'
 import {
   auditRecommendationLifecycle, auditRecommendationWindow, auditStoredRecommendation, bindRecommendationPlan, createContextPlan,
   bindLookupPlan, createFeedbackEvent, createTaskCapsule, injectContextPlan, recommendationDecisionDigest, withMeasurement,
+  assessPairedRoute, pairedRouteDigest,
 } from '../dist/client.js'
 
 const dir = mkdtempSync(join(tmpdir(), 'aen-journal-'))
@@ -420,5 +421,194 @@ test('a pull cannot borrow another call or push receipt, and the new revision mu
     j.access.readable.delete(digest)
     assert.throws(() => j.run(), /unavailable/)
     j.access.readable.add(digest)
+  }
+})
+
+function pairedFixture(t, sizes, options = {}) {
+  const store = new LocalEvidenceStore(':memory:')
+  t.after(() => store.close())
+  const uuid = n => 'ab012345-0000-4000-8000-' + String(n).padStart(12, '0')
+  const environmentDigest = hash('host-model-environment')
+  const retrievalDigest = hash('fixed-retriever')
+  const access = {
+    scopeDigest: design.scopeDigest, receiverDigest: design.receiverDigest, readable: new Set([card.digest]),
+    environmentDigest, retrievalDigest, safety: 'clear',
+  }
+  const windows = []
+  const bodies = []
+  const pools = sizes.map((size, j) => ({
+    poolDigest: hash('pool-' + j), sharedInputs: [hash('history-' + j)],
+    tasks: Array.from({ length: size }, () => {
+      const i = windows.length
+      const task = createTaskCapsule({
+        now: at(0), taxonomy: ['software-engineering'], abstractIntent: 'Verify status ' + i,
+        riskClass: 'read_only', constraints: [], acceptanceTraits: [], omittedSensitiveFields: ['rawPrompt'],
+      })
+      bodies.push(task)
+      access.readable.add(task.digest)
+      const windowId = uuid(3 * i), pullId = uuid(3 * i + 1), pushId = uuid(3 * i + 2)
+      const assignments = [pullId, pushId].map((opportunityId, arm) => {
+        const offered = arm && !options.silent?.includes(i)
+        const reason = !arm ? 'control' : offered ? 'recommended' : 'no_match'
+        return {
+          ...assignment(0, reason), opportunityId, capsuleDigest: task.digest, candidates: offered ? [ref] : [],
+          subscription: { trigger: 'task_start', status: reason, settingsDigest: hash('fixed-settings'),
+            sourceGroups: offered ? [[hash('frozen-revision')]] : [] },
+        }
+      })
+      windows.push({ windowId, assignments })
+      return { windowId, pullId, pushId, taskDigest: hash('task-' + i), capsuleDigest: task.digest }
+    }),
+  }))
+  const plan = {
+    design, ...ref, environmentDigest, retrievalDigest, startsAt: at(0), expiresAt: at(60),
+    minimumNet: 0.01, armCostCap: 0.25, familySize: 1, familyAlpha: 0.05, pools, ...options.plan,
+  }
+  const request = { plan, registeredDigest: pairedRouteDigest(plan), windows, asOf: at(5) }
+  function seal(i, grades, second = 5, extra = {}) {
+    const row = windows[i]
+    const append = []
+    for (const [arm, allocation] of row.assignments.entries()) {
+      const base = { decisionDigest: recommendationDecisionDigest(design, allocation), receivedAt: at(second) }
+      if (second === 5) {
+        if (allocation.selected && !extra.unknownDelivery) {
+          const draft = createContextPlan(bodies[i], [card], {
+            estimatedMaxTokens: 1024, purpose: 'verify', policyDigest: design.policyDigest,
+          })
+          const bound = bindRecommendationPlan(design, allocation, draft)
+          store.putBatch({ objects: [{ object: bound }] })
+          access.readable.add(bound.digest)
+          append.push({ ...base, kind: 'delivered', objectDigest: bound.digest })
+        }
+        if (!extra.openLookup) append.push({ ...base, kind: 'lookup_close', requests: 0 })
+      }
+      if (grades[arm]) {
+        const [passed, cost] = grades[arm]
+        append.push({ ...base, kind: 'grade', passed, cost })
+      }
+    }
+    auditStoredRecommendation(store, { design, ...row, asOf: at(second), append }, access)
+  }
+  const assess = (change = {}, grant = {}) => assessPairedRoute(store, { ...request, ...change }, { ...access, ...grant })
+  return { request, plan, windows, access, assess, seal }
+}
+const win = [[false, 0], [true, 0]]
+const loss = [[true, 0], [false, 0]]
+
+test('paired net utility weights independent pools, retains silence and never counts replay as new evidence', t => {
+  const f = pairedFixture(t, [1, 3], { silent: [2] })
+  f.seal(0, [[false, 0.125], [true, 0.25]])
+  f.seal(1, loss)
+  f.seal(2, [[true, 0], [true, 0]])
+  f.seal(3, loss)
+  const first = f.assess()
+  assert.equal(first.pools, 2)
+  assert.equal(first.counts.pairs, 4)
+  assert.equal(first.counts.corrected, 1)
+  assert.equal(first.counts.regressed, 2)
+  assert.equal(first.counts.silent, 1)
+  assert.equal(first.counts.delivered, 3)
+  assert.deepEqual(first.gross, { lower: 0, upper: 0 })
+  assert.deepEqual(first.incrementalCost, { lower: 0.0625, upper: 0.0625 })
+  assert.deepEqual(first.observedNet, { lower: -0.0625, upper: -0.0625 })
+  assert.equal(first.advice, 'hold')
+  assert.deepEqual(f.assess(), first)
+  assert.deepEqual(f.assess({ windows: f.windows.slice(0, 1) }).observedNet, { lower: 0.875, upper: 0.875 })
+  assert.throws(() => f.assess({ windows: f.windows.slice(0, 2) }), /whole pools/)
+  assert.throws(() => f.assess({ windows: f.windows.slice(1) }), /ordered prefix/)
+  assert.throws(() => f.assess({ asOf: at(6) }), /checkpoint unavailable/)
+})
+
+test('a missing grade and price widen the bound until their own sealed checkpoint, without overwriting history', t => {
+  const f = pairedFixture(t, [1])
+  f.seal(0, [[true, 0.125]])
+  const early = f.assess()
+  assert.deepEqual(early.gross, { lower: -1.5, upper: 0 })
+  assert.deepEqual(early.observedNet, { lower: -1.625, upper: 0.125 })
+  assert.equal(early.counts.missingCosts, 1)
+  assert.equal(early.counts.missingLabels, 1)
+  assert.equal(early.advice, 'hold')
+  f.seal(0, [null, [true, 0.25]], 7)
+  const later = f.assess({ asOf: at(7) })
+  assert.deepEqual(later.observedNet, { lower: -0.125, upper: -0.125 })
+  assert.notEqual(later.evidenceDigest, early.evidenceDigest)
+  assert.deepEqual(f.assess(), early)
+  assert.ok(later.confidence.lower >= early.confidence.lower && later.confidence.upper <= early.confidence.upper)
+  f.seal(0, [], 60)
+  assert.equal(f.assess({ asOf: at(60) }).advice, 'revalidate')
+})
+
+test('a paired commitment rejects linked pools, duplicate identities, changed routing and overspend', t => {
+  const f = pairedFixture(t, [1, 1])
+  for (const change of [
+    (a, b) => { b.sharedInputs = a.sharedInputs },
+    (a, b) => { b.tasks[0].capsuleDigest = a.tasks[0].capsuleDigest },
+    (a, b) => { b.tasks[0].taskDigest = a.tasks[0].taskDigest },
+    (a, b) => { b.tasks[0].pullId = a.tasks[0].pushId },
+  ]) {
+    const bad = structuredClone(f.plan)
+    change(...bad.pools)
+    assert.throws(() => pairedRouteDigest(bad), /dependent|Duplicate/)
+  }
+  assert.throws(() => f.assess({ plan: { ...f.plan, familySize: 3 } }), /commitment changed/)
+  const wrong = structuredClone(f.windows)
+  wrong[0].assignments[1].selected.claimId = 'changed'
+  assert.throws(() => f.assess({ windows: wrong }), /intervention/)
+  assert.throws(() => f.assess({}, { readable: new Set() }), /unavailable/)
+  f.seal(0, [[false, 0.251], [true, 0]])
+  assert.throws(() => f.assess(), /cap exceeded/)
+})
+
+test('confidence bounds distinguish independent pools from a single shared history and respect family size', t => {
+  const evaluate = (sizes, grades, familySize = 1, options = {}) => {
+    const f = pairedFixture(t, sizes, { plan: { familySize } })
+    f.windows.forEach((_, i) => f.seal(i, grades, 5, options))
+    return f
+  }
+  const many = Array(24).fill(1)
+  const positive = evaluate(many, win)
+  const full = positive.assess()
+  assert.equal(full.advice, 'prioritize_retest')
+  assert.ok(full.confidence.lower > positive.plan.minimumNet)
+  assert.equal(positive.assess({ windows: positive.windows.slice(0, -1) }).advice, 'hold')
+  assert.equal(positive.assess({}, { environmentDigest: hash('drift') }).advice, 'revalidate')
+  assert.equal(positive.assess({}, { retrievalDigest: hash('drift') }).advice, 'revalidate')
+  assert.equal(positive.assess({}, { safety: 'suspended' }).advice, 'pause')
+  assert.equal(positive.assess({}, { safety: 'unknown' }).advice, 'hold')
+  const grouped = evaluate([24], win).assess()
+  assert.equal(grouped.advice, 'hold')
+  assert.ok(grouped.confidence.lower < 0)
+  assert.ok(evaluate(many, win, 8).assess().confidence.lower < full.confidence.lower)
+  assert.equal(evaluate(many, loss).assess().advice, 'pause')
+  assert.equal(evaluate(many, win, 1, { openLookup: true }).assess().advice, 'hold')
+  assert.equal(evaluate(many, win, 1, { unknownDelivery: true }).assess().advice, 'hold')
+})
+
+test('all 4096 binary paths match exact first-crossing counts for repeated looks through 12 pools', t => {
+  // For binary endpoints the product depends only on the number of wins
+  // and losses. Cache the 90 possible prefix states from real checkpoints.
+  const intervals = Array.from({ length: 13 }, () => [])
+  for (let k = 0; k <= 12; k++) {
+    const f = pairedFixture(t, Array(12).fill(1), { plan: { armCostCap: 0 } })
+    f.windows.forEach((_, i) => f.seal(i, i < k ? win : loss))
+    for (let n = Math.max(1, k); n <= 12; n++)
+      intervals[n][k] = f.assess({ windows: f.windows.slice(0, n) }).confidence
+  }
+  // Integer weights out of 10^12. Reference totals use the rational
+  // product criterion sum_f (1-f+f/p)^k (1-f)^(n-k) > 6 * 40, both tails.
+  for (const [digit, expected] of [[1, 3224477431], [2, 4377088000], [5, 1953125000], [8, 4377088000], [9, 3224477431]]) {
+    const mu = -1.5 + 2.5 * digit / 10
+    let excluded = 0
+    for (let path = 0; path < 4096; path++) {
+      let k = 0, crossed = false
+      for (let n = 1; n <= 12; n++) {
+        k += (path >> (n - 1)) & 1
+        const { lower, upper } = intervals[n][k]
+        if (lower > mu || upper < mu) crossed = true
+      }
+      if (crossed) excluded += digit ** k * (10 - digit) ** (12 - k)
+    }
+    assert.equal(excluded, expected)
+    assert.ok(excluded <= 0.05 * 10 ** 12)
   }
 })
