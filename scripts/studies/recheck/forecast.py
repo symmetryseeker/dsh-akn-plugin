@@ -65,7 +65,8 @@ def one(x,q,own,packet):
         for c,delivered in enumerate(available):
             seen={}
             def oracle(j):
-                seen[j]=truth[j]
+                if j not in seen:
+                    seen[j]=truth[j]
                 assert len(seen)<=6
                 return seen[j]
             plan=select(delivered,local,flags,oracle)

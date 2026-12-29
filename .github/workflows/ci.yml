@@ -192,6 +192,16 @@ jobs:
           node scripts/studies/selective/verify.mjs
           python3 -B scripts/studies/selective/figure.py
           git diff --exit-code -- scripts/studies/selective assets/selective-54*.svg
+      - name: Check adaptive verification budgets, blind limits and three-domain conjunction
+        run: |
+          python3 -B scripts/studies/recheck/test_limits.py
+          python3 -B scripts/studies/recheck/bounds.py
+          node scripts/studies/recheck/verify.mjs --blind
+          python3 -B scripts/studies/recheck/grade.py
+          node scripts/studies/recheck/verify.mjs
+          python3 -B scripts/studies/recheck/summary.py
+          python3 -B scripts/studies/recheck/figure.py
+          git diff --exit-code -- scripts/studies/recheck assets/recheck-55*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

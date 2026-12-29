@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 440" role="img" aria-labelledby="t d">
+<title id="t">三项任务中六次自适应核验相对固定核验的收益</title>
+<desc id="d">达标池数为 25、14 和 8。开封前推导的最多达标池数为 37、61 和 10。预设门槛为每库 40 池。</desc>
+<rect width="1120" height="440" fill="#101e2c" rx="14"/>
+<g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="42" font-size="26" fill="#f1f6fb" font-weight="700" text-anchor="start">同样核验六条，发现错误后再分配名额有多大帮助？</text>
+<text x="28" y="75" font-size="17" fill="#bed2df" font-weight="400" text-anchor="start">UCI 三项分类任务   /   每库 64 个记录池   /   自适应核验减去固定分配   /   迟到由离线模拟产生</text>
+<line x1="28" y1="94" x2="1092" y2="94" stroke="#334b61" stroke-width="1" stroke-dasharray="none"/>
+<text x="28" y="124" font-size="16" fill="#bed2df" font-weight="600" text-anchor="start">任务</text>
+<text x="186" y="124" font-size="16" fill="#bed2df" font-weight="600" text-anchor="start">查出错标数</text>
+<text x="344" y="124" font-size="16" fill="#bed2df" font-weight="600" text-anchor="start">每千次效用差</text>
+<text x="745" y="124" font-size="16" fill="#bed2df" font-weight="600" text-anchor="start">达标池数</text>
+<text x="1090" y="124" font-size="15" fill="#bed2df" font-weight="600" text-anchor="end">实际 / 最多</text>
+<text x="344" y="151" font-size="14" fill="#bed2df" font-weight="500" text-anchor="middle">0</text>
+<line x1="344" y1="161" x2="344" y2="326" stroke="#334b61" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="444" y="151" font-size="14" fill="#bed2df" font-weight="500" text-anchor="middle">+5</text>
+<line x1="444" y1="161" x2="444" y2="326" stroke="#334b61" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="544" y="151" font-size="14" fill="#ffc481" font-weight="500" text-anchor="middle">+10</text>
+<line x1="544" y1="161" x2="544" y2="326" stroke="#ffc481" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="644" y="151" font-size="14" fill="#bed2df" font-weight="500" text-anchor="middle">+15</text>
+<line x1="644" y1="161" x2="644" y2="326" stroke="#334b61" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="745" y="151" font-size="14" fill="#bed2df" font-weight="500" text-anchor="middle">0</text>
+<text x="825" y="151" font-size="14" fill="#bed2df" font-weight="500" text-anchor="middle">20</text>
+<text x="905" y="151" font-size="14" fill="#ffc481" font-weight="500" text-anchor="middle">40</text>
+<text x="1001" y="151" font-size="14" fill="#bed2df" font-weight="500" text-anchor="middle">64</text>
+<text x="28" y="194" font-size="17" fill="#f1f6fb" font-weight="600" text-anchor="start">豆类识别</text>
+<text x="186" y="194" font-size="16" fill="#f1f6fb" font-weight="400" text-anchor="start">1.22 → 1.91</text>
+<line x1="482.4" y1="188" x2="569.81" y2="188" stroke="#6fe5c7" stroke-width="3" stroke-dasharray="none"/>
+<line x1="482.4" y1="182" x2="482.4" y2="194" stroke="#6fe5c7" stroke-width="2" stroke-dasharray="none"/>
+<line x1="569.81" y1="182" x2="569.81" y2="194" stroke="#6fe5c7" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="524.18" cy="188" r="5.5" fill="#6fe5c7"/>
+<text x="712" y="194" font-size="17" fill="#6fe5c7" font-weight="650" text-anchor="end">+9.01</text>
+<rect x="745" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="749" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="753" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="757" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="761" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="765" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="769" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="773" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="777" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="781" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="785" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="789" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="793" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="797" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="801" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="805" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="809" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="813" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="817" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="821" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="825" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="829" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="833" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="837" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="841" y="179" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="845" y="179" width="3.4" height="18" fill="#537e97"/>
+<rect x="849" y="179" width="3.4" height="18" fill="#537e97"/>
+<rect x="853" y="179" width="3.4" height="18" fill="#537e97"/>
+<rect x="857" y="179" width="3.4" height="18" fill="#537e97"/>
+<rect x="861" y="179" width="3.4" height="18" fill="#537e97"/>
+<rect x="865" y="179" width="3.4" height="18" fill="#537e97"/>
+<rect x="869" y="179" width="3.4" height="18" fill="#537e97"/>
+<rect x="873" y="179" width="3.4" height="18" fill="#537e97"/>
+<rect x="877" y="179" width="3.4" height="18" fill="#537e97"/>
+<rect x="881" y="179" width="3.4" height="18" fill="#537e97"/>
+<rect x="885" y="179" width="3.4" height="18" fill="#537e97"/>
+<rect x="889" y="179" width="3.4" height="18" fill="#537e97"/>
+<rect x="893" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="897" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="901" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="905" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="909" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="913" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="917" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="921" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="925" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="929" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="933" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="937" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="941" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="945" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="949" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="953" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="957" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="961" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="965" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="969" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="973" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="977" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="981" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="985" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="989" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="993" y="179" width="3.4" height="18" fill="#334b61"/>
+<rect x="997" y="179" width="3.4" height="18" fill="#334b61"/>
+<text x="1090" y="194" font-size="16" fill="#f1f6fb" font-weight="600" text-anchor="end">25 / 37</text>
+<text x="28" y="251" font-size="17" fill="#f1f6fb" font-weight="600" text-anchor="start">电机故障诊断</text>
+<text x="186" y="251" font-size="16" fill="#f1f6fb" font-weight="400" text-anchor="start">1.67 → 3.01</text>
+<line x1="400.36" y1="245" x2="482.71" y2="245" stroke="#6fe5c7" stroke-width="3" stroke-dasharray="none"/>
+<line x1="400.36" y1="239" x2="400.36" y2="251" stroke="#6fe5c7" stroke-width="2" stroke-dasharray="none"/>
+<line x1="482.71" y1="239" x2="482.71" y2="251" stroke="#6fe5c7" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="440.59" cy="245" r="5.5" fill="#6fe5c7"/>
+<text x="712" y="251" font-size="17" fill="#6fe5c7" font-weight="650" text-anchor="end">+4.83</text>
+<rect x="745" y="236" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="749" y="236" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="753" y="236" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="757" y="236" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="761" y="236" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="765" y="236" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="769" y="236" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="773" y="236" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="777" y="236" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="781" y="236" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="785" y="236" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="789" y="236" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="793" y="236" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="797" y="236" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="801" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="805" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="809" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="813" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="817" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="821" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="825" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="829" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="833" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="837" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="841" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="845" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="849" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="853" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="857" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="861" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="865" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="869" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="873" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="877" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="881" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="885" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="889" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="893" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="897" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="901" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="905" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="909" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="913" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="917" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="921" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="925" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="929" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="933" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="937" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="941" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="945" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="949" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="953" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="957" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="961" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="965" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="969" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="973" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="977" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="981" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="985" y="236" width="3.4" height="18" fill="#537e97"/>
+<rect x="989" y="236" width="3.4" height="18" fill="#334b61"/>
+<rect x="993" y="236" width="3.4" height="18" fill="#334b61"/>
+<rect x="997" y="236" width="3.4" height="18" fill="#334b61"/>
+<text x="1090" y="251" font-size="16" fill="#f1f6fb" font-weight="600" text-anchor="end">14 / 61</text>
+<text x="28" y="308" font-size="17" fill="#f1f6fb" font-weight="600" text-anchor="start">航天飞机遥测</text>
+<text x="186" y="308" font-size="16" fill="#f1f6fb" font-weight="400" text-anchor="start">0.95 → 1.32</text>
+<line x1="394.11" y1="302" x2="459.65" y2="302" stroke="#6fe5c7" stroke-width="3" stroke-dasharray="none"/>
+<line x1="394.11" y1="296" x2="394.11" y2="308" stroke="#6fe5c7" stroke-width="2" stroke-dasharray="none"/>
+<line x1="459.65" y1="296" x2="459.65" y2="308" stroke="#6fe5c7" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="424.88" cy="302" r="5.5" fill="#6fe5c7"/>
+<text x="712" y="308" font-size="17" fill="#6fe5c7" font-weight="650" text-anchor="end">+4.04</text>
+<rect x="745" y="293" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="749" y="293" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="753" y="293" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="757" y="293" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="761" y="293" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="765" y="293" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="769" y="293" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="773" y="293" width="3.4" height="18" fill="#6fe5c7"/>
+<rect x="777" y="293" width="3.4" height="18" fill="#537e97"/>
+<rect x="781" y="293" width="3.4" height="18" fill="#537e97"/>
+<rect x="785" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="789" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="793" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="797" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="801" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="805" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="809" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="813" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="817" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="821" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="825" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="829" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="833" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="837" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="841" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="845" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="849" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="853" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="857" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="861" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="865" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="869" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="873" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="877" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="881" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="885" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="889" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="893" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="897" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="901" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="905" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="909" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="913" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="917" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="921" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="925" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="929" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="933" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="937" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="941" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="945" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="949" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="953" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="957" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="961" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="965" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="969" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="973" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="977" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="981" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="985" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="989" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="993" y="293" width="3.4" height="18" fill="#334b61"/>
+<rect x="997" y="293" width="3.4" height="18" fill="#334b61"/>
+<text x="1090" y="308" font-size="16" fill="#f1f6fb" font-weight="600" text-anchor="end">8 / 10</text>
+<line x1="905" y1="161" x2="905" y2="326" stroke="#ffc481" stroke-width="1.7" stroke-dasharray="4 4"/>
+<line x1="28" y1="343" x2="1092" y2="343" stroke="#334b61" stroke-width="1" stroke-dasharray="none"/>
+<text x="28" y="373" font-size="16" fill="#bed2df" font-weight="400" text-anchor="start">错标数为每六次核验的期望，箭头从固定指向自适应。中间横线为按池重抽的 95% 均值区间。</text>
+<text x="28" y="402" font-size="16" fill="#bed2df" font-weight="400" text-anchor="start">右图深绿色为实际达标数，延伸的蓝色部分为预测不变时理论上还可能达标的池数。</text>
+<text x="28" y="425" font-size="15" fill="#bed2df" font-weight="400" text-anchor="start">竖虚线标示每千次 +10 和至少 40 池的门槛。三项任务均未达到预设要求。</text>
+</g></svg>
