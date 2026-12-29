@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "bean": {
+      "source": [
+        "602/dry+bean+dataset",
+        "0a64eff5be87f48c3dbbfc0a12a56c5d5b5167ef8e61cd45d69b3e7c7130c06f"
+      ],
+      "rows": 13611,
+      "cols": 16,
+      "vocabulary": [
+        "BARBUNYA",
+        "BOMBAY",
+        "CALI",
+        "DERMASON",
+        "HOROZ",
+        "SEKER",
+        "SIRA"
+      ],
+      "boundary": null,
+      "reference": "27ad2b4c1c7a182ac52f6057f84c8b6f8326110c7fa22ea467ad0dbfede3e236",
+      "indices": "897842841af80c266b8ed43bdf0ad44787660c68c85a184b5470f7b29b6c6a62",
+      "features": "9dec4fa8d2b3f7bdffb462496a2023b781433e03d738c5c10829b1aa80072421",
+      "labels": "ad253ee59ded8c9053aa6147374bedce8335f4bb952bb07c6bd2b847cb9876c4"
+    },
+    "drive": {
+      "source": [
+        "325/dataset+for+sensorless+drive+diagnosis",
+        "fbce04b326362156f007838cec6b12ab462113a467e7cc529f43471065460c77"
+      ],
+      "rows": 58509,
+      "cols": 48,
+      "vocabulary": [
+        "1",
+        "10",
+        "11",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "boundary": null,
+      "reference": "7a11516e32a60dc998568004f1659d8078a6e6164de4654714656601fde540d3",
+      "indices": "fad96190c8273bcf7bfa3aec5984248b4a83a8254ba9fb702f22d8ee9bca8f07",
+      "features": "18498ce9526a6960bb2bdc2441ded1df2a1eba8997bde50943b28fceef35045f",
+      "labels": "121262e2c6bcc9dee6c2868fb13269aa70db5a7cb843e9e306a7c7ba1d311b45"
+    },
+    "shuttle": {
+      "source": [
+        "148/statlog+shuttle",
+        "a03e1f23755093eff5b8d9656f944ae3240a376065cf4360d090f5fe0aff9bef"
+      ],
+      "rows": 58000,
+      "cols": 9,
+      "vocabulary": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "boundary": 43500,
+      "reference": "e22ddedf9dcddea30642f7d6a379a4c6f45ecd540535262c3d6a6184fe31b928",
+      "indices": "4f7d04971a912a4b2ca1ddb471d60ba7f5162a8f25e4339a9a87a4cacfb1d0ac",
+      "features": "3197f14a98df5cd2b4cf369d299c3c0d59c04a0d7e606efe08a14680048e7ede",
+      "labels": "323693c4dc949057117cc5b1a53fbc4fe99301e2f2e12129dc35abbe49c507a2"
+    }
+  },
+  "truth": "d2004c91863b5a9b1584b312d676cd8fdc6d20e5383857255f3b5757f8515c22",
+  "pools": 64,
+  "queries": 64
+}
