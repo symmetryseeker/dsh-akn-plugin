@@ -202,6 +202,15 @@ jobs:
           python3 -B scripts/studies/recheck/summary.py
           python3 -B scripts/studies/recheck/figure.py
           git diff --exit-code -- scripts/studies/recheck assets/recheck-55*.svg
+      - name: Verify prior-demand plans, vote overlap and paired impact tests
+        run: |
+          python3 -B scripts/studies/impact/test_votes.py
+          python3 -B scripts/studies/impact/audit56.py
+          node scripts/studies/impact/verify.mjs --blind
+          python3 -B scripts/studies/impact/grade56.py
+          node scripts/studies/impact/verify.mjs
+          python3 -B scripts/studies/impact/summary56.py
+          git diff --exit-code -- scripts/studies/impact assets/impact-56*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

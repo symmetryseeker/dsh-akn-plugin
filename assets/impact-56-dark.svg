@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 435" role="img" aria-labelledby="t d">
+<title id="t">依据哪一批查询安排核验？</title>
+<desc id="d">与自适应核验相比，历史代理查询对应的效用差为正4.26与正0.14。提前看到当批特征的诊断为正11.70与正10.18，未做显著性检验。</desc>
+<rect width="1100" height="435" rx="14" fill="#101e2c"/>
+<g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="27" y="43" fill="#edf5fb" font-size="27" font-weight="700" text-anchor="start">同样核验六条，哪一批查询能帮助排序？</text>
+<text x="27" y="77" fill="#bdd1df" font-size="17" font-weight="400" text-anchor="start">相对第 55 轮自适应分配的每千次效用差    /    每库 48 池    /    6,144 条评估记录</text>
+<line x1="27" x2="1073" y1="99" y2="99" stroke="#36526a" stroke-width="1" stroke-dasharray="none"/>
+<text x="27" y="131" fill="#bdd1df" font-size="16" font-weight="600" text-anchor="start">任务</text>
+<text x="183" y="131" fill="#bdd1df" font-size="16" font-weight="600" text-anchor="start">排序依据</text>
+<text x="960" y="131" fill="#bdd1df" font-size="16" font-weight="600" text-anchor="end">平均差</text>
+<text x="1073" y="131" fill="#bdd1df" font-size="16" font-weight="600" text-anchor="end">达标池</text>
+<text x="343" y="131" fill="#bdd1df" font-size="15" font-weight="500" text-anchor="middle">-4</text>
+<line x1="343" x2="343" y1="145" y2="333" stroke="#36526a" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="463" y="131" fill="#bdd1df" font-size="15" font-weight="500" text-anchor="middle">0</text>
+<line x1="463" x2="463" y1="145" y2="333" stroke="#bdd1df" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="613" y="131" fill="#bdd1df" font-size="15" font-weight="500" text-anchor="middle">+5</text>
+<line x1="613" x2="613" y1="145" y2="333" stroke="#36526a" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="763" y="131" fill="#bdd1df" font-size="15" font-weight="500" text-anchor="middle">+10</text>
+<line x1="763" x2="763" y1="145" y2="333" stroke="#bdd1df" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="853" y="131" fill="#bdd1df" font-size="15" font-weight="500" text-anchor="middle">+13</text>
+<line x1="853" x2="853" y1="145" y2="333" stroke="#36526a" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="27" y="199" fill="#edf5fb" font-size="18" font-weight="630" text-anchor="start">抄写员分类</text>
+<text x="183" y="179" fill="#79dbce" font-size="16" font-weight="600" text-anchor="start">历史代理 · 主项</text>
+<text x="183" y="220" fill="#ffbf77" font-size="16" font-weight="600" text-anchor="start">当批特征 · 诊断</text>
+<line x1="493.27" x2="691.85" y1="173" y2="173" stroke="#79dbce" stroke-width="3" stroke-dasharray="none"/>
+<line x1="493.27" x2="493.27" y1="167" y2="179" stroke="#79dbce" stroke-width="2" stroke-dasharray="none"/>
+<line x1="691.85" x2="691.85" y1="167" y2="179" stroke="#79dbce" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="590.83" cy="173" r="6" fill="#79dbce"/>
+<rect x="808.93" y="209" width="10" height="10" fill="#ffbf77"/>
+<text x="960" y="179" fill="#79dbce" font-size="18" font-weight="650" text-anchor="end">+4.26</text>
+<text x="960" y="220" fill="#ffbf77" font-size="18" font-weight="650" text-anchor="end">+11.70</text>
+<text x="1073" y="179" fill="#edf5fb" font-size="17" font-weight="600" text-anchor="end">13/48</text>
+<text x="1073" y="220" fill="#bdd1df" font-size="15" font-weight="400" text-anchor="end">未检验</text>
+<text x="27" y="298" fill="#edf5fb" font-size="18" font-weight="630" text-anchor="start">传感器分类</text>
+<text x="183" y="278" fill="#79dbce" font-size="16" font-weight="600" text-anchor="start">历史代理 · 主项</text>
+<text x="183" y="319" fill="#ffbf77" font-size="16" font-weight="600" text-anchor="start">当批特征 · 诊断</text>
+<line x1="375.07" x2="563.97" y1="272" y2="272" stroke="#79dbce" stroke-width="3" stroke-dasharray="none"/>
+<line x1="375.07" x2="375.07" y1="266" y2="278" stroke="#79dbce" stroke-width="2" stroke-dasharray="none"/>
+<line x1="563.97" x2="563.97" y1="266" y2="278" stroke="#79dbce" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="467.16" cy="272" r="6" fill="#79dbce"/>
+<rect x="763.44" y="308" width="10" height="10" fill="#ffbf77"/>
+<text x="960" y="278" fill="#79dbce" font-size="18" font-weight="650" text-anchor="end">+0.14</text>
+<text x="960" y="319" fill="#ffbf77" font-size="18" font-weight="650" text-anchor="end">+10.18</text>
+<text x="1073" y="278" fill="#edf5fb" font-size="17" font-weight="600" text-anchor="end">9/48</text>
+<text x="1073" y="319" fill="#bdd1df" font-size="15" font-weight="400" text-anchor="end">未检验</text>
+<line x1="27" x2="1073" y1="350" y2="350" stroke="#36526a" stroke-width="1" stroke-dasharray="none"/>
+<text x="27" y="383" fill="#edf5fb" font-size="16" font-weight="400" text-anchor="start">圆点和横线为主项均值及按池重抽的 95% 区间。每库至少需要 31 池超过 +10，两个库均未通过。</text>
+<text x="27" y="413" fill="#bdd1df" font-size="16" font-weight="400" text-anchor="start">方块只说明预先知道当批查询特征时的表现。它没有读取答案，也不用于推断显著性。</text>
+</g></svg>
