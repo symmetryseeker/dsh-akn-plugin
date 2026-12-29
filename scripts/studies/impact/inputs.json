@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "avila": {
+      "source": [
+        "459/avila",
+        "6a7e552eb45f8766a4207a6407fcff98d25ac5482759f2ca84a871dd9f5ca202"
+      ],
+      "rows": 20867,
+      "boundary": 10430,
+      "cols": 10,
+      "vocabulary": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "W",
+        "X",
+        "Y"
+      ],
+      "features": "0c8eb1376dff4a62cef541b3cb4d03af8b6d71b87c4b7a4083c2353d436465e6",
+      "hashes": {
+        "x": "0c8eb1376dff4a62cef541b3cb4d03af8b6d71b87c4b7a4083c2353d436465e6",
+        "p": "45b2571494842bee29bd4f5d3ddc1f2f7bd6b4105b76a4e09eb674f9c2ef9dd3",
+        "q": "850dbb865c8c6415a6c07891197c223584c5b24c6d808ab6f037fc11271c26b8",
+        "y": "87a1f7c7f22ef44d9d5eeb6c1e34869cb37d1bc157109951c8b4d2f1995eeb9f"
+      },
+      "allocation": "183b32675b96def7f740193483989768b02814abd721e7bf47a74d86d701677c"
+    },
+    "gas": {
+      "source": [
+        "224/gas+sensor+array+drift+dataset",
+        "91e8f466f202e7a093d657673ce47311c3e90416f7df3057966058961c351fe4"
+      ],
+      "rows": 13910,
+      "boundary": 10310,
+      "cols": 128,
+      "vocabulary": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "features": "7b25330d69b6f3bbbc704e6d5e1cf1c0ffc4d99294fa6a78f91656066bcd4b51",
+      "hashes": {
+        "x": "7b25330d69b6f3bbbc704e6d5e1cf1c0ffc4d99294fa6a78f91656066bcd4b51",
+        "p": "c673e337f62212e8bb1394804bc32009391e1ef79d73ba11326c985f97bec368",
+        "q": "020a436e8ae4627bffede3ac9b9ccdb3e3a86455c5480ef7766c948d072b0784",
+        "y": "b7a02dcb6225d6200e462fdf7c8fa79dc589fe78d4ef56d42be22b05c4515790"
+      },
+      "allocation": "cb423d1e7a984ef17aa9c634a41576f18aaf3f4fe3e2fe44cd1a8f05282afd9a"
+    }
+  },
+  "pools": 48,
+  "queries": 64,
+  "truth": "35e00aac6db30414f5923fb04889e924e1d83663d7ef24dbaf2f0096e44b415e"
+}
