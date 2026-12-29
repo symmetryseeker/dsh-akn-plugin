@@ -235,6 +235,12 @@ jobs:
         run: |
           node --test scripts/studies/boxoban/search-check.mjs
           python3 -B scripts/studies/boxoban/audit-calibration.py
+      - name: Audit all held-out Boxoban pairs and recompute the confidence limits
+        run: |
+          node --test scripts/studies/boxoban/checkpoint-check.mjs
+          python3 -B scripts/studies/boxoban/audit-heldout.py
+          python3 -B scripts/studies/boxoban/figure.py
+          git diff --exit-code -- assets/boxoban-59*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

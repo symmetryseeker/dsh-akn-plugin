@@ -1,8 +1,8 @@
-# 第 59 轮 · Boxoban 固定提醒预登记与检索校准
+# 第 59 轮 · Boxoban 固定提醒与按需检索
 
 [计分前设计](../../../docs/study-59-plan.md) · [冻结记录](./registration.json) · [置信序列与假设](../../../docs/paired-route.md)
 
-[验证集校准](../../../docs/calibration-59.md)已冻结强检索规则 `stall-128`。这里的任务接收者为固定规划程序，知识提供者为一个合成几何检查程序。正式测试尚未计分。
+[验证集校准](../../../docs/calibration-59.md)已冻结强检索规则 `stall-128`。这里的任务接收者为固定规划程序，知识提供者为一个合成几何检查程序。[正式结果](../../../docs/boxoban-study-59.md)包含 1,000 道题的四组记录、998 池的核算和两项事后上限诊断。
 
 ## 无网络复核
 
@@ -11,15 +11,17 @@
 ```sh
 pnpm build
 node scripts/studies/boxoban/register.mjs --check
-node --test scripts/studies/boxoban/check.mjs scripts/studies/boxoban/search-check.mjs
+node --test scripts/studies/boxoban/check.mjs scripts/studies/boxoban/search-check.mjs scripts/studies/boxoban/checkpoint-check.mjs
 python -B scripts/studies/boxoban/audit-calibration.py
+python -B scripts/studies/boxoban/audit-heldout.py
+python -B scripts/studies/boxoban/figure.py
 ```
 
 CI 使用冻结的布局分组摘要重建全部任务对和登记摘要，不下载关卡。修改试验文档、调整任务顺序、替换经验或改动一个任务胶囊都会改变承诺。登记文档按 UTF-8 和 LF 计算。后续更正须单独记录，保留首版设计。登记阶段的检索器摘要绑定了候选顺序、校准规则和校准集。[选择摘要](./calibration.json)进一步绑定胜者、实现版本与验证记录。
 
 ## 从官方数据复核布局
 
-取自 Guez 等，2018，[Boxoban levels 固定提交](https://github.com/google-deepmind/boxoban-levels/tree/78011d8c86ad423bfb2e1005012393b4c3c24409)。以下两份文件分别为 [validation](https://raw.githubusercontent.com/google-deepmind/boxoban-levels/78011d8c86ad423bfb2e1005012393b4c3c24409/unfiltered/valid/000.txt) 与 [test](https://raw.githubusercontent.com/google-deepmind/boxoban-levels/78011d8c86ad423bfb2e1005012393b4c3c24409/unfiltered/test/000.txt)。脚本只在本地读取。仓库仅附验证集的逐题记录和求解路径，不附棋盘。复现校准只需下载 validation。两份文件同时存在时可检查跨分片墙体重合。
+取自 Guez 等，2018，[Boxoban levels 固定提交](https://github.com/google-deepmind/boxoban-levels/tree/78011d8c86ad423bfb2e1005012393b4c3c24409)。以下两份文件分别为 [validation](https://raw.githubusercontent.com/google-deepmind/boxoban-levels/78011d8c86ad423bfb2e1005012393b4c3c24409/unfiltered/valid/000.txt) 与 [test](https://raw.githubusercontent.com/google-deepmind/boxoban-levels/78011d8c86ad423bfb2e1005012393b4c3c24409/unfiltered/test/000.txt)。脚本只在本地读取。仓库附验证集和测试集的逐题记录与求解路径，不附棋盘。复现校准只需下载 validation。两份文件同时存在时可检查跨分片墙体重合。
 
 ```powershell
 New-Item -ItemType Directory -Force -Path .work | Out-Null
@@ -47,3 +49,18 @@ node scripts/studies/boxoban/calibrate.mjs --reproduce
 ```
 
 第一条独立检查开局条件和所有成功路径。第二条重新运行六种规则，要求逐行匹配 [CSV](./calibration.csv) 且版本、汇总与选择摘要相符，允许计时变化。临时运行记录保存在 `.work/`，已冻结文件不会被覆盖。CSV 中 `read_at` 留空表示未读，0 表示开局取用，正数为取用前已展开数。`moves` 的小写 urdl 表示上右下左移动，大写表示推动。校准与测试分开保存，正式测试按原方案使用已冻结胜者。
+
+## 重放正式测试
+
+完成构建并准备好两个官方分片后，在仓库根目录执行以下命令。
+
+```sh
+python -B scripts/studies/boxoban/audit-heldout.py --data
+node scripts/studies/boxoban/heldout.mjs --reproduce
+```
+
+[独立核算](./audit-heldout.py)无需 Node 即可从 [4,000 行 CSV](./heldout.csv) 重建四组计数、费用、池顺序、主项区间和上限，检查 X 与 D 的等价性及检查点头摘要的顺序承诺。加上 `--data` 还会从测试棋盘核对开局条件和逐步动作。CI 不下载关卡，无法单独证明路径合法或回执来源。
+
+[正式执行器](./heldout.mjs)核对登记与校准摘要，按冻结顺序运行 L、P、X、D。每个 P 和 X 都使用独立的本地通道，另由[记账程序](./checkpoint.mjs)将真实读取与独立成绩封存到隔离的内存库。全部任务完成后按原名册调用 `assessPairedRoute`。复现必须逐行匹配 CSV 和[结果清单](./heldout.json)，仅运行时环境和耗时字段除外。重跑不提供新样本。
+
+CSV 中 `pool` 为从 0 开始的池序号，`level` 为官方题号，`risk` 指 W > M。`channel` 取 `none`、`lookup`、`offer` 或 `direct`。D 的 `read_at` 表示直接启用时点，未读取 AEN 字节。`cost_units` 需除以 512,000。`decision` 保存 P 和 X 的各自决策摘要，`checkpoint` 在 X 行保存整对的检查点摘要。公开文件只含任务指标、路径和摘要。完整核验对象和回执可在本地重建。

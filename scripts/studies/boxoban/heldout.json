@@ -1,0 +1,138 @@
+{
+  "study": 59,
+  "phase": "held-out",
+  "release": "78011d8c86ad423bfb2e1005012393b4c3c24409",
+  "testSHA256": "272928a4e7c185fdf84daa523b298750b6ff08703cb0c20d3be7eff93acc5256",
+  "calibration": "sha256:254a1de4922a122a38d5a4b877ac21a5d5cc5c4a6d1104cdd3f4a6745f841788",
+  "winner": "stall-128",
+  "source": {
+    "checkpoint.mjs": "5549fb3a69a5e4486a6d4b15d442208e4d219d84dd58ce85cdd85eaaacaf1e7a",
+    "heldout.mjs": "5a2d1c395099e08b1cd1b0b0d03b73823d9e929fa98e0245b4e2cfc4c3f1841c"
+  },
+  "csvSHA256": "c46b87433f1e4c106cb01eff018724d8b90ddc245061cb36d6d71fee084fa988",
+  "denominator": 512000,
+  "stats": {
+    "L": {
+      "solved": 933,
+      "budget": 67,
+      "exhausted": 0,
+      "invalid": 0,
+      "activations": 0,
+      "reads": 0,
+      "lookups": 0,
+      "bytes": 0,
+      "expanded": 87764,
+      "costUnits": 1389640,
+      "correctedVsL": 0,
+      "regressedVsL": 0
+    },
+    "P": {
+      "solved": 982,
+      "budget": 18,
+      "exhausted": 0,
+      "invalid": 0,
+      "activations": 163,
+      "reads": 163,
+      "lookups": 163,
+      "bytes": 165282,
+      "expanded": 66645,
+      "costUnits": 1428818,
+      "correctedVsL": 49,
+      "regressedVsL": 0
+    },
+    "X": {
+      "solved": 984,
+      "budget": 16,
+      "exhausted": 0,
+      "invalid": 0,
+      "activations": 243,
+      "reads": 243,
+      "lookups": 114,
+      "bytes": 246402,
+      "expanded": 58456,
+      "costUnits": 1981808,
+      "correctedVsL": 51,
+      "regressedVsL": 0
+    },
+    "D": {
+      "solved": 984,
+      "budget": 16,
+      "exhausted": 0,
+      "invalid": 0,
+      "activations": 243,
+      "reads": 0,
+      "lookups": 0,
+      "bytes": 0,
+      "expanded": 58456,
+      "costUnits": 1469808,
+      "correctedVsL": 51,
+      "regressedVsL": 0
+    }
+  },
+  "sameDirect": 1000,
+  "changedTiming": 129,
+  "exposedPullFailures": 8,
+  "worst": [
+    {
+      "pool": 343,
+      "levels": [
+        343
+      ],
+      "netUnits": -769812
+    }
+  ],
+  "report": {
+    "registeredDigest": "sha256:36ebdfeaf6c15920507d2c1a871f81d1d8075b5f7ef1a9c9e20d67572cda0849",
+    "evidenceDigest": "sha256:39a62535f6d5ca0881ed57e838e47e31e914afaafb09d2d534ef67371df86544",
+    "asOf": "2026-01-01T00:00:00.000Z",
+    "pools": 998,
+    "complete": true,
+    "stale": false,
+    "counts": {
+      "pairs": 1000,
+      "corrected": 3,
+      "regressed": 1,
+      "missingLabels": 0,
+      "missingCosts": 0,
+      "silent": 871,
+      "delivered": 129,
+      "unknownDelivery": 0,
+      "incompleteLookups": 0,
+      "adverse": 0
+    },
+    "knownCost": {
+      "pull": 2.790660156250009,
+      "push": 3.8707187500000066
+    },
+    "gross": {
+      "lower": 0.0015030060120240479,
+      "upper": 0.0015030060120240479
+    },
+    "incrementalCost": {
+      "lower": 0.0010802190318136133,
+      "upper": 0.0010802190318136133
+    },
+    "observedNet": {
+      "lower": 0.0004227869802104263,
+      "upper": 0.0004227869802104263
+    },
+    "confidence": {
+      "lower": -0.01191089444357929,
+      "upper": 0.010282696356011867
+    },
+    "advice": "hold"
+  },
+  "statisticalGate": false,
+  "independentHostSafety": "unknown",
+  "runtime": {
+    "node": "v24.14.1",
+    "platform": "win32",
+    "elapsedMs": {
+      "L": 890,
+      "P": 4568,
+      "X": 4568,
+      "D": 630,
+      "ledger": 2152
+    }
+  }
+}

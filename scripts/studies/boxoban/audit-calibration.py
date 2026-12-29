@@ -1,12 +1,11 @@
 """Recount the frozen validation run without importing the search implementation."""
-from collections import deque
 from hashlib import sha256
-from itertools import permutations
 from pathlib import Path
 import csv
 import json
 import re
 import sys
+from path_witness import setup, replay
 
 if not __debug__:
     raise RuntimeError("Keep assertions enabled")
@@ -53,46 +52,6 @@ def read_valid():
         assert key == f"; {i}" and len(rows) == 10 and all(len(r) == 10 for r in rows)
         levels[i] = {complex(x, y): c for y, r in enumerate(rows) for x, c in enumerate(r) if c != "#"}
     return levels
-
-
-DIR = {"d": 1j, "r": 1, "u": -1j, "l": -1}
-
-
-def setup(board):
-    boxes = tuple(p for p, c in board.items() if c == "$")
-    goals = tuple(p for p, c in board.items() if c == ".")
-    player, = (p for p, c in board.items() if c == "@")
-    assert len(boxes) == len(goals) == 4
-    # Independent wall distances from boxes, not goals.
-    dist = {}
-    for b in boxes:
-        d = {b: 0}
-        queue = deque([b])
-        while queue:
-            p = queue.popleft()
-            for step in DIR.values():
-                if p + step in board and p + step not in d:
-                    d[p + step] = d[p] + 1
-                    queue.append(p + step)
-        dist[b] = d
-    w = min(sum(dist[b].get(t, float("inf")) for b, t in zip(boxes, perm)) for perm in permutations(goals))
-    m = min(sum(abs((b-t).real) + abs((b-t).imag) for b, t in zip(boxes, perm)) for perm in permutations(goals))
-    return player, set(boxes), set(goals), int(w > m)
-
-
-def replay(board, start, path):
-    player, initial, goals, _ = start
-    boxes = initial.copy()
-    for code in path:
-        assert boxes != goals
-        step = DIR[code.lower()]
-        player += step
-        assert player in board and code.isupper() == (player in boxes)
-        if code.isupper():
-            assert player + step in board and player + step not in boxes
-            boxes.remove(player)
-            boxes.add(player + step)
-    assert boxes == goals
 
 
 with (HERE / "calibration.csv").open(encoding="utf8", newline="") as f:
