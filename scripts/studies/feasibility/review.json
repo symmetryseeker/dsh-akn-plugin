@@ -1,0 +1,289 @@
+{
+  "phase": "historical-audit-and-design-only",
+  "historical": {
+    "registeredDigest": "sha256:36ebdfeaf6c15920507d2c1a871f81d1d8075b5f7ef1a9c9e20d67572cda0849",
+    "inputDigest": "sha256:b03859453ea6e02fd0571f1848c104948ee6e0b2155660aa95407b970d1f4ed0",
+    "counts": {
+      "tasks": 1000,
+      "pools": 998,
+      "pullFailures": 18,
+      "eligibleFailures": 8,
+      "missingLabels": 0,
+      "missingCosts": 0,
+      "unknownExposure": 0,
+      "invariant": 871,
+      "possiblePools": 8
+    },
+    "logThreshold": 3.68887945411,
+    "restricted": {
+      "meanCeiling": 0.00712249498998,
+      "logEvidenceCeiling": -0.525437819899,
+      "meanBlocked": true,
+      "evidenceBlocked": true
+    },
+    "unrestricted": {
+      "meanCeiling": 0.0208295575526,
+      "logEvidenceCeiling": 2.35862581334,
+      "meanBlocked": false,
+      "evidenceBlocked": true
+    }
+  },
+  "scenarios": [
+    {
+      "inputs": {
+        "correction": 1,
+        "regression": 1.5,
+        "armCostCap": 0.015,
+        "minimumNet": 0.01,
+        "familySize": 1,
+        "familyAlpha": 0.05,
+        "pools": 499,
+        "savingCeiling": -0.001
+      },
+      "designDigest": "sha256:9ba8a8e05358237828db3459dd40b4dec1d66459925ce3011b0f9e5ccfb44c54",
+      "minimumPools": 20,
+      "logThreshold": 3.68887945411,
+      "allPossibleLogEvidence": 195.988226596
+    },
+    {
+      "inputs": {
+        "correction": 1,
+        "regression": 1.5,
+        "armCostCap": 0.015,
+        "minimumNet": 0.01,
+        "familySize": 1,
+        "familyAlpha": 0.05,
+        "pools": 499,
+        "savingCeiling": 0
+      },
+      "designDigest": "sha256:513239e60cf34d9c55f10034a9bf6c26d0c04c5148cdc8d7af52698e229c3b6d",
+      "minimumPools": 20,
+      "logThreshold": 3.68887945411,
+      "allPossibleLogEvidence": 196.153303512
+    },
+    {
+      "inputs": {
+        "correction": 1,
+        "regression": 1.5,
+        "armCostCap": 0.015,
+        "minimumNet": 0.01,
+        "familySize": 1,
+        "familyAlpha": 0.05,
+        "pools": 499,
+        "savingCeiling": 0.005
+      },
+      "designDigest": "sha256:3ea20c6f12895bc86ba29e2f01bb3090abcfdf4a006f8c82a77d1cec672c14ba",
+      "minimumPools": 17,
+      "logThreshold": 3.68887945411,
+      "allPossibleLogEvidence": 196.977869935
+    },
+    {
+      "inputs": {
+        "correction": 1,
+        "regression": 1.5,
+        "armCostCap": 0.015,
+        "minimumNet": 0.01,
+        "familySize": 1,
+        "familyAlpha": 0.05,
+        "pools": 499,
+        "savingCeiling": 0.015
+      },
+      "designDigest": "sha256:a6f4b4018dba6ad1680ad7508374f5d28b818b3626e8053d4a280606f99ff035",
+      "minimumPools": 11,
+      "logThreshold": 3.68887945411,
+      "allPossibleLogEvidence": 198.62292637
+    },
+    {
+      "inputs": {
+        "correction": 1,
+        "regression": 1.5,
+        "armCostCap": 0.015,
+        "minimumNet": 0.01,
+        "familySize": 1,
+        "familyAlpha": 0.05,
+        "pools": 998,
+        "savingCeiling": -0.001
+      },
+      "designDigest": "sha256:2225904dbd4ed93c97c5793e31f210130601805aabb73291098a0134c561bdbb",
+      "minimumPools": 27,
+      "logThreshold": 3.68887945411,
+      "allPossibleLogEvidence": 393.76821266
+    },
+    {
+      "inputs": {
+        "correction": 1,
+        "regression": 1.5,
+        "armCostCap": 0.015,
+        "minimumNet": 0.01,
+        "familySize": 1,
+        "familyAlpha": 0.05,
+        "pools": 998,
+        "savingCeiling": 0
+      },
+      "designDigest": "sha256:6c2615c73557b46660736c6e60861188e49698b69c166348bc6ce194a396e83d",
+      "minimumPools": 26,
+      "logThreshold": 3.68887945411,
+      "allPossibleLogEvidence": 394.098366493
+    },
+    {
+      "inputs": {
+        "correction": 1,
+        "regression": 1.5,
+        "armCostCap": 0.015,
+        "minimumNet": 0.01,
+        "familySize": 1,
+        "familyAlpha": 0.05,
+        "pools": 998,
+        "savingCeiling": 0.005
+      },
+      "designDigest": "sha256:2d4a3b580383710d5c6b081f4aa8a1361039524891d497d0316465cc4c7ef822",
+      "minimumPools": 20,
+      "logThreshold": 3.68887945411,
+      "allPossibleLogEvidence": 395.747499338
+    },
+    {
+      "inputs": {
+        "correction": 1,
+        "regression": 1.5,
+        "armCostCap": 0.015,
+        "minimumNet": 0.01,
+        "familySize": 1,
+        "familyAlpha": 0.05,
+        "pools": 998,
+        "savingCeiling": 0.015
+      },
+      "designDigest": "sha256:2ef6017083e01c233b55da2c8cb94d4c533741af691cd71e261655df1b45f197",
+      "minimumPools": 8,
+      "logThreshold": 3.68887945411,
+      "allPossibleLogEvidence": 399.037612208
+    },
+    {
+      "inputs": {
+        "correction": 1,
+        "regression": 1.5,
+        "armCostCap": 0.015,
+        "minimumNet": 0.01,
+        "familySize": 1,
+        "familyAlpha": 0.05,
+        "pools": 2000,
+        "savingCeiling": -0.001
+      },
+      "designDigest": "sha256:ce191591b1eb98d95293fb750abf978f877f7924a1d1a46f3e0c69a3d061df12",
+      "minimumPools": 40,
+      "logThreshold": 3.68887945411,
+      "allPossibleLogEvidence": 790.9135955
+    },
+    {
+      "inputs": {
+        "correction": 1,
+        "regression": 1.5,
+        "armCostCap": 0.015,
+        "minimumNet": 0.01,
+        "familySize": 1,
+        "familyAlpha": 0.05,
+        "pools": 2000,
+        "savingCeiling": 0
+      },
+      "designDigest": "sha256:f10a8963876319fdbfb70e638eb09b8fd043be1f3bae889bb720003ffde296f5",
+      "minimumPools": 38,
+      "logThreshold": 3.68887945411,
+      "allPossibleLogEvidence": 791.575226426
+    },
+    {
+      "inputs": {
+        "correction": 1,
+        "regression": 1.5,
+        "armCostCap": 0.015,
+        "minimumNet": 0.01,
+        "familySize": 1,
+        "familyAlpha": 0.05,
+        "pools": 2000,
+        "savingCeiling": 0.005
+      },
+      "designDigest": "sha256:73cad3c8bd74ef77b2209f35fc89131db18749f6ba6cb73cb8381763f02b464b",
+      "minimumPools": 26,
+      "logThreshold": 3.68887945411,
+      "allPossibleLogEvidence": 794.880101869
+    },
+    {
+      "inputs": {
+        "correction": 1,
+        "regression": 1.5,
+        "armCostCap": 0.015,
+        "minimumNet": 0.01,
+        "familySize": 1,
+        "familyAlpha": 0.05,
+        "pools": 2000,
+        "savingCeiling": 0.015
+      },
+      "designDigest": "sha256:3c88a897c82aa1a0e6effba643f660fb11c9b4b30ae8b9e688d0237ce21a9946",
+      "minimumPools": 1,
+      "logThreshold": 3.68887945411,
+      "allPossibleLogEvidence": 801.473514433
+    },
+    {
+      "inputs": {
+        "correction": 1,
+        "regression": 1.5,
+        "armCostCap": 0.015,
+        "minimumNet": 0.01,
+        "familySize": 1,
+        "familyAlpha": 0.05,
+        "pools": 4000,
+        "savingCeiling": -0.001
+      },
+      "designDigest": "sha256:c38ebcadc38f2d0cb4515e1877237abe98c61d7ac28499e974f47835be59379f",
+      "minimumPools": 67,
+      "logThreshold": 3.68887945411,
+      "allPossibleLogEvidence": 1583.61895047
+    },
+    {
+      "inputs": {
+        "correction": 1,
+        "regression": 1.5,
+        "armCostCap": 0.015,
+        "minimumNet": 0.01,
+        "familySize": 1,
+        "familyAlpha": 0.05,
+        "pools": 4000,
+        "savingCeiling": 0
+      },
+      "designDigest": "sha256:41ec50f8e74d5d113d32ae001a40d21ab273adb5dba3569ac8b44976f426c497",
+      "minimumPools": 62,
+      "logThreshold": 3.68887945411,
+      "allPossibleLogEvidence": 1584.94221232
+    },
+    {
+      "inputs": {
+        "correction": 1,
+        "regression": 1.5,
+        "armCostCap": 0.015,
+        "minimumNet": 0.01,
+        "familySize": 1,
+        "familyAlpha": 0.05,
+        "pools": 4000,
+        "savingCeiling": 0.005
+      },
+      "designDigest": "sha256:f31229d97e0ef34b0dc2279512001d50b4a37cca01eba2badaeb34d284468eac",
+      "minimumPools": 38,
+      "logThreshold": 3.68887945411,
+      "allPossibleLogEvidence": 1591.55196321
+    },
+    {
+      "inputs": {
+        "correction": 1,
+        "regression": 1.5,
+        "armCostCap": 0.015,
+        "minimumNet": 0.01,
+        "familySize": 1,
+        "familyAlpha": 0.05,
+        "pools": 4000,
+        "savingCeiling": 0.015
+      },
+      "designDigest": "sha256:459eb65d0d45299be29b92b701b77ad92707eab5fd55de0580fd38798c5ef827",
+      "minimumPools": 0,
+      "logThreshold": 3.68887945411,
+      "allPossibleLogEvidence": 1604.73878834
+    }
+  ]
+}

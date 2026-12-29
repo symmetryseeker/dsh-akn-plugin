@@ -26,6 +26,7 @@ export { prepareDirectoryEvidence, type EvidenceAccess, type EvidenceRequest } f
 export * from './subscription.js'
 export * from './subscription-review.js'
 export * from './paired-route.js'
+export * from './paired-feasibility.js'
 export { auditRecommendationWindow, boundMarginalTransfer, recommendationDecisionDigest, type RecommendationWindow } from './attribution.js'
 export { auditRecommendationLifecycle, bindRecommendationPlan, type RecommendationEvent } from './lifecycle.js'
 export { bindLookupPlan, type LookupRequest } from './lookup.js'

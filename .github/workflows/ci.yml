@@ -241,6 +241,10 @@ jobs:
           python3 -B scripts/studies/boxoban/audit-heldout.py
           python3 -B scripts/studies/boxoban/figure.py
           git diff --exit-code -- assets/boxoban-59*.svg
+      - name: Check paired design ceilings and exact planning probabilities
+        run: |
+          node scripts/studies/feasibility/review.mjs --check
+          python3 -B scripts/studies/feasibility/check.py
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

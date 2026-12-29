@@ -3,6 +3,7 @@ import { canonicalJson, sha256 } from '@aen/protocol'
 import type { LocalEvidenceStore } from '@aen/local-store'
 import { subscriptionInput, type RecommendationWindow } from './attribution.js'
 import { auditStoredRecommendation, type JournalAccess } from './journal.js'
+import { logPairedEvidence } from './paired-betting.js'
 
 const digest = z.string().regex(/^sha256:[0-9a-f]{64}$/)
 const id = z.uuid().refine(s => s === s.toLowerCase())
@@ -71,17 +72,10 @@ export function pairedRouteDigest(input: PairedRoutePlan) {
 // Invert a fixed mixture of nonnegative betting processes. Each observation
 // is one equally weighted pool, normalized to [0,1]. No fitted bet sizes.
 function lowerEndpoint(xs: number[], threshold: number) {
-  const fractions = [1 / 32, 1 / 16, 1 / 8, 1 / 4, 1 / 2, 3 / 4]
   let lo = 0, hi = 1
   for (let i = 0; i < 52; i++) {
     const m = (lo + hi) / 2
-    const logs = fractions.map(f => {
-      let total = 0
-      for (const x of xs) total += Math.log1p(f * (x / m - 1))
-      return total
-    })
-    const top = Math.max(...logs)
-    const mixture = top + Math.log(logs.reduce((s, x) => s + Math.exp(x - top), 0) / logs.length)
+    const mixture = logPairedEvidence(xs, m)
     if (mixture > threshold + 1e-12 * xs.length) lo = m
     else hi = m
   }
