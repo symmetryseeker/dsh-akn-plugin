@@ -169,6 +169,13 @@ jobs:
           node scripts/studies/apparel/verify.mjs
           python3 -B scripts/studies/apparel/figure.py
           git diff --exit-code -- scripts/studies/apparel assets/apparel-51*.svg
+      - name: Check Covertype packet exposure, hindsight oracle and paired contrasts
+        run: |
+          python3 -B scripts/studies/forests/test_balance.py
+          python3 -B scripts/studies/forests/grade.py
+          node scripts/studies/forests/verify.mjs
+          python3 -B scripts/studies/forests/figure.py
+          git diff --exit-code -- scripts/studies/forests assets/forests-52*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
