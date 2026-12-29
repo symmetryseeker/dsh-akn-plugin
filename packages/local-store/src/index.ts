@@ -14,7 +14,7 @@ import {
 
 import { ftsText, localQuery } from './query.js'
 import { checkpoint, type RecommendationCheckpoint, type RecommendationRecord } from './recommendation-log.js'
-export type { RecommendationRecord } from './recommendation-log.js'
+export { lookupRequestSchema, type RecommendationRecord } from './recommendation-log.js'
 import { addLearningSource, initLearningSources, localLearningSources, localLearningSupport,
   type LocalLearningSource } from './learning.js'
 export type { LocalLearningSource } from './learning.js'

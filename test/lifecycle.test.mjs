@@ -11,7 +11,7 @@ import { createHash } from 'node:crypto'
 import canonicalize from 'canonicalize'
 import {
   auditRecommendationLifecycle, auditRecommendationWindow, auditStoredRecommendation, bindRecommendationPlan, createContextPlan,
-  createFeedbackEvent, createTaskCapsule, injectContextPlan, recommendationDecisionDigest, withMeasurement,
+  bindLookupPlan, createFeedbackEvent, createTaskCapsule, injectContextPlan, recommendationDecisionDigest, withMeasurement,
 } from '../dist/client.js'
 
 const dir = mkdtempSync(join(tmpdir(), 'aen-journal-'))
@@ -306,4 +306,119 @@ test('the journal contains pointers, not AEXP bodies, and rejects silent history
   assert.doesNotMatch(data.batch_json, /feedbackId|planId|injectionId|reasonCodes|claimId|opportunityId/)
   db.prepare("UPDATE local_recommendation_log_v1 SET batch_json = '[]' WHERE stamp = ?").run(Date.parse(at(9)))
   assert.throws(() => run({ asOf: at(11) }), /unavailable/)
+})
+
+const lookup = (i, sequence, trigger = 'agent') => event(i, 'lookup_request', 2, {
+  requestId: 'e8b20bcb-a1c0-4ea5-8328-00000000000' + sequence, trigger,
+})
+const stop = (start, outcome, cost) => ({
+  decisionDigest: start.decisionDigest, requestId: start.requestId, kind: 'lookup_stop', receivedAt: at(3), outcome, cost,
+})
+const close = (i, requests) => event(i, 'lookup_close', 5, { requests })
+async function readLookup(j, i, start, cost, sections = ['card', 'cases'], source = original()) {
+  const plan = bindLookupPlan(design, rows[i], start, source)
+  const { observation } = await inject(i, sections, plan)
+  j.store.putBatch({ objects: [{ object: plan }, { object: observation }] })
+  j.access.readable.add(plan.digest)
+  j.access.readable.add(observation.digest)
+  return event(i, 'lookup_read', 3, {
+    requestId: start.requestId, planDigest: plan.digest, observationDigest: observation.digest, cost,
+  })
+}
+
+test('both arms can retrieve, including after an abstention, without a second debit or a change to the grades', async t => {
+  const j = await journal(t, 'lookup')
+  const pull = lookup(0, 0), linked = lookup(1, 1, 'recommendation'), retry = lookup(1, 2, 'unknown')
+  const silent = lookup(7, 3)
+  const controlRead = await readLookup(j, 0, pull, 0.25)
+  const linkedRead = await readLookup(j, 1, linked, 0.125, [])
+  const grades = rows.map((_, i) => event(i, 'grade', 6, { passed: i === 1, cost: 1 }))
+  const append = [
+    pull, controlRead, ...j.append.slice(0, 2), linked, retry, j.append[2], linkedRead,
+    stop(retry, 'miss', 0.125), j.append[3], silent, stop(silent, 'failed', 0.625),
+    ...rows.map((_, i) => close(i, [1, 2, 0, 0, 0, 0, 0, 1][i])), ...grades,
+  ]
+  const saved = j.run({ append })
+  const { arms, incrementalLookupCost } = saved.result.lookups
+  assert.equal(arms.pull.injected, 1)
+  assert.equal(arms.push.read, 1)
+  assert.equal(arms.push.injected, 0)
+  assert.equal(arms.push.explicitZero, 5)
+  assert.equal(arms.push.tasksWithRequests, 2)
+  assert.equal(arms.push.failed, 1)
+  assert.equal(arms.push.miss, 1)
+  assert.deepEqual(arms.push.triggers.recommendation, {
+    requests: 1, pending: 0, read: 1, injected: 0, knownCost: 0.125, missingCost: 0,
+  })
+  assert.equal(arms.pull.triggers.agent.injected, 1)
+  assert.equal(arms.push.triggers.agent.knownCost, 0.625)
+  assert.equal(arms.push.triggers.unknown.knownCost, 0.125)
+  assert.equal(incrementalLookupCost, -0.125)
+  assert.equal(saved.result.counts.injected, 1)
+  assert.equal(saved.result.evaluation.incrementalCost, 0)
+  const receipts = grades.map(({ kind, ...r }) => r)
+  assert.deepEqual(saved.result.evaluation, auditRecommendationWindow({ ...window, receipts }))
+  assert.deepEqual(j.run(), saved)
+})
+
+test('an open log, a pending request and an unpriced stop are distinct from explicit zero retrieval', async t => {
+  const j = await journal(t, 'coverage')
+  const first = lookup(0, 0)
+  const initial = j.run({ asOf: at(2), append: [first] })
+  assert.equal(initial.result.lookups.arms.pull.pending, 1)
+  assert.equal(initial.result.lookups.arms.pull.triggers.agent.pending, 1)
+  assert.equal(initial.result.lookups.arms.push.explicitZero, 0)
+  assert.equal(initial.result.lookups.arms.push.meanCost, null)
+  assert.throws(() => j.run({ append: [close(0, 1)] }), /Incomplete/)
+  const append = [stop(first, 'skipped', null), ...rows.map((_, i) => close(i, i ? 0 : 1))]
+  const { result } = j.run({ append })
+  assert.equal(result.lookups.arms.pull.missingCost, 1)
+  assert.equal(result.lookups.arms.pull.triggers.agent.missingCost, 1)
+  assert.equal(result.lookups.arms.pull.pending, 0)
+  assert.equal(result.lookups.arms.pull.skipped, 1)
+  assert.equal(result.lookups.arms.push.meanCost, 0)
+  assert.equal(result.lookups.incrementalLookupCost, null)
+  assert.deepEqual(j.run({ asOf: at(2) }), initial)
+})
+
+test('request links, timing, unique outcomes, closure counts and itemized costs are enforced atomically', async t => {
+  const j = await journal(t, 'lookup-errors')
+  const a = lookup(0, 1), b = lookup(1, 2)
+  const stopA = stop(a, 'miss', 0.2)
+  const linked = lookup(1, 3, 'recommendation')
+  for (const append of [
+    [lookup(0, 1, 'recommendation')], [j.append[0], linked], [a, lookup(1, 1)],
+    [a, { ...stopA, decisionDigest: key(1) }], [a, stopA, stop(a, 'failed', 0.2)],
+    [a, { ...stopA, receivedAt: at(1) }], [close(0, 1)], [a, stopA, close(0, 0)],
+    [close(0, 0), { ...a, receivedAt: at(6) }], [a, { ...stopA, cost: -1 }],
+    [a, stopA, event(0, 'grade', 6, { passed: true, cost: 0.1 })], [{ ...b, rawQuery: 'private' }],
+  ]) assert.throws(() => j.run({ append }))
+  assert.throws(() => j.run(), /unavailable/)
+  assert.throws(() => bindLookupPlan(design, rows[0], b, original()))
+  assert.throws(() => bindLookupPlan(design, rows[0], lookup(0, 3, 'recommendation'), original()))
+})
+
+test('a pull cannot borrow another call or push receipt, and the new revision must still be readable on replay', async t => {
+  const j = await journal(t, 'lookup-permissions')
+  const a = lookup(1, 1), b = lookup(1, 2)
+  const extra = { ...card, digest: hash('new lookup revision'), revision: 2 }
+  const alternative = createContextPlan(capsule, [extra], { estimatedMaxTokens: 1024, policyDigest: design.policyDigest })
+  const read = await readLookup(j, 1, a, 0.1, ['card', 'cases'], alternative)
+  assert.throws(() => j.run({ append: [a, read] }), /unavailable/)
+  j.access.readable.add(extra.digest)
+  assert.throws(() => j.run({ append: [b, { ...read, requestId: b.requestId }] }), /another request/)
+  assert.throws(() => j.run({ append: [a, { ...read, observationDigest: j.append[2].objectDigest }] }), /Injection/)
+  const observation = j.store.getByDigest(read.observationDigest)
+  const stolen = redigest(observation, { injectionId: j.store.getByDigest(j.append[2].objectDigest).injectionId })
+  j.store.putBatch({ objects: [{ object: stolen }] })
+  j.access.readable.add(stolen.digest)
+  assert.throws(() => j.run({ append: [...j.append, a, { ...read, observationDigest: stolen.digest }] }), /Reused/)
+  const saved = j.run({ append: [a, read] })
+  assert.equal(saved.result.lookups.arms.push.injected, 1)
+  assert.equal(saved.result.counts.injected, 0)
+  for (const digest of [read.planDigest, read.observationDigest, extra.digest]) {
+    j.access.readable.delete(digest)
+    assert.throws(() => j.run(), /unavailable/)
+    j.access.readable.add(digest)
+  }
 })

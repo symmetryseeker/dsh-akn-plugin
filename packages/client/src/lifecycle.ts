@@ -39,21 +39,32 @@ export function bindRecommendationPlan(
   design: RecommendationWindow['design'], assignment: Assignment, plan: ExperienceContextPlan,
 ) {
   const key = recommendationDecisionDigest(design, assignment)
-  if (!assignment.selected || !runId.safeParse(assignment.opportunityId).success ||
-      plan.objectType !== 'experience_context_plan' || !validateProtocolObject(plan).ok ||
-      plan.taskCapsuleDigest !== assignment.capsuleDigest || plan.policyDigest !== design.policyDigest ||
-      plan.selections.length !== 1 || plan.selections[0]!.experienceRef.digest !== assignment.selected.revisionDigest)
+  if (!assignment.selected || !runId.safeParse(assignment.opportunityId).success)
     throw new Error('Plan does not match a measured recommendation')
+  const bound = bindSinglePlan(design, assignment, plan, 'recommendation', key)
+  if (bound.selections[0]!.experienceRef.digest !== assignment.selected.revisionDigest)
+    throw new Error('Plan does not match a measured recommendation')
+  return bound
+}
+
+/** Internal shared checks for both paths. Distinct namespaces keep their host receipts disjoint. */
+export function bindSinglePlan(
+  design: RecommendationWindow['design'], assignment: Assignment, plan: ExperienceContextPlan,
+  channel: 'recommendation' | 'lookup', key: string,
+) {
+  if (plan.objectType !== 'experience_context_plan' || !validateProtocolObject(plan).ok ||
+      plan.taskCapsuleDigest !== assignment.capsuleDigest || plan.policyDigest !== design.policyDigest ||
+      plan.selections.length !== 1) throw new Error('Invalid single-revision plan for this task')
   const selection = plan.selections[0]!
   if (selection.requiredNegativeCase && !selection.sections.includes('cases'))
     throw new Error('Required counterexample missing from plan')
   const { digest, planId, ...body } = structuredClone(plan)
   return finalizeProtocolObject<ExperienceContextPlan>({
-    ...body, planId: 'urn:aen:recommendation-plan:' + sha256(canonicalJson([key, body])).slice(7),
+    ...body, planId: 'urn:aen:' + channel + '-plan:' + sha256(canonicalJson([key, body])).slice(7),
   })
 }
 
-function checkObservation(plan: ExperienceContextPlan, o: ContextInjectionObservation) {
+export function checkObservation(plan: ExperienceContextPlan, o: ContextInjectionObservation) {
   const selection = plan.selections[0]!
   if (o.objectType !== 'context_injection_observation' || !validateProtocolObject(o).ok ||
       o.planId !== plan.planId || canonicalJson(o.experienceRef) !== canonicalJson(selection.experienceRef) ||

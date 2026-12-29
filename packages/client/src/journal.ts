@@ -4,6 +4,7 @@ import { canonicalJson, sha256, type Digest, type ContextInjectionObservation,
 import type { LocalEvidenceStore, RecommendationRecord } from '@aen/local-store'
 import type { RecommendationWindow } from './attribution.js'
 import { auditRecommendationLifecycle, type RecommendationEvent } from './lifecycle.js'
+import { auditLookups } from './lookup.js'
 
 export type { RecommendationRecord } from '@aen/local-store'
 
@@ -43,7 +44,16 @@ export function auditStoredRecommendation(
   return store.recommendationCheckpoint({
     stream, roster, asOf, ...(append === undefined ? {} : { append }),
   }, (entries, deleted) => {
-    for (const digest of required) if (deleted(digest as Digest)) unavailable()
+    function requireReadable(digest: string) {
+      if (!access.readable.has(digest) || deleted(digest as Digest)) unavailable()
+    }
+    function resolve(digest: string) {
+      requireReadable(digest)
+      const object = store.getByDigest(digest as Digest)
+      if (!object || object.digest !== digest) unavailable()
+      return object
+    }
+    for (const digest of required) requireReadable(digest)
     const events: RecommendationEvent[] = []
     const receipts: RecommendationWindow['receipts'] = []
     for (const row of entries) {
@@ -53,12 +63,8 @@ export function auditStoredRecommendation(
         receipts.push({ ...base, passed: row.passed, cost: row.cost })
       } else if (kind === 'opened' || kind === 'undelivered') {
         events.push({ ...base, kind })
-      } else {
-        if (!('objectDigest' in row)) unavailable()
-        const digest = row.objectDigest as Digest
-        if (!access.readable.has(digest) || deleted(digest)) unavailable()
-        const object = store.getByDigest(digest)
-        if (!object || object.digest !== digest) unavailable()
+      } else if ('objectDigest' in row) {
+        const object = resolve(row.objectDigest)
         // The lifecycle audit checks the AEXP schema, digest and all joins.
         switch (kind) {
           case 'delivered':
@@ -73,6 +79,10 @@ export function auditStoredRecommendation(
         }
       }
     }
-    return auditRecommendationLifecycle({ design, assignments, receipts, asOf }, events)
+    const window = { design, assignments, receipts, asOf }
+    const result = auditRecommendationLifecycle(window, events)
+    const injected = new Set(events.flatMap(e => e.kind === 'injection' ? [e.observation.injectionId] : []))
+    const lookups = auditLookups(window, entries, resolve, requireReadable, injected)
+    return { ...result, lookups }
   })
 }

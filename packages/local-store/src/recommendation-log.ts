@@ -6,12 +6,27 @@ const digest = z.string().regex(/^sha256:[0-9a-f]{64}$/)
 const timestamp = z.iso.datetime({ offset: true })
   .refine(t => !/\.\d{4}/.test(t) && Number.isFinite(Date.parse(t)))
 const envelope = { decisionDigest: digest, receivedAt: timestamp }
+const requestId = z.uuid().refine(id => id === id.toLowerCase())
+const lookup = { ...envelope, requestId }
+const cost = z.number().nonnegative().nullable()
+export const lookupRequestSchema = z.strictObject({
+  ...lookup, kind: z.literal('lookup_request'), trigger: z.enum(['agent', 'recommendation', 'unknown']),
+})
 const entry = z.discriminatedUnion('kind', [
-  z.strictObject({ ...envelope, kind: z.enum(['opened', 'undelivered']) }),
+  lookupRequestSchema,
+  z.strictObject({
+    ...lookup, kind: z.literal('lookup_stop'), outcome: z.enum(['miss', 'failed', 'skipped']), cost,
+  }),
+  z.strictObject({
+    ...lookup, kind: z.literal('lookup_read'), planDigest: digest, observationDigest: digest, cost,
+  }),
+  z.strictObject({ ...envelope, kind: z.literal('lookup_close'), requests: z.int().nonnegative() }),
+  z.strictObject({ ...envelope, kind: z.literal('opened') }),
+  z.strictObject({ ...envelope, kind: z.literal('undelivered') }),
   z.strictObject({ ...envelope, kind: z.enum(['delivered', 'injection', 'feedback']), objectDigest: digest }),
   z.strictObject({
     ...envelope, kind: z.literal('grade'),
-    passed: z.boolean().nullable(), cost: z.number().nonnegative().nullable(),
+    passed: z.boolean().nullable(), cost,
   }),
 ])
 const batch = z.array(entry)
