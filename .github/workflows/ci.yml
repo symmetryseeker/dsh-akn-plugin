@@ -229,6 +229,8 @@ jobs:
           node scripts/studies/matched/verify.mjs
           python3 -B scripts/studies/matched/report58.py
           git diff --exit-code -- scripts/studies/matched assets/matched-58*.svg
+      - name: Verify the Boxoban preregistration, power calculation and isolated evidence channels
+        run: node --test scripts/studies/boxoban/check.mjs
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

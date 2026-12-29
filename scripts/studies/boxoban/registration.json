@@ -1,0 +1,223 @@
+{
+  "study": 59,
+  "phase": "pre-score",
+  "release": "78011d8c86ad423bfb2e1005012393b4c3c24409",
+  "files": {
+    "valid": "52cd811af721d69eef71a4e3cfc40cd4f635269a8e26d42ec017aa43af02b8a9",
+    "test": "272928a4e7c185fdf84daa523b298750b6ff08703cb0c20d3be7eff93acc5256"
+  },
+  "index": {
+    "validCount": 1000,
+    "excluded": [
+      110,
+      340,
+      758
+    ],
+    "calibrationPools": 997,
+    "testCount": 1000,
+    "testPools": 998,
+    "duplicates": [
+      [
+        211,
+        441
+      ],
+      [
+        446,
+        866
+      ]
+    ]
+  },
+  "policyDigest": "sha256:ca480562582ae08842a28f23290ec39b1286aa1999c5c0ffd141db101b30f9d5",
+  "pullOrder": [
+    "never",
+    "immediate",
+    "wall",
+    "stall-8",
+    "stall-32",
+    "stall-128"
+  ],
+  "revisionDigest": "sha256:1437dd1824922107b03b50dfacdba93319c67eceeff56ef778cca40f7719b8b2",
+  "supportCheck": {
+    "count": 84,
+    "digest": "sha256:8e1d204b5a859fbe25d742eb24a1957ff6fcf2a55102d9c13602220629b98623"
+  },
+  "pairedRouteDigest": "sha256:36ebdfeaf6c15920507d2c1a871f81d1d8075b5f7ef1a9c9e20d67572cda0849",
+  "design": {
+    "correction": 1,
+    "regression": 1.5,
+    "armCostCap": 0.015,
+    "minimumNet": 0.01,
+    "familySize": 1,
+    "familyAlpha": 0.05
+  },
+  "planningOnly": [
+    {
+      "pools": 998,
+      "extra": 0.001,
+      "regressionRate": 0.01,
+      "rates": [
+        {
+          "net": 0.01,
+          "probability": 0.000951
+        },
+        {
+          "net": 0.02,
+          "probability": 0.030389
+        },
+        {
+          "net": 0.03,
+          "probability": 0.207988
+        },
+        {
+          "net": 0.04,
+          "probability": 0.555727
+        },
+        {
+          "net": 0.05,
+          "probability": 0.847092
+        }
+      ],
+      "first80PerThousand": 48
+    },
+    {
+      "pools": 998,
+      "extra": 0.001,
+      "regressionRate": 0.03,
+      "rates": [
+        {
+          "net": 0.01,
+          "probability": 0.000648
+        },
+        {
+          "net": 0.02,
+          "probability": 0.008261
+        },
+        {
+          "net": 0.03,
+          "probability": 0.050705
+        },
+        {
+          "net": 0.04,
+          "probability": 0.178319
+        },
+        {
+          "net": 0.05,
+          "probability": 0.406066
+        }
+      ],
+      "first80PerThousand": 67
+    },
+    {
+      "pools": 998,
+      "extra": 0.001,
+      "regressionRate": 0.05,
+      "rates": [
+        {
+          "net": 0.01,
+          "probability": 0.000493
+        },
+        {
+          "net": 0.02,
+          "probability": 0.004215
+        },
+        {
+          "net": 0.03,
+          "probability": 0.02312
+        },
+        {
+          "net": 0.04,
+          "probability": 0.085716
+        },
+        {
+          "net": 0.05,
+          "probability": 0.22264
+        }
+      ],
+      "first80PerThousand": 79
+    },
+    {
+      "pools": 499,
+      "extra": 0.001,
+      "regressionRate": 0.01,
+      "rates": [
+        {
+          "net": 0.01,
+          "probability": 0.000611
+        },
+        {
+          "net": 0.02,
+          "probability": 0.011855
+        },
+        {
+          "net": 0.03,
+          "probability": 0.067175
+        },
+        {
+          "net": 0.04,
+          "probability": 0.2043
+        },
+        {
+          "net": 0.05,
+          "probability": 0.420251
+        }
+      ],
+      "first80PerThousand": 69
+    },
+    {
+      "pools": 499,
+      "extra": 0.001,
+      "regressionRate": 0.03,
+      "rates": [
+        {
+          "net": 0.01,
+          "probability": 0.000874
+        },
+        {
+          "net": 0.02,
+          "probability": 0.005085
+        },
+        {
+          "net": 0.03,
+          "probability": 0.020446
+        },
+        {
+          "net": 0.04,
+          "probability": 0.061242
+        },
+        {
+          "net": 0.05,
+          "probability": 0.143028
+        }
+      ],
+      "first80PerThousand": 95
+    },
+    {
+      "pools": 499,
+      "extra": 0.001,
+      "regressionRate": 0.05,
+      "rates": [
+        {
+          "net": 0.01,
+          "probability": 0.000707
+        },
+        {
+          "net": 0.02,
+          "probability": 0.003181
+        },
+        {
+          "net": 0.03,
+          "probability": 0.011065
+        },
+        {
+          "net": 0.04,
+          "probability": 0.030955
+        },
+        {
+          "net": 0.05,
+          "probability": 0.071856
+        }
+      ],
+      "first80PerThousand": 114
+    }
+  ]
+}
