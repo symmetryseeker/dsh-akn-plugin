@@ -1,11 +1,28 @@
-import { test } from 'node:test'
+import { after, test } from 'node:test'
+import { execFileSync } from 'node:child_process'
+import { mkdtempSync, rmSync } from 'node:fs'
+import { createRequire } from 'node:module'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { DatabaseSync } from 'node:sqlite'
+import { build } from 'esbuild'
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
 import canonicalize from 'canonicalize'
 import {
-  auditRecommendationLifecycle, auditRecommendationWindow, bindRecommendationPlan, createContextPlan,
+  auditRecommendationLifecycle, auditRecommendationWindow, auditStoredRecommendation, bindRecommendationPlan, createContextPlan,
   createFeedbackEvent, createTaskCapsule, injectContextPlan, recommendationDecisionDigest, withMeasurement,
 } from '../dist/client.js'
+
+const dir = mkdtempSync(join(tmpdir(), 'aen-journal-'))
+after(() => rmSync(dir, { recursive: true, force: true, maxRetries: 4 }))
+const bundle = join(dir, 'fixture.cjs')
+await build({
+  define: { 'import.meta.url': JSON.stringify(import.meta.url) },
+  stdin: { contents: "export { LocalEvidenceStore, saveFeedback } from '@aen/local-store'", resolveDir: process.cwd() },
+  tsconfig: 'tsconfig.json', platform: 'node', target: 'node22', format: 'cjs', bundle: true, outfile: bundle,
+})
+const { LocalEvidenceStore, saveFeedback } = createRequire(import.meta.url)(bundle)
 
 const hash = x => 'sha256:' + createHash('sha256').update(x).digest('hex')
 const at = second => new Date(Date.UTC(2026, 7, 20, 0, 0, second)).toISOString()
@@ -170,4 +187,123 @@ test('orphan, duplicate, reordered and terminal events do not advance a trace', 
     [delivered(1), opened(1), injected, injected], [delivered(1), { ...opened(1), receivedAt: at(0) }],
     [delivered(1), { ...rejected, receivedAt: at(2) }], [delivered(1), { ...opened(1), rawTask: 'unwanted' }],
   ]) assert.throws(() => audit(log))
+})
+
+const request = { windowId: '42e58a88-fb85-4c26-af2d-0360e887ce99', design, assignments: rows, asOf: at(9) }
+
+async function journal(t, name) {
+  const file = join(dir, name + '.sqlite')
+  const store = new LocalEvidenceStore(file)
+  t.after(() => store.close())
+  const plan = bind(1)
+  const injected = await inject(1)
+  const adopted = response(1, 'adopted', injected)
+  const rollback = response(1, 'rolled_back', undefined, {}, { outcome: 'harmful' })
+  store.putBatch({ objects: [{ object: plan }] })
+  saveFeedback(store, adopted.feedback, injected.observation)
+  saveFeedback(store, rollback.feedback)
+  const readable = new Set([card.digest, capsule.digest, plan.digest, injected.observation.digest,
+    adopted.feedback.digest, rollback.feedback.digest])
+  const access = { scopeDigest: design.scopeDigest, receiverDigest: design.receiverDigest, readable }
+  const append = [
+    event(1, 'delivered', 1, { objectDigest: plan.digest }), opened(1),
+    event(1, 'injection', 3, { objectDigest: injected.observation.digest }),
+    event(1, 'feedback', 4, { objectDigest: adopted.feedback.digest }),
+    ...window.receipts.map(r => ({ kind: 'grade', ...r })),
+  ]
+  const late = event(1, 'feedback', 12, { objectDigest: rollback.feedback.digest })
+  const run = (changes, grant = access) => auditStoredRecommendation(store, { ...request, ...changes }, grant)
+  return { file, store, plan, access, run, append, late }
+}
+
+test('a sealed roster survives a fresh process, exact retries, delayed rollback and another writer', async t => {
+  const { file, run, append, access, late } = await journal(t, 'restart')
+  assert.throws(() => run(), /unavailable/)
+  const first = run({ append })
+  assert.equal(first.result.counts.adopted, 1)
+  assert.equal(first.result.counts.rolledBack, 0)
+  assert.deepEqual(first.result.evaluation, auditRecommendationWindow(window))
+  assert.deepEqual(run({ append }), first)
+  const output = execFileSync(process.execPath, ['--input-type=module', '-e', `
+    import { createRequire } from 'node:module'
+    import { readFileSync } from 'node:fs'
+    import { auditStoredRecommendation } from './dist/client.js'
+    const { LocalEvidenceStore } = createRequire(import.meta.url)(process.argv[1])
+    const { request, access } = JSON.parse(readFileSync(0, 'utf8'))
+    const store = new LocalEvidenceStore(process.argv[2])
+    access.readable = new Set(access.readable)
+    console.log(JSON.stringify(auditStoredRecommendation(store, request, access)))
+    store.close()
+  `, bundle, file], {
+    input: JSON.stringify({ request, access: { ...access, readable: [...access.readable] } }),
+    encoding: 'utf8', stdio: ['pipe', 'pipe', 'pipe'],
+  })
+  assert.deepEqual(JSON.parse(output), first)
+  const other = new LocalEvidenceStore(file)
+  t.after(() => other.close())
+  const final = auditStoredRecommendation(other, { ...request, asOf: at(12), append: [...append, late] }, access)
+  assert.notEqual(first.head, final.head)
+  assert.deepEqual(final.result.review, [key(1)])
+  assert.equal(final.result.counts.adopted, 1)
+  assert.equal(final.result.counts.rolledBack, 1)
+  assert.deepEqual(final.result.evaluation, first.result.evaluation)
+  assert.deepEqual(run(), first)
+  assert.deepEqual(run({ append }), first)
+  assert.deepEqual(run({ asOf: at(12) }), final)
+  assert.throws(() => run({ asOf: at(10), append: [] }), /backdate/)
+  assert.throws(() => run({ asOf: at(12), append: [] }), /Conflicting/)
+})
+
+test('a bad receipt rolls back the batch, including earlier valid entries, without changing the roster', async t => {
+  const { run, append, late, access } = await journal(t, 'atomic')
+  const initial = run({ asOf: at(0), append: [] })
+  const grade = append.at(-1)
+  assert.throws(() => run({ append: [...append, { ...grade, passed: false }] }), /duplicate/)
+  assert.throws(() => run({ append: [...append, late] }), /after checkpoint/)
+  assert.throws(() => run({ append: [...append, { ...grade, rawTask: 'unwanted' }] }))
+  const absent = hash('not stored')
+  access.readable.add(absent)
+  assert.throws(() => run({ append: [...append, event(2, 'delivered', 8, { objectDigest: absent })] }), /unavailable/)
+  assert.throws(() => run({ append: [append[0], opened(1), { ...append[2], objectDigest: append[0].objectDigest }] }))
+  assert.throws(() => run({ append: [opened(1)] }), /Missing delivery/)
+  assert.throws(() => run(), /unavailable/)
+  assert.deepEqual(run({ asOf: at(0) }), initial)
+  assert.throws(() => run({ assignments: rows.slice(1), append }), /unavailable/)
+  assert.throws(() => run({ design: { ...design, policyDigest: hash('changed') }, append }), /unavailable/)
+  const final = run({ append })
+  assert.equal(final.result.counts.injected, 1)
+  assert.deepEqual(final.result.evaluation, auditRecommendationWindow(window))
+})
+
+test('current permissions and deletion tombstones gate historical counts, even after body reimport', async t => {
+  const { store, run, plan, access, append } = await journal(t, 'revoked')
+  const first = run({ append })
+  for (const field of ['receiverDigest', 'scopeDigest']) {
+    assert.throws(() => run({}, { ...access, [field]: hash('other') }), /unavailable/)
+  }
+  for (const digest of [card.digest, capsule.digest, plan.digest, append[2].objectDigest, append[3].objectDigest]) {
+    access.readable.delete(digest)
+    assert.throws(() => run(), /unavailable/)
+    assert.throws(() => run({ asOf: at(10), append: [] }), /unavailable/)
+    access.readable.add(digest)
+    assert.throws(() => run({ asOf: at(10) }), /unavailable/)
+    assert.deepEqual(run(), first)
+  }
+  store.deleteObjectBody({ digest: plan.digest, reason: 'fixture withdrawal' })
+  assert.throws(() => run(), /unavailable/)
+  store.putBatch({ objects: [{ object: plan }] })
+  assert.throws(() => run(), /unavailable/)
+})
+
+test('the journal contains pointers, not AEXP bodies, and rejects silent history edits', async t => {
+  const { file, run, append } = await journal(t, 'integrity')
+  run({ append })
+  run({ asOf: at(11), append: [] })
+  const db = new DatabaseSync(file)
+  t.after(() => db.close())
+  const data = db.prepare('SELECT batch_json FROM local_recommendation_log_v1 ORDER BY stamp').get()
+  assert.deepEqual(JSON.parse(data.batch_json), append)
+  assert.doesNotMatch(data.batch_json, /feedbackId|planId|injectionId|reasonCodes|claimId|opportunityId/)
+  db.prepare("UPDATE local_recommendation_log_v1 SET batch_json = '[]' WHERE stamp = ?").run(Date.parse(at(9)))
+  assert.throws(() => run({ asOf: at(11) }), /unavailable/)
 })

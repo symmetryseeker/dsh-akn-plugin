@@ -13,6 +13,8 @@ import {
 } from '@aen/protocol'
 
 import { ftsText, localQuery } from './query.js'
+import { checkpoint, type RecommendationCheckpoint, type RecommendationRecord } from './recommendation-log.js'
+export type { RecommendationRecord } from './recommendation-log.js'
 import { addLearningSource, initLearningSources, localLearningSources, localLearningSupport,
   type LocalLearningSource } from './learning.js'
 export type { LocalLearningSource } from './learning.js'
@@ -449,6 +451,14 @@ export class LocalEvidenceStore {
 
   close(): void {
     this.#db.close()
+  }
+
+  /** Trusted local adapter only. A failed replay rolls back the entire batch. */
+  recommendationCheckpoint<T>(
+    request: RecommendationCheckpoint,
+    inspect: (entries: readonly RecommendationRecord[], deleted: (digest: Digest) => boolean) => T,
+  ) {
+    return this.#transaction(() => checkpoint(this.#db, request, inspect))
   }
 
   // Evaluate a conditional append under the same write lock as all its objects.
