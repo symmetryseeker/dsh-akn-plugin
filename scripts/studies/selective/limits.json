@@ -1,0 +1,140 @@
+{
+  "ChlorineConcentration": {
+    "low": -5802350,
+    "high": 7281650,
+    "flips": 6119,
+    "scale": 368640
+  },
+  "Computers": {
+    "low": -1173960,
+    "high": 1566040,
+    "flips": 1186,
+    "scale": 24000
+  },
+  "CricketX": {
+    "low": -3597480,
+    "high": 4040520,
+    "flips": 5264,
+    "scale": 37440
+  },
+  "EOGHorizontalSignal": {
+    "low": -1924540,
+    "high": 2456460,
+    "flips": 2929,
+    "scale": 34752
+  },
+  "EthanolLevel": {
+    "low": -2324380,
+    "high": 2670120,
+    "flips": 2992,
+    "scale": 48000
+  },
+  "FaceAll": {
+    "low": -12344160,
+    "high": 13546340,
+    "flips": 18036,
+    "scale": 162048
+  },
+  "Fish": {
+    "low": -971120,
+    "high": 1136880,
+    "flips": 1241,
+    "scale": 16800
+  },
+  "FordA": {
+    "low": -7314640,
+    "high": 8945360,
+    "flips": 8080,
+    "scale": 126720
+  },
+  "FreezerRegularTrain": {
+    "low": -1825360,
+    "high": 2794640,
+    "flips": 1946,
+    "scale": 273216
+  },
+  "Haptics": {
+    "low": -1119470,
+    "high": 1296030,
+    "flips": 1363,
+    "scale": 29568
+  },
+  "InsectWingbeatSound": {
+    "low": -6853390,
+    "high": 7431110,
+    "flips": 9049,
+    "scale": 190080
+  },
+  "LargeKitchenAppliances": {
+    "low": -1951710,
+    "high": 2526790,
+    "flips": 2381,
+    "scale": 36000
+  },
+  "MedicalImages": {
+    "low": -2936970,
+    "high": 3861030,
+    "flips": 4112,
+    "scale": 72960
+  },
+  "MixedShapesRegularTrain": {
+    "low": -5971430,
+    "high": 6719070,
+    "flips": 7021,
+    "scale": 232320
+  },
+  "OSULeaf": {
+    "low": -1356080,
+    "high": 1625420,
+    "flips": 1744,
+    "scale": 23232
+  },
+  "Phoneme": {
+    "low": -22291520,
+    "high": 25476480,
+    "flips": 34899,
+    "scale": 182016
+  },
+  "SemgHandGenderCh2": {
+    "low": -5471300,
+    "high": 8263700,
+    "flips": 5552,
+    "scale": 57600
+  },
+  "SmoothSubspace": {
+    "low": -395280,
+    "high": 517720,
+    "flips": 443,
+    "scale": 14400
+  },
+  "Strawberry": {
+    "low": -234590,
+    "high": 307910,
+    "flips": 217,
+    "scale": 35520
+  },
+  "SwedishLeaf": {
+    "low": -3542460,
+    "high": 4430040,
+    "flips": 5330,
+    "scale": 59904
+  },
+  "SyntheticControl": {
+    "low": -648750,
+    "high": 857750,
+    "flips": 707,
+    "scale": 28800
+  },
+  "TwoPatterns": {
+    "low": -36952080,
+    "high": 43077420,
+    "flips": 52761,
+    "scale": 384000
+  },
+  "UWaveGestureLibraryX": {
+    "low": -10524240,
+    "high": 11504760,
+    "flips": 12544,
+    "scale": 343872
+  }
+}
