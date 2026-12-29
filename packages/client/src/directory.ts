@@ -6,7 +6,7 @@ export interface DirectoryAccess {
   scopeDigest: Digest
   receiverDigest: Digest
   policyDigest: Digest
-  maxDepth: 'L0' | 'L1'
+  maxDepth: 'L0' | 'L1' | 'L2'
   /** Revisions nominated for listing, not every readable ancestor. */
   roots: ReadonlySet<Digest>
   /** Current host grants, including permission to use each source for this purpose. */
@@ -19,7 +19,7 @@ interface Item { revision: ExperienceRevision; claims: Claim[]; hasCounterexampl
 
 // Resolve leaves first. A missing or mismatched edge cannot be discharged.
 // Cyclic and unresolved components never enter the ready set. No depth cutoff.
-function resolveRoots(snapshot: Snapshot, access: DirectoryAccess) {
+export function resolveRoots(snapshot: Snapshot, access: DirectoryAccess) {
   const { objects, now } = snapshot
   const children = new Map<Digest, Digest[]>()
   const remaining = new Map<Digest, number>()
@@ -108,6 +108,7 @@ function render(items: Item[], maxDepth: DirectoryAccess['maxDepth']) {
     if (!families.length || maxDepth === 'L0') return []
     return [{
       ...claim, families, exclusions, hasCounterexample, hasConflict,
+      experienceRef: { experienceId: revision.experienceId, revision: revision.revision, digest: revision.digest },
       statement: source.statement, assumptions: source.assumptions,
       falsificationConditions: source.falsificationConditions, failureModes: revision.knownFailureModes,
       counterexamples: (revision.cases ?? []).map(pair => pair.negative.outcomeSummary),
@@ -134,8 +135,8 @@ export class LocalKnowledgeDirectory {
 
   read<L extends 'L0' | 'L1'>(access: DirectoryAccess, level: L): ReturnType<typeof render>[L] {
     const { scopeDigest, receiverDigest, policyDigest, roots, readable, maxDepth } = access
-    if ((level !== 'L0' && level !== 'L1') || (maxDepth !== 'L0' && maxDepth !== 'L1') ||
-        (level === 'L1' && maxDepth !== 'L1') || ![scopeDigest, receiverDigest, policyDigest]
+    if ((level !== 'L0' && level !== 'L1') || !['L0', 'L1', 'L2'].includes(maxDepth) ||
+        (level === 'L1' && maxDepth === 'L0') || ![scopeDigest, receiverDigest, policyDigest]
       .every(d => typeof d === 'string' && /^sha256:[0-9a-f]{64}$/.test(d))) throw new Error('Invalid directory request')
     const items = resolveRoots(this.#store.directorySnapshot(roots, readable), access)
     const key = sha256(canonicalJson([scopeDigest, receiverDigest, policyDigest, maxDepth, items.map(i => i.revision.digest)]))

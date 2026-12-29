@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { after, test } from 'node:test'
 import { build } from 'esbuild'
-import { LocalKnowledgeDirectory } from '../dist/client.js'
+import { LocalKnowledgeDirectory, createContextPlan, createTaskCapsule, prepareDirectoryEvidence } from '../dist/client.js'
 
 const dir = mkdtempSync(join(tmpdir(), 'aen-directory-'))
 after(() => rmSync(dir, { recursive: true, force: true, maxRetries: 4 }))
@@ -232,4 +232,191 @@ test('mismatched reference identity and a missing counterexample cannot be hidde
   access.readable.delete(a.trace.digest)
   assert.deepEqual(read('L0'), [])
   assert.deepEqual(read(), [])
+})
+
+function evidenceFixture(s, r = s.joined, options = {}) {
+  const capsule = createTaskCapsule({
+    taxonomy: ['x'], abstractIntent: 'check status', constraints: [], acceptanceTraits: [],
+    riskClass: 'read_only', omittedSensitiveFields: ['rawPrompt'], ...options.capsule,
+  })
+  const row = s.read().find(x => x.ref.revisionDigest === r.digest)
+  const card = {
+    ...row.experienceRef, title: r.title, summary: r.summary,
+    intendedUseSummary: ['fixture'], outOfScopeSummary: [], knownFailureSummary: [], safetyLabels: [],
+    sourceSummary: 'fixture', taskFamilies: ['x'], scoreExplanation: ['Matched'],
+    compatibility: 'compatible', maxEvidenceLevel: row.declaredLevel,
+    availableSections: ['card', 'evidence', ...(r.cases ? ['cases'] : []), ...(r.recipe ? ['recipe'] : [])],
+    estimatedSectionTokens: { card: 2048, cases: 2048, evidence: 2048, recipe: 2048 },
+    ...(r.cases && { negativeCaseSummary: 'retained' }),
+  }
+  const plan = createContextPlan(capsule, [card], {
+    estimatedMaxTokens: 10000, policyDigest: s.access.policyDigest,
+  })
+  const input = { scopeDigest: s.access.scopeDigest, receiverDigest: s.access.receiverDigest, claim: row.ref, plan, capsule }
+  const grant = {
+    ...s.access, maxDepth: 'L2', claimId: row.ref.claimId, planDigest: plan.digest,
+    allowedSections: new Set(card.availableSections), excerptDigests: new Set(),
+    maxBytes: 50000, estimatedMaxTokens: 10000, expiresAtMs: Date.now() + 60000, ...options.access,
+  }
+  const prepare = (current = () => grant) => prepareDirectoryEvidence(s.store, input, current)
+  return { input, grant, prepare }
+}
+
+function withPlan(s, fixture, update) {
+  const { digest, ...body } = structuredClone(fixture.input.plan)
+  update(body, body.selections[0])
+  const plan = finalize(body)
+  return prepareDirectoryEvidence(s.store, { ...fixture.input, plan }, () => ({ ...fixture.grant, planDigest: plan.digest }))
+}
+
+test('L2 rechecks a withdrawn ancestor both before preflight and before releasing evidence', t => {
+  const s = setup(t, 'l2-withdraw')
+  const f = evidenceFixture(s)
+  const other = evidenceFixture(s, s.other).prepare()
+  const preview = f.prepare()
+  assert.equal(preview.read().experienceRef.digest, s.joined.digest)
+  assert.doesNotMatch(JSON.stringify(preview), /statement-|exclude-|sections|claimId/)
+  const writer = new LocalEvidenceStore(s.path)
+  t.after(() => writer.close())
+  revoke(writer, s.root)
+  assert.equal(preview.read(), null)
+  assert.equal(f.prepare(), null)
+  assert.equal(other.read().experienceRef.digest, s.other.digest)
+})
+
+test('the same preview cannot outlive its grant, scope, policy, task, ancestor or section permissions', t => {
+  const s = setup(t, 'l2-grants')
+  const f = evidenceFixture(s)
+  let live = f.grant
+  const preview = f.prepare(() => live)
+  const readable = new Set(live.readable)
+  readable.delete(s.a.trace.digest)
+  for (const change of [
+    { maxDepth: 'L1' }, { claimId: 'another' }, { scopeDigest: sha256('other') },
+    { receiverDigest: sha256('next') }, { policyDigest: sha256('later') }, { planDigest: sha256('swapped') },
+    { roots: new Set() }, { readable }, { expiresAtMs: 0 }, { allowedSections: new Set(['card']) },
+    { maxBytes: preview.bytes - 1 }, { estimatedMaxTokens: preview.estimatedTokens - 1 },
+  ]) {
+    live = { ...f.grant, ...change }
+    assert.equal(preview.read(), null)
+    assert.equal(f.prepare(() => live), null)
+  }
+  live = null
+  assert.equal(preview.read(), null)
+  live = f.grant
+  f.input.plan.selections[0].experienceRef.revision++
+  assert.equal(f.prepare(), null)
+  assert.equal(preview.read().experienceRef.revision, 1)
+  assert.equal(withPlan(s, evidenceFixture(s), (_, sel) => { sel.experienceRef.revision++ }), null)
+  assert.equal(withPlan(s, evidenceFixture(s), p => { p.taskCapsuleDigest = sha256('other') }), null)
+  assert.equal(withPlan(s, evidenceFixture(s), p => { p.extensions['https://aen.dev/extensions/aen/context-purpose'] = 'adopt' }), null)
+})
+
+test('L2 respects exact task expiry, inherited exclusions, risk and unknown environment selectors', t => {
+  t.mock.timers.enable({ apis: ['Date'], now: Date.parse('2029-01-01T00:00:00Z') })
+  const s = setup(t, 'l2-time')
+  const preview = evidenceFixture(s, s.joined, { capsule: { ttlSeconds: 1 } }).prepare()
+  assert.ok(preview.read())
+  t.mock.timers.tick(1000)
+  assert.equal(preview.read(), null)
+  for (const capsule of [
+    { taxonomy: ['other'] }, { abstractIntent: 'EXCLUDE-root.' }, { riskClass: 'external_write' },
+    { modelSelector: { path: 'model.modelId', operator: 'equals', value: 'required' } },
+  ]) assert.equal(evidenceFixture(s, s.joined, { capsule }).prepare(), null)
+  const unknown = setup(t, 'l2-scope', r => {
+    r.applicability.environmentSelectors = [{ path: 'environment.os.family', operator: 'equals', value: 'linux' }]
+  })
+  assert.equal(evidenceFixture(unknown).prepare(), null)
+  const f = evidenceFixture(unknown, unknown.joined, { access: { context: { environment: { os: { family: 'linux' } } } } })
+  const checked = f.prepare()
+  assert.ok(checked.read())
+  f.grant.context.environment.os.family = 'other'
+  assert.equal(checked.read(), null)
+})
+
+test('L2 admits only separately permitted reviewed trace excerpts, never the source envelope', t => {
+  const s = setup(t, 'l2-evidence')
+  const { digest, ...trace } = s.a.trace
+  function add(id, reviewed) {
+    const evidence = finalize({
+      ...trace, evidenceId: id, localLocator: 'fixture-locator', disclosure: 'redacted_excerpt',
+      redaction: { ...redaction, humanReviewed: reviewed },
+      excerpts: [{ mediaType: 'text/plain', content: '核对状态', sourceDigest: sha256('origin'), transformationIds: [] }],
+    })
+    const item = revision(id, evidence)
+    put(s.store, [evidence, item])
+    review(s.store, item)
+    s.access.roots.add(item.digest)
+    s.access.readable.add(item.digest)
+    s.access.readable.add(evidence.digest)
+    const f = evidenceFixture(s, item)
+    f.grant.excerptDigests.add(evidence.digest)
+    return f
+  }
+  const f = add('reviewed', true)
+  const preview = f.prepare()
+  const output = preview.read()
+  assert.deepEqual(output.sections.evidence[0].excerpts, [{ mediaType: 'text/plain', content: '核对状态' }])
+  assert.deepEqual(output.provenance, { source: 'local', untrusted: true, purpose: 'verify', contentDigest: preview.contentDigest })
+  assert.doesNotMatch(JSON.stringify(output), /localLocator|fixture-locator|sessionDigest|sourceDigest/)
+  output.sections.card.claim.statement = 'modified'
+  assert.notEqual(preview.read().sections.card.claim.statement, 'modified')
+  f.grant.excerptDigests.clear()
+  assert.equal(preview.read(), null)
+  assert.equal(f.prepare().read().sections.evidence[0].excerpts, undefined)
+  assert.equal(add('unreviewed', false).prepare().read().sections.evidence[0].excerpts, undefined)
+})
+
+test('L2 refuses an omitted, inherited or over-budget counterexample instead of trimming it', t => {
+  const s = setup(t, 'l2-cases', r => {
+    const example = { caseId: '1', contextSummary: 'online', actionSummary: 'check', outcomeSummary: 'ok',
+      traceEvidenceRefs: r.evidenceRefs, redaction }
+    r.cases = [{ positive: example, negative: { ...example, caseId: '2', outcomeSummary: '离线时失败' }, difference: 'offline' }]
+    r.recipe = {
+      strategy: 'check', preconditions: [], checkpoints: [], fallbacks: [], stopConditions: ['stop'],
+      steps: [{ stepId: 'read', instruction: 'verify', riskClass: 'read_only' }],
+    }
+  })
+  const f = evidenceFixture(s, s.root)
+  const preview = f.prepare()
+  const body = preview.read().sections
+  assert.equal(body.cases[0].negative.outcomeSummary, '离线时失败')
+  assert.equal(body.recipe.steps[0].instruction, 'verify')
+  assert.deepEqual(body.card.stopConditions, ['stop'])
+  assert.deepEqual(body.evidence.map(e => e.digest), [s.a.trace.digest])
+  assert.equal(preview.bytes, Buffer.byteLength(JSON.stringify(body), 'utf8'))
+  assert.equal(preview.estimatedTokens, Math.ceil(preview.bytes / 4))
+  f.grant.maxBytes = preview.bytes
+  f.grant.estimatedMaxTokens = preview.estimatedTokens
+  assert.ok(preview.read())
+  assert.equal(withPlan(s, f, p => { p.totalBudget.maxBytes = preview.bytes - 1 }), null)
+  assert.equal(withPlan(s, f, (_, sel) => { sel.maxEstimatedTokens = preview.estimatedTokens - 1 }), null)
+  assert.equal(withPlan(s, f, (_, sel) => {
+    sel.requiredNegativeCase = false
+    sel.sections = sel.sections.filter(k => k !== 'cases')
+  }), null)
+  assert.equal(evidenceFixture(s).prepare(), null)
+  assert.equal(evidenceFixture(s, s.root, { capsule: { abstractIntent: 'stop' } }).prepare(), null)
+})
+
+test('L2 preserves evidence unique to the selected claim and blocks conflicts carried by a parent', t => {
+  const s = setup(t, 'l2-claim')
+  const distinct = revision('distinct', s.a.trace, [], r => {
+    r.claims[0].supportingEvidenceRefs = [ref(s.b.trace)]
+  })
+  const contested = revision('contested', s.a.trace, [], r => {
+    r.claims[0].contradictingEvidenceRefs = [ref(s.b.trace)]
+  })
+  const child = revision('downstream', s.b.trace, [contested])
+  put(s.store, [distinct, contested, child])
+  for (const r of [distinct, contested, child]) {
+    review(s.store, r)
+    s.access.roots.add(r.digest)
+    s.access.readable.add(r.digest)
+  }
+  const { sections } = evidenceFixture(s, distinct).prepare().read()
+  assert.deepEqual(sections.card.claim.supporting, [s.b.trace.digest])
+  assert.deepEqual(sections.evidence.map(e => e.digest), [s.a.trace.digest, s.b.trace.digest])
+  assert.equal(evidenceFixture(s, child).prepare(), null)
+  assert.equal(evidenceFixture(s, contested).prepare(), null)
 })

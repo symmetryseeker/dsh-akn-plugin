@@ -1,6 +1,6 @@
 # 借鉴 OpenViking 的经验目录与传播治理
 
-后续[共享上下文工作框架](./shared-context-framework.md)评估知识、经验和判断的流转方式，以及如何用接收方的任务结果调整后续推荐。[首批本地实现](./knowledge-attribution.md)验证知识索引和反馈归因。[P1 只读目录](./local-knowledge-directory.md)已在隔离环境核对 L0、L1 和多层撤回。L2 取证与订阅仍待接入。
+后续[共享上下文工作框架](./shared-context-framework.md)评估知识、经验和判断的流转方式，以及如何用接收方的任务结果调整后续推荐。[首批本地实现](./knowledge-attribution.md)验证知识索引和反馈归因。[P1 只读目录](./local-knowledge-directory.md)已在隔离环境核对 L0、L1 和多层撤回。[L2 取证](./directory-evidence.md)在返回正文前重新核权。任务订阅仍待接入。
 
 **建议先给 AEN 增加可重建的分类目录和分层读取，再评估是否需要外部存储。** 目录负责帮接收者找到候选。每个判断的证据、适用性、争议和读取权限继续由 AEXP 与接收方核验。本文是设计建议，未安装 OpenViking，未更改已有授权、入库或传播行为。
 
