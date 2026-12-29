@@ -5,7 +5,10 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { after, test } from 'node:test'
 import { build } from 'esbuild'
-import { LocalKnowledgeDirectory, createContextPlan, createTaskCapsule, prepareDirectoryEvidence } from '../dist/client.js'
+import {
+  LocalKnowledgeDirectory, createContextPlan, createTaskCapsule, prepareDirectoryEvidence, decideTaskSubscription,
+  recommendationDecisionDigest, auditRecommendationLifecycle, auditStoredRecommendation,
+} from '../dist/client.js'
 
 const dir = mkdtempSync(join(tmpdir(), 'aen-directory-'))
 after(() => rmSync(dir, { recursive: true, force: true, maxRetries: 4 }))
@@ -383,6 +386,13 @@ test('L2 refuses an omitted, inherited or over-budget counterexample instead of 
   assert.equal(body.cases[0].negative.outcomeSummary, '离线时失败')
   assert.equal(body.recipe.steps[0].instruction, 'verify')
   assert.deepEqual(body.card.stopConditions, ['stop'])
+  const sub = subscription(s, s.root)
+  sub.grant.roots = new Set([s.root.digest])
+  const offered = sub.run().offer
+  assert.equal(offered.plan.selections[0].requiredNegativeCase, true)
+  assert.deepEqual(offered.preview.read().sections.cases, body.cases)
+  sub.grant.allowedSections.delete('cases')
+  assert.equal(offered.preview.read(), null)
   assert.deepEqual(body.evidence.map(e => e.digest), [s.a.trace.digest])
   assert.equal(preview.bytes, Buffer.byteLength(JSON.stringify(body), 'utf8'))
   assert.equal(preview.estimatedTokens, Math.ceil(preview.bytes / 4))
@@ -419,4 +429,168 @@ test('L2 preserves evidence unique to the selected claim and blocks conflicts ca
   assert.deepEqual(sections.evidence.map(e => e.digest), [s.a.trace.digest, s.b.trace.digest])
   assert.equal(evidenceFixture(s, child).prepare(), null)
   assert.equal(evidenceFixture(s, contested).prepare(), null)
+})
+
+function subscription(s, revision = s.joined) {
+  const { scopeDigest, receiverDigest, policyDigest } = s.access
+  const design = {
+    scopeDigest, receiverDigest, policyDigest, stratumDigest: sha256('family-x'), evaluatorDigest: sha256('grade'),
+    values: { correction: 1, regression: 1.5 }, pushProbability: 0.5,
+  }
+  const { input: { capsule }, grant } = evidenceFixture(s, revision)
+  const input = {
+    design, opportunityId: 'abc01234-0000-4000-8000-000000000001', arm: 'push', capsule,
+    trigger: 'failed_check', categories: ['experience'], localSufficient: false, remainingOffers: 1,
+    maxBytes: 8192, estimatedMaxTokens: 2048, recentSourceKeys: [],
+  }
+  const controller = new AbortController()
+  const host = {
+    signal: controller.signal, directory: () => grant,
+    authorizeEvidence: r => ({ ...grant, planDigest: r.plan.digest, claimId: r.claim.claimId }),
+  }
+  const run = (changes = {}, hooks = {}) => decideTaskSubscription(s.store, { ...input, ...changes }, { ...host, ...hooks })
+  return { input, grant, controller, host, run }
+}
+
+test('a subscription selects at most one verification plan and suppresses shared origins and recent deliveries', t => {
+  const s = setup(t, 'subscription')
+  const { run, input } = subscription(s)
+  const { assignment, decisionDigest, offer } = run()
+  const { subscription: sub, candidates, selected } = assignment
+  assert.equal(sub.status, 'recommended')
+  assert.equal(decisionDigest, recommendationDecisionDigest(input.design, assignment))
+  assert.deepEqual(candidates.map(c => c.revisionDigest).sort(), [s.root.digest, s.other.digest].sort())
+  assert.deepEqual(selected, candidates[0])
+  assert.equal(new Set(sub.sourceGroups.flat()).size, sub.sourceGroups.flat().length)
+  assert.doesNotMatch(JSON.stringify(assignment), /check status|statement-|session-a/)
+  assert.equal(offer.plan.selections.length, 1)
+  assert.equal(offer.plan.selections[0].experienceRef.digest, selected.revisionDigest)
+  assert.equal(offer.preview.sections, undefined)
+  assert.equal(offer.preview.read().provenance.purpose, 'verify')
+  assert.deepEqual(run({ recentSourceKeys: sub.sourceGroups[0] }).assignment.selected, candidates[1])
+  const quiet = run({ recentSourceKeys: sub.sourceGroups.flat() }, { authorizeEvidence: () => assert.fail() })
+  assert.equal(quiet.assignment.subscription.status, 'cooldown')
+  assert.equal(quiet.offer, null)
+  const bad = structuredClone(assignment)
+  bad.subscription.sourceGroups[1].push(sub.sourceGroups[0][0])
+  assert.throws(() => recommendationDecisionDigest(input.design, bad), /Inconsistent subscription/)
+  assert.throws(() => recommendationDecisionDigest(input.design, {
+    ...assignment, subscription: { ...sub, status: 'conflict' },
+  }), /Inconsistent subscription/)
+})
+
+test('control, early refusals and invalid allocations do not inspect the directory', t => {
+  t.mock.timers.enable({ apis: ['Date'], now: Date.parse('2029-01-01T00:00:00Z') })
+  const { run, controller, input } = subscription(setup(t, 'early'))
+  const hooks = { directory: () => assert.fail('unexpected read'), authorizeEvidence: () => assert.fail() }
+  for (const [changes, status] of [
+    [{ arm: 'pull' }, 'control'], [{ localSufficient: true }, 'local_sufficient'],
+    [{ remainingOffers: 0 }, 'quota'], [{ maxBytes: 0 }, 'budget'], [{ estimatedMaxTokens: 0 }, 'budget'],
+  ]) {
+    const { assignment, offer } = run(changes, hooks)
+    assert.equal(assignment.subscription.status, status)
+    assert.equal(assignment.reason, status === 'control' ? 'control' : 'withheld')
+    assert.deepEqual(assignment.candidates, [])
+    assert.equal(offer, null)
+  }
+  assert.throws(() => run({ design: { ...input.design, pushProbability: 1 } }, hooks), /pushProbability/)
+  assert.throws(() => run({ arm: 'other' }, hooks), /arm/)
+  t.mock.timers.tick(Date.parse(input.capsule.expiresAt) - Date.now())
+  assert.equal(run({}, hooks).assignment.subscription.status, 'expired')
+  controller.abort()
+  assert.equal(run({}, hooks).assignment.subscription.status, 'cancelled')
+})
+
+test('no match, conflict, missing permissions and over-budget are distinct and never probe another candidate', t => {
+  const s = setup(t, 'refusals')
+  const { run, grant, host } = subscription(s)
+  const deny = { authorizeEvidence: () => assert.fail('unexpected authorization request') }
+  assert.equal(run({ categories: ['knowledge'] }, deny).assignment.reason, 'no_match')
+  for (const changes of [{ scopeDigest: sha256('other') }, { receiverDigest: sha256('other') },
+    { policyDigest: sha256('other') }, { maxDepth: 'L1' }]) {
+    const result = run({}, { ...deny, directory: () => ({ ...grant, ...changes }) })
+    assert.equal(result.assignment.subscription.status, 'unavailable')
+    assert.equal(result.offer, null)
+  }
+  for (const [maxBytes, status] of [[1, 'budget'], [8192, 'unavailable']]) {
+    let calls = 0
+    const { assignment, offer } = run({ maxBytes }, { authorizeEvidence(r) {
+      calls++
+      return status === 'budget' ? host.authorizeEvidence(r) : null
+    } })
+    assert.equal(assignment.candidates.length, 2)
+    assert.equal(assignment.subscription.status, status)
+    assert.equal(assignment.selected, null)
+    assert.equal(offer, null)
+    assert.equal(calls, 1)
+  }
+  const disputed = revision('disputed', s.b.trace, [], r => { r.claims[0].contradictingEvidenceRefs = [ref(s.a.trace)] })
+  const derived = revision('disputed-child', s.b.trace, [disputed])
+  put(s.store, [disputed, derived])
+  for (const r of [disputed, derived]) {
+    review(s.store, r)
+    grant.readable.add(r.digest)
+  }
+  grant.roots = new Set([derived.digest])
+  assert.equal(run({}, deny).assignment.subscription.status, 'conflict')
+})
+
+test('previews recheck the directory, plan permission, cancellation and revocation through a diamond', t => {
+  const s = setup(t, 'live')
+  const { run, controller, host, grant } = subscription(s)
+  grant.roots = new Set([s.joined.digest])
+  let current = grant
+  let permit = true
+  const { offer } = run({}, {
+    directory: () => current, authorizeEvidence: r => permit ? host.authorizeEvidence(r) : null,
+  })
+  assert.ok(offer.preview.read())
+  current = { ...grant, readable: new Set(grant.readable) }
+  current.readable.delete(s.root.digest)
+  assert.equal(offer.preview.read(), null)
+  current = grant
+  permit = false
+  assert.equal(offer.preview.read(), null)
+  permit = true
+  const second = run({}, { signal: undefined })
+  controller.abort()
+  assert.equal(offer.preview.read(), null)
+  assert.ok(second.offer.preview.read())
+  revoke(s.store, s.root)
+  assert.equal(second.offer.preview.read(), null)
+  assert.equal(run({}, { signal: undefined }).assignment.reason, 'no_match')
+})
+
+test('only a separate receipt counts as delivery and the ledger retains assigned silent tasks', t => {
+  const s = setup(t, 'ledger')
+  const { run, input: { design, capsule } } = subscription(s)
+  const selected = run()
+  const control = run({ arm: 'pull', opportunityId: 'abc01234-0000-4000-8000-000000000002' })
+  const silent = run({ localSufficient: true, opportunityId: 'abc01234-0000-4000-8000-000000000003' })
+  const assignments = [selected.assignment, control.assignment, silent.assignment]
+  const asOf = new Date().toISOString()
+  const windowId = '42e58a88-fb85-4c26-af2d-0360e887ce99'
+  const access = { ...s.access, readable: new Set([...s.access.readable, capsule.digest]) }
+  const checkpoint = { windowId, design, assignments, asOf, append: [] }
+  const before = auditStoredRecommendation(s.store, checkpoint, access).result
+  assert.equal(before.counts.delivered, 0)
+  assert.equal(before.evaluation.arms.push.total, 2)
+  assert.equal(before.evaluation.arms.pull.total, 1)
+  assert.equal(before.evaluation.decisions.withheld, 1)
+  assert.equal(before.evaluation.incrementalCost, null)
+  const receivedAt = new Date(Date.parse(asOf) + 1000).toISOString()
+  const event = { decisionDigest: selected.decisionDigest, receivedAt, kind: 'delivered', plan: selected.offer.plan }
+  const after = auditRecommendationLifecycle({ design, assignments, receipts: [], asOf: receivedAt }, [event])
+  assert.equal(after.counts.delivered, 1)
+  assert.equal(after.counts.injected, 0)
+  assert.equal(after.counts.adopted, 0)
+  assert.equal(after.evaluation.arms.push.missing, 2)
+  put(s.store, [selected.offer.plan])
+  access.readable.add(selected.offer.plan.digest)
+  const { plan, ...delivery } = event
+  const append = [{ ...delivery, objectDigest: plan.digest }]
+  const replay = auditStoredRecommendation(s.store, { ...checkpoint, asOf: receivedAt, append }, access).result
+  assert.deepEqual(replay.counts, after.counts)
+  assert.deepEqual(replay.evaluation, after.evaluation)
+  assert.throws(() => auditStoredRecommendation(s.store, { ...checkpoint, assignments: assignments.slice(0, 2) }, access))
 })

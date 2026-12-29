@@ -115,6 +115,15 @@ export function createContextPlan(
     tieBreak: 'retrieval_order',
     neverInject: ['repro', 'artifacts'],
   }))
+  return finishContextPlan(capsule, selections, options, maxExperiences, ordering, purpose, policyDigest)
+}
+
+/** Use the same AEXP budget and stop rules for a local, verification-only subscription. */
+export function finishContextPlan(
+  capsule: TaskCapsule, selections: ExperienceContextPlan['selections'], options: ContextPlanOptions,
+  maxExperiences: number, ordering: ExperienceContextPlan['ordering'], purpose: 'verify' | 'adopt',
+  policyDigest: ExperienceContextPlan['policyDigest'],
+): ExperienceContextPlan {
   return finalizeProtocolObject<ExperienceContextPlan>({
     protocolVersion: '0.1',
     objectType: 'experience_context_plan',

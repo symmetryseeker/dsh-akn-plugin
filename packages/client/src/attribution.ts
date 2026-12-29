@@ -53,6 +53,14 @@ const digest = z.string().regex(/^sha256:[0-9a-f]{64}$/)
 const timestamp = z.iso.datetime({ offset: true })
   .refine(t => !/\.\d{4}/.test(t) && Number.isFinite(Date.parse(t)), 'Expected millisecond precision or coarser')
 const ref = z.strictObject({ revisionDigest: digest, claimId: z.string().min(1) })
+const subscription = z.strictObject({
+  trigger: z.enum(['task_start', 'failed_check', 'environment_change', 'new_revision']),
+  status: z.enum(['control', 'cancelled', 'expired', 'local_sufficient', 'quota', 'no_match',
+    'conflict', 'cooldown', 'unavailable', 'budget', 'recommended']),
+  settingsDigest: digest,
+  // Same order as candidates. Scoped hashes only, no underlying session or task text.
+  sourceGroups: z.array(z.array(digest).min(1)),
+})
 const design = z.strictObject({
   scopeDigest: digest, receiverDigest: digest, stratumDigest: digest,
   policyDigest: digest, evaluatorDigest: digest, values,
@@ -62,7 +70,9 @@ const assignment = z.strictObject({
   opportunityId: z.string().min(1), capsuleDigest: digest, assignedAt: timestamp,
   arm: z.enum(['pull', 'push']), candidates: z.array(ref), selected: ref.nullable(),
   reason: z.enum(['control', 'no_match', 'withheld', 'recommended']),
+  subscription: subscription.optional(),
 })
+export const subscriptionInput = z.strictObject({ design, arm: assignment.shape.arm, trigger: subscription.shape.trigger })
 const receipt = z.strictObject({
   decisionDigest: digest, receivedAt: timestamp,
   passed: z.boolean().nullable(), cost: z.number().nonnegative().nullable(),
@@ -75,8 +85,18 @@ export type RecommendationWindow = z.input<typeof windowInput>
 function decisionKey(d: RecommendationWindow['design'], a: RecommendationWindow['assignments'][number]) {
   const candidates = new Set(a.candidates.map(c => canonicalJson(c)))
   if (candidates.size !== a.candidates.length) throw new Error('Duplicate candidate')
-  const reason = a.arm === 'pull' ? 'control'
-    : a.selected ? 'recommended' : candidates.size ? 'withheld' : 'no_match'
+  const sub = a.subscription
+  if (sub) {
+    const sources = sub.sourceGroups.flat()
+    if (sub.sourceGroups.length !== candidates.size || new Set(sources).size !== sources.length ||
+        (sub.status === 'control') !== (a.arm === 'pull') ||
+        (sub.status === 'recommended') !== (a.selected !== null) ||
+        (['control', 'no_match', 'conflict', 'local_sufficient', 'quota'].includes(sub.status) && candidates.size > 0) ||
+        (sub.status === 'cooldown' && !candidates.size))
+      throw new Error('Inconsistent subscription decision')
+  }
+  const empty = sub ? sub.status === 'no_match' : candidates.size === 0
+  const reason = a.arm === 'pull' ? 'control' : a.selected ? 'recommended' : empty ? 'no_match' : 'withheld'
   if (a.reason !== reason || (a.selected && (a.arm === 'pull' || !candidates.has(canonicalJson(a.selected)))))
     throw new Error('Inconsistent recommendation')
   return sha256(canonicalJson({ design: d, assignment: a }))

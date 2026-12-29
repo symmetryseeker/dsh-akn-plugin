@@ -147,15 +147,24 @@ function inspect(store: LocalEvidenceStore, request: EvidenceRequest, access: Ev
   const json = canonicalJson(sections)
   const bytes = Buffer.byteLength(json, 'utf8')
   const estimatedTokens = Math.ceil(bytes / 4)
+  if (Date.now() >= Math.min(access.expiresAtMs, Date.parse(capsule.expiresAt))) return null
   if (bytes > Math.min(access.maxBytes, plan.totalBudget.maxBytes ?? Infinity) ||
-      estimatedTokens > Math.min(access.estimatedMaxTokens, plan.totalBudget.estimatedMaxTokens, selected.maxEstimatedTokens) ||
-      Date.now() >= Math.min(access.expiresAtMs, Date.parse(capsule.expiresAt))) return null
+      estimatedTokens > Math.min(access.estimatedMaxTokens, plan.totalBudget.estimatedMaxTokens, selected.maxEstimatedTokens))
+    return 'budget' as const
   return { contentDigest: sha256(json), bytes, estimatedTokens, sections }
 }
 
 /** Local verification only. Preflight returns no section bodies. Each read
  * requests fresh host authority and resolves the dependencies again. */
 export function prepareDirectoryEvidence(
+  store: LocalEvidenceStore, input: EvidenceRequest, current: () => EvidenceAccess | null,
+) {
+  const result = preflightEvidence(store, input, current)
+  return result === 'budget' ? null : result
+}
+
+/** Local audit only. A budget refusal is distinguished only after authorization. */
+export function preflightEvidence(
   store: LocalEvidenceStore, input: EvidenceRequest, current: () => EvidenceAccess | null,
 ) {
   const request = structuredClone(input)
@@ -170,13 +179,13 @@ export function prepareDirectoryEvidence(
       plan.extensions?.['https://aen.dev/extensions/aen/context-purpose'] !== 'verify' ||
       plan.extensions?.['https://aen.dev/extensions/aen/untrusted-content'] !== true) return null
   const preview = inspect(store, request, current())
-  if (!preview) return null
+  if (!preview || preview === 'budget') return preview
   const { contentDigest, bytes, estimatedTokens } = preview
   return {
     contentDigest, bytes, estimatedTokens,
     read() {
       const fresh = inspect(store, request, current())
-      if (!fresh || fresh.contentDigest !== contentDigest) return null
+      if (!fresh || fresh === 'budget' || fresh.contentDigest !== contentDigest) return null
       return {
         experienceRef: { ...plan.selections[0]!.experienceRef }, sections: fresh.sections,
         provenance: { source: 'local', untrusted: true, purpose: 'verify', contentDigest } as const,
