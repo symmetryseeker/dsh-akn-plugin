@@ -1,0 +1,30 @@
+{
+  "source": "614360d0257557dd1792834a85a1cdebfadc3c4f30b011d56afee7ffb5b15771",
+  "available": {
+    "train": [
+      2675,
+      386,
+      4771,
+      3508
+    ],
+    "val": [
+      922,
+      113,
+      1578,
+      1167
+    ],
+    "test": [
+      257199,
+      29385,
+      247015,
+      32293
+    ]
+  },
+  "pools": 32,
+  "trainPerRegion": 12,
+  "testPerRegion": 128,
+  "historySHA256": "5c811e0cf7c5b856027a2bbfb2f9c7efa6b7a1c3bc949344fa46986ea1283730",
+  "classesSHA256": "4b9ebaa9cd7f0fc94288cc8596f367af14042ba44296f9b59c790a6ea38a93bb",
+  "querySHA256": "fc68353831ac44f4a674a00241d8ebbe437376e8325f16a37b35587638fbb97e",
+  "targetSHA256": "c1b1d95d28d1ae1307b4e4fa8dd17984b2813a147e4a53a485ba035ce07c3cab"
+}
