@@ -184,6 +184,14 @@ jobs:
           node scripts/studies/delay/verify.mjs
           python3 -B scripts/studies/delay/figure.py
           git diff --exit-code -- scripts/studies/delay assets/delay-53*.svg
+      - name: Enumerate UCR bounds and check selective retrieval against all controls
+        run: |
+          python3 -B scripts/studies/selective/bounds.py
+          node scripts/studies/selective/verify.mjs --blind
+          python3 -B scripts/studies/selective/grade.py
+          node scripts/studies/selective/verify.mjs
+          python3 -B scripts/studies/selective/figure.py
+          git diff --exit-code -- scripts/studies/selective assets/selective-54*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

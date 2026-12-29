@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 827" role="img" aria-labelledby="t d">
+<title id="t">逐条降权比直接按内容检索多得多少？</title>
+<desc id="d">二十三个数据集里十七个平均效用差为正，其中三个超过实用门槛。六个为负。</desc>
+<rect width="1080" height="827" rx="14" fill="#101e2c"/>
+<g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="42" font-size="26" fill="#f1f6fb" font-weight="700" text-anchor="start">按历史差错和当前冲突降权，相比直接检索有多少收益？</text>
+<text x="28" y="77" font-size="17" fill="#bed2df" font-weight="400" text-anchor="start">UCR 时间序列   /   23 个数据集   /   28,978 条测试序列   /   均值 +3.25，95% 重抽区间 [0.60, 5.96]</text>
+<line x1="28" y1="96" x2="1052" y2="96" stroke="#334b61" stroke-width="1" stroke-dasharray="none"/>
+<text x="28" y="126" font-size="16" fill="#bed2df" font-weight="600" text-anchor="start">数据集</text>
+<text x="1052" y="126" font-size="16" fill="#bed2df" font-weight="600" text-anchor="end">每千次差值</text>
+<text x="267" y="126" font-size="14" fill="#bed2df" font-weight="550" text-anchor="middle">-15</text>
+<line x1="267" y1="139" x2="267" y2="749" stroke="#334b61" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="357" y="126" font-size="14" fill="#bed2df" font-weight="550" text-anchor="middle">-10</text>
+<line x1="357" y1="139" x2="357" y2="749" stroke="#334b61" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="447" y="126" font-size="14" fill="#bed2df" font-weight="550" text-anchor="middle">-5</text>
+<line x1="447" y1="139" x2="447" y2="749" stroke="#334b61" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="537" y="126" font-size="14" fill="#bed2df" font-weight="550" text-anchor="middle">0</text>
+<line x1="537" y1="139" x2="537" y2="749" stroke="#bed2df" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="627" y="126" font-size="14" fill="#bed2df" font-weight="550" text-anchor="middle">+5</text>
+<line x1="627" y1="139" x2="627" y2="749" stroke="#334b61" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="717" y="126" font-size="14" fill="#5de0c4" font-weight="550" text-anchor="middle">+10</text>
+<line x1="717" y1="139" x2="717" y2="749" stroke="#5de0c4" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="807" y="126" font-size="14" fill="#bed2df" font-weight="550" text-anchor="middle">+15</text>
+<line x1="807" y1="139" x2="807" y2="749" stroke="#334b61" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="897" y="126" font-size="14" fill="#bed2df" font-weight="550" text-anchor="middle">+20</text>
+<line x1="897" y1="139" x2="897" y2="749" stroke="#334b61" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="28" y="160" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">LargeKitchenAppliances</text>
+<line x1="537" y1="155" x2="922.89" y2="155" stroke="#5de0c4" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="922.89" cy="155" r="4.5" fill="#5de0c4"/>
+<text x="1052" y="160" font-size="16" fill="#5de0c4" font-weight="650" text-anchor="end">+21.44</text>
+<text x="28" y="186" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">SyntheticControl</text>
+<line x1="537" y1="181" x2="754.34" y2="181" stroke="#5de0c4" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="754.34" cy="181" r="4.5" fill="#5de0c4"/>
+<text x="1052" y="186" font-size="16" fill="#5de0c4" font-weight="650" text-anchor="end">+12.07</text>
+<text x="28" y="212" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">EOGHorizontalSignal</text>
+<line x1="537" y1="207" x2="750.9" y2="207" stroke="#5de0c4" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="750.9" cy="207" r="4.5" fill="#5de0c4"/>
+<text x="1052" y="212" font-size="16" fill="#5de0c4" font-weight="650" text-anchor="end">+11.88</text>
+<text x="28" y="238" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">Computers</text>
+<line x1="537" y1="233" x2="702.78" y2="233" stroke="#92c8ef" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="702.78" cy="233" r="4.5" fill="#92c8ef"/>
+<text x="1052" y="238" font-size="16" fill="#92c8ef" font-weight="650" text-anchor="end">+9.21</text>
+<text x="28" y="264" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">EthanolLevel</text>
+<line x1="537" y1="259" x2="660.61" y2="259" stroke="#92c8ef" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="660.61" cy="259" r="4.5" fill="#92c8ef"/>
+<text x="1052" y="264" font-size="16" fill="#92c8ef" font-weight="650" text-anchor="end">+6.87</text>
+<text x="28" y="290" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">MedicalImages</text>
+<line x1="537" y1="285" x2="627.3" y2="285" stroke="#92c8ef" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="627.3" cy="285" r="4.5" fill="#92c8ef"/>
+<text x="1052" y="290" font-size="16" fill="#92c8ef" font-weight="650" text-anchor="end">+5.02</text>
+<text x="28" y="316" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">FaceAll</text>
+<line x1="537" y1="311" x2="623.35" y2="311" stroke="#92c8ef" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="623.35" cy="311" r="4.5" fill="#92c8ef"/>
+<text x="1052" y="316" font-size="16" fill="#92c8ef" font-weight="650" text-anchor="end">+4.80</text>
+<text x="28" y="342" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">ChlorineConcentration</text>
+<line x1="537" y1="337" x2="612.06" y2="337" stroke="#92c8ef" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="612.06" cy="337" r="4.5" fill="#92c8ef"/>
+<text x="1052" y="342" font-size="16" fill="#92c8ef" font-weight="650" text-anchor="end">+4.17</text>
+<text x="28" y="368" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">FordA</text>
+<line x1="537" y1="363" x2="608.43" y2="363" stroke="#92c8ef" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="608.43" cy="363" r="4.5" fill="#92c8ef"/>
+<text x="1052" y="368" font-size="16" fill="#92c8ef" font-weight="650" text-anchor="end">+3.97</text>
+<text x="28" y="394" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">SmoothSubspace</text>
+<line x1="537" y1="389" x2="594.77" y2="389" stroke="#92c8ef" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="594.77" cy="389" r="4.5" fill="#92c8ef"/>
+<text x="1052" y="394" font-size="16" fill="#92c8ef" font-weight="650" text-anchor="end">+3.21</text>
+<text x="28" y="420" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">TwoPatterns</text>
+<line x1="537" y1="415" x2="590.46" y2="415" stroke="#92c8ef" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="590.46" cy="415" r="4.5" fill="#92c8ef"/>
+<text x="1052" y="420" font-size="16" fill="#92c8ef" font-weight="650" text-anchor="end">+2.97</text>
+<text x="28" y="446" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">Haptics</text>
+<line x1="537" y1="441" x2="589.37" y2="441" stroke="#92c8ef" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="589.37" cy="441" r="4.5" fill="#92c8ef"/>
+<text x="1052" y="446" font-size="16" fill="#92c8ef" font-weight="650" text-anchor="end">+2.91</text>
+<text x="28" y="472" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">InsectWingbeatSound</text>
+<line x1="537" y1="467" x2="581.04" y2="467" stroke="#92c8ef" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="581.04" cy="467" r="4.5" fill="#92c8ef"/>
+<text x="1052" y="472" font-size="16" fill="#92c8ef" font-weight="650" text-anchor="end">+2.45</text>
+<text x="28" y="498" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">Strawberry</text>
+<line x1="537" y1="493" x2="577.75" y2="493" stroke="#92c8ef" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="577.75" cy="493" r="4.5" fill="#92c8ef"/>
+<text x="1052" y="498" font-size="16" fill="#92c8ef" font-weight="650" text-anchor="end">+2.26</text>
+<text x="28" y="524" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">Phoneme</text>
+<line x1="537" y1="519" x2="573.54" y2="519" stroke="#92c8ef" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="573.54" cy="519" r="4.5" fill="#92c8ef"/>
+<text x="1052" y="524" font-size="16" fill="#92c8ef" font-weight="650" text-anchor="end">+2.03</text>
+<text x="28" y="550" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">MixedShapesRegularTrain</text>
+<line x1="537" y1="545" x2="566.56" y2="545" stroke="#92c8ef" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="566.56" cy="545" r="4.5" fill="#92c8ef"/>
+<text x="1052" y="550" font-size="16" fill="#92c8ef" font-weight="650" text-anchor="end">+1.64</text>
+<text x="28" y="576" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">CricketX</text>
+<line x1="537" y1="571" x2="563.45" y2="571" stroke="#92c8ef" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="563.45" cy="571" r="4.5" fill="#92c8ef"/>
+<text x="1052" y="576" font-size="16" fill="#92c8ef" font-weight="650" text-anchor="end">+1.47</text>
+<text x="28" y="602" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">OSULeaf</text>
+<line x1="537" y1="597" x2="536.16" y2="597" stroke="#ffad83" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="536.16" cy="597" r="4.5" fill="#ffad83"/>
+<text x="1052" y="602" font-size="16" fill="#ffad83" font-weight="650" text-anchor="end">-0.05</text>
+<text x="28" y="628" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">UWaveGestureLibraryX</text>
+<line x1="537" y1="623" x2="534.16" y2="623" stroke="#ffad83" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="534.16" cy="623" r="4.5" fill="#ffad83"/>
+<text x="1052" y="628" font-size="16" fill="#ffad83" font-weight="650" text-anchor="end">-0.16</text>
+<text x="28" y="654" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">FreezerRegularTrain</text>
+<line x1="537" y1="649" x2="500.91" y2="649" stroke="#ffad83" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="500.91" cy="649" r="4.5" fill="#ffad83"/>
+<text x="1052" y="654" font-size="16" fill="#ffad83" font-weight="650" text-anchor="end">-2.01</text>
+<text x="28" y="680" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">SwedishLeaf</text>
+<line x1="537" y1="675" x2="491.94" y2="675" stroke="#ffad83" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="491.94" cy="675" r="4.5" fill="#ffad83"/>
+<text x="1052" y="680" font-size="16" fill="#ffad83" font-weight="650" text-anchor="end">-2.50</text>
+<text x="28" y="706" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">Fish</text>
+<line x1="537" y1="701" x2="442.05" y2="701" stroke="#ffad83" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="442.05" cy="701" r="4.5" fill="#ffad83"/>
+<text x="1052" y="706" font-size="16" fill="#ffad83" font-weight="650" text-anchor="end">-5.28</text>
+<text x="28" y="732" font-size="15" fill="#f1f6fb" font-weight="400" text-anchor="start">SemgHandGenderCh2</text>
+<line x1="537" y1="727" x2="292.84" y2="727" stroke="#ffad83" stroke-width="9" stroke-dasharray="none"/>
+<circle cx="292.84" cy="727" r="4.5" fill="#ffad83"/>
+<text x="1052" y="732" font-size="16" fill="#ffad83" font-weight="650" text-anchor="end">-13.56</text>
+<line x1="28" y1="759" x2="1052" y2="759" stroke="#334b61" stroke-width="1" stroke-dasharray="none"/>
+<text x="28" y="788" font-size="16" fill="#f1f6fb" font-weight="400" text-anchor="start">绿色为超过 +10 门槛的 3 库，蓝色为小幅改善的 14 库，橙色为退步的 6 库。主项至少需要 16 库达标。</text>
+<text x="28" y="812" font-size="15" fill="#bed2df" font-weight="400" text-anchor="start">各库等权。迟到核验由离线模拟产生，九个历史与当前组合按预设概率加权。</text>
+</g></svg>
