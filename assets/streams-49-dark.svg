@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 440" role="img" aria-labelledby="t d">
+<title id="t">按流选来源和四种对照的每千次效用差</title>
+<desc id="d">按流路由相对汇总反馈的固定选择，8 个池超过 +10，预设需 18 个池。三个次项也未达标。</desc>
+<rect width="1080" height="440" rx="14" fill="#101e2c"/>
+<g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="30" y="42" fill="#ecf4fc" font-size="27" font-weight="700" text-anchor="start">按输入流选择复核来源，优势有多大？</text>
+<text x="30" y="76" fill="#bed2df" font-size="17" font-weight="400" text-anchor="start">Federated EMNIST   /   200 位留出书写者   /   25 个独立分组   /   四个比较均未通过预设检验</text>
+<line x1="30" y1="98" x2="1050" y2="98" stroke="#36495a" stroke-width="1" stroke-dasharray="none"/>
+<text x="30" y="128" fill="#bed2df" font-size="16" font-weight="600" text-anchor="start">逐流选择相对于</text>
+<text x="773" y="128" fill="#bed2df" font-size="16" font-weight="600" text-anchor="end">均值</text>
+<text x="824" y="128" fill="#bed2df" font-size="16" font-weight="600" text-anchor="start">超过 +10 的池数</text>
+<text x="294.5" y="128" fill="#bed2df" font-size="14" font-weight="500" text-anchor="middle">-5</text>
+<line x1="294.5" y1="144" x2="294.5" y2="345" stroke="#36495a" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="347.0" y="128" fill="#bed2df" font-size="14" font-weight="500" text-anchor="middle">0</text>
+<line x1="347.0" y1="144" x2="347.0" y2="345" stroke="#bed2df" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="452.0" y="128" fill="#f6bd80" font-size="14" font-weight="500" text-anchor="middle">+10</text>
+<line x1="452.0" y1="144" x2="452.0" y2="345" stroke="#f6bd80" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="557.0" y="128" fill="#bed2df" font-size="14" font-weight="500" text-anchor="middle">+20</text>
+<line x1="557.0" y1="144" x2="557.0" y2="345" stroke="#36495a" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="662.0" y="128" fill="#bed2df" font-size="14" font-weight="500" text-anchor="middle">+30</text>
+<line x1="662.0" y1="144" x2="662.0" y2="345" stroke="#36495a" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="30" y="172" fill="#ecf4fc" font-size="17" font-weight="650" text-anchor="start">汇总反馈后固定来源 · 主项</text>
+<line x1="305.89" y1="166" x2="484.82" y2="166" stroke="#80ccff" stroke-width="3" stroke-dasharray="none"/>
+<line x1="305.89" y1="160" x2="305.89" y2="172" stroke="#80ccff" stroke-width="2" stroke-dasharray="none"/>
+<line x1="484.82" y1="160" x2="484.82" y2="172" stroke="#80ccff" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="390.82" cy="166" r="6" fill="#80ccff"/>
+<text x="773" y="172" fill="#80ccff" font-size="18" font-weight="650" text-anchor="end">+4.17</text>
+<rect x="824" y="157" width="5" height="18" fill="#80ccff"/>
+<rect x="830" y="157" width="5" height="18" fill="#80ccff"/>
+<rect x="836" y="157" width="5" height="18" fill="#80ccff"/>
+<rect x="842" y="157" width="5" height="18" fill="#80ccff"/>
+<rect x="848" y="157" width="5" height="18" fill="#80ccff"/>
+<rect x="854" y="157" width="5" height="18" fill="#80ccff"/>
+<rect x="860" y="157" width="5" height="18" fill="#80ccff"/>
+<rect x="866" y="157" width="5" height="18" fill="#80ccff"/>
+<rect x="872" y="157" width="5" height="18" fill="#36495a"/>
+<rect x="878" y="157" width="5" height="18" fill="#36495a"/>
+<rect x="884" y="157" width="5" height="18" fill="#36495a"/>
+<rect x="890" y="157" width="5" height="18" fill="#36495a"/>
+<rect x="896" y="157" width="5" height="18" fill="#36495a"/>
+<rect x="902" y="157" width="5" height="18" fill="#36495a"/>
+<rect x="908" y="157" width="5" height="18" fill="#36495a"/>
+<rect x="914" y="157" width="5" height="18" fill="#36495a"/>
+<rect x="920" y="157" width="5" height="18" fill="#36495a"/>
+<rect x="926" y="157" width="5" height="18" fill="#36495a"/>
+<rect x="932" y="157" width="5" height="18" fill="#36495a"/>
+<rect x="938" y="157" width="5" height="18" fill="#36495a"/>
+<rect x="944" y="157" width="5" height="18" fill="#36495a"/>
+<rect x="950" y="157" width="5" height="18" fill="#36495a"/>
+<rect x="956" y="157" width="5" height="18" fill="#36495a"/>
+<rect x="962" y="157" width="5" height="18" fill="#36495a"/>
+<rect x="968" y="157" width="5" height="18" fill="#36495a"/>
+<text x="1046" y="172" fill="#ecf4fc" font-size="17" font-weight="600" text-anchor="end">8/25</text>
+<text x="30" y="225" fill="#ecf4fc" font-size="17" font-weight="400" text-anchor="start">始终私人复核</text>
+<line x1="471.8" y1="219" x2="677.41" y2="219" stroke="#80ccff" stroke-width="3" stroke-dasharray="none"/>
+<line x1="471.8" y1="213" x2="471.8" y2="225" stroke="#80ccff" stroke-width="2" stroke-dasharray="none"/>
+<line x1="677.41" y1="213" x2="677.41" y2="225" stroke="#80ccff" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="571.76" cy="219" r="6" fill="#80ccff"/>
+<text x="773" y="225" fill="#80ccff" font-size="18" font-weight="650" text-anchor="end">+21.41</text>
+<rect x="824" y="210" width="5" height="18" fill="#80ccff"/>
+<rect x="830" y="210" width="5" height="18" fill="#80ccff"/>
+<rect x="836" y="210" width="5" height="18" fill="#80ccff"/>
+<rect x="842" y="210" width="5" height="18" fill="#80ccff"/>
+<rect x="848" y="210" width="5" height="18" fill="#80ccff"/>
+<rect x="854" y="210" width="5" height="18" fill="#80ccff"/>
+<rect x="860" y="210" width="5" height="18" fill="#80ccff"/>
+<rect x="866" y="210" width="5" height="18" fill="#80ccff"/>
+<rect x="872" y="210" width="5" height="18" fill="#80ccff"/>
+<rect x="878" y="210" width="5" height="18" fill="#80ccff"/>
+<rect x="884" y="210" width="5" height="18" fill="#80ccff"/>
+<rect x="890" y="210" width="5" height="18" fill="#80ccff"/>
+<rect x="896" y="210" width="5" height="18" fill="#80ccff"/>
+<rect x="902" y="210" width="5" height="18" fill="#80ccff"/>
+<rect x="908" y="210" width="5" height="18" fill="#80ccff"/>
+<rect x="914" y="210" width="5" height="18" fill="#80ccff"/>
+<rect x="920" y="210" width="5" height="18" fill="#36495a"/>
+<rect x="926" y="210" width="5" height="18" fill="#36495a"/>
+<rect x="932" y="210" width="5" height="18" fill="#36495a"/>
+<rect x="938" y="210" width="5" height="18" fill="#36495a"/>
+<rect x="944" y="210" width="5" height="18" fill="#36495a"/>
+<rect x="950" y="210" width="5" height="18" fill="#36495a"/>
+<rect x="956" y="210" width="5" height="18" fill="#36495a"/>
+<rect x="962" y="210" width="5" height="18" fill="#36495a"/>
+<rect x="968" y="210" width="5" height="18" fill="#36495a"/>
+<text x="1046" y="225" fill="#ecf4fc" font-size="17" font-weight="600" text-anchor="end">16/25</text>
+<text x="30" y="278" fill="#ecf4fc" font-size="17" font-weight="400" text-anchor="start">始终同伴复核</text>
+<line x1="433.75" y1="272" x2="570.8" y2="272" stroke="#80ccff" stroke-width="3" stroke-dasharray="none"/>
+<line x1="433.75" y1="266" x2="433.75" y2="278" stroke="#80ccff" stroke-width="2" stroke-dasharray="none"/>
+<line x1="570.8" y1="266" x2="570.8" y2="278" stroke="#80ccff" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="499.38" cy="272" r="6" fill="#80ccff"/>
+<text x="773" y="278" fill="#80ccff" font-size="18" font-weight="650" text-anchor="end">+14.51</text>
+<rect x="824" y="263" width="5" height="18" fill="#80ccff"/>
+<rect x="830" y="263" width="5" height="18" fill="#80ccff"/>
+<rect x="836" y="263" width="5" height="18" fill="#80ccff"/>
+<rect x="842" y="263" width="5" height="18" fill="#80ccff"/>
+<rect x="848" y="263" width="5" height="18" fill="#80ccff"/>
+<rect x="854" y="263" width="5" height="18" fill="#80ccff"/>
+<rect x="860" y="263" width="5" height="18" fill="#80ccff"/>
+<rect x="866" y="263" width="5" height="18" fill="#80ccff"/>
+<rect x="872" y="263" width="5" height="18" fill="#80ccff"/>
+<rect x="878" y="263" width="5" height="18" fill="#80ccff"/>
+<rect x="884" y="263" width="5" height="18" fill="#80ccff"/>
+<rect x="890" y="263" width="5" height="18" fill="#80ccff"/>
+<rect x="896" y="263" width="5" height="18" fill="#80ccff"/>
+<rect x="902" y="263" width="5" height="18" fill="#80ccff"/>
+<rect x="908" y="263" width="5" height="18" fill="#36495a"/>
+<rect x="914" y="263" width="5" height="18" fill="#36495a"/>
+<rect x="920" y="263" width="5" height="18" fill="#36495a"/>
+<rect x="926" y="263" width="5" height="18" fill="#36495a"/>
+<rect x="932" y="263" width="5" height="18" fill="#36495a"/>
+<rect x="938" y="263" width="5" height="18" fill="#36495a"/>
+<rect x="944" y="263" width="5" height="18" fill="#36495a"/>
+<rect x="950" y="263" width="5" height="18" fill="#36495a"/>
+<rect x="956" y="263" width="5" height="18" fill="#36495a"/>
+<rect x="962" y="263" width="5" height="18" fill="#36495a"/>
+<rect x="968" y="263" width="5" height="18" fill="#36495a"/>
+<text x="1046" y="278" fill="#ecf4fc" font-size="17" font-weight="600" text-anchor="end">14/25</text>
+<text x="30" y="331" fill="#ecf4fc" font-size="17" font-weight="400" text-anchor="start">只收到最早 8 条反馈</text>
+<line x1="401.6" y1="325" x2="561.85" y2="325" stroke="#80ccff" stroke-width="3" stroke-dasharray="none"/>
+<line x1="401.6" y1="319" x2="401.6" y2="331" stroke="#80ccff" stroke-width="2" stroke-dasharray="none"/>
+<line x1="561.85" y1="319" x2="561.85" y2="331" stroke="#80ccff" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="477.07" cy="325" r="6" fill="#80ccff"/>
+<text x="773" y="331" fill="#80ccff" font-size="18" font-weight="650" text-anchor="end">+12.39</text>
+<rect x="824" y="316" width="5" height="18" fill="#80ccff"/>
+<rect x="830" y="316" width="5" height="18" fill="#80ccff"/>
+<rect x="836" y="316" width="5" height="18" fill="#80ccff"/>
+<rect x="842" y="316" width="5" height="18" fill="#80ccff"/>
+<rect x="848" y="316" width="5" height="18" fill="#80ccff"/>
+<rect x="854" y="316" width="5" height="18" fill="#80ccff"/>
+<rect x="860" y="316" width="5" height="18" fill="#80ccff"/>
+<rect x="866" y="316" width="5" height="18" fill="#80ccff"/>
+<rect x="872" y="316" width="5" height="18" fill="#80ccff"/>
+<rect x="878" y="316" width="5" height="18" fill="#80ccff"/>
+<rect x="884" y="316" width="5" height="18" fill="#80ccff"/>
+<rect x="890" y="316" width="5" height="18" fill="#80ccff"/>
+<rect x="896" y="316" width="5" height="18" fill="#36495a"/>
+<rect x="902" y="316" width="5" height="18" fill="#36495a"/>
+<rect x="908" y="316" width="5" height="18" fill="#36495a"/>
+<rect x="914" y="316" width="5" height="18" fill="#36495a"/>
+<rect x="920" y="316" width="5" height="18" fill="#36495a"/>
+<rect x="926" y="316" width="5" height="18" fill="#36495a"/>
+<rect x="932" y="316" width="5" height="18" fill="#36495a"/>
+<rect x="938" y="316" width="5" height="18" fill="#36495a"/>
+<rect x="944" y="316" width="5" height="18" fill="#36495a"/>
+<rect x="950" y="316" width="5" height="18" fill="#36495a"/>
+<rect x="956" y="316" width="5" height="18" fill="#36495a"/>
+<rect x="962" y="316" width="5" height="18" fill="#36495a"/>
+<rect x="968" y="316" width="5" height="18" fill="#36495a"/>
+<text x="1046" y="331" fill="#ecf4fc" font-size="17" font-weight="600" text-anchor="end">12/25</text>
+<line x1="30" y1="364" x2="1050" y2="364" stroke="#36495a" stroke-width="1" stroke-dasharray="none"/>
+<text x="30" y="394" fill="#bed2df" font-size="16" font-weight="400" text-anchor="start">点和线表示每千次效用差均值及按池重抽的 95% 区间。虚线是实用门槛，右侧每格为一池。</text>
+<text x="30" y="421" fill="#bed2df" font-size="16" font-weight="400" text-anchor="start">主项至少需要 18 池超过 +10。三个次项另做 Holm 校正。</text>
+</g></svg>

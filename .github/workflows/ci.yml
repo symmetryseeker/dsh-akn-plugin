@@ -149,6 +149,13 @@ jobs:
           node scripts/studies/writers/verify.mjs
           python3 -B scripts/studies/writers/figure.py
           git diff --exit-code -- scripts/studies/writers assets/writers-48*.svg
+      - name: Rebuild per-stream and pooled routes from prior feedback
+        run: |
+          node scripts/studies/streams/verify.mjs --blind
+          python3 -B scripts/studies/streams/grade.py
+          node scripts/studies/streams/verify.mjs
+          python3 -B scripts/studies/streams/figure.py
+          git diff --exit-code -- scripts/studies/streams assets/streams-49*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
