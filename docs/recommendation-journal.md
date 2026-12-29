@@ -52,4 +52,4 @@ assert.deepEqual(replay, saved)
 
 运行 `pnpm build` 与 `node --test test/lifecycle.test.mjs`。测试在临时目录使用合成对象、真实 SQLite 和独立 Node 进程。没有向真实 Agent 推送，也没有产生模型性能或显著性结论。
 
-[两组检索与费用核对](./lookup-accounting.md)已支持主动检索请求、实际取用和分项成本。权限侧下一步验证共同来源被撤回后，派生判断、目录摘要与缓存是否同步失效。
+[两组检索与费用核对](./lookup-accounting.md)已支持主动检索请求、实际取用和分项成本。[本地只读目录](./local-knowledge-directory.md)已验证共同来源撤回后，对派生判断、目录摘要与缓存的访问随之失效。

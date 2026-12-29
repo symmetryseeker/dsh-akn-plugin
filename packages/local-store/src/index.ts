@@ -6,10 +6,12 @@ import {
   toObjectRef,
   validateProtocolObject,
   type Digest,
+  type Contention,
   type ExperienceRevision,
   type FeedbackEvent,
   type JsonRecord,
   type ObjectRef,
+  type Revocation,
 } from '@aen/protocol'
 
 import { ftsText, localQuery } from './query.js'
@@ -271,6 +273,29 @@ function scalarDigestLinks(value: JsonRecord): ObjectLink[] {
   return links
 }
 
+type DirectoryLink = { digest: Digest; objectType: string; refId?: string; revision?: number }
+interface DirectoryObject {
+  ref: ObjectRef
+  object: JsonRecord
+  dependencies: DirectoryLink[]
+}
+
+// Rebuild from the immutable body. Deleting a target removes rows from
+// object_links, which must never turn a dependent into an independent root.
+function directoryLinks(object: JsonRecord): DirectoryLink[] {
+  const links: DirectoryLink[] = objectRefs(object).map(r => r.ref)
+  for (const link of scalarDigestLinks(object)) {
+    if (link.targetType) links.push({ digest: link.targetDigest, objectType: link.targetType })
+  }
+  for (const ref of [object.supersedes, object.experienceRef]) {
+    if (isRecord(ref) && typeof ref.experienceId === 'string' &&
+        typeof ref.revision === 'number' && typeof ref.digest === 'string')
+      links.push({ objectType: 'experience_revision', digest: ref.digest as Digest,
+        refId: ref.experienceId, revision: ref.revision })
+  }
+  return links
+}
+
 export class LocalEvidenceStore {
   readonly path: string
   readonly #db: DatabaseSync
@@ -451,6 +476,66 @@ export class LocalEvidenceStore {
 
   close(): void {
     this.#db.close()
+  }
+
+  /** Trusted local directory builder only. One consistent read across
+   * revisions, denials and evidence, even with another WAL writer. */
+  directorySnapshot(roots: ReadonlySet<Digest>, readable: ReadonlySet<Digest>) {
+    this.#db.exec('BEGIN')
+    try {
+      const objects = new Map<Digest, DirectoryObject>()
+      const blocked = new Set<Digest>()
+      const withdrawn = new Set<string>()
+      // A missing control record has lost its list of affected objects. Do not
+      // silently turn removal of the denial into a fresh grant.
+      if (this.#db.prepare(`SELECT 1 FROM local_deletion_tombstones t
+          WHERE t.object_type IN ('revocation', 'contention')
+          AND NOT EXISTS (SELECT 1 FROM objects o WHERE o.digest = t.digest)`).get())
+        throw new Error('Incomplete directory governance history')
+      for (const row of this.listObjects('revocation')) {
+        const record = this.getByDigest(row.digest) as Revocation
+        if (!validateProtocolObject(record).ok || record.digest !== row.digest)
+          throw new Error('Invalid directory revocation')
+        for (const digest of record.affectedDigests) blocked.add(digest)
+        blocked.add(record.target.digest)
+        if (record.scope === 'experience' && record.target.objectType === 'experience_revision')
+          withdrawn.add(record.target.refId)
+      }
+      const now = new Date()
+      for (const row of this.listObjects('contention')) {
+        const record = this.getByDigest(row.digest) as Contention
+        if (!validateProtocolObject(record).ok || record.digest !== row.digest)
+          throw new Error('Invalid directory contention')
+        if (!blocked.has(record.digest) && (!record.resolvedAt || record.resolution === 'unresolved' ||
+            Date.parse(record.resolvedAt) > now.getTime())) blocked.add(record.claimRef.experienceRef.digest)
+      }
+      const deleted = this.#db.prepare('SELECT 1 FROM local_deletion_tombstones WHERE digest = ?')
+      const approved = this.#db.prepare("SELECT 1 FROM experience_reviews WHERE object_digest = ? AND state = 'approved_private'")
+      const seen = new Set<Digest>()
+      const pending = [...roots]
+      while (pending.length) {
+        const digest = pending.pop()!
+        if (seen.has(digest) || !readable.has(digest)) continue
+        seen.add(digest)
+        if (blocked.has(digest) || deleted.get(digest)) continue
+        const object = this.getByDigest(digest)
+        if (!object || object.digest !== digest || !validateProtocolObject(object).ok) continue
+        const ref = toObjectRef(object)
+        if (ref.objectType === 'experience_revision') {
+          const revision = object as unknown as ExperienceRevision
+          if (!approved.get(digest) || withdrawn.has(ref.refId) || this.isSupersededNote(revision) ||
+              this.localNoteWarnings(revision).length) continue
+        }
+        if (typeof object.createdAt === 'string' && Date.parse(object.createdAt) > now.getTime()) continue
+        if (typeof object.expiresAt === 'string' && Date.parse(object.expiresAt) <= now.getTime()) continue
+        const dependencies = directoryLinks(object)
+        objects.set(digest, { ref, object, dependencies })
+        for (const link of dependencies) pending.push(link.digest)
+      }
+      return { objects, now }
+    } finally {
+      this.#db.exec('ROLLBACK')
+    }
   }
 
   /** Trusted local adapter only. A failed replay rolls back the entire batch. */
