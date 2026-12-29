@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 460" role="img" aria-labelledby="title desc">
+<title id="title">比较投票影响和当批检索频次</title>
+<desc id="desc">两项主比较均未通过。WISDM 平均增加 20.68，30 人超过门槛。MAGIC 在任何标签下最多增加 8.55。</desc>
+<rect width="1120" height="460" rx="14" fill="#102230"/>
+<g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="44" fill="#edf5fb" font-weight="700" font-size="26" text-anchor="start">同样看到待处理任务，按投票影响排序能多获益多少？</text>
+<text x="28" y="78" fill="#bfd1de" font-weight="400" font-size="17" text-anchor="start">每千次效用差  /  对照按当批检索频次排序  /  两种策略均核验六条</text>
+<line x1="28" x2="1090" y1="100" y2="100" stroke="#3a5062" stroke-width="1" stroke-dasharray="none"/>
+<text x="28" y="133" fill="#bfd1de" font-weight="600" font-size="16" text-anchor="start">独立单位</text>
+<text x="249" y="133" fill="#bfd1de" font-weight="600" font-size="15" text-anchor="middle">-40</text>
+<line x1="249" x2="249" y1="148" y2="326" stroke="#3a5062" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="369" y="133" fill="#bfd1de" font-weight="600" font-size="15" text-anchor="middle">-20</text>
+<line x1="369" x2="369" y1="148" y2="326" stroke="#3a5062" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="489" y="133" fill="#bfd1de" font-weight="600" font-size="15" text-anchor="middle">0</text>
+<line x1="489" x2="489" y1="148" y2="326" stroke="#bfd1de" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="549" y="133" fill="#ffbc7e" font-weight="600" font-size="15" text-anchor="middle">+10</text>
+<line x1="549" x2="549" y1="148" y2="326" stroke="#ffbc7e" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="609" y="133" fill="#bfd1de" font-weight="600" font-size="15" text-anchor="middle">+20</text>
+<line x1="609" x2="609" y1="148" y2="326" stroke="#3a5062" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="729" y="133" fill="#bfd1de" font-weight="600" font-size="15" text-anchor="middle">+40</text>
+<line x1="729" x2="729" y1="148" y2="326" stroke="#3a5062" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="913" y="133" fill="#bfd1de" font-weight="600" font-size="16" text-anchor="end">平均差</text>
+<text x="1090" y="133" fill="#bfd1de" font-weight="600" font-size="16" text-anchor="end">超过 +10</text>
+<text x="28" y="187" fill="#edf5fb" font-weight="680" font-size="20" text-anchor="start">WISDM</text>
+<text x="28" y="213" fill="#bfd1de" font-weight="400" font-size="15" text-anchor="start">48 位参与者</text>
+<line x1="227.83" x2="779.99" y1="187" y2="187" stroke="#556d81" stroke-width="12" stroke-dasharray="none"/>
+<line x1="578.24" x2="649.22" y1="187" y2="187" stroke="#7de2d5" stroke-width="4" stroke-dasharray="none"/>
+<line x1="578.24" x2="578.24" y1="178" y2="196" stroke="#7de2d5" stroke-width="2" stroke-dasharray="none"/>
+<line x1="649.22" x2="649.22" y1="178" y2="196" stroke="#7de2d5" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="613.08" cy="187" r="6" fill="#7de2d5"/>
+<text x="913" y="193" fill="#7de2d5" font-weight="650" font-size="21" text-anchor="end">+20.68</text>
+<text x="1090" y="193" fill="#edf5fb" font-weight="650" font-size="21" text-anchor="end">30 / 48</text>
+<text x="1090" y="219" fill="#bfd1de" font-weight="400" font-size="14" text-anchor="end">理论至多 48 池</text>
+<text x="28" y="284" fill="#edf5fb" font-weight="680" font-size="20" text-anchor="start">MAGIC</text>
+<text x="28" y="310" fill="#bfd1de" font-weight="400" font-size="15" text-anchor="start">48 个模拟事件池</text>
+<line x1="442.63" x2="540.28" y1="284" y2="284" stroke="#556d81" stroke-width="12" stroke-dasharray="none"/>
+<line x1="489.03" x2="506.59" y1="284" y2="284" stroke="#7de2d5" stroke-width="4" stroke-dasharray="none"/>
+<line x1="489.03" x2="489.03" y1="275" y2="293" stroke="#7de2d5" stroke-width="2" stroke-dasharray="none"/>
+<line x1="506.59" x2="506.59" y1="275" y2="293" stroke="#7de2d5" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="497.96" cy="284" r="6" fill="#7de2d5"/>
+<text x="913" y="290" fill="#7de2d5" font-weight="650" font-size="21" text-anchor="end">+1.49</text>
+<text x="1090" y="290" fill="#edf5fb" font-weight="650" font-size="21" text-anchor="end">3 / 48</text>
+<text x="1090" y="316" fill="#bfd1de" font-weight="400" font-size="14" text-anchor="end">理论至多 18 池</text>
+<line x1="28" x2="1090" y1="346" y2="346" stroke="#3a5062" stroke-width="1" stroke-dasharray="none"/>
+<line x1="28" x2="64" y1="375" y2="375" stroke="#556d81" stroke-width="11" stroke-dasharray="none"/>
+<text x="76" y="381" fill="#bfd1de" font-weight="400" font-size="16" text-anchor="start">开封前可达范围</text>
+<line x1="252" x2="288" y1="375" y2="375" stroke="#7de2d5" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="270" cy="375" r="6" fill="#7de2d5"/>
+<text x="300" y="381" fill="#bfd1de" font-weight="400" font-size="16" text-anchor="start">均值和按池重抽的 95% 区间</text>
+<line x1="596" x2="630" y1="375" y2="375" stroke="#ffbc7e" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="641" y="381" fill="#bfd1de" font-weight="400" font-size="16" text-anchor="start">每千次 +10 的实用门槛</text>
+<text x="28" y="426" fill="#edf5fb" font-weight="550" font-size="17" text-anchor="start">每库至少需要 31 个池超过 +10。WISDM 有 30 个。MAGIC 即使取最有利的真值，平均差也只有 +8.55。</text>
+</g></svg>

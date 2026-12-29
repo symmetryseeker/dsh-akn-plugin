@@ -211,6 +211,15 @@ jobs:
           node scripts/studies/impact/verify.mjs
           python3 -B scripts/studies/impact/summary56.py
           git diff --exit-code -- scripts/studies/impact assets/impact-56*.svg
+      - name: Check queued verification, primary feasibility and paired tests
+        run: |
+          python3 -B scripts/studies/queue/test_queue.py
+          python3 -B scripts/studies/queue/audit57.py
+          node scripts/studies/queue/verify.mjs --blind
+          python3 -B scripts/studies/queue/grade57.py
+          node scripts/studies/queue/verify.mjs
+          python3 -B scripts/studies/queue/report57.py
+          git diff --exit-code -- scripts/studies/queue assets/queue-57*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
