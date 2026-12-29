@@ -1,0 +1,125 @@
+{
+  "study": 59,
+  "phase": "validation-only",
+  "preregistration": "sha256:36ebdfeaf6c15920507d2c1a871f81d1d8075b5f7ef1a9c9e20d67572cda0849",
+  "validSHA256": "52cd811af721d69eef71a4e3cfc40cd4f635269a8e26d42ec017aa43af02b8a9",
+  "excluded": [
+    110,
+    340,
+    758
+  ],
+  "tasks": 997,
+  "denominator": 512000,
+  "source": {
+    "search.mjs": "700b6b8cd7277494438d2ed2338637f627e19c92ebe4f09b4c5245909b4a5abe",
+    "verify-path.mjs": "cbee9cf4d35764e15161b4753c3e63da85ffc4c5b244884e73d334ce78598b0a",
+    "trial.mjs": "a0435c9a15cee4936aceffad0c1386a65474789aba304f6a6baa584a9592a715",
+    "channel.mjs": "2011ed173511ccd0964547a8cbc6f9da667259357522c06666bcb88a611a3a5c",
+    "material.mjs": "0020149bb34bb9418e32ce9045a09095e8afcbc58d144dfe1d2cea8079c7c084",
+    "levels.mjs": "270de5ac233b2e1367711f39df280a43c1016caa5f90bbc280dc9e5ee619e424",
+    "register.mjs": "5b59d5d353a00c19e8bb467170c16c5c8ed6e4d6c7ea828aa36c293bf9984f8f",
+    "calibrate.mjs": "eaa73e082c0700e1bbfe6c1f0dd76798e118341dfa0992199610835dab168373"
+  },
+  "csvSHA256": "8952081cbe05a005a8594baa8dfc4dd515ac63ac32d00e60a2145b79f1f186b3",
+  "materialDigest": "sha256:bc68a4e055507db1ec0672145c93ce7fedc9e06d2c2cdfee9b818a22269e3d2a",
+  "stats": [
+    {
+      "rule": "never",
+      "solved": 935,
+      "invalid": 0,
+      "budget": 62,
+      "exhausted": 0,
+      "corrected": 0,
+      "regressed": 0,
+      "reads": 0,
+      "bytes": 0,
+      "expanded": 80407,
+      "costUnits": 1314534,
+      "netUnits": 0
+    },
+    {
+      "rule": "immediate",
+      "solved": 981,
+      "invalid": 0,
+      "budget": 16,
+      "exhausted": 0,
+      "corrected": 47,
+      "regressed": 1,
+      "reads": 997,
+      "bytes": 1010958,
+      "expanded": 42696,
+      "costUnits": 2468816,
+      "netUnits": 22141718
+    },
+    {
+      "rule": "wall",
+      "solved": 949,
+      "invalid": 0,
+      "budget": 48,
+      "exhausted": 0,
+      "corrected": 14,
+      "regressed": 0,
+      "reads": 95,
+      "bytes": 96330,
+      "expanded": 72307,
+      "costUnits": 1379454,
+      "netUnits": 7103080
+    },
+    {
+      "rule": "stall-8",
+      "solved": 978,
+      "invalid": 0,
+      "budget": 19,
+      "exhausted": 0,
+      "corrected": 45,
+      "regressed": 2,
+      "reads": 461,
+      "bytes": 467454,
+      "expanded": 46733,
+      "costUnits": 1685890,
+      "netUnits": 21132644
+    },
+    {
+      "rule": "stall-32",
+      "solved": 980,
+      "invalid": 0,
+      "budget": 17,
+      "exhausted": 0,
+      "corrected": 47,
+      "regressed": 2,
+      "reads": 287,
+      "bytes": 291018,
+      "expanded": 50628,
+      "costUnits": 1457576,
+      "netUnits": 22384958
+    },
+    {
+      "rule": "stall-128",
+      "solved": 982,
+      "invalid": 0,
+      "budget": 15,
+      "exhausted": 0,
+      "corrected": 47,
+      "regressed": 0,
+      "reads": 139,
+      "bytes": 140946,
+      "expanded": 62001,
+      "costUnits": 1343978,
+      "netUnits": 24034556
+    }
+  ],
+  "winner": "stall-128",
+  "selectedDigest": "sha256:254a1de4922a122a38d5a4b877ac21a5d5cc5c4a6d1104cdd3f4a6745f841788",
+  "runtime": {
+    "node": "v24.14.1",
+    "platform": "win32",
+    "elapsedMs": [
+      5304,
+      10388,
+      5770,
+      7542,
+      6584,
+      6014
+    ]
+  }
+}
