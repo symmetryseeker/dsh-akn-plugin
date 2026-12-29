@@ -1,0 +1,8 @@
+{
+  "packets": 128,
+  "records": 768,
+  "bytes": 12416,
+  "senders": "a1de889d5bec09cfb6e06a6f24e782a5fd191e423dbccdf601fba0ce93d2b2ef",
+  "verified": "df19c738264c6e080ed0437deb8fe3bf375f74e33f961f9ce598931c3c2704e9",
+  "receipts": "eb02e0fa1e3b412e4c135eb21a0ebdd41ae3fffcaa1f7f124fb71cc744d79565"
+}
