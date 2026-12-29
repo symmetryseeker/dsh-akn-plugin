@@ -156,6 +156,11 @@ jobs:
           node scripts/studies/streams/verify.mjs
           python3 -B scripts/studies/streams/figure.py
           git diff --exit-code -- scripts/studies/streams assets/streams-49*.svg
+      - name: Exhaust finite feedback games and verify both stopping rules
+        run: |
+          python3 -B scripts/studies/certify/test_bounds.py
+          python3 -B scripts/studies/certify/replay.py
+          node scripts/studies/certify/verify.mjs
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
