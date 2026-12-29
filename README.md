@@ -48,6 +48,8 @@
 
 **可公开、证据强、能迁移是三个独立判断。** 人工批准解决可见性问题。H3 需要可比对照，H4 还需要独立复现。作者自行声明的通用性不加分。只有在目标任务族上满足条件的迁移试验，才会影响[检索决策](./packages/protocol/src/decision.ts)。
 
+[经验目录与传播治理设计](./docs/context-directory.md)讨论如何借鉴 OpenViking，把经验分类、按需读取、证据强度和可见范围分开处理。该方案尚未接入外部存储。
+
 ## 目前能验证什么
 
 - **已实现。** [Codex 本地入口](./apps/aen/src/codex.ts) 支持草稿、审核后检索、反馈和撤回。它使用独立 SQLite 库，无需安装 DSH，也不会自动连接公共 Hub。可选的同机邀请允许两个独立进程在各自的库之间按需复用一条经验。
@@ -243,6 +245,17 @@
 </details>
 
 [预登记](./docs/study-57-plan.md) · [开封前证明](./docs/queue-bound-57.md) · [第 57 轮结果与边界](./docs/queue-study-57.md) · [离线复算](./scripts/studies/queue/)
+
+### 候选数量和类别相同，选择经验来源还会有收益吗？
+
+第 58 轮在 UJI Pen Characters v2 上配平本地与同伴追加的 31 个类别。两个队列各来自一个已有历史来源时，按本地首答距离决定哪批借用同伴，准确率从全用本地的 **39.61% 提高到 47.75%**。相对事后最优固定来源，每千次效用增加 **55.39**，30 对中 27 对超过 +10，3 对退步。把两种来源在每批中各混入一半后，切换相对本地仅增加 2.03，未通过检验。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/matched-58-dark.svg">
+  <img src="./assets/matched-58.svg" width="1120" alt="按批切换相对最优固定来源的每千次收益为 55.39，区间从 41.69 到 68.33。混合队列上的相对本地收益区间跨零。">
+</picture>
+
+这是离线一近邻分类中的来源选择效应。等信息直接读取和 AEN 预测一致，尚未验证通用 Agent 收益。[预登记](./docs/study-58-plan.md) · [切换条件](./docs/matched-bound-58.md) · [第 58 轮结果与局限](./docs/matched-study-58.md) · [离线复算](./scripts/studies/matched/)
 
 ### 经验可以在接收端重新验证时，谁会受益？
 

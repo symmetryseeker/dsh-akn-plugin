@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 579" role="img" aria-labelledby="title desc">
+<title id="title">配平历史数量和类别后，什么时候值得切换来源？</title>
+<desc id="desc">对最优固定来源，按批切换平均增加 55.39。相对本地追加，纯队列增加 77.63，均匀混合后只增加 2.03。强制换用同伴会在本地来源上造成损失。</desc>
+<rect width="1120" height="579" rx="14" fill="#102331"/>
+<g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="44" fill="#f4f9fd" font-size="27" font-weight="700" text-anchor="start">同样追加 31 条经验，什么时候值得换来源？</text>
+<text x="28" y="78" fill="#b6c9d9" font-size="17" font-weight="400" text-anchor="start">UJI Pen Characters v2   /   60 位书写者，30 个互斥配对   /   3,720 条第二轮输入</text>
+<line x1="28" x2="1092" y1="100" y2="100" stroke="#3b5366" stroke-width="1" stroke-dasharray="none"/>
+<text x="28" y="130" fill="#b6c9d9" font-size="16" font-weight="600" text-anchor="start">每千次效用差</text>
+<text x="990" y="130" fill="#b6c9d9" font-size="16" font-weight="600" text-anchor="end">平均差</text>
+<text x="1091" y="130" fill="#b6c9d9" font-size="16" font-weight="600" text-anchor="end">超过 +10</text>
+<rect x="14" y="169" width="1092" height="52" rx="8" fill="#1a3745"/>
+<text x="326.0" y="130" fill="#b6c9d9" font-size="15" font-weight="550" text-anchor="middle">-200</text>
+<line x1="326.0" x2="326.0" y1="145" y2="462" stroke="#3b5366" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="467.0" y="130" fill="#b6c9d9" font-size="15" font-weight="550" text-anchor="middle">-100</text>
+<line x1="467.0" x2="467.0" y1="145" y2="462" stroke="#3b5366" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="608.0" y="130" fill="#b6c9d9" font-size="15" font-weight="550" text-anchor="middle">0</text>
+<line x1="608.0" x2="608.0" y1="145" y2="462" stroke="#b6c9d9" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="749.0" y="130" fill="#b6c9d9" font-size="15" font-weight="550" text-anchor="middle">+100</text>
+<line x1="749.0" x2="749.0" y1="145" y2="462" stroke="#3b5366" stroke-width="1.3" stroke-dasharray="none"/>
+<text x="890.0" y="130" fill="#b6c9d9" font-size="15" font-weight="550" text-anchor="middle">+200</text>
+<line x1="890.0" x2="890.0" y1="145" y2="462" stroke="#3b5366" stroke-width="1.3" stroke-dasharray="none"/>
+<line x1="622.1" x2="622.1" y1="145" y2="462" stroke="#ffd182" stroke-width="1.4" stroke-dasharray="5 5"/>
+<line x1="28" x2="1092" y1="344" y2="344" stroke="#3b5366" stroke-width="1" stroke-dasharray="none"/>
+<text x="28" y="201" fill="#f4f9fd" font-size="18" font-weight="650" text-anchor="start">按批切换 − 最优固定来源</text>
+<line x1="666.78" x2="704.34" y1="195" y2="195" stroke="#67dfce" stroke-width="3" stroke-dasharray="none"/>
+<line x1="666.78" x2="666.78" y1="188" y2="202" stroke="#67dfce" stroke-width="2" stroke-dasharray="none"/>
+<line x1="704.34" x2="704.34" y1="188" y2="202" stroke="#67dfce" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="686.1" cy="195" r="5.5" fill="#67dfce"/>
+<text x="990" y="201" fill="#67dfce" font-size="18" font-weight="700" text-anchor="end">+55.39</text>
+<text x="1091" y="201" fill="#f4f9fd" font-size="17" font-weight="600" text-anchor="end">27 / 30</text>
+<text x="28" y="259" fill="#f4f9fd" font-size="18" font-weight="500" text-anchor="start">按批切换 − 本地追加</text>
+<line x1="699.61" x2="734.85" y1="253" y2="253" stroke="#67dfce" stroke-width="3" stroke-dasharray="none"/>
+<line x1="699.61" x2="699.61" y1="246" y2="260" stroke="#67dfce" stroke-width="2" stroke-dasharray="none"/>
+<line x1="734.85" x2="734.85" y1="246" y2="260" stroke="#67dfce" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="717.46" cy="253" r="5.5" fill="#67dfce"/>
+<text x="990" y="259" fill="#67dfce" font-size="18" font-weight="700" text-anchor="end">+77.63</text>
+<text x="1091" y="259" fill="#f4f9fd" font-size="17" font-weight="600" text-anchor="end">28 / 30</text>
+<text x="28" y="313" fill="#f4f9fd" font-size="18" font-weight="500" text-anchor="start">各半混合后切换 − 本地追加</text>
+<line x1="604.24" x2="617.57" y1="307" y2="307" stroke="#b6c9d9" stroke-width="3" stroke-dasharray="none"/>
+<line x1="604.24" x2="604.24" y1="300" y2="314" stroke="#b6c9d9" stroke-width="2" stroke-dasharray="none"/>
+<line x1="617.57" x2="617.57" y1="300" y2="314" stroke="#b6c9d9" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="610.87" cy="307" r="5.5" fill="#b6c9d9"/>
+<text x="990" y="313" fill="#b6c9d9" font-size="18" font-weight="700" text-anchor="end">+2.03</text>
+<text x="1091" y="313" fill="#f4f9fd" font-size="17" font-weight="600" text-anchor="end">10 / 30</text>
+<text x="28" y="392" fill="#f4f9fd" font-size="18" font-weight="500" text-anchor="start">同伴来源批 · 同伴 − 本地</text>
+<line x1="832.63" x2="886.24" y1="386" y2="386" stroke="#67dfce" stroke-width="3" stroke-dasharray="none"/>
+<line x1="832.63" x2="832.63" y1="379" y2="393" stroke="#67dfce" stroke-width="2" stroke-dasharray="none"/>
+<line x1="886.24" x2="886.24" y1="379" y2="393" stroke="#67dfce" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="859.16" cy="386" r="5.5" fill="#67dfce"/>
+<text x="990" y="392" fill="#67dfce" font-size="18" font-weight="700" text-anchor="end">+178.13</text>
+<text x="1091" y="392" fill="#f4f9fd" font-size="17" font-weight="600" text-anchor="end">30 / 30</text>
+<text x="28" y="445" fill="#f4f9fd" font-size="18" font-weight="500" text-anchor="start">本地来源批 · 同伴 − 本地</text>
+<line x1="342.26" x2="395.3" y1="439" y2="439" stroke="#ff9d86" stroke-width="3" stroke-dasharray="none"/>
+<line x1="342.26" x2="342.26" y1="432" y2="446" stroke="#ff9d86" stroke-width="2" stroke-dasharray="none"/>
+<line x1="395.3" x2="395.3" y1="432" y2="446" stroke="#ff9d86" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="367.96" cy="439" r="5.5" fill="#ff9d86"/>
+<text x="990" y="445" fill="#ff9d86" font-size="18" font-weight="700" text-anchor="end">-170.24</text>
+<text x="1091" y="445" fill="#f4f9fd" font-size="17" font-weight="600" text-anchor="end">0 / 30</text>
+<line x1="28" x2="1092" y1="479" y2="479" stroke="#3b5366" stroke-width="1" stroke-dasharray="none"/>
+<text x="28" y="513" fill="#b6c9d9" font-size="16" font-weight="400" text-anchor="start">圆点与横线为均值和按书写者配对重抽的 95% 区间。虚线为 +10。首行为预登记主项。</text>
+<text x="28" y="548" fill="#f4f9fd" font-size="17" font-weight="550" text-anchor="start">主项有 27 对超过门槛，3 对退步。将两个队列各混入一半其他来源的输入后，切换收益未通过检验。</text>
+</g></svg>

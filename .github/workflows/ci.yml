@@ -220,6 +220,15 @@ jobs:
           node scripts/studies/queue/verify.mjs
           python3 -B scripts/studies/queue/report57.py
           git diff --exit-code -- scripts/studies/queue assets/queue-57*.svg
+      - name: Check matched history routing, cost limits and best fixed source comparison
+        run: |
+          python3 -B scripts/studies/matched/test_matched.py
+          python3 -B scripts/studies/matched/route58.py
+          node scripts/studies/matched/verify.mjs --blind
+          python3 -B scripts/studies/matched/grade58.py
+          node scripts/studies/matched/verify.mjs
+          python3 -B scripts/studies/matched/report58.py
+          git diff --exit-code -- scripts/studies/matched assets/matched-58*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
