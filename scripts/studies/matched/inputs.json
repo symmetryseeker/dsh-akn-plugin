@@ -1,0 +1,14 @@
+{
+  "source": "https://archive.ics.uci.edu/static/public/177/uji+pen+characters+version+2.zip",
+  "archive": "0881b522911b99d9922820289441b50fd3d307f71cd7f9cc70e86872424a5f90",
+  "pools": 30,
+  "classes": 62,
+  "initial": 31,
+  "collisions": {},
+  "hashes": {
+    "train.u8": "6418989b53be956f12afe070b9764253db87eeb917b90423f43345ef266ef991",
+    "queue.u8": "4130238459b954ff751ac0076d55507ae46e30bd113b80620710a3e2a72fede2",
+    "classes.json": "923c19338ac3452dfdb9ca5058641df159b436936a14031158fcb0ef0af849e0",
+    "truth.json": "933058bd07175d0216a5528f42c0cf106ed18c0e8cb97e3b785acc7f6e2f9e9c"
+  }
+}
