@@ -16,6 +16,9 @@ import {
 
 import { ftsText, localQuery } from './query.js'
 import { checkpoint, type RecommendationCheckpoint, type RecommendationRecord } from './recommendation-log.js'
+import {
+  subscriptionCapacity, reserveSubscription, takeSubscription, type QuotaIdentity, type SubscriptionHold,
+} from './subscription-quota.js'
 export { lookupRequestSchema, type RecommendationRecord } from './recommendation-log.js'
 import { addLearningSource, initLearningSources, localLearningSources, localLearningSupport,
   type LocalLearningSource } from './learning.js'
@@ -536,6 +539,19 @@ export class LocalEvidenceStore {
     } finally {
       this.#db.exec('ROLLBACK')
     }
+  }
+
+  /** Trusted local adapter only. Capacity is advisory until the atomic reservation. */
+  subscriptionCapacity(key: QuotaIdentity) {
+    return this.#transaction(() => subscriptionCapacity(this.#db, key))
+  }
+
+  reserveSubscription(key: QuotaIdentity, hold: SubscriptionHold) {
+    return this.#transaction(() => reserveSubscription(this.#db, key, hold))
+  }
+
+  takeSubscription(key: QuotaIdentity, decision: string) {
+    return this.#transaction(() => takeSubscription(this.#db, key, decision))
   }
 
   /** Trusted local adapter only. A failed replay rolls back the entire batch. */

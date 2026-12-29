@@ -35,6 +35,13 @@ export interface SubscriptionHost {
   authorizeEvidence(request: EvidenceRequest): EvidenceAccess | null
 }
 
+export type LimitedTaskSubscription = Omit<TaskSubscription, 'remainingOffers' | 'recentSourceKeys'>
+const limits = z.strictObject({
+  scopeDigest: z.string(), receiverDigest: z.string(), policyDigest: z.string(),
+  maxOffers: z.int().nonnegative(), windowMs: z.int().positive(), cooldownMs: z.int().nonnegative(),
+})
+export type SubscriptionLimits = z.input<typeof limits>
+
 // Use only declared ancestry within the authorized snapshot. Multiple traces
 // from the same session cannot occupy separate slots. No independence claim.
 function sourceKeys(snapshot: Snapshot, root: Digest, design: TaskSubscription['design']) {
@@ -59,6 +66,10 @@ function sourceKeys(snapshot: Snapshot, root: Digest, design: TaskSubscription['
 /** One local decision for an externally assigned opportunity. Never pushes,
  * consumes quota, labels a task as delivered, or supplies independent grades. */
 export function decideTaskSubscription(store: LocalEvidenceStore, input: TaskSubscription, host: SubscriptionHost) {
+  return decideLocal(store, input, host)
+}
+
+function decideLocal(store: LocalEvidenceStore, input: TaskSubscription, host: SubscriptionHost, quota?: SubscriptionLimits) {
   const { opportunityId, capsule, ...configuration } = structuredClone(input)
   const { design, arm, ...config } = settings.parse(configuration)
   config.recentSourceKeys = [...new Set(config.recentSourceKeys)].sort()
@@ -69,8 +80,8 @@ export function decideTaskSubscription(store: LocalEvidenceStore, input: TaskSub
   const expires = Date.parse(capsule.expiresAt)
   const candidates: Candidate[] = []
   const sourceGroups: string[][] = []
-  const settingsDigest = sha256(canonicalJson(config))
   function decide(status: Status, selected: Candidate | null = null) {
+    const settingsDigest = sha256(canonicalJson(quota ? { ...config, quota } : config))
     const assignment: Assignment = {
       opportunityId, arm, capsuleDigest: capsule.digest, assignedAt, candidates, selected,
       reason: status === 'control' ? 'control' : status === 'no_match' ? 'no_match' : selected ? 'recommended' : 'withheld',
@@ -94,6 +105,10 @@ export function decideTaskSubscription(store: LocalEvidenceStore, input: TaskSub
   const stopped = inactive()
   if (stopped) return silent(stopped)
   if (config.localSufficient) return silent('local_sufficient')
+  if (quota && config.maxBytes && config.estimatedMaxTokens) {
+    const { policyDigest, ...group } = quota
+    Object.assign(config, store.subscriptionCapacity({ ...group, opportunityId }))
+  }
   if (!config.remainingOffers) return silent('quota')
   if (!config.maxBytes || !config.estimatedMaxTokens) return silent('budget')
   const access = currentDirectory()
@@ -156,4 +171,54 @@ export function decideTaskSubscription(store: LocalEvidenceStore, input: TaskSub
   if (!preview) return silent(inactive() ?? 'unavailable')
   if (preview === 'budget') return silent('budget')
   return { ...decision, offer: { plan, preview } }
+}
+
+/** Opt-in, local-only. The trusted host supplies limits for this receiver.
+ * An offer is a reservation. Only an audited delivery consumes the rolling allowance. */
+export function reserveTaskSubscription(
+  store: LocalEvidenceStore, request: LimitedTaskSubscription, host: SubscriptionHost, grant: SubscriptionLimits,
+) {
+  const input = structuredClone(request)
+  const { design, opportunityId, capsule } = input
+  const quota = limits.parse(grant)
+  const { policyDigest, ...group } = quota
+  if (group.scopeDigest !== design.scopeDigest || group.receiverDigest !== design.receiverDigest ||
+      policyDigest !== design.policyDigest) throw new Error('Subscription quota unavailable')
+  const key = { ...group, opportunityId }
+  const expiresAtMs = Date.parse(capsule.expiresAt)
+  const { assignment, decisionDigest, offer } = decideLocal(store, {
+    ...input, remainingOffers: quota.maxOffers, recentSourceKeys: [],
+  }, host, quota)
+  if (!offer) return { assignment, decisionDigest, offer: null }
+  const sub = assignment.subscription!
+  const selected = assignment.selected!
+  const index = assignment.candidates.findIndex(c =>
+    c.revisionDigest === selected.revisionDigest && c.claimId === selected.claimId)
+  const status = store.reserveSubscription(key, {
+    decisionDigest, planDigest: offer.plan.digest, sourceKeys: sub.sourceGroups[index]!, expiresAtMs,
+  })
+  // A second writer may have won during the host callbacks. Never offer
+  // its contested slot or silently retry with another candidate.
+  if (status !== 'reserved') {
+    const withheld: Assignment = {
+      ...assignment, reason: 'withheld', selected: null,
+      subscription: { ...sub, status: status === 'expired' ? status : `${status}_race` },
+    }
+    return { assignment: withheld, decisionDigest: recommendationDecisionDigest(design, withheld), offer: null }
+  }
+  const { contentDigest, bytes, estimatedTokens } = offer.preview
+  let taken = false
+  return {
+    assignment, decisionDigest,
+    offer: {
+      contentDigest, bytes, estimatedTokens, planDigest: offer.plan.digest,
+      readOnce() {
+        if (taken) return null
+        const content = offer.preview.read()
+        if (!content || !store.takeSubscription(key, decisionDigest)) return null
+        taken = true
+        return { plan: offer.plan, content }
+      },
+    },
+  }
 }

@@ -1,6 +1,7 @@
 import type { DatabaseSync } from 'node:sqlite'
 import { canonicalJson, sha256, type Digest } from '@aen/protocol'
 import { z } from 'zod'
+import { settleSubscriptions } from './subscription-quota.js'
 
 const digest = z.string().regex(/^sha256:[0-9a-f]{64}$/)
 const timestamp = z.iso.datetime({ offset: true })
@@ -82,6 +83,7 @@ export function checkpoint<T>(
     collect(batch.parse(JSON.parse(row.batch_json)), row.stamp)
   }
   const last = prior.at(-1)
+  let added: RecommendationRecord[] = []
   if (append === undefined) {
     if (last?.stamp !== stamp) unavailable()
   } else {
@@ -93,6 +95,7 @@ export function checkpoint<T>(
       if (db.prepare('SELECT 1 FROM local_recommendation_log_v1 WHERE stream = ? AND stamp > ?').get(stream, stamp))
         throw new Error('Cannot backdate a checkpoint')
       collect(records, stamp)
+      added = records
       head = commit(stamp, body)
       db.prepare('INSERT INTO local_recommendation_log_v1(stream, roster, stamp, batch_json, head) VALUES (?, ?, ?, ?, ?)')
         .run(stream, roster, stamp, body, head)
@@ -102,5 +105,6 @@ export function checkpoint<T>(
   const result = inspect(entries, d => !!tombstone.get(d))
   if (result instanceof Promise) throw new Error('Expected a synchronous checkpoint audit')
   if (!head) unavailable()
+  if (added.length) settleSubscriptions(db, added)
   return { head, result }
 }

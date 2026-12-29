@@ -56,7 +56,7 @@ const ref = z.strictObject({ revisionDigest: digest, claimId: z.string().min(1) 
 const subscription = z.strictObject({
   trigger: z.enum(['task_start', 'failed_check', 'environment_change', 'new_revision']),
   status: z.enum(['control', 'cancelled', 'expired', 'local_sufficient', 'quota', 'no_match',
-    'conflict', 'cooldown', 'unavailable', 'budget', 'recommended']),
+    'conflict', 'cooldown', 'quota_race', 'cooldown_race', 'unavailable', 'budget', 'recommended']),
   settingsDigest: digest,
   // Same order as candidates. Scoped hashes only, no underlying session or task text.
   sourceGroups: z.array(z.array(digest).min(1)),
@@ -92,7 +92,7 @@ function decisionKey(d: RecommendationWindow['design'], a: RecommendationWindow[
         (sub.status === 'control') !== (a.arm === 'pull') ||
         (sub.status === 'recommended') !== (a.selected !== null) ||
         (['control', 'no_match', 'conflict', 'local_sufficient', 'quota'].includes(sub.status) && candidates.size > 0) ||
-        (sub.status === 'cooldown' && !candidates.size))
+        (['cooldown', 'quota_race', 'cooldown_race'].includes(sub.status) && !candidates.size))
       throw new Error('Inconsistent subscription decision')
   }
   const empty = sub ? sub.status === 'no_match' : candidates.size === 0

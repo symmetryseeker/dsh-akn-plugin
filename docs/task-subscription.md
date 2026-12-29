@@ -1,6 +1,6 @@
 # P1 任务订阅与零推送记录
 
-接收端在一次任务机会中最多提出一条供核验的建议。默认行为保持不变。只有隔离宿主显式调用 [decideTaskSubscription](../packages/client/src/subscription.ts) 才产生决策。此入口不运行后台监听、不向 Agent 发消息、不执行经验，也不把建议写入提示词。
+接收端在一次任务机会中最多提出一条供核验的建议。默认行为保持不变。隔离宿主可显式调用 [decideTaskSubscription](../packages/client/src/subscription.ts) 或使用[带配额的订阅入口](./subscription-quota.md)产生决策。此入口不运行后台监听、不向 Agent 发消息、不执行经验，也不把建议写入提示词。
 
 ## 如何作出一次决策
 
@@ -40,7 +40,7 @@ const { assignment, decisionDigest, offer } = decideTaskSubscription(store, {
 
 静默任务仍保留在原分配组。预检、实际送达、阅读、注入、采用和独立验收分别核对。仅有核验计划无法证明采用。通过[生命周期](./recommendation-lifecycle.md)与[本地日志](./recommendation-journal.md)校验绑定、重复回执和名单改变。程序不证明随机化真实发生，也不从缺失验收或未知费用推断收益。
 
-目前由宿主依据**已确认送达**的记录更新接收者额度和近期来源。建议本身不消耗送达额度。每次决策的计算开销仍需计入实验。下一步要验证跨进程配额、并发预留与释放、重复回执和取消后的恢复，避免并发超发。
+本入口仍由宿主提供剩余额度与近期来源。多进程试点可改用[接收者配额与同源冷却](./subscription-quota.md)，从同一 SQLite 库取得余额并原子预留。竞争失败会保留候选并记录 `quota_race` 或 `cooldown_race`。预留只占用可用名额，已确认送达才进入滚动计数。每次决策的计算开销仍需计入实验。
 
 ## 参考与检验方式
 

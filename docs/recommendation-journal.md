@@ -53,3 +53,5 @@ assert.deepEqual(replay, saved)
 运行 `pnpm build` 与 `node --test test/lifecycle.test.mjs`。测试在临时目录使用合成对象、真实 SQLite 和独立 Node 进程。没有向真实 Agent 推送，也没有产生模型性能或显著性结论。
 
 [两组检索与费用核对](./lookup-accounting.md)已支持主动检索请求、实际取用和分项成本。[本地只读目录](./local-knowledge-directory.md)已验证共同来源撤回后，对派生判断、目录摘要与缓存的访问随之失效。
+
+对显式使用[接收者配额](./subscription-quota.md)的订阅，追加送达或未送达回执时，在同一事务内结算匹配的预留。读取历史检查点不会重新扣减名额。回执冲突、未取出却声称送达或计划不符会回滚整批写入。

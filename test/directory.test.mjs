@@ -1,13 +1,15 @@
 import assert from 'node:assert/strict'
+import { spawn } from 'node:child_process'
 import { mkdtempSync, readFileSync, rmSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
+import { DatabaseSync } from 'node:sqlite'
 import { after, test } from 'node:test'
 import { build } from 'esbuild'
 import {
   LocalKnowledgeDirectory, createContextPlan, createTaskCapsule, prepareDirectoryEvidence, decideTaskSubscription,
-  recommendationDecisionDigest, auditRecommendationLifecycle, auditStoredRecommendation,
+  recommendationDecisionDigest, auditRecommendationLifecycle, auditStoredRecommendation, reserveTaskSubscription,
 } from '../dist/client.js'
 
 const dir = mkdtempSync(join(tmpdir(), 'aen-directory-'))
@@ -593,4 +595,207 @@ test('only a separate receipt counts as delivery and the ledger retains assigned
   assert.deepEqual(replay.counts, after.counts)
   assert.deepEqual(replay.evaluation, after.evaluation)
   assert.throws(() => auditStoredRecommendation(s.store, { ...checkpoint, assignments: assignments.slice(0, 2) }, access))
+})
+
+function metered(t, name, limits = {}) {
+  t.mock.timers.enable({ apis: ['Date'], now: Date.parse('2029-01-01T00:00:00Z') })
+  const s = setup(t, name)
+  const { input, host, grant, controller } = subscription(s)
+  const { remainingOffers, recentSourceKeys, ...request } = input
+  const { design, capsule } = request
+  const { scopeDigest, receiverDigest, policyDigest } = design
+  const quota = { scopeDigest, receiverDigest, policyDigest, maxOffers: 1, windowMs: 1000, cooldownMs: 2000, ...limits }
+  const id = n => 'abc01234-0000-4000-8000-' + String(n).padStart(12, '0')
+  const attempt = (n, changes = {}, hooks = {}, db = s.store, cap = quota) =>
+    reserveTaskSubscription(db, { ...request, opportunityId: id(n), ...changes }, { ...host, ...hooks }, cap)
+  const access = { ...s.access, readable: new Set([...s.access.readable, capsule.digest]) }
+  function record(result, plan) {
+    const common = { decisionDigest: result.decisionDigest, receivedAt: new Date().toISOString() }
+    if (!plan) return { ...common, kind: 'undelivered' }
+    put(s.store, [plan])
+    access.readable.add(plan.digest)
+    return { ...common, kind: 'delivered', objectDigest: plan.digest }
+  }
+  const log = (results, append, n = 50) => auditStoredRecommendation(s.store, {
+    design, windowId: id(n), assignments: results.map(r => r.assignment), asOf: new Date().toISOString(), append,
+  }, access)
+  return { s, host, grant, controller, design, capsule, quota, attempt, record, log }
+}
+
+test('a single take survives reconnect, exact receipts do not refresh quota or cooldown, and changing limits fails', t => {
+  const { s, grant, design, quota, attempt, record, log } = metered(t, 'quota-window')
+  grant.roots = new Set([s.root.digest])
+  const a = attempt(1)
+  assert.ok(a.offer)
+  assert.throws(() => attempt(1), /already reserved/)
+  const other = new LocalEvidenceStore(s.path)
+  t.after(() => other.close())
+  const noRead = { directory: () => assert.fail('unexpected directory read') }
+  assert.equal(attempt(2, {}, noRead, other).assignment.subscription.status, 'quota')
+  assert.equal(attempt(3, { arm: 'pull' }, noRead).assignment.reason, 'control')
+  assert.throws(() => attempt(4, {}, noRead, other, { ...quota, maxOffers: 2 }), /quota unavailable/)
+  assert.throws(() => attempt(5, {}, noRead, other, { ...quota, receiverDigest: sha256('wrong') }), /quota unavailable/)
+  const updated = { ...design, policyDigest: sha256('new-policy'), stratumDigest: sha256('other-task') }
+  assert.equal(attempt(6, { design: updated }, noRead, other, {
+    ...quota, policyDigest: updated.policyDigest,
+  }).assignment.subscription.status, 'quota')
+  const { content, plan } = a.offer.readOnce()
+  assert.equal(content.provenance.purpose, 'verify')
+  assert.equal(plan.digest, a.offer.planDigest)
+  assert.equal(a.offer.readOnce(), null)
+  assert.equal(log([a], []).result.counts.deliveryUnknown, 1)
+  t.mock.timers.tick(100)
+  const receipt = record(a, plan)
+  assert.equal(log([a], [receipt]).result.counts.delivered, 1)
+  t.mock.timers.tick(999)
+  assert.equal(log([a], [receipt]).result.counts.delivered, 1)
+  assert.equal(attempt(7, {}, noRead).assignment.subscription.status, 'quota')
+  t.mock.timers.tick(1)
+  assert.equal(attempt(8).assignment.subscription.status, 'cooldown')
+  assert.throws(() => log([a], [record(a)], 51), /quota unavailable/)
+  t.mock.timers.tick(1000)
+  assert.ok(attempt(9, {}, {}, other).offer)
+})
+
+test('cancellation and explicit non-delivery free reservations, lost receipts remain pending past expiry', t => {
+  const { s, attempt, record, log, controller, grant, capsule } = metered(t, 'quota-abort')
+  const a = attempt(1)
+  controller.abort()
+  assert.equal(a.offer.readOnce(), null)
+  const hooks = { signal: undefined }
+  assert.equal(attempt(2, {}, hooks).assignment.subscription.status, 'quota')
+  assert.equal(log([a], [record(a)]).result.counts.undelivered, 1)
+  const b = attempt(3, {}, hooks)
+  assert.ok(b.offer)
+  t.mock.timers.tick(Date.parse(capsule.expiresAt) - Date.now())
+  assert.equal(b.offer.readOnce(), null)
+  const fresh = () => {
+    grant.expiresAtMs = Date.now() + 60000
+    return { capsule: evidenceFixture(s).input.capsule }
+  }
+  const c = attempt(4, fresh(), hooks)
+  assert.ok(c.offer.readOnce())
+  t.mock.timers.tick(301000)
+  const other = new LocalEvidenceStore(s.path)
+  t.after(() => other.close())
+  assert.equal(attempt(5, fresh(), hooks, other).assignment.subscription.status, 'quota')
+})
+
+test('a delayed delivery uses the settlement clock and a missing quota table cannot reset capacity', t => {
+  const { s, attempt, record, log, grant } = metered(t, 'quota-delay')
+  const a = attempt(1)
+  const { plan } = a.offer.readOnce()
+  const receipt = record(a, plan)
+  t.mock.timers.tick(5000)
+  assert.equal(log([a], [receipt]).result.counts.delivered, 1)
+  assert.equal(attempt(2).assignment.subscription.status, 'quota')
+  t.mock.timers.setTime(Date.now() - 1)
+  assert.throws(() => attempt(3), /quota unavailable/)
+  t.mock.timers.tick(1001)
+  grant.roots = new Set([a.assignment.selected.revisionDigest])
+  assert.equal(attempt(4).assignment.subscription.status, 'cooldown')
+  const db = new DatabaseSync(s.path)
+  try {
+    const row = db.prepare('SELECT * FROM local_subscription_holds_v1').get()
+    assert.doesNotMatch(JSON.stringify(row), /check status|statement-|session-a|abc01234/)
+    db.exec('DROP TABLE local_subscription_holds_v1')
+  } finally { db.close() }
+  assert.throws(() => attempt(5), /quota unavailable/)
+})
+
+test('quota reservation races turn into silent assignments and do not run host callbacks under the SQLite lock', t => {
+  for (const [maxOffers, status] of [[1, 'quota'], [2, 'cooldown']]) {
+    const s = setup(t, 'race-' + status)
+    const { input, host, grant } = subscription(s)
+    const { remainingOffers, recentSourceKeys, ...request } = input
+    const { scopeDigest, receiverDigest, policyDigest } = grant
+    const quota = { scopeDigest, receiverDigest, policyDigest, maxOffers, windowMs: 60000, cooldownMs: 0 }
+    const other = new LocalEvidenceStore(s.path)
+    t.after(() => other.close())
+    const winner = { ...request, opportunityId: 'abc01234-0000-4000-8000-000000000002' }
+    const raced = reserveTaskSubscription(s.store, request, { ...host, authorizeEvidence(r) {
+      assert.ok(reserveTaskSubscription(other, winner, host, quota).offer)
+      return host.authorizeEvidence(r)
+    } }, quota)
+    assert.equal(raced.assignment.subscription.status, status + '_race')
+    assert.equal(raced.assignment.selected, null)
+    assert.equal(raced.offer, null)
+    assert.equal(recommendationDecisionDigest(request.design, raced.assignment), raced.decisionDigest)
+    const different = { ...request.design, receiverDigest: sha256('second') }
+    const access = { ...grant, receiverDigest: different.receiverDigest }
+    const isolated = reserveTaskSubscription(other, { ...request, design: different }, {
+      directory: () => access, authorizeEvidence: r => ({ ...host.authorizeEvidence(r), receiverDigest: different.receiverDigest }),
+    }, { ...quota, receiverDigest: different.receiverDigest })
+    assert.ok(isolated.offer)
+    revoke(s.store, s.root)
+    revoke(s.store, s.other)
+    assert.equal(isolated.offer.readOnce(), null)
+  }
+})
+
+test('invalid delivery rolls back the entire journal batch including an earlier release', t => {
+  const { host, attempt, record, log } = metered(t, 'quota-atomic', { maxOffers: 2 })
+  const a = attempt(1)
+  let plan
+  const b = attempt(2, {}, { authorizeEvidence(r) {
+    plan = r.plan
+    return host.authorizeEvidence(r)
+  } })
+  assert.notEqual(a.assignment.selected.revisionDigest, b.assignment.selected.revisionDigest)
+  assert.throws(() => log([a, b], [record(a), record(b, plan)]), /quota unavailable/)
+  assert.throws(() => log([a, b], undefined), /checkpoint unavailable/)
+  assert.equal(attempt(3).assignment.subscription.status, 'quota')
+  assert.ok(b.offer.readOnce())
+  const corrected = log([a, b], [record(a), record(b, plan)])
+  assert.equal(corrected.result.counts.delivered, 1)
+  assert.equal(corrected.result.counts.undelivered, 1)
+  assert.equal(a.offer.readOnce(), null)
+  assert.deepEqual(attempt(4).assignment.selected, a.assignment.selected)
+})
+
+test('two OS processes see the same available slot but only one can reserve it, even across restart', { timeout: 45000 }, async t => {
+  const s = setup(t, 'quota-process')
+  const { scopeDigest, receiverDigest } = s.access
+  const group = { scopeDigest, receiverDigest, maxOffers: 1, windowMs: 60000, cooldownMs: 60000 }
+  const key = i => ({ ...group, opportunityId: 'abc01234-0000-4000-8000-00000000000' + i })
+  const script = `
+    const { LocalEvidenceStore, sha256 } = require(process.argv[1])
+    const db = new LocalEvidenceStore(process.argv[2])
+    const key = JSON.parse(process.argv[3])
+    const id = key.opportunityId
+    process.once('message', () => {
+      const result = db.reserveSubscription(key, {
+        decisionDigest: sha256('decision-' + id), planDigest: sha256('plan-' + id),
+        sourceKeys: [sha256('source-' + id)], expiresAtMs: Date.now() + 60000,
+      })
+      db.close()
+      process.send(result)
+    })
+    process.send(db.subscriptionCapacity(key).remainingOffers)
+  `
+  const children = []
+  const observed = []
+  const results = await Promise.all([1, 2].map(i => new Promise((resolve, reject) => {
+    const child = spawn(process.execPath, ['-e', script, bundle, s.path, JSON.stringify(key(i))], {
+      stdio: ['ignore', 'ignore', 'pipe', 'ipc'], windowsHide: true,
+    })
+    children.push(child)
+    t.after(() => { if (child.exitCode === null) child.kill() })
+    let stderr = '', status
+    child.stderr.on('data', chunk => { stderr += chunk })
+    child.once('error', reject)
+    child.on('message', value => {
+      if (typeof value === 'string') status = value
+      else {
+        observed.push(value)
+        if (observed.length === 2) for (const peer of children) peer.send('reserve')
+      }
+    })
+    child.on('close', code => code === 0 ? resolve(status) : reject(new Error(stderr)))
+  })))
+  assert.deepEqual(observed, [1, 1])
+  assert.deepEqual(results.sort(), ['quota', 'reserved'])
+  const restart = new LocalEvidenceStore(s.path)
+  t.after(() => restart.close())
+  assert.equal(restart.subscriptionCapacity(key(3)).remainingOffers, 0)
 })
