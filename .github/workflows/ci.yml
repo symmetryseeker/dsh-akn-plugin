@@ -176,6 +176,14 @@ jobs:
           node scripts/studies/forests/verify.mjs
           python3 -B scripts/studies/forests/figure.py
           git diff --exit-code -- scripts/studies/forests assets/forests-52*.svg
+      - name: Check ISOLET delayed feedback, marginal policy weights and break-even point
+        run: |
+          python3 -B scripts/studies/delay/grade.py --blind
+          node scripts/studies/delay/verify.mjs --blind
+          python3 -B scripts/studies/delay/grade.py
+          node scripts/studies/delay/verify.mjs
+          python3 -B scripts/studies/delay/figure.py
+          git diff --exit-code -- scripts/studies/delay assets/delay-53*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

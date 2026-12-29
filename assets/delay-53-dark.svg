@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 450" role="img" aria-labelledby="t d">
+<title id="t">上一批出错的来源，这一批还该隔离吗？</title>
+<desc id="d">ISOLET 离线干预中，按历史反馈临时隔离相对纯检索的平均差值从负 22.53 增至正 3.89。所有持续概率下均低于正 10。</desc>
+<rect width="1080" height="450" rx="14" fill="#101e2c"/>
+<g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="43" fill="#eef5fd" text-anchor="start" font-size="27" font-weight="700">上一批出错的来源，这一批还该隔离吗？</text>
+<text x="28" y="76" fill="#bed4e5" text-anchor="start" font-size="17" font-weight="400">UCI ISOLET    /    按历史反馈隔离减去直接按内容检索    /    每千次平均效用差</text>
+<text x="65" y="122.0" fill="#ffbd71" text-anchor="end" font-size="16" font-weight="450">+10</text>
+<line x1="85.0" x2="705.0" y1="117.0" y2="117.0" stroke="#ffbd71" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="65" y="180.0" fill="#bed4e5" text-anchor="end" font-size="16" font-weight="450">0</text>
+<line x1="85.0" x2="705.0" y1="175.0" y2="175.0" stroke="#bed4e5" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="65" y="238.0" fill="#bed4e5" text-anchor="end" font-size="16" font-weight="450">-10</text>
+<line x1="85.0" x2="705.0" y1="233.0" y2="233.0" stroke="#3a5163" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="65" y="296.0" fill="#bed4e5" text-anchor="end" font-size="16" font-weight="450">-20</text>
+<line x1="85.0" x2="705.0" y1="291.0" y2="291.0" stroke="#3a5163" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="85.0" y="352" fill="#bed4e5" text-anchor="middle" font-size="15" font-weight="500">0%</text>
+<text x="240.0" y="352" fill="#bed4e5" text-anchor="middle" font-size="15" font-weight="500">25%</text>
+<text x="395.0" y="352" fill="#bed4e5" text-anchor="middle" font-size="15" font-weight="500">50%</text>
+<text x="550.0" y="352" fill="#bed4e5" text-anchor="middle" font-size="15" font-weight="500">75%</text>
+<text x="705.0" y="352" fill="#bed4e5" text-anchor="middle" font-size="15" font-weight="500">100%</text>
+<line x1="550.0" x2="550.0" y1="117.0" y2="328" stroke="#bed4e5" stroke-width="1.2" stroke-dasharray="3 4"/>
+<line x1="85.0" x2="705.0" y1="305.69" y2="152.46" stroke="#99d6ff" stroke-width="3.5" stroke-dasharray="none"/>
+<circle cx="85.0" cy="305.69" r="5.5" fill="#99d6ff"/>
+<circle cx="550.0" cy="190.76" r="5.5" fill="#99d6ff"/>
+<circle cx="613.78" cy="175.0" r="5.5" fill="#ffbd71"/>
+<circle cx="705.0" cy="152.46" r="5.5" fill="#99d6ff"/>
+<text x="106" y="302" fill="#99d6ff" text-anchor="start" font-size="17" font-weight="650">-22.53</text>
+<text x="700" y="139" fill="#99d6ff" text-anchor="end" font-size="17" font-weight="650">+3.89</text>
+<text x="395" y="382" fill="#bed4e5" text-anchor="middle" font-size="16" font-weight="500">下一批仍由同一来源迟交核验结果的概率</text>
+<line x1="738" x2="738" y1="107" y2="369" stroke="#3a5163" stroke-width="1" stroke-dasharray="none"/>
+<text x="768" y="130" fill="#bed4e5" text-anchor="start" font-size="17" font-weight="550">预设持续概率为 75%</text>
+<text x="768" y="174" fill="#99d6ff" text-anchor="start" font-size="35" font-weight="700">-2.72</text>
+<text x="768" y="209" fill="#bed4e5" text-anchor="start" font-size="16" font-weight="400">95% 均值区间  [−10.09, 3.47]</text>
+<text x="768" y="265" fill="#bed4e5" text-anchor="start" font-size="17" font-weight="550">均值收支平衡点</text>
+<text x="768" y="308" fill="#ffbd71" text-anchor="start" font-size="32" font-weight="700">85.29%</text>
+<text x="768" y="344" fill="#eef5fd" text-anchor="start" font-size="17" font-weight="400">即使一直迟到，也未达到 +10</text>
+<line x1="28" x2="1052" y1="400" y2="400" stroke="#3a5163" stroke-width="1" stroke-dasharray="none"/>
+<text x="28" y="430" fill="#bed4e5" text-anchor="start" font-size="16" font-weight="400">斜线由两种离线条件精确加权得到。持续概率是情景假设，未从线上测量，只有 75% 用于主检验。</text>
+</g></svg>
