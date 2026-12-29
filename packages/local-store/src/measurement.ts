@@ -206,6 +206,21 @@ function readMeasurement(event: FeedbackEvent) {
   }
 }
 
+/** Validate a local run without importing it. A linked pointer must resolve
+ * to the exact host receipt, even for rejections and later rollbacks. */
+export function checkedLocalMeasurement(event: FeedbackEvent, observation?: ContextInjectionObservation) {
+  assertLocal(event)
+  const row = readMeasurement(event)
+  if (!row) throw new Error('Invalid local measurement identity')
+  const links = markers(event)
+  if (links.length && (!observation || links.length !== 1 ||
+      links[0] !== injectionPrefix + observation.digest || !matches(event, observation)))
+    throw new Error('Invalid measurement receipt')
+  if (event.decision === 'adopted' && (!links.length || !observation?.injectedSections.length))
+    throw new Error('Adoption requires an injection receipt')
+  return { event, row }
+}
+
 export type ReportEvent = MeasuredEvent & { delivery?: Digest, receipt?: Digest, injected: boolean, guidance: boolean }
 
 // Reports see the whole store. Search reads only a note's trace. A runId can

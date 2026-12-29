@@ -21,6 +21,7 @@ import type {
 export {
   fetchExperienceSections,
   searchLocalExperiences,
+  withMeasurement,
 } from '@aen/local-store'
 
 function asExperience(value: JsonRecord): ExperienceRevision {

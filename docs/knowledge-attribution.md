@@ -69,4 +69,4 @@ $$
 
 运行 `pnpm build` 和 `node --test test/attribution.test.mjs`。对每组样本数 1 至 5 的所有通过、失败、缺失组合，分别取 0.5、1、1.5 的退步权重，构造共同整数网格并枚举所有可能补全及联合表。共核对 $55^2\times3=9075$ 组上下界。它们是程序验证用例，不是独立评测样本。
 
-下一项交付是把决策摘要与[实际注入](../packages/client/src/injection.ts)、[采用或拒绝](../packages/client/src/feedback.ts)、[验收及回滚](../packages/local-store/src/measurement.ts)串起来。单列未送达和已送达未展开。失败、撤回和回滚追加事件，原始分配和验收不可覆盖。先验证本地闭环，再预登记共享、主动推送、反馈学习三项独立消融。
+[第二批本地实现](./recommendation-lifecycle.md)已将决策摘要、送达、展开、实际注入、采用、拒绝和回滚关联起来，独立验收仍按完整名册计入。接下来验证持久化、撤回和按需链路，再分别预登记共享、主动推送和反馈学习的消融。
