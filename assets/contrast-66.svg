@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="520" viewBox="0 0 1120 520">
+<title>Study 66. Which HellaSwag comparisons cleared the registered threshold?</title>
+<desc>Peer review improved over reliability voting and local answers. A length-aware four-tier vote stopped the testing sequence.</desc>
+<rect width="1120" height="520" rx="16" fill="#f8fafc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="42" font-weight="700" font-size="28" text-anchor="start" fill="#132b43">How much does richer peer evidence add?</text>
+<text x="1087" y="40" font-weight="700" font-size="15" text-anchor="end" fill="#006952">AEN   /   66     HELLASWAG</text>
+<text x="34" y="77" font-weight="400" font-size="18" text-anchor="start" fill="#486078">7,114 held-out items   ·   5 receivers   ·   132 activity categories   ·   archived judgments</text>
+<line x1="34" y1="100" x2="1086" y2="100" stroke="#d7e2eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="34" y="137" font-weight="700" font-size="20" text-anchor="start" fill="#132b43">Net utility gain per 1,000 decisions</text>
+<text x="34" y="166" font-weight="400" font-size="16" text-anchor="start" fill="#486078">Category-weighted mean and 95% interval</text>
+<text x="739" y="137" font-weight="700" font-size="20" text-anchor="start" fill="#132b43">Accuracy by receiver</text>
+<text x="739" y="166" font-weight="400" font-size="16" text-anchor="start" fill="#486078">Item-weighted, raw acc (%)</text>
+<line x1="713" y1="117" x2="713" y2="433" stroke="#d7e2eb" stroke-width="1" stroke-dasharray="none"/>
+<line x1="231.0" y1="214" x2="231.0" y2="395" stroke="#d7e2eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="231.0" y="419" font-weight="400" font-size="14" text-anchor="middle" fill="#486078">-20</text>
+<line x1="289.0" y1="214" x2="289.0" y2="395" stroke="#486078" stroke-width="1" stroke-dasharray="none"/>
+<text x="289.0" y="419" font-weight="400" font-size="14" text-anchor="middle" fill="#486078">0</text>
+<line x1="318.0" y1="214" x2="318.0" y2="395" stroke="#984506" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="318.0" y="419" font-weight="400" font-size="14" text-anchor="middle" fill="#984506">+10</text>
+<line x1="405.0" y1="214" x2="405.0" y2="395" stroke="#d7e2eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="405.0" y="419" font-weight="400" font-size="14" text-anchor="middle" fill="#486078">+40</text>
+<line x1="492.0" y1="214" x2="492.0" y2="395" stroke="#d7e2eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="492.0" y="419" font-weight="400" font-size="14" text-anchor="middle" fill="#486078">+70</text>
+<line x1="579.0" y1="214" x2="579.0" y2="395" stroke="#d7e2eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="579.0" y="419" font-weight="400" font-size="14" text-anchor="middle" fill="#486078">+100</text>
+<text x="34" y="201" font-weight="700" font-size="15" text-anchor="start" fill="#486078">A vs. comparator</text>
+<text x="682" y="201" font-weight="700" font-size="15" text-anchor="end" fill="#486078">Gain</text>
+<text x="34" y="239" font-weight="700" font-size="17" text-anchor="start" fill="#132b43">Reliability vote</text>
+<text x="34" y="258" font-weight="700" font-size="14" text-anchor="start" fill="#006952">Passed</text>
+<line x1="445.17" y1="239" x2="576.81" y2="239" stroke="#006952" stroke-width="3" stroke-dasharray="none"/>
+<line x1="445.17" y1="232" x2="445.17" y2="246" stroke="#006952" stroke-width="2" stroke-dasharray="none"/>
+<line x1="576.81" y1="232" x2="576.81" y2="246" stroke="#006952" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="510.99" cy="239" r="6" fill="#006952"/>
+<text x="682" y="245" font-weight="700" font-size="19" text-anchor="end" fill="#006952">+76.55</text>
+<text x="34" y="305" font-weight="700" font-size="17" text-anchor="start" fill="#132b43">Local answer</text>
+<text x="34" y="324" font-weight="700" font-size="14" text-anchor="start" fill="#006952">Passed</text>
+<line x1="436.6" y1="305" x2="537.42" y2="305" stroke="#006952" stroke-width="3" stroke-dasharray="none"/>
+<line x1="436.6" y1="298" x2="436.6" y2="312" stroke="#006952" stroke-width="2" stroke-dasharray="none"/>
+<line x1="537.42" y1="298" x2="537.42" y2="312" stroke="#006952" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="487.01" cy="305" r="6" fill="#006952"/>
+<text x="682" y="311" font-weight="700" font-size="19" text-anchor="end" fill="#006952">+68.28</text>
+<text x="34" y="371" font-weight="700" font-size="17" text-anchor="start" fill="#132b43">Four-tier vote</text>
+<text x="34" y="390" font-weight="700" font-size="14" text-anchor="start" fill="#984506">Stopped here</text>
+<line x1="271.0" y1="371" x2="335.64" y2="371" stroke="#984506" stroke-width="3" stroke-dasharray="none"/>
+<line x1="271.0" y1="364" x2="271.0" y2="378" stroke="#984506" stroke-width="2" stroke-dasharray="none"/>
+<line x1="335.64" y1="364" x2="335.64" y2="378" stroke="#984506" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="303.32" cy="371" r="6" fill="#984506"/>
+<text x="682" y="377" font-weight="700" font-size="19" text-anchor="end" fill="#984506">+4.94</text>
+<text x="739" y="201" font-weight="700" font-size="15" text-anchor="start" fill="#486078">Model</text>
+<text x="956" y="201" font-weight="700" font-size="15" text-anchor="end" fill="#295eac">Local</text>
+<text x="1086" y="201" font-weight="700" font-size="15" text-anchor="end" fill="#006952">Review</text>
+<text x="739" y="234" font-weight="400" font-size="17" text-anchor="start" fill="#132b43">Llama 3</text>
+<text x="956" y="234" font-weight="700" font-size="18" text-anchor="end" fill="#295eac">59.36</text>
+<text x="1086" y="234" font-weight="700" font-size="18" text-anchor="end" fill="#006952">69.27</text>
+<text x="739" y="271" font-weight="400" font-size="17" text-anchor="start" fill="#132b43">Qwen1.5</text>
+<text x="956" y="271" font-weight="700" font-size="18" text-anchor="end" fill="#295eac">59.53</text>
+<text x="1086" y="271" font-weight="700" font-size="18" text-anchor="end" fill="#006952">69.43</text>
+<text x="739" y="308" font-weight="400" font-size="17" text-anchor="start" fill="#132b43">Mistral</text>
+<text x="956" y="308" font-weight="700" font-size="18" text-anchor="end" fill="#295eac">67.15</text>
+<text x="1086" y="308" font-weight="700" font-size="18" text-anchor="end" fill="#006952">69.48</text>
+<text x="739" y="345" font-weight="400" font-size="17" text-anchor="start" fill="#132b43">Gemma</text>
+<text x="956" y="345" font-weight="700" font-size="18" text-anchor="end" fill="#295eac">55.61</text>
+<text x="1086" y="345" font-weight="700" font-size="18" text-anchor="end" fill="#006952">69.26</text>
+<text x="739" y="382" font-weight="400" font-size="17" text-anchor="start" fill="#132b43">Phi-3</text>
+<text x="956" y="382" font-weight="700" font-size="18" text-anchor="end" fill="#295eac">62.38</text>
+<text x="1086" y="382" font-weight="700" font-size="18" text-anchor="end" fill="#006952">69.40</text>
+<line x1="739" y1="395" x2="1086" y2="395" stroke="#d7e2eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="739" y="419" font-weight="700" font-size="17" text-anchor="start" fill="#132b43">All five</text>
+<text x="956" y="419" font-weight="700" font-size="18" text-anchor="end" fill="#295eac">60.81</text>
+<text x="1086" y="419" font-weight="700" font-size="18" text-anchor="end" fill="#006952">69.37</text>
+<line x1="34" y1="449" x2="1086" y2="449" stroke="#d7e2eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="34" y="479" font-weight="700" font-size="17" text-anchor="start" fill="#132b43">Passing requires a lower bound above +10 and a positive item-weighted gain.</text>
+<text x="34" y="504" font-weight="400" font-size="16" text-anchor="start" fill="#486078">The four-tier vote also uses length evidence. The data do not establish an advantage over that control.</text>
+</g></svg>
