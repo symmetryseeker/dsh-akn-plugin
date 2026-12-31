@@ -316,6 +316,8 @@ jobs:
           python3 -B scripts/studies/frontier/mechanism.py
           python3 -B scripts/studies/frontier/figure.py
           git diff --exit-code -- assets/frontier-70*.svg
+      - name: Verify registered WMT14 probe horizons
+        run: node scripts/studies/horizon/run.mjs --verify
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
