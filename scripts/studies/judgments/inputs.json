@@ -1,0 +1,70 @@
+{
+  "data": {
+    "archives": {
+      "Meta-Llama-3_1-8B-Instruct": "d5e76b2564b5baad90892c3664287a51f562a3be792a130acaec458b8560a1cf",
+      "Mistral-7B-Instruct-v0.2": "ff1c5ae8a0f6412cca52537746f192476398c24590a3fb79e8f10c300ffa8248",
+      "Phi-3-mini-4k-instruct": "7f45083108479ef586cc6c855325294c1220a9fcb614066abf22234a26d7037e",
+      "Qwen1.5-7B-Chat": "e1819661f16044ee97734d292c9a7e40f38f9be0aae274642f07943ab69a37b5",
+      "Yi-6b-Chat": "b79d5074c3685ee9be86d1ecc9c4eef93f234c9fa84db7ae3c1fbec250fa10bf"
+    },
+    "counts": {
+      "scibench-atkins": 101,
+      "scibench-calculus": 40,
+      "scibench-chemmc": 33,
+      "scibench-class": 45,
+      "scibench-diff": 50,
+      "scibench-fund": 67,
+      "scibench-matter": 47,
+      "scibench-quan": 32,
+      "scibench-stat": 69,
+      "scibench-thermo": 55,
+      "stemez-Biology": 211,
+      "stemez-Business": 535,
+      "stemez-Chemistry": 508,
+      "stemez-ComputerScience": 60,
+      "stemez-Economics": 399,
+      "stemez-ElectricCircuits": 67,
+      "stemez-ElectricalMachines": 102,
+      "stemez-Electromagnetics": 100,
+      "stemez-ElectronicCommunications": 115,
+      "stemez-FluidMechanics": 65,
+      "stemez-Genetics": 147,
+      "stemez-HeatTransfer": 66,
+      "stemez-MachineDesign": 70,
+      "stemez-Mechanics": 33,
+      "stemez-Optics": 193,
+      "stemez-OrganicChemistry": 17,
+      "stemez-PhysicalChemistry": 216,
+      "stemez-Physics": 391,
+      "stemez-Psychology": 301,
+      "stemez-Thermodynamics": 169,
+      "stemez-TransportPhenomena": 148,
+      "theoremQA-EECS": 76,
+      "theoremQA-Finance": 73,
+      "theoremQA-Math": 344,
+      "theoremQA-Physics": 104
+    },
+    "excluded": {
+      "repeated_stem": 750,
+      "version": 14
+    },
+    "models": [
+      "Meta-Llama-3_1-8B-Instruct",
+      "Qwen1.5-7B-Chat",
+      "Mistral-7B-Instruct-v0.2",
+      "Phi-3-mini-4k-instruct",
+      "Yi-6b-Chat"
+    ],
+    "order": "03f9d56fb49054f98fefba4b3c56f0eb4afd091f66e723df48da7623c17f7c1e",
+    "revision": "f418b116db00b065c2aea046518d8fcf74d39872",
+    "test": 5049,
+    "train": 6219,
+    "train_order": "218ab11ca22ee8f735e5d413848fd165cfc7dd3f75e86aa5935c318493ed0ac6"
+  },
+  "files": {
+    "../../../packages/client/src/judgment-review.ts": "99d62eccf325d7b5eaf99961655fa7d704afb03dc9bcced7e3eba0d6c2c5e4eb",
+    "prepare.py": "0de9bd79963667a1bb4578ff6392cab1f874506a0c17609d11e967580cdfaa84",
+    "run.mjs": "a89917078046742e6f631bcd4b739ec9c596f50c07bdcbe7573e3f39189b5469",
+    "schedules.json": "9204b5c52a263e3a533ec458575c976b3b5991f4068f3ce96cd16ce2551393af"
+  }
+}
