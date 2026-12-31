@@ -1,0 +1,20 @@
+{
+  "none": {
+    "changed": 4826,
+    "gain": 2058,
+    "loss": 459,
+    "n": 15020
+  },
+  "peer_only_fallback": {
+    "changed": 2366,
+    "gain": 723,
+    "loss": 249,
+    "n": 6604
+  },
+  "receiver_fallback": {
+    "changed": 2190,
+    "gain": 649,
+    "loss": 150,
+    "n": 3621
+  }
+}

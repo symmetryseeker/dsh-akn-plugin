@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 584" role="img" aria-labelledby="title desc">
+<title id="title">五个模型平均准确率从 32.45% 升至 42.64%，未超越可靠性加权投票</title>
+<desc id="desc">左图比较五个模型接收同伴判断前后的准确率。右图比较每千题净收益。相对本地、校准最优单模型及等权投票通过预登记检验，其余四项未过。</desc>
+<rect width="1200" height="584" rx="18" fill="#0e1925"/>
+<g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="34.00" y="38" fill="#8abdff" font-size="17" font-weight="700" text-anchor="start">AEN   /   62      MMLU-PRO</text>
+<text x="1166.00" y="38" fill="#b6c9db" font-size="17" font-weight="500" text-anchor="end">五模型输出重放    /    5,049 道留出题    /    35 个来源</text>
+<text x="34.00" y="85" fill="#f0f6fb" font-size="29" font-weight="700" text-anchor="start">五个模型平均准确率从 32.45% 升至 42.64%，未超越可靠性加权投票</text>
+<rect x="34.00" y="110.00" width="1132.00" height="1" rx="0" fill="#304356"/>
+<rect x="594.00" y="137.00" width="1.00" height="346" rx="0" fill="#304356"/>
+<text x="34.00" y="156" fill="#f0f6fb" font-size="21" font-weight="650" text-anchor="start">各模型作为接收者的准确率</text>
+<text x="620.00" y="156" fill="#f0f6fb" font-size="21" font-weight="650" text-anchor="start">AEN 相对各对照的净收益增量</text>
+<circle cx="40.00" cy="187" r="5" fill="#0e1925" stroke="#8da4ba" stroke-width="2.2"/>
+<text x="54.00" y="193" fill="#b6c9db" font-size="16" font-weight="400" text-anchor="start">本地首答</text>
+<circle cx="155.00" cy="187" r="5" fill="#8abdff" stroke="#8abdff" stroke-width="2.2"/>
+<text x="169.00" y="193" fill="#8abdff" font-size="16" font-weight="400" text-anchor="start">接收端复核后</text>
+<text x="564.00" y="193" fill="#b6c9db" font-size="15" font-weight="400" text-anchor="end">数值为百分比</text>
+<text x="620.00" y="193" fill="#b6c9db" font-size="16" font-weight="400" text-anchor="start">每千题，按来源等权</text>
+<text x="1164.00" y="193" fill="#b6c9db" font-size="15" font-weight="400" text-anchor="end">超过 +10 的来源</text>
+<rect x="169.00" y="224.00" width="1.00" height="219" rx="0" fill="#304356"/>
+<text x="169.00" y="469" fill="#b6c9db" font-size="14" font-weight="400" text-anchor="middle">20</text>
+<rect x="269.00" y="224.00" width="1.00" height="219" rx="0" fill="#304356"/>
+<text x="269.00" y="469" fill="#b6c9db" font-size="14" font-weight="400" text-anchor="middle">30</text>
+<rect x="369.00" y="224.00" width="1.00" height="219" rx="0" fill="#304356"/>
+<text x="369.00" y="469" fill="#b6c9db" font-size="14" font-weight="400" text-anchor="middle">40</text>
+<rect x="419.00" y="224.00" width="1.00" height="219" rx="0" fill="#304356"/>
+<text x="419.00" y="469" fill="#b6c9db" font-size="14" font-weight="400" text-anchor="middle">45</text>
+<text x="34.00" y="245" fill="#f0f6fb" font-size="17" font-weight="550" text-anchor="start">Llama 3.1 8B</text>
+<rect x="389.68" y="237.00" width="16.24" height="4" rx="2" fill="#8abdff"/>
+<circle cx="389.68" cy="239" r="5" fill="#0e1925" stroke="#8da4ba" stroke-width="2.2"/>
+<circle cx="405.92" cy="239" r="5" fill="#8abdff" stroke="#8abdff" stroke-width="2.2"/>
+<text x="486.00" y="245" fill="#b6c9db" font-size="16" font-weight="400" text-anchor="end">42.07</text>
+<text x="501.00" y="245" fill="#b6c9db" font-size="16" font-weight="400" text-anchor="middle">→</text>
+<text x="564.00" y="245" fill="#8abdff" font-size="16" font-weight="650" text-anchor="end">43.69</text>
+<text x="34.00" y="292" fill="#f0f6fb" font-size="17" font-weight="550" text-anchor="start">Qwen1.5 7B</text>
+<rect x="255.99" y="284.00" width="139.24" height="4" rx="2" fill="#8abdff"/>
+<circle cx="255.99" cy="286" r="5" fill="#0e1925" stroke="#8da4ba" stroke-width="2.2"/>
+<circle cx="395.22" cy="286" r="5" fill="#8abdff" stroke="#8abdff" stroke-width="2.2"/>
+<text x="486.00" y="292" fill="#b6c9db" font-size="16" font-weight="400" text-anchor="end">28.70</text>
+<text x="501.00" y="292" fill="#b6c9db" font-size="16" font-weight="400" text-anchor="middle">→</text>
+<text x="564.00" y="292" fill="#8abdff" font-size="16" font-weight="650" text-anchor="end">42.62</text>
+<text x="34.00" y="339" fill="#f0f6fb" font-size="17" font-weight="550" text-anchor="start">Mistral 7B</text>
+<rect x="245.09" y="331.00" width="154.09" height="4" rx="2" fill="#8abdff"/>
+<circle cx="245.09" cy="333" r="5" fill="#0e1925" stroke="#8da4ba" stroke-width="2.2"/>
+<circle cx="399.18" cy="333" r="5" fill="#8abdff" stroke="#8abdff" stroke-width="2.2"/>
+<text x="486.00" y="339" fill="#b6c9db" font-size="16" font-weight="400" text-anchor="end">27.61</text>
+<text x="501.00" y="339" fill="#b6c9db" font-size="16" font-weight="400" text-anchor="middle">→</text>
+<text x="564.00" y="339" fill="#8abdff" font-size="16" font-weight="650" text-anchor="end">43.02</text>
+<text x="34.00" y="386" fill="#f0f6fb" font-size="17" font-weight="550" text-anchor="start">Phi-3 mini</text>
+<rect x="356.40" y="378.00" width="24.96" height="4" rx="2" fill="#8abdff"/>
+<circle cx="356.40" cy="380" r="5" fill="#0e1925" stroke="#8da4ba" stroke-width="2.2"/>
+<circle cx="381.36" cy="380" r="5" fill="#8abdff" stroke="#8abdff" stroke-width="2.2"/>
+<text x="486.00" y="386" fill="#b6c9db" font-size="16" font-weight="400" text-anchor="end">38.74</text>
+<text x="501.00" y="386" fill="#b6c9db" font-size="16" font-weight="400" text-anchor="middle">→</text>
+<text x="564.00" y="386" fill="#8abdff" font-size="16" font-weight="650" text-anchor="end">41.24</text>
+<text x="34.00" y="433" fill="#f0f6fb" font-size="17" font-weight="550" text-anchor="start">Yi 6B</text>
+<rect x="220.34" y="425.00" width="174.89" height="4" rx="2" fill="#8abdff"/>
+<circle cx="220.34" cy="427" r="5" fill="#0e1925" stroke="#8da4ba" stroke-width="2.2"/>
+<circle cx="395.22" cy="427" r="5" fill="#8abdff" stroke="#8abdff" stroke-width="2.2"/>
+<text x="486.00" y="433" fill="#b6c9db" font-size="16" font-weight="400" text-anchor="end">25.13</text>
+<text x="501.00" y="433" fill="#b6c9db" font-size="16" font-weight="400" text-anchor="middle">→</text>
+<text x="564.00" y="433" fill="#8abdff" font-size="16" font-weight="650" text-anchor="end">42.62</text>
+<rect x="819.00" y="214.00" width="1.00" height="258" rx="0" fill="#8da4ba"/>
+<text x="620.00" y="236" fill="#f0f6fb" font-size="16" font-weight="500" text-anchor="start">本地首答</text>
+<rect x="819.00" y="224.00" width="166.99" height="14" rx="2" fill="#59dbbd"/>
+<text x="1060.00" y="236" fill="#59dbbd" font-size="16" font-weight="650" text-anchor="end">+70.46</text>
+<text x="1164.00" y="236" fill="#59dbbd" font-size="16" font-weight="650" text-anchor="end">31 / 35</text>
+<text x="620.00" y="273" fill="#f0f6fb" font-size="16" font-weight="500" text-anchor="start">校准最优单模型</text>
+<rect x="819.00" y="261.00" width="153.93" height="14" rx="2" fill="#59dbbd"/>
+<text x="1060.00" y="273" fill="#59dbbd" font-size="16" font-weight="650" text-anchor="end">+64.95</text>
+<text x="1164.00" y="273" fill="#59dbbd" font-size="16" font-weight="650" text-anchor="end">30 / 35</text>
+<text x="620.00" y="310" fill="#f0f6fb" font-size="16" font-weight="500" text-anchor="start">等权投票</text>
+<rect x="819.00" y="298.00" width="87.46" height="14" rx="2" fill="#59dbbd"/>
+<text x="1060.00" y="310" fill="#59dbbd" font-size="16" font-weight="650" text-anchor="end">+36.90</text>
+<text x="1164.00" y="310" fill="#59dbbd" font-size="16" font-weight="650" text-anchor="end">29 / 35</text>
+<text x="620.00" y="347" fill="#f0f6fb" font-size="16" font-weight="500" text-anchor="start">可靠性加权</text>
+<rect x="814.81" y="335.00" width="4.19" height="14" rx="2" fill="#ffb386"/>
+<text x="1060.00" y="347" fill="#ffb386" font-size="16" font-weight="650" text-anchor="end">-1.77</text>
+<text x="1164.00" y="347" fill="#ffb386" font-size="16" font-weight="650" text-anchor="end">14 / 35</text>
+<text x="620.00" y="384" fill="#f0f6fb" font-size="16" font-weight="500" text-anchor="start">加权并允许拒绝</text>
+<rect x="807.31" y="372.00" width="11.69" height="14" rx="2" fill="#ffb386"/>
+<text x="1060.00" y="384" fill="#ffb386" font-size="16" font-weight="650" text-anchor="end">-4.93</text>
+<text x="1164.00" y="384" fill="#ffb386" font-size="16" font-weight="650" text-anchor="end">11 / 35</text>
+<text x="620.00" y="421" fill="#f0f6fb" font-size="16" font-weight="500" text-anchor="start">冻结经验表</text>
+<rect x="817.42" y="409.00" width="1.58" height="14" rx="2" fill="#ffb386"/>
+<text x="1060.00" y="421" fill="#ffb386" font-size="16" font-weight="650" text-anchor="end">-0.67</text>
+<text x="1164.00" y="421" fill="#ffb386" font-size="16" font-weight="650" text-anchor="end">0 / 35</text>
+<text x="620.00" y="458" fill="#f0f6fb" font-size="16" font-weight="500" text-anchor="start">取消拒绝门槛</text>
+<rect x="819.00" y="446.00" width="8.43" height="14" rx="2" fill="#b6c9db"/>
+<text x="1060.00" y="458" fill="#b6c9db" font-size="16" font-weight="650" text-anchor="end">+3.56</text>
+<text x="1164.00" y="458" fill="#b6c9db" font-size="16" font-weight="650" text-anchor="end">15 / 35</text>
+<rect x="34.00" y="498.00" width="1132.00" height="1" rx="0" fill="#304356"/>
+<text x="34.00" y="531" fill="#f0f6fb" font-size="16" font-weight="550" text-anchor="start">Qwen、Mistral、Yi 的净收益通过校正，Llama 与 Phi 未通过。</text>
+<text x="620.00" y="531" fill="#f0f6fb" font-size="16" font-weight="550" text-anchor="start">绿色为通过项，每项至少需 28 个来源过线并满足均值条件。</text>
+<text x="34.00" y="560" fill="#b6c9db" font-size="16" font-weight="400" text-anchor="start">准确率按题合计。统计检验针对固定来源的随机调度与净收益，校正全部 12 项比较。费用为预设效用单位。</text>
+</g></svg>

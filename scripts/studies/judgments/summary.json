@@ -1,0 +1,724 @@
+{
+  "arms": {
+    "A": {
+      "accuracy_pct": 42.63815,
+      "audits": 6375,
+      "changed": 9382,
+      "correct": 10764,
+      "gain": 3430,
+      "loss": 858,
+      "mean_net": 70.460459,
+      "n": 25245,
+      "net": 2020238,
+      "reads": 100980,
+      "updates": 6025
+    },
+    "F": {
+      "accuracy_pct": 42.6738,
+      "audits": 6375,
+      "changed": 9393,
+      "correct": 10773,
+      "gain": 3445,
+      "loss": 864,
+      "mean_net": 71.128642,
+      "n": 25245,
+      "net": 2032252,
+      "reads": 100980,
+      "updates": 0
+    },
+    "H": {
+      "accuracy_pct": 43.71955,
+      "audits": 6375,
+      "changed": 11368,
+      "correct": 11037,
+      "gain": 4036,
+      "loss": 1191,
+      "mean_net": 75.394836,
+      "n": 25245,
+      "net": 2130777,
+      "reads": 100980,
+      "updates": 0
+    },
+    "L": {
+      "accuracy_pct": 32.44999,
+      "audits": 0,
+      "changed": 0,
+      "correct": 8192,
+      "gain": 0,
+      "loss": 0,
+      "mean_net": 0.0,
+      "n": 25245,
+      "net": 0,
+      "reads": 0,
+      "updates": 0
+    },
+    "N": {
+      "accuracy_pct": 43.33531,
+      "audits": 6375,
+      "changed": 12981,
+      "correct": 10940,
+      "gain": 4360,
+      "loss": 1612,
+      "mean_net": 66.90185,
+      "n": 25245,
+      "net": 1815639,
+      "reads": 100980,
+      "updates": 6025
+    },
+    "S": {
+      "accuracy_pct": 38.74034,
+      "audits": 0,
+      "changed": 13882,
+      "correct": 9780,
+      "gain": 3761,
+      "loss": 2173,
+      "mean_net": 5.510436,
+      "n": 25245,
+      "net": 487618,
+      "reads": 0,
+      "updates": 0
+    },
+    "V": {
+      "accuracy_pct": 39.52466,
+      "audits": 6375,
+      "changed": 8592,
+      "correct": 9978,
+      "gain": 2908,
+      "loss": 1122,
+      "mean_net": 33.557027,
+      "n": 25245,
+      "net": 1109053,
+      "reads": 100980,
+      "updates": 0
+    },
+    "W": {
+      "accuracy_pct": 43.85027,
+      "audits": 6375,
+      "changed": 12774,
+      "correct": 11070,
+      "gain": 4369,
+      "loss": 1491,
+      "mean_net": 72.230134,
+      "n": 25245,
+      "net": 2012371,
+      "reads": 100980,
+      "updates": 0
+    }
+  },
+  "contrasts": {
+    "0": {
+      "delta": 1.601567,
+      "leave_out": [
+        -0.029054,
+        3.118369
+      ],
+      "lower": 0.063045,
+      "negative": 14,
+      "over10": 12,
+      "p_bound": 1.0,
+      "passed": false
+    },
+    "1": {
+      "delta": 90.950301,
+      "leave_out": [
+        87.010016,
+        95.112832
+      ],
+      "lower": 0.5201878,
+      "negative": 6,
+      "over10": 28,
+      "p_bound": 0.02203566,
+      "passed": true
+    },
+    "2": {
+      "delta": 117.439001,
+      "leave_out": [
+        113.688677,
+        122.674135
+      ],
+      "lower": 0.6059021,
+      "negative": 3,
+      "over10": 31,
+      "p_bound": 0.0003600099,
+      "passed": true
+    },
+    "3": {
+      "delta": 16.083414,
+      "leave_out": [
+        11.180536,
+        18.433003
+      ],
+      "lower": 0.3201878,
+      "negative": 12,
+      "over10": 21,
+      "p_bound": 1.0,
+      "passed": false
+    },
+    "4": {
+      "delta": 126.228015,
+      "leave_out": [
+        121.529278,
+        133.033545
+      ],
+      "lower": 0.6059021,
+      "negative": 4,
+      "over10": 31,
+      "p_bound": 0.0003600099,
+      "passed": true
+    },
+    "F": {
+      "delta": -0.668183,
+      "leave_out": [
+        -0.772139,
+        -0.448289
+      ],
+      "lower": 0,
+      "negative": 30,
+      "over10": 0,
+      "p_bound": 1.0,
+      "passed": false
+    },
+    "H": {
+      "delta": -4.934376,
+      "leave_out": [
+        -7.196896,
+        -0.977009
+      ],
+      "lower": 0.0344736,
+      "negative": 21,
+      "over10": 11,
+      "p_bound": 1.0,
+      "passed": false
+    },
+    "L": {
+      "delta": 70.460459,
+      "leave_out": [
+        67.921061,
+        73.301097
+      ],
+      "lower": 0.6059021,
+      "negative": 3,
+      "over10": 31,
+      "p_bound": 0.0003600099,
+      "passed": true
+    },
+    "N": {
+      "delta": 3.558609,
+      "leave_out": [
+        2.054005,
+        5.735593
+      ],
+      "lower": 0.1487593,
+      "negative": 9,
+      "over10": 15,
+      "p_bound": 1.0,
+      "passed": false
+    },
+    "S": {
+      "delta": 64.950023,
+      "leave_out": [
+        59.99984,
+        67.431263
+      ],
+      "lower": 0.5773307,
+      "negative": 3,
+      "over10": 30,
+      "p_bound": 0.001590567,
+      "passed": true
+    },
+    "V": {
+      "delta": 36.903433,
+      "leave_out": [
+        34.133129,
+        39.270396
+      ],
+      "lower": 0.5487593,
+      "negative": 5,
+      "over10": 29,
+      "p_bound": 0.006268387,
+      "passed": true
+    },
+    "W": {
+      "delta": -1.769675,
+      "leave_out": [
+        -3.787402,
+        3.437278
+      ],
+      "lower": 0.1201878,
+      "negative": 16,
+      "over10": 14,
+      "p_bound": 1.0,
+      "passed": false
+    }
+  },
+  "fallback": [
+    475,
+    546,
+    823,
+    769,
+    1008
+  ],
+  "families": {
+    "scibench": {
+      "A": {
+        "accuracy_pct": 31.05751,
+        "audits": 695,
+        "changed": 1092,
+        "correct": 837,
+        "gain": 354,
+        "loss": 94,
+        "mean_net": 76.545538,
+        "n": 2695,
+        "net": 199838,
+        "reads": 10780,
+        "updates": 595
+      },
+      "F": {
+        "accuracy_pct": 31.20594,
+        "audits": 695,
+        "changed": 1099,
+        "correct": 841,
+        "gain": 358,
+        "loss": 94,
+        "mean_net": 77.552849,
+        "n": 2695,
+        "net": 204426,
+        "reads": 10780,
+        "updates": 0
+      },
+      "H": {
+        "accuracy_pct": 33.13544,
+        "audits": 695,
+        "changed": 1436,
+        "correct": 893,
+        "gain": 456,
+        "loss": 140,
+        "mean_net": 89.13861,
+        "n": 2695,
+        "net": 233089,
+        "reads": 10780,
+        "updates": 0
+      },
+      "L": {
+        "accuracy_pct": 21.41002,
+        "audits": 0,
+        "changed": 0,
+        "correct": 577,
+        "gain": 0,
+        "loss": 0,
+        "mean_net": 0.0,
+        "n": 2695,
+        "net": 0,
+        "reads": 0,
+        "updates": 0
+      },
+      "N": {
+        "accuracy_pct": 33.20965,
+        "audits": 695,
+        "changed": 1586,
+        "correct": 895,
+        "gain": 482,
+        "loss": 164,
+        "mean_net": 86.29032,
+        "n": 2695,
+        "net": 222344,
+        "reads": 10780,
+        "updates": 595
+      },
+      "S": {
+        "accuracy_pct": 25.41744,
+        "audits": 0,
+        "changed": 1702,
+        "correct": 685,
+        "gain": 354,
+        "loss": 246,
+        "mean_net": -12.041645,
+        "n": 2695,
+        "net": -16702,
+        "reads": 0,
+        "updates": 0
+      },
+      "V": {
+        "accuracy_pct": 27.1243,
+        "audits": 695,
+        "changed": 1033,
+        "correct": 731,
+        "gain": 287,
+        "loss": 133,
+        "mean_net": 27.652865,
+        "n": 2695,
+        "net": 74992,
+        "reads": 10780,
+        "updates": 0
+      },
+      "W": {
+        "accuracy_pct": 33.58071,
+        "audits": 695,
+        "changed": 1631,
+        "correct": 905,
+        "gain": 503,
+        "loss": 175,
+        "mean_net": 89.649876,
+        "n": 2695,
+        "net": 227394,
+        "reads": 10780,
+        "updates": 0
+      }
+    },
+    "stemez": {
+      "A": {
+        "accuracy_pct": 46.37874,
+        "audits": 4930,
+        "changed": 7019,
+        "correct": 9074,
+        "gain": 2697,
+        "loss": 638,
+        "mean_net": 66.409413,
+        "n": 19565,
+        "net": 1645071,
+        "reads": 78260,
+        "updates": 4720
+      },
+      "F": {
+        "accuracy_pct": 46.40429,
+        "audits": 4930,
+        "changed": 7019,
+        "correct": 9079,
+        "gain": 2706,
+        "loss": 642,
+        "mean_net": 67.026818,
+        "n": 19565,
+        "net": 1652791,
+        "reads": 78260,
+        "updates": 0
+      },
+      "H": {
+        "accuracy_pct": 47.49297,
+        "audits": 4930,
+        "changed": 8333,
+        "correct": 9292,
+        "gain": 3156,
+        "loss": 879,
+        "mean_net": 68.880267,
+        "n": 19565,
+        "net": 1745977,
+        "reads": 78260,
+        "updates": 0
+      },
+      "L": {
+        "accuracy_pct": 35.85484,
+        "audits": 0,
+        "changed": 0,
+        "correct": 7015,
+        "gain": 0,
+        "loss": 0,
+        "mean_net": 0.0,
+        "n": 19565,
+        "net": 0,
+        "reads": 0,
+        "updates": 0
+      },
+      "N": {
+        "accuracy_pct": 46.8183,
+        "audits": 4930,
+        "changed": 9588,
+        "correct": 9160,
+        "gain": 3391,
+        "loss": 1246,
+        "mean_net": 56.446367,
+        "n": 19565,
+        "net": 1424502,
+        "reads": 78260,
+        "updates": 4720
+      },
+      "S": {
+        "accuracy_pct": 42.75492,
+        "audits": 0,
+        "changed": 10244,
+        "correct": 8365,
+        "gain": 3001,
+        "loss": 1651,
+        "mean_net": 10.324691,
+        "n": 19565,
+        "net": 514256,
+        "reads": 0,
+        "updates": 0
+      },
+      "V": {
+        "accuracy_pct": 43.39893,
+        "audits": 4930,
+        "changed": 6478,
+        "correct": 8491,
+        "gain": 2334,
+        "loss": 858,
+        "mean_net": 35.666235,
+        "n": 19565,
+        "net": 957332,
+        "reads": 78260,
+        "updates": 0
+      },
+      "W": {
+        "accuracy_pct": 47.55942,
+        "audits": 4930,
+        "changed": 9325,
+        "correct": 9305,
+        "gain": 3398,
+        "loss": 1108,
+        "mean_net": 64.179972,
+        "n": 19565,
+        "net": 1643485,
+        "reads": 78260,
+        "updates": 0
+      }
+    },
+    "theoremQA": {
+      "A": {
+        "accuracy_pct": 28.57621,
+        "audits": 750,
+        "changed": 1271,
+        "correct": 853,
+        "gain": 379,
+        "loss": 126,
+        "mean_net": 76.515755,
+        "n": 2985,
+        "net": 175329,
+        "reads": 11940,
+        "updates": 710
+      },
+      "F": {
+        "accuracy_pct": 28.57621,
+        "audits": 750,
+        "changed": 1275,
+        "correct": 853,
+        "gain": 381,
+        "loss": 128,
+        "mean_net": 76.602704,
+        "n": 2985,
+        "net": 175035,
+        "reads": 11940,
+        "updates": 0
+      },
+      "H": {
+        "accuracy_pct": 28.54271,
+        "audits": 750,
+        "changed": 1599,
+        "correct": 852,
+        "gain": 424,
+        "loss": 172,
+        "mean_net": 75.236883,
+        "n": 2985,
+        "net": 151711,
+        "reads": 11940,
+        "updates": 0
+      },
+      "L": {
+        "accuracy_pct": 20.1005,
+        "audits": 0,
+        "changed": 0,
+        "correct": 600,
+        "gain": 0,
+        "loss": 0,
+        "mean_net": 0.0,
+        "n": 2985,
+        "net": 0,
+        "reads": 0,
+        "updates": 0
+      },
+      "N": {
+        "accuracy_pct": 29.64824,
+        "audits": 750,
+        "changed": 1807,
+        "correct": 885,
+        "gain": 487,
+        "loss": 202,
+        "mean_net": 73.321958,
+        "n": 2985,
+        "net": 168793,
+        "reads": 11940,
+        "updates": 710
+      },
+      "S": {
+        "accuracy_pct": 24.45561,
+        "audits": 0,
+        "changed": 1936,
+        "correct": 730,
+        "gain": 406,
+        "loss": 276,
+        "mean_net": 24.1158,
+        "n": 2985,
+        "net": -9936,
+        "reads": 0,
+        "updates": 0
+      },
+      "V": {
+        "accuracy_pct": 25.32663,
+        "audits": 750,
+        "changed": 1081,
+        "correct": 756,
+        "gain": 287,
+        "loss": 131,
+        "mean_net": 37.244086,
+        "n": 2985,
+        "net": 76729,
+        "reads": 11940,
+        "updates": 0
+      },
+      "W": {
+        "accuracy_pct": 28.81072,
+        "audits": 750,
+        "changed": 1818,
+        "correct": 860,
+        "gain": 468,
+        "loss": 208,
+        "mean_net": 70.94413,
+        "n": 2985,
+        "net": 141492,
+        "reads": 11940,
+        "updates": 0
+      }
+    }
+  },
+  "models": [
+    {
+      "A": {
+        "accuracy_pct": 43.69182,
+        "audits": 1275,
+        "changed": 597,
+        "correct": 2206,
+        "gain": 177,
+        "loss": 95,
+        "mean_net": 1.601567,
+        "n": 5049,
+        "net": 11227,
+        "reads": 20196,
+        "updates": 1205
+      },
+      "L": {
+        "accuracy_pct": 42.06774,
+        "audits": 0,
+        "changed": 0,
+        "correct": 2124,
+        "gain": 0,
+        "loss": 0,
+        "mean_net": 0.0,
+        "n": 5049,
+        "net": 0,
+        "reads": 0,
+        "updates": 0
+      }
+    },
+    {
+      "A": {
+        "accuracy_pct": 42.6223,
+        "audits": 1275,
+        "changed": 2645,
+        "correct": 2152,
+        "gain": 948,
+        "loss": 245,
+        "mean_net": 90.950301,
+        "n": 5049,
+        "net": 555179,
+        "reads": 20196,
+        "updates": 1205
+      },
+      "L": {
+        "accuracy_pct": 28.69875,
+        "audits": 0,
+        "changed": 0,
+        "correct": 1449,
+        "gain": 0,
+        "loss": 0,
+        "mean_net": 0.0,
+        "n": 5049,
+        "net": 0,
+        "reads": 0,
+        "updates": 0
+      }
+    },
+    {
+      "A": {
+        "accuracy_pct": 43.01842,
+        "audits": 1275,
+        "changed": 2646,
+        "correct": 2172,
+        "gain": 1005,
+        "loss": 227,
+        "mean_net": 117.439001,
+        "n": 5049,
+        "net": 639178,
+        "reads": 20196,
+        "updates": 1205
+      },
+      "L": {
+        "accuracy_pct": 27.60943,
+        "audits": 0,
+        "changed": 0,
+        "correct": 1394,
+        "gain": 0,
+        "loss": 0,
+        "mean_net": 0.0,
+        "n": 5049,
+        "net": 0,
+        "reads": 0,
+        "updates": 0
+      }
+    },
+    {
+      "A": {
+        "accuracy_pct": 41.23589,
+        "audits": 1275,
+        "changed": 603,
+        "correct": 2082,
+        "gain": 178,
+        "loss": 52,
+        "mean_net": 16.083414,
+        "n": 5049,
+        "net": 76721,
+        "reads": 20196,
+        "updates": 1205
+      },
+      "L": {
+        "accuracy_pct": 38.74034,
+        "audits": 0,
+        "changed": 0,
+        "correct": 1956,
+        "gain": 0,
+        "loss": 0,
+        "mean_net": 0.0,
+        "n": 5049,
+        "net": 0,
+        "reads": 0,
+        "updates": 0
+      }
+    },
+    {
+      "A": {
+        "accuracy_pct": 42.6223,
+        "audits": 1275,
+        "changed": 2891,
+        "correct": 2152,
+        "gain": 1122,
+        "loss": 239,
+        "mean_net": 126.228015,
+        "n": 5049,
+        "net": 737933,
+        "reads": 20196,
+        "updates": 1205
+      },
+      "L": {
+        "accuracy_pct": 25.13369,
+        "audits": 0,
+        "changed": 0,
+        "correct": 1269,
+        "gain": 0,
+        "loss": 0,
+        "mean_net": 0.0,
+        "n": 5049,
+        "net": 0,
+        "reads": 0,
+        "updates": 0
+      }
+    }
+  ],
+  "strongest": 3
+}

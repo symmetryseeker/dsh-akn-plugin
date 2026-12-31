@@ -261,8 +261,12 @@ jobs:
           python3 -B scripts/studies/probes/audit.py
           python3 -B scripts/studies/probes/figure.py
           git diff --exit-code -- assets/probes-61*.svg
-      - name: Check the five-model shadow judgment study registration
-        run: node scripts/studies/judgments/run.mjs --verify
+      - name: Audit five-model judgment replay and all twelve corrected contrasts
+        run: |
+          node scripts/studies/judgments/run.mjs --check
+          python3 -B scripts/studies/judgments/audit.py
+          python3 -B scripts/studies/judgments/figure.py
+          git diff --exit-code -- assets/judgments-62*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
