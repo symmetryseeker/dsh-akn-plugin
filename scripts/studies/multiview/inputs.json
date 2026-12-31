@@ -1,0 +1,181 @@
+{
+  "archives": {
+    "https://raw.githubusercontent.com/ChuanbinZhang/Multi-view-datasets/03ead31e6538322e4e0701c3c28a01595c1a015d/100Leaves.mat": "4af6d9f6588a720df763580d273dc08014476ac5f64570b0bada8b63b9952f45",
+    "https://raw.githubusercontent.com/ChuanbinZhang/Multi-view-datasets/03ead31e6538322e4e0701c3c28a01595c1a015d/3Sources.mat": "8a94f0e554c5782bc87561314f1bad8ca206910125734f4dbe2492956528c9ae",
+    "https://raw.githubusercontent.com/ChuanbinZhang/Multi-view-datasets/03ead31e6538322e4e0701c3c28a01595c1a015d/BBC4view.mat": "b319f3887f068064c8608753fcc9e49b8d437b025266f52f47b1b39c44f01500",
+    "https://raw.githubusercontent.com/ChuanbinZhang/Multi-view-datasets/03ead31e6538322e4e0701c3c28a01595c1a015d/Caltech101-7.mat": "47ad154415474857dcc9ab9a03b507705cd96f821c5c889e7fa576e505cea78e",
+    "https://raw.githubusercontent.com/ChuanbinZhang/Multi-view-datasets/03ead31e6538322e4e0701c3c28a01595c1a015d/MSRC-v5.mat": "3b3adfad0b4e484cef1c1ecd64ec887ddde9f7655ed638e2fee1f047ae2c9ff0",
+    "https://raw.githubusercontent.com/ChuanbinZhang/Multi-view-datasets/03ead31e6538322e4e0701c3c28a01595c1a015d/NUS-WIDE.mat": "f1171f38374ea3645975de25ebc4b71f077a4365270906d6aadfc76118b7cf84",
+    "https://raw.githubusercontent.com/ChuanbinZhang/Multi-view-datasets/03ead31e6538322e4e0701c3c28a01595c1a015d/OutdoorScene.mat": "dbe0406747008da96b88e9c3bfda166369acd883c92d93704ac1c458ab3b0498",
+    "https://raw.githubusercontent.com/ChuanbinZhang/Multi-view-datasets/03ead31e6538322e4e0701c3c28a01595c1a015d/Reuters-1500.mat": "0bead8ba2cd23db97066763c5a6bff601c18522c8124b9ae239020ba418e0c28"
+  },
+  "versions": [
+    "3.12.0",
+    "2.4.6",
+    "1.17.1"
+  ],
+  "files": {
+    "prepare.py": "15ed321add6bc9ec1c066e9bc2496311ec631e37eeebe69fb8c8270e632de0c0",
+    "run.mjs": "577bd0ef9b6f7b6e3176a66565294bbd2e6e82bcb2cac3b5aa83e0b8111fad09",
+    "audit.py": "2207c2a97aaadd37782ba94f27b99f9255a762739080cc516820b6e78cdb6a2a",
+    "../../../packages/client/src/view-review.ts": "7a5808a397631950b9f0f6ad8fb2cdaca5dc7f43348fffa59fc9c19a6f54e87a",
+    "../../../docs/study-81-plan.md": "583b703518eb995fd9008923117c912b0f95e0ba780d21be628e97b2e47af787"
+  },
+  "datasets": [
+    {
+      "name": "100Leaves",
+      "rows": 1600,
+      "counts": [
+        700,
+        300,
+        100,
+        500
+      ],
+      "classes": 100,
+      "dims": [
+        64,
+        64,
+        64
+      ],
+      "tail": 0,
+      "split": "26664bead9705f462eaa41fbb23fe7219845c9fc096caa47d331c70c42bc637c"
+    },
+    {
+      "name": "3Sources",
+      "rows": 169,
+      "counts": [
+        73,
+        31,
+        14,
+        49
+      ],
+      "classes": 6,
+      "dims": [
+        3560,
+        3631,
+        3068
+      ],
+      "tail": 0,
+      "split": "d3b5c1e55518a5e8f100ae8ed09aa52a8f27e6857f20718722bc69369fb97f93"
+    },
+    {
+      "name": "BBC4view",
+      "rows": 685,
+      "counts": [
+        292,
+        129,
+        63,
+        171
+      ],
+      "classes": 5,
+      "dims": [
+        4659,
+        4633,
+        4665,
+        4684
+      ],
+      "tail": 983,
+      "split": "2c4de894788647e5b7d17ae2b42cfb238f820ffe4b9f66d7a62b4542fae35978"
+    },
+    {
+      "name": "Caltech101-7",
+      "rows": 1474,
+      "counts": [
+        660,
+        292,
+        144,
+        378
+      ],
+      "classes": 7,
+      "dims": [
+        48,
+        40,
+        254,
+        1984,
+        512,
+        928
+      ],
+      "tail": 0,
+      "split": "666cc9a292e7e902ac2f433d57fa5f270a5fe5cad220eeff1cd70791fd9b59a3"
+    },
+    {
+      "name": "MSRC-v5",
+      "rows": 210,
+      "counts": [
+        91,
+        42,
+        21,
+        56
+      ],
+      "classes": 7,
+      "dims": [
+        24,
+        576,
+        512,
+        256,
+        254
+      ],
+      "tail": 0,
+      "split": "70b313e4a100e69c646c8d7967cd5998edc6ff929c8a1cbaeb453903e4b4cdd3"
+    },
+    {
+      "name": "NUS-WIDE",
+      "rows": 2400,
+      "counts": [
+        1080,
+        480,
+        240,
+        600
+      ],
+      "classes": 12,
+      "dims": [
+        64,
+        144,
+        73,
+        128,
+        225
+      ],
+      "tail": 0,
+      "split": "56c02de3849f1dd5720222030e5d02b8412093b5ced6e72b50ddef85ed47e907"
+    },
+    {
+      "name": "OutdoorScene",
+      "rows": 2688,
+      "counts": [
+        1206,
+        535,
+        266,
+        679
+      ],
+      "classes": 8,
+      "dims": [
+        512,
+        432,
+        256,
+        48
+      ],
+      "tail": 0,
+      "split": "e940ac84866a1e04cbce343ada776e590b9e2ab2c89e4730582d633727ab78cf"
+    },
+    {
+      "name": "Reuters-1500",
+      "rows": 1500,
+      "counts": [
+        673,
+        298,
+        148,
+        381
+      ],
+      "classes": 6,
+      "dims": [
+        21531,
+        24892,
+        34251,
+        15506,
+        11547
+      ],
+      "tail": 0,
+      "split": "b0ce688073c4201c7014582bebe8ef17a417097fb4570c0ff354aa5533be2e0e"
+    }
+  ]
+}
