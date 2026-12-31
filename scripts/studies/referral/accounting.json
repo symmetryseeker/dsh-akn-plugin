@@ -1,0 +1,139 @@
+{
+  "0.0": {
+    "contribution": {
+      "avoided": 0.0,
+      "cost": 0.184289,
+      "forecast": 3.992923,
+      "gains": 7.737975,
+      "lost_first": 11.888367,
+      "lost_prior": 0.0,
+      "mass": 0.081906,
+      "realized": -4.334681
+    },
+    "counts": {
+      "available": 59,
+      "broken": 24,
+      "calls": 194,
+      "changed": 50,
+      "corrected": 21,
+      "first_lost": 24,
+      "first_restored": 0,
+      "new_fix": 21,
+      "prior_fix_lost": 0
+    },
+    "historical_groups": 28,
+    "historical_items": 79,
+    "predicted_per_call": 48.75,
+    "raw_historical": 118.96599,
+    "realized_per_call": -52.9226
+  },
+  "1.0": {
+    "contribution": {
+      "avoided": 0.0,
+      "cost": 0.181437,
+      "forecast": 1.592617,
+      "gains": 11.996329,
+      "lost_first": 24.160086,
+      "lost_prior": 0.0,
+      "mass": 0.080639,
+      "realized": -12.345194
+    },
+    "counts": {
+      "available": 80,
+      "broken": 34,
+      "calls": 194,
+      "changed": 87,
+      "corrected": 35,
+      "first_lost": 34,
+      "first_restored": 0,
+      "new_fix": 35,
+      "prior_fix_lost": 0
+    },
+    "historical_groups": 30,
+    "historical_items": 83,
+    "predicted_per_call": 19.75,
+    "raw_historical": 88.68254,
+    "realized_per_call": -153.0925
+  },
+  "3.1": {
+    "contribution": {
+      "avoided": 0.0,
+      "cost": 0.054087,
+      "forecast": 1.153846,
+      "gains": 3.635146,
+      "lost_first": 0.0,
+      "lost_prior": 10.778424,
+      "mass": 0.024038,
+      "realized": -7.197365
+    },
+    "counts": {
+      "available": 20,
+      "broken": 16,
+      "calls": 48,
+      "changed": 39,
+      "corrected": 15,
+      "first_lost": 0,
+      "first_restored": 0,
+      "new_fix": 15,
+      "prior_fix_lost": 16
+    },
+    "historical_groups": 14,
+    "historical_items": 27,
+    "predicted_per_call": 48.0,
+    "raw_historical": 164.41667,
+    "realized_per_call": -299.4104
+  },
+  "4.1": {
+    "contribution": {
+      "avoided": 0.0,
+      "cost": 0.048618,
+      "forecast": 4.375595,
+      "gains": 4.797489,
+      "lost_first": 0.186335,
+      "lost_prior": 9.786072,
+      "mass": 0.021608,
+      "realized": -5.223536
+    },
+    "counts": {
+      "available": 18,
+      "broken": 18,
+      "calls": 46,
+      "changed": 39,
+      "corrected": 16,
+      "first_lost": 1,
+      "first_restored": 0,
+      "new_fix": 16,
+      "prior_fix_lost": 17
+    },
+    "historical_groups": 12,
+    "historical_items": 23,
+    "predicted_per_call": 202.5,
+    "raw_historical": 400.52778,
+    "realized_per_call": -241.7422
+  },
+  "all": {
+    "contribution": {
+      "avoided": 0.0,
+      "cost": 0.46843,
+      "forecast": 11.114981,
+      "gains": 28.166939,
+      "lost_first": 36.234789,
+      "lost_prior": 20.564497,
+      "mass": 0.208191,
+      "realized": -29.100777
+    },
+    "counts": {
+      "available": 177,
+      "broken": 92,
+      "calls": 482,
+      "changed": 215,
+      "corrected": 87,
+      "first_lost": 59,
+      "first_restored": 0,
+      "new_fix": 87,
+      "prior_fix_lost": 33
+    },
+    "predicted_per_call": 53.3883,
+    "realized_per_call": -139.779
+  }
+}

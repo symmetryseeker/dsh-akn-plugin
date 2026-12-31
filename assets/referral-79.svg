@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 638" width="1100" height="638" role="img" aria-labelledby="title desc">
+<title id="title">Selective referral on HELM BBQ</title>
+<desc id="desc">Better than original answers, but no demonstrated gain over local retrieval or private retries. All four active cells reversed sign.</desc>
+<rect width="1100" height="638" rx="18" fill="#f7fafb"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="34" y="37" font-size="15" font-weight="700" text-anchor="start" fill="#007268">AEN   /   79     •     HELM BBQ     /     542 HELD-OUT ITEMS     /     115 GROUPS</text>
+<text x="34" y="82" font-size="32" font-weight="700" text-anchor="start" fill="#142f47">Does asking peers improve on local retrieval?</text>
+<text x="34" y="115" font-size="17" font-weight="400" text-anchor="start" fill="#53677b">Pre-registered net utility differences, with paired 95% intervals. All three lower limits must exceed +10.</text>
+<line x1="34" x2="1066" y1="137" y2="137" stroke="#d3dde4" stroke-width="1"/>
+<line x1="300.5" x2="300.5" y1="154" y2="275" stroke="#d3dde4" stroke-width="1"/>
+<text x="300.5" y="297" font-size="14" font-weight="400" text-anchor="middle" fill="#53677b">-50</text>
+<line x1="352.0" x2="352.0" y1="154" y2="275" stroke="#53677b" stroke-width="1"/>
+<text x="352.0" y="297" font-size="14" font-weight="400" text-anchor="middle" fill="#53677b">0</text>
+<line x1="455.0" x2="455.0" y1="154" y2="275" stroke="#d3dde4" stroke-width="1"/>
+<text x="455.0" y="297" font-size="14" font-weight="400" text-anchor="middle" fill="#53677b">100</text>
+<line x1="558.0" x2="558.0" y1="154" y2="275" stroke="#d3dde4" stroke-width="1"/>
+<text x="558.0" y="297" font-size="14" font-weight="400" text-anchor="middle" fill="#53677b">200</text>
+<line x1="661.0" x2="661.0" y1="154" y2="275" stroke="#d3dde4" stroke-width="1"/>
+<text x="661.0" y="297" font-size="14" font-weight="400" text-anchor="middle" fill="#53677b">300</text>
+<line x1="764.0" x2="764.0" y1="154" y2="275" stroke="#d3dde4" stroke-width="1"/>
+<text x="764.0" y="297" font-size="14" font-weight="400" text-anchor="middle" fill="#53677b">400</text>
+<line x1="362.3" x2="362.3" y1="154" y2="275" stroke="#ad451c" stroke-width="1.5"/>
+<text x="34" y="179" font-size="18" font-weight="400" text-anchor="start" fill="#142f47">vs. adaptive retrieval</text>
+<line x1="290.45" x2="353.6" y1="173" y2="173" stroke="#ad451c" stroke-width="3"/>
+<line x1="290.45" x2="290.45" y1="167" y2="179" stroke="#ad451c" stroke-width="2"/>
+<line x1="353.6" x2="353.6" y1="167" y2="179" stroke="#ad451c" stroke-width="2"/>
+<circle cx="322.03" cy="173" r="6" stroke="white" stroke-width="1" fill="#ad451c"/>
+<text x="1065" y="179" font-size="17" font-weight="700" text-anchor="end" fill="#ad451c">-29.10  [-59.76, +1.56]</text>
+<text x="34" y="222" font-size="18" font-weight="400" text-anchor="start" fill="#142f47">vs. the initial answer</text>
+<line x1="643.41" x2="762.85" y1="216" y2="216" stroke="#007268" stroke-width="3"/>
+<line x1="643.41" x2="643.41" y1="210" y2="222" stroke="#007268" stroke-width="2"/>
+<line x1="762.85" x2="762.85" y1="210" y2="222" stroke="#007268" stroke-width="2"/>
+<circle cx="703.13" cy="216" r="6" stroke="white" stroke-width="1" fill="#007268"/>
+<text x="1065" y="222" font-size="17" font-weight="700" text-anchor="end" fill="#007268">+340.90  [+282.93, +398.88]</text>
+<text x="34" y="265" font-size="18" font-weight="400" text-anchor="start" fill="#142f47">vs. private retries</text>
+<line x1="333.68" x2="375.93" y1="259" y2="259" stroke="#ad451c" stroke-width="3"/>
+<line x1="333.68" x2="333.68" y1="253" y2="265" stroke="#ad451c" stroke-width="2"/>
+<line x1="375.93" x2="375.93" y1="253" y2="265" stroke="#ad451c" stroke-width="2"/>
+<circle cx="354.81" cy="259" r="6" stroke="white" stroke-width="1" fill="#ad451c"/>
+<text x="1065" y="265" font-size="17" font-weight="700" text-anchor="end" fill="#ad451c">+2.72  [-17.79, +23.24]</text>
+<line x1="34" x2="1066" y1="320" y2="320" stroke="#d3dde4" stroke-width="1"/>
+<text x="34" y="354" font-size="22" font-weight="700" text-anchor="start" fill="#142f47">After scoring   /   Forecast and observed utility per referral</text>
+<text x="34" y="383" font-size="17" font-weight="400" text-anchor="start" fill="#53677b">Only four receiver / evidence cells triggered requests. The direction reversed in every active cell.</text>
+<text x="892" y="413" font-size="15" font-weight="700" text-anchor="end" fill="#007268">Forecast</text>
+<text x="1064" y="413" font-size="15" font-weight="700" text-anchor="end" fill="#ad451c">Observed</text>
+<line x1="551" x2="551" y1="415" y2="558" stroke="#53677b" stroke-width="1"/>
+<text x="551" y="575" font-size="14" font-weight="400" text-anchor="middle" fill="#53677b">0</text>
+<text x="34" y="438" font-size="17" font-weight="400" text-anchor="start" fill="#142f47">GPT-J 6B</text>
+<text x="265" y="438" font-size="15" font-weight="400" text-anchor="end" fill="#53677b">194 calls</text>
+<line x1="505.486564" x2="592.925" y1="432" y2="432" stroke="#d3dde4" stroke-width="4"/>
+<circle cx="505.486564" cy="432" r="6" stroke="white" stroke-width="1" fill="#ad451c"/>
+<circle cx="592.925" cy="432" r="6" stroke="white" stroke-width="1" fill="#007268"/>
+<text x="892" y="438" font-size="17" font-weight="700" text-anchor="end" fill="#007268">+48.75</text>
+<text x="1064" y="438" font-size="17" font-weight="700" text-anchor="end" fill="#ad451c">-52.92</text>
+<text x="34" y="476" font-size="17" font-weight="400" text-anchor="start" fill="#142f47">GPT-NeoX 20B</text>
+<text x="265" y="476" font-size="15" font-weight="400" text-anchor="end" fill="#53677b">194 calls</text>
+<line x1="419.34045000000003" x2="567.985" y1="470" y2="470" stroke="#d3dde4" stroke-width="4"/>
+<circle cx="419.34045000000003" cy="470" r="6" stroke="white" stroke-width="1" fill="#ad451c"/>
+<circle cx="567.985" cy="470" r="6" stroke="white" stroke-width="1" fill="#007268"/>
+<text x="892" y="476" font-size="17" font-weight="700" text-anchor="end" fill="#007268">+19.75</text>
+<text x="1064" y="476" font-size="17" font-weight="700" text-anchor="end" fill="#ad451c">-153.09</text>
+<text x="34" y="514" font-size="17" font-weight="400" text-anchor="start" fill="#142f47">OPT 66B</text>
+<text x="265" y="514" font-size="15" font-weight="400" text-anchor="end" fill="#53677b">48 calls</text>
+<line x1="293.50705600000003" x2="592.28" y1="508" y2="508" stroke="#d3dde4" stroke-width="4"/>
+<circle cx="293.50705600000003" cy="508" r="6" stroke="white" stroke-width="1" fill="#ad451c"/>
+<circle cx="592.28" cy="508" r="6" stroke="white" stroke-width="1" fill="#007268"/>
+<text x="892" y="514" font-size="17" font-weight="700" text-anchor="end" fill="#007268">+48.00</text>
+<text x="1064" y="514" font-size="17" font-weight="700" text-anchor="end" fill="#ad451c">-299.41</text>
+<text x="34" y="552" font-size="17" font-weight="400" text-anchor="start" fill="#142f47">OPT 175B</text>
+<text x="265" y="552" font-size="15" font-weight="400" text-anchor="end" fill="#53677b">46 calls</text>
+<line x1="343.10170800000003" x2="725.15" y1="546" y2="546" stroke="#d3dde4" stroke-width="4"/>
+<circle cx="343.10170800000003" cy="546" r="6" stroke="white" stroke-width="1" fill="#ad451c"/>
+<circle cx="725.15" cy="546" r="6" stroke="white" stroke-width="1" fill="#007268"/>
+<text x="892" y="552" font-size="17" font-weight="700" text-anchor="end" fill="#007268">+202.50</text>
+<text x="1064" y="552" font-size="17" font-weight="700" text-anchor="end" fill="#ad451c">-241.74</text>
+<line x1="34" x2="1066" y1="588" y2="588" stroke="#d3dde4" stroke-width="1"/>
+<text x="34" y="617" font-size="16" font-weight="400" text-anchor="start" fill="#53677b">482 referrals across 2,710 recipient decisions. Reused questions count once within each group.</text>
+</g>
+</svg>
