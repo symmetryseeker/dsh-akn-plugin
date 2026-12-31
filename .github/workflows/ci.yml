@@ -379,6 +379,8 @@ jobs:
           python3 -B scripts/studies/referral/accounting.py
           python3 -B scripts/studies/referral/figure.py
           git diff --exit-code -- assets/referral-79.svg
+      - name: Verify protected review registration
+        run: node scripts/studies/protected/run.mjs --verify
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
