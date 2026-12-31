@@ -303,6 +303,8 @@ jobs:
           python3 -B scripts/studies/admission/audit.py
           python3 -B scripts/studies/admission/figure.py
           git diff --exit-code -- assets/admission-68*.svg
+      - name: Verify registered LegalBench delay and feedback inputs
+        run: node scripts/studies/feedback/run.mjs --verify
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
