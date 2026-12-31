@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 414" role="img" aria-labelledby="t d">
+<title id="t">一起读取必需的判断，等待批次比逐票读取少 28.24%</title>
+<desc id="d">分批读取与串行停读均读取 11,259 票。全读等 4,375 批，串行等 7,974 批，分批等 5,722 批。</desc>
+<rect width="1120" height="414" rx="14" fill="#101924"/>
+<g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="32" y="37" fill="#83bcff" font-size="16" font-weight="700" text-anchor="start">AEN    /    64      WINOGRANDE</text>
+<text x="1088" y="37" fill="#b8c9db" font-size="16" font-weight="450" text-anchor="end">五模型历史重放    /    4,375 个接收决定全部一致</text>
+<text x="32" y="81" fill="#f1f5fa" font-size="30" font-weight="700" text-anchor="start">一起读取必需的判断，等待批次比逐票读取少 28.24%</text>
+<rect x="32" y="104" width="1056.00" height="1" rx="2" fill="#384a61"/>
+<text x="36" y="149" fill="#b8c9db" font-size="17" font-weight="550" text-anchor="start">调度方式</text>
+<text x="224" y="149" fill="#f1f5fa" font-size="20" font-weight="650" text-anchor="start">同伴读取次数</text>
+<text x="680" y="149" fill="#f1f5fa" font-size="20" font-weight="650" text-anchor="start">累计等待批次</text>
+<text x="36" y="190" fill="#f1f5fa" font-size="17" font-weight="550" text-anchor="start">一次并行全读</text>
+<rect x="224" y="175" width="306.00" height="17" rx="2" fill="#384a61"/>
+<rect x="224" y="175" width="306.00" height="17" rx="2" fill="#b8c9db"/>
+<text x="615" y="190" fill="#b8c9db" font-size="18" font-weight="650" text-anchor="end">17,500</text>
+<rect x="680" y="175" width="306.00" height="17" rx="2" fill="#384a61"/>
+<rect x="680" y="175" width="167.89" height="17" rx="2" fill="#b8c9db"/>
+<text x="1071" y="190" fill="#b8c9db" font-size="18" font-weight="650" text-anchor="end">4,375</text>
+<text x="36" y="246" fill="#f1f5fa" font-size="17" font-weight="550" text-anchor="start">逐票停读</text>
+<rect x="224" y="231" width="306.00" height="17" rx="2" fill="#384a61"/>
+<rect x="224" y="231" width="196.87" height="17" rx="2" fill="#83bcff"/>
+<text x="615" y="246" fill="#83bcff" font-size="18" font-weight="650" text-anchor="end">11,259</text>
+<rect x="680" y="231" width="306.00" height="17" rx="2" fill="#384a61"/>
+<rect x="680" y="231" width="306.00" height="17" rx="2" fill="#83bcff"/>
+<text x="1071" y="246" fill="#83bcff" font-size="18" font-weight="650" text-anchor="end">7,974</text>
+<text x="36" y="302" fill="#f1f5fa" font-size="17" font-weight="550" text-anchor="start">必需票分批并取</text>
+<rect x="224" y="287" width="306.00" height="17" rx="2" fill="#384a61"/>
+<rect x="224" y="287" width="196.87" height="17" rx="2" fill="#5ddcc2"/>
+<text x="615" y="302" fill="#5ddcc2" font-size="18" font-weight="650" text-anchor="end">11,259</text>
+<rect x="680" y="287" width="306.00" height="17" rx="2" fill="#384a61"/>
+<rect x="680" y="287" width="219.58" height="17" rx="2" fill="#5ddcc2"/>
+<text x="1071" y="302" fill="#5ddcc2" font-size="18" font-weight="650" text-anchor="end">5,722</text>
+<rect x="32" y="331" width="1056.00" height="1" rx="2" fill="#384a61"/>
+<text x="32" y="362" fill="#f1f5fa" font-size="17" font-weight="550" text-anchor="start">相对全读，分批并取少读 6,241 票，但多等 1,347 批。所有策略都将强制核验的四票放在同一批。</text>
+<text x="32" y="392" fill="#b8c9db" font-size="16" font-weight="400" text-anchor="start">按逻辑请求和批次计数。没有测量线上延迟、推理费用或不同模型的实际吞吐量。</text>
+</g></svg>

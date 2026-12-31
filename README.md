@@ -80,6 +80,17 @@ Qwen、Mistral、Yi 的接收者分项通过，Llama 和 Phi 未通过。可靠�
 
 [停读条件与证明](./docs/study-63-plan.md) · [各接收者结果与成本边界](./docs/reads-study-63.md) · [逐项复算](./scripts/studies/short-circuit/)
 
+### 已经确定要读的判断，能否一次取回？
+
+第 64 轮换用 WinoGrande 的五模型公开记录。**4,375 个接收位置的答案和读取顺序与逐票停读完全一致，同时请求必读的几票将等待批次减少 28.24%。** 相比一次并行全读，它少读 35.66%，但多等 1,347 批。部署时需要分别评估读取与等待的实际代价。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/waves-64-dark.svg">
+  <img src="./assets/waves-64.svg" width="1120" alt="分批并取与逐票停读都读 11,259 票。等待批次由 7,974 降到 5,722。全量并行只等 4,375 批，但读 17,500 票。">
+</picture>
+
+[调度证明与计数方案](./docs/study-64-plan.md) · [成本情景与限制](./docs/waves-study-64.md) · [公开记录复算](./scripts/studies/waves/)
+
 ### Codex 使用本地经验时，哪些变化来自卡片本身？
 
 **三组 Codex 实验复核。** 在同一批 32 道任务上，通用建议通过 25 题，加同格式通用卡通过 30 题，私人卡通过 31 题。私人卡直接替换通用卡后每千题净效用为 +14.69，两个模板的结果方向相反。复杂任务中，追加同伴比私人重试少通过 2/16 题。当前证据支持先验证本地需求，再决定是否读取同伴记录。[第 46 轮成本界限与完整复算](./docs/codex-margins-study-46.md)
