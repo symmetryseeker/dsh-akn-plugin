@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="532" viewBox="0 0 1120 532">
+<title>Study 70. A change in routing for just one receiver and question type</title>
+<desc>Natural Questions archive. Frontier only changed the Phi receiver in the direct stratum. Its interval against rotation stayed below the target.</desc>
+<rect width="1120" height="532" rx="16" fill="#f7fafc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="36" y="37" font-size="15" font-weight="700" fill="#006b57" text-anchor="start">AEN   /   STUDY 70     •     NATURAL QUESTIONS</text>
+<text x="1082" y="37" font-size="15" font-weight="400" fill="#455d72" text-anchor="end">HELM Lite    /    523 held-out questions    /    519 clusters</text>
+<text x="36" y="79" font-size="29" font-weight="700" fill="#102d44" text-anchor="start">Only one receiver changed its choice in one question group</text>
+<line x1="36.00" y1="99" x2="1084.00" y2="99" stroke="#d4e1e9" stroke-width="1"/>
+<line x1="542.00" y1="120" x2="542.00" y2="319" stroke="#d4e1e9" stroke-width="1"/>
+<text x="36" y="136" font-size="20" font-weight="700" fill="#102d44" text-anchor="start">Token F1 by answer source</text>
+<text x="36" y="160" font-size="15" font-weight="400" fill="#455d72" text-anchor="start">Mean across all question and receiver pairs</text>
+<text x="36" y="194" font-size="16" font-weight="400" fill="#102d44" text-anchor="start">Self, closed book</text>
+<line x1="219.00" y1="189" x2="442.00" y2="189" stroke="#d4e1e9" stroke-width="11"/>
+<line x1="219.00" y1="189" x2="279.48" y2="189" stroke="#455d72" stroke-width="11"/>
+<text x="516" y="194" font-size="17" font-weight="700" fill="#455d72" text-anchor="end">27.12</text>
+<text x="36" y="229" font-size="16" font-weight="400" fill="#102d44" text-anchor="start">Self with passage</text>
+<line x1="219.00" y1="224" x2="442.00" y2="224" stroke="#d4e1e9" stroke-width="11"/>
+<line x1="219.00" y1="224" x2="375.68" y2="224" stroke="#315f9e" stroke-width="11"/>
+<text x="516" y="229" font-size="17" font-weight="700" fill="#315f9e" text-anchor="end">70.26</text>
+<text x="36" y="264" font-size="16" font-weight="400" fill="#102d44" text-anchor="start">Frontier with passage</text>
+<line x1="219.00" y1="259" x2="442.00" y2="259" stroke="#d4e1e9" stroke-width="11"/>
+<line x1="219.00" y1="259" x2="379.08" y2="259" stroke="#006b57" stroke-width="11"/>
+<text x="516" y="264" font-size="17" font-weight="700" fill="#006b57" text-anchor="end">71.79</text>
+<text x="36" y="299" font-size="16" font-weight="400" fill="#102d44" text-anchor="start">Best on calibration</text>
+<line x1="219.00" y1="294" x2="442.00" y2="294" stroke="#d4e1e9" stroke-width="11"/>
+<line x1="219.00" y1="294" x2="382.15" y2="294" stroke="#315f9e" stroke-width="11"/>
+<text x="516" y="299" font-size="17" font-weight="700" fill="#315f9e" text-anchor="end">73.16</text>
+<text x="576" y="136" font-size="20" font-weight="700" fill="#102d44" text-anchor="start">Net utility against rotation</text>
+<text x="576" y="160" font-size="15" font-weight="400" fill="#455d72" text-anchor="start">Same 178 probes per method   ·   Stratified 95% interval</text>
+<text x="576" y="205" font-size="32" font-weight="700" fill="#006b57" text-anchor="start">+1.45</text>
+<text x="682" y="203" font-size="20" font-weight="600" fill="#102d44" text-anchor="start">[-1.00, +3.91]</text>
+<line x1="590.00" y1="249" x2="1066.00" y2="249" stroke="#d4e1e9" stroke-width="3"/>
+<line x1="658.00" y1="232" x2="658.00" y2="265" stroke="#455d72" stroke-width="2"/>
+<text x="658" y="288" font-size="15" font-weight="600" fill="#455d72" text-anchor="middle">0</text>
+<line x1="828.00" y1="232" x2="828.00" y2="265" stroke="#455d72" stroke-width="2"/>
+<text x="828" y="288" font-size="15" font-weight="600" fill="#455d72" text-anchor="middle">5</text>
+<line x1="998.00" y1="232" x2="998.00" y2="265" stroke="#9b440b" stroke-width="2"/>
+<text x="998" y="288" font-size="15" font-weight="600" fill="#9b440b" text-anchor="middle">+10 target</text>
+<line x1="623.88" y1="249" x2="790.98" y2="249" stroke="#006b57" stroke-width="5"/>
+<line x1="623.88" y1="239" x2="623.88" y2="259" stroke="#006b57" stroke-width="3"/>
+<line x1="790.98" y1="239" x2="790.98" y2="259" stroke="#006b57" stroke-width="3"/>
+<circle cx="707.43" cy="249" r="8" fill="#006b57"/>
+<text x="576" y="314" font-size="15" font-weight="600" fill="#9b440b" text-anchor="start">The entire interval falls below the minimum useful gain.</text>
+<line x1="36.00" y1="339" x2="1084.00" y2="339" stroke="#d4e1e9" stroke-width="1"/>
+<text x="36" y="375" font-size="20" font-weight="700" fill="#102d44" text-anchor="start">When Phi used Gemma on direct questions</text>
+<text x="1084" y="374" font-size="15" font-weight="400" fill="#455d72" text-anchor="end">Simulated time   /   461 clusters</text>
+<text x="36" y="407" font-size="16" font-weight="600" fill="#455d72" text-anchor="start">Rotation</text>
+<line x1="157.00" y1="401" x2="868.00" y2="401" stroke="#d4e1e9" stroke-width="3"/>
+<text x="1084" y="407" font-size="16" font-weight="600" fill="#455d72" text-anchor="end">Never</text>
+<text x="36" y="440" font-size="16" font-weight="600" fill="#315f9e" text-anchor="start">Distance</text>
+<line x1="157.00" y1="434" x2="868.00" y2="434" stroke="#d4e1e9" stroke-width="3"/>
+<line x1="229.49" y1="434" x2="673.67" y2="434" stroke="#315f9e" stroke-width="10"/>
+<text x="1084" y="440" font-size="16" font-weight="600" fill="#315f9e" text-anchor="end">Ticks 47 to 334</text>
+<text x="36" y="473" font-size="16" font-weight="600" fill="#006b57" text-anchor="start">Frontier</text>
+<line x1="157.00" y1="467" x2="868.00" y2="467" stroke="#d4e1e9" stroke-width="3"/>
+<line x1="260.33" y1="467" x2="673.67" y2="467" stroke="#006b57" stroke-width="10"/>
+<text x="1084" y="473" font-size="16" font-weight="600" fill="#006b57" text-anchor="end">Ticks 67 to 334</text>
+<text x="36" y="509" font-size="17" font-weight="600" fill="#102d44" text-anchor="start">Frontier changed 203 choices relative to rotation. F1 rose on 32, fell on 14 and tied on 157.</text>
+</g></svg>
