@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 403" role="img" aria-labelledby="t desc">
+<title id="t">448 个意图判断错误中，提醒最多能覆盖 86 个</title>
+<desc id="desc">按对话等权，可纠正份额至多 0.968%，低于扣费后的 1.100% 门槛。</desc>
+<rect width="1120" height="403" rx="16" fill="#f8fafc"/>
+<g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="34" y="38" fill="#225da6" font-size="16" font-weight="700" text-anchor="start">AEN   /   60       SCHEMA-GUIDED DIALOGUE</text>
+<text x="1086" y="38" fill="#425973" font-size="16" font-weight="400" text-anchor="end">开发集检查    /    745 段对话    /    7,957 个服务帧</text>
+<text x="34" y="83" fill="#152940" font-size="29" font-weight="700" text-anchor="start">448 个意图判断错误中，提醒最多能覆盖 86 个</text>
+<rect x="34" y="108" width="1052.00" height="1" fill="#d0dbe7" rx="2"/>
+<rect x="522" y="139" width="1.00" height="176" fill="#d0dbe7" rx="2"/>
+<text x="34" y="152" fill="#152940" font-size="21" font-weight="700" text-anchor="start">哪些错误有机会被纠正？</text>
+<text x="34" y="190" fill="#017a6c" font-size="17" font-weight="600" text-anchor="start">能改变输入    86 帧</text>
+<text x="482" y="190" fill="#425973" font-size="17" font-weight="600" text-anchor="end">输入不变    362 帧</text>
+<rect x="34" y="208" width="448.00" height="27" fill="#dfe7ef" rx="2"/>
+<rect x="34" y="208" width="86.00" height="27" fill="#017a6c" rx="2"/>
+<text x="34" y="271" fill="#017a6c" font-size="23" font-weight="700" text-anchor="start">错误覆盖率上限    19.2%</text>
+<text x="34" y="305" fill="#425973" font-size="16" font-weight="400" text-anchor="start">另有 512 帧原本答对，替换历史会改变其输入。</text>
+<text x="558" y="152" fill="#152940" font-size="21" font-weight="700" text-anchor="start">把纠错机会按对话等权折算</text>
+<text x="558" y="195" fill="#425973" font-size="16" font-weight="400" text-anchor="start">可纠正份额上限</text>
+<rect x="708" y="182" width="277.00" height="14" fill="#dfe7ef" rx="2"/>
+<rect x="708" y="182" width="89.38" height="14" fill="#017a6c" rx="2"/>
+<text x="1084" y="195" fill="#017a6c" font-size="19" font-weight="700" text-anchor="end">0.968%</text>
+<text x="558" y="244" fill="#425973" font-size="16" font-weight="400" text-anchor="start">达到净收益门槛</text>
+<rect x="708" y="231" width="277.00" height="14" fill="#dfe7ef" rx="2"/>
+<rect x="708" y="231" width="101.57" height="14" fill="#225da6" rx="2"/>
+<text x="1084" y="244" fill="#225da6" font-size="19" font-weight="700" text-anchor="end">1.100%</text>
+<text x="558" y="293" fill="#425973" font-size="16" font-weight="400" text-anchor="start">通过检验至少需要</text>
+<rect x="708" y="280" width="277.00" height="14" fill="#dfe7ef" rx="2"/>
+<rect x="708" y="280" width="234.07" height="14" fill="#9a5605" rx="2"/>
+<text x="1084" y="293" fill="#9a5605" font-size="19" font-weight="700" text-anchor="end">2.535%</text>
+<rect x="34" y="335" width="1052.00" height="1" fill="#d0dbe7" rx="2"/>
+<text x="34" y="375" fill="#425973" font-size="16" font-weight="400" text-anchor="start">假设所有可覆盖错误都被纠正，且不产生新错误。检验所需份额为事后推导的必要条件。</text>
+<text x="1086" y="375" fill="#225da6" font-size="16" font-weight="600" text-anchor="end">未运行提醒组评分</text>
+</g></svg>

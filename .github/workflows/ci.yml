@@ -249,6 +249,12 @@ jobs:
         run: |
           python3 -B scripts/studies/dialogue/check.py
           node scripts/studies/dialogue/screen.mjs --verify
+      - name: Recount the SGD pull-only pilot and bound eligible corrections within dialogues
+        run: |
+          node scripts/studies/dialogue/screen.mjs --check
+          python3 -B scripts/studies/dialogue/audit.py
+          python3 -B scripts/studies/dialogue/figure.py
+          git diff --exit-code -- assets/dialogue-60*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

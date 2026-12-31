@@ -1,0 +1,35 @@
+{
+  "phase": "baseline-only",
+  "selected": "system",
+  "offerConditions": 790,
+  "changedContexts": 598,
+  "screenDigest": "5a9b3c4ca1f1f86a2c25a5f41e878a2b923d7fa79dd8085875195d734b2f5424",
+  "bounds": {
+    "registeredDigest": "sha256:f7a4a993eff97a5204aeecccbc927d86b7848775261861b7f679d4a48104c89c",
+    "inputDigest": "sha256:1f86a5cf7063c33036e2b0838d4516ee8e78696e18c22ff0758378368496b05b",
+    "counts": {
+      "tasks": 7957,
+      "pools": 745,
+      "pullFailures": 448,
+      "eligibleFailures": 86,
+      "missingLabels": 0,
+      "missingCosts": 0,
+      "unknownExposure": 0,
+      "invariant": 7359,
+      "possiblePools": 79
+    },
+    "logThreshold": 3.68887945411,
+    "restricted": {
+      "meanCeiling": 0.00868039203785,
+      "logEvidenceCeiling": -0.189330500508,
+      "meanBlocked": true,
+      "evidenceBlocked": true
+    },
+    "unrestricted": {
+      "meanCeiling": 0.0586650886246,
+      "logEvidenceCeiling": 15.4814711848,
+      "meanBlocked": false,
+      "evidenceBlocked": false
+    }
+  }
+}

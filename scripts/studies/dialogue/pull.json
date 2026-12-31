@@ -1,0 +1,62 @@
+{
+  "phase": "dev-pull-only",
+  "lock": "c8765e4b58014889f0b6634dc82e22e2893db1c2dca81bd135ed9dab3e6e0398",
+  "winner": "system",
+  "choice": {
+    "none": {
+      "correct": 4535,
+      "read": 0,
+      "fixed": 0,
+      "lost": 0,
+      "net": "0"
+    },
+    "system": {
+      "correct": 4913,
+      "read": 4746,
+      "fixed": 508,
+      "lost": 130,
+      "net": "6382282867109/115465109760"
+    },
+    "user": {
+      "correct": 4858,
+      "read": 4746,
+      "fixed": 448,
+      "lost": 125,
+      "net": "250635751529/5498338560"
+    },
+    "overlap": {
+      "correct": 4718,
+      "read": 4746,
+      "fixed": 431,
+      "lost": 248,
+      "net": "109366514419/10496828160"
+    },
+    "diagnostic": {
+      "correct": 4509,
+      "read": 4746,
+      "fixed": 574,
+      "lost": 600,
+      "net": "-2706212914297/38488369920"
+    },
+    "short-system": {
+      "correct": 4670,
+      "read": 1242,
+      "fixed": 170,
+      "lost": 35,
+      "net": "427483833629/19244184960"
+    },
+    "uncertain-diagnostic": {
+      "correct": 4663,
+      "read": 495,
+      "fixed": 172,
+      "lost": 44,
+      "net": "2406677251469/115465109760"
+    }
+  },
+  "choiceDigest": "58c508cbe8b94b38f8d93207d34c025958c26a3b12e0ae43aa70b13fe56bf61e",
+  "screenDigest": "5a9b3c4ca1f1f86a2c25a5f41e878a2b923d7fa79dd8085875195d734b2f5424",
+  "screen": {
+    "correct": 7509,
+    "read": 7212
+  }
+}
