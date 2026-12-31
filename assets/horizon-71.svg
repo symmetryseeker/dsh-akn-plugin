@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="530" viewBox="0 0 1120 530">
+<title>Study 71. Matched probe budgets on WMT14</title>
+<desc>Multi-step allocation changed only French and Hindi selections against distance. Its net gain did not clear the registered target. Optional spending is descriptive.</desc>
+<rect width="1120" height="530" rx="16" fill="#f7fafc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="36" font-size="15" fill="#006b57" font-weight="700" text-anchor="start">AEN   /   STUDY 71     •     WMT14</text>
+<text x="1084" y="36" font-size="15" fill="#455d72" font-weight="400" text-anchor="end">5 source languages    /    245 document groups    /    1,499 sentences</text>
+<text x="34" y="80" font-size="28" fill="#102d44" font-weight="700" text-anchor="start">Multi-step feedback changed choices in two translation directions</text>
+<line x1="34.00" y1="100" x2="1086.00" y2="100" stroke="#d4e1e9" stroke-width="1"/>
+<line x1="563.00" y1="121" x2="563.00" y2="317" stroke="#d4e1e9" stroke-width="1"/>
+<text x="34" y="137" font-size="20" fill="#102d44" font-weight="700" text-anchor="start">Net utility against distance priority</text>
+<text x="34" y="164" font-size="16" fill="#455d72" font-weight="400" text-anchor="start">398 paired probes per method   ·   95% interval</text>
+<text x="34" y="210" font-size="35" fill="#006b57" font-weight="700" text-anchor="start">+0.79</text>
+<text x="151" y="207" font-size="20" fill="#102d44" font-weight="600" text-anchor="start">[-0.45, +2.04]</text>
+<line x1="45.00" y1="251" x2="521.00" y2="251" stroke="#d4e1e9" stroke-width="3"/>
+<line x1="113.00" y1="235" x2="113.00" y2="266" stroke="#455d72" stroke-width="2"/>
+<text x="113" y="291" font-size="16" fill="#455d72" font-weight="600" text-anchor="middle">0</text>
+<line x1="283.00" y1="235" x2="283.00" y2="266" stroke="#455d72" stroke-width="2"/>
+<text x="283" y="291" font-size="16" fill="#455d72" font-weight="600" text-anchor="middle">5</text>
+<line x1="453.00" y1="235" x2="453.00" y2="266" stroke="#9b440b" stroke-width="2"/>
+<text x="453" y="291" font-size="16" fill="#9b440b" font-weight="600" text-anchor="middle">+10 target</text>
+<line x1="97.72" y1="251" x2="182.26" y2="251" stroke="#006b57" stroke-width="5"/>
+<line x1="97.72" y1="241" x2="97.72" y2="261" stroke="#006b57" stroke-width="3"/>
+<line x1="182.26" y1="241" x2="182.26" y2="261" stroke="#006b57" stroke-width="3"/>
+<circle cx="139.99" cy="251" r="8" fill="#006b57"/>
+<text x="591" y="137" font-size="20" fill="#102d44" font-weight="700" text-anchor="start">Selections changed relative to distance</text>
+<text x="591" y="173" font-size="16" fill="#102d44" font-weight="400" text-anchor="start">Czech</text>
+<line x1="687.00" y1="168" x2="1017.00" y2="168" stroke="#d4e1e9" stroke-width="11"/>
+<text x="1084" y="173" font-size="16" fill="#455d72" font-weight="600" text-anchor="end">0</text>
+<text x="591" y="206" font-size="16" fill="#102d44" font-weight="400" text-anchor="start">German</text>
+<line x1="687.00" y1="201" x2="1017.00" y2="201" stroke="#d4e1e9" stroke-width="11"/>
+<text x="1084" y="206" font-size="16" fill="#455d72" font-weight="600" text-anchor="end">0</text>
+<text x="591" y="239" font-size="16" fill="#102d44" font-weight="400" text-anchor="start">French</text>
+<line x1="687.00" y1="234" x2="1017.00" y2="234" stroke="#d4e1e9" stroke-width="11"/>
+<line x1="687.00" y1="234" x2="995.00" y2="234" stroke="#315f9e" stroke-width="11"/>
+<text x="1084" y="239" font-size="16" fill="#315f9e" font-weight="600" text-anchor="end">308</text>
+<text x="591" y="272" font-size="16" fill="#102d44" font-weight="400" text-anchor="start">Hindi</text>
+<line x1="687.00" y1="267" x2="1017.00" y2="267" stroke="#d4e1e9" stroke-width="11"/>
+<line x1="687.00" y1="267" x2="879.00" y2="267" stroke="#315f9e" stroke-width="11"/>
+<text x="1084" y="272" font-size="16" fill="#315f9e" font-weight="600" text-anchor="end">192</text>
+<text x="591" y="305" font-size="16" fill="#102d44" font-weight="400" text-anchor="start">Russian</text>
+<line x1="687.00" y1="300" x2="1017.00" y2="300" stroke="#d4e1e9" stroke-width="11"/>
+<text x="1084" y="305" font-size="16" fill="#455d72" font-weight="600" text-anchor="end">0</text>
+<line x1="34.00" y1="332" x2="1086.00" y2="332" stroke="#d4e1e9" stroke-width="1"/>
+<text x="34" y="365" font-size="19" fill="#102d44" font-weight="700" text-anchor="start">Descriptive comparison</text>
+<text x="462" y="365" font-size="16" fill="#455d72" font-weight="700" text-anchor="end">Probe pairs</text>
+<text x="656" y="365" font-size="16" fill="#455d72" font-weight="700" text-anchor="end">Net utility</text>
+<text x="874" y="365" font-size="16" fill="#455d72" font-weight="700" text-anchor="end">Corpus chrF2</text>
+<text x="1084" y="365" font-size="16" fill="#455d72" font-weight="700" text-anchor="end">Corpus BLEU</text>
+<text x="34" y="397" font-size="17" fill="#006b57" font-weight="600" text-anchor="start">Multi-step</text>
+<text x="462" y="397" font-size="17" fill="#102d44" font-weight="500" text-anchor="end">398</text>
+<text x="656" y="397" font-size="17" fill="#102d44" font-weight="500" text-anchor="end">+23.13</text>
+<text x="874" y="397" font-size="17" fill="#102d44" font-weight="500" text-anchor="end">62.03</text>
+<text x="1084" y="397" font-size="17" fill="#102d44" font-weight="500" text-anchor="end">34.74</text>
+<text x="34" y="429" font-size="17" fill="#102d44" font-weight="600" text-anchor="start">Optional spending</text>
+<text x="462" y="429" font-size="17" fill="#102d44" font-weight="500" text-anchor="end">4</text>
+<text x="656" y="429" font-size="17" fill="#102d44" font-weight="500" text-anchor="end">+23.29</text>
+<text x="874" y="429" font-size="17" fill="#102d44" font-weight="500" text-anchor="end">62.09</text>
+<text x="1084" y="429" font-size="17" fill="#102d44" font-weight="500" text-anchor="end">34.86</text>
+<text x="34" y="461" font-size="17" fill="#102d44" font-weight="600" text-anchor="start">Best on calibration</text>
+<text x="462" y="461" font-size="17" fill="#102d44" font-weight="500" text-anchor="end">0</text>
+<text x="656" y="461" font-size="17" fill="#102d44" font-weight="500" text-anchor="end">+28.34</text>
+<text x="874" y="461" font-size="17" fill="#102d44" font-weight="500" text-anchor="end">63.16</text>
+<text x="1084" y="461" font-size="17" fill="#102d44" font-weight="500" text-anchor="end">36.28</text>
+<line x1="34.00" y1="479" x2="1086.00" y2="479" stroke="#d4e1e9" stroke-width="1"/>
+<text x="34" y="508" font-size="16" fill="#455d72" font-weight="600" text-anchor="start">The optional policy used fewer probes. The study did not test equivalence or real inference costs.</text>
+</g></svg>
