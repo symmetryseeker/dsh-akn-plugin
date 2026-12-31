@@ -273,6 +273,8 @@ jobs:
           python3 -B scripts/studies/short-circuit/verify.py
           python3 -B scripts/studies/short-circuit/figure.py
           git diff --exit-code -- assets/reads-63*.svg
+      - name: Check WinoGrande wave registration and fixed review sources
+        run: node scripts/studies/waves/run.mjs --verify
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
