@@ -297,6 +297,8 @@ jobs:
           python3 -B scripts/studies/disclosure/audit.py
           python3 -B scripts/studies/disclosure/figure.py
           git diff --exit-code -- assets/disclosure-67*.svg
+      - name: Verify registered HELM Lite receiver admission inputs
+        run: node scripts/studies/admission/run.mjs --verify
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
