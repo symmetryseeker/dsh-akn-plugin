@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="580" viewBox="0 0 1120 580">
+<title>Study 75. Assigning two follow-up prompts across models</title>
+<desc>Five out of twenty-five task and receiver pairs passed admission. The lower limit of the overall 95% interval was 9.70, below the required 10.</desc>
+<rect width="1120" height="580" rx="16" fill="#f7fafc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="36" fill="#006b57" font-size="16" font-weight="700" text-anchor="start">AEN    /    75      •      HELM Classic</text>
+<text x="1086" y="36" fill="#455d72" font-size="16" font-weight="400" text-anchor="end">5 tasks    /    2,744 questions    /    2,256 groups</text>
+<text x="34" y="79" fill="#102d44" font-size="30" font-weight="700" text-anchor="start">Only 5 of 25 task and receiver pairs qualified for sharing</text>
+<text x="34" y="113" fill="#102d44" font-size="18" font-weight="700" text-anchor="start">Net utility vs. private majority</text>
+<text x="34" y="150" fill="#102d44" font-size="30" font-weight="700" text-anchor="start">+14.71</text>
+<text x="155" y="147" fill="#455d72" font-size="17" font-weight="400" text-anchor="start">95% CI   [+9.70, +19.72]</text>
+<line x1="445" y1="134" x2="1069" y2="134" stroke="#d2e0e8" stroke-width="1"/>
+<line x1="445" y1="130" x2="445" y2="146" stroke="#d2e0e8" stroke-width="1"/>
+<text x="445" y="166" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<line x1="575" y1="130" x2="575" y2="146" stroke="#d2e0e8" stroke-width="1"/>
+<text x="575" y="166" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">5</text>
+<line x1="705" y1="130" x2="705" y2="146" stroke="#d2e0e8" stroke-width="1"/>
+<text x="705" y="166" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">10</text>
+<line x1="835" y1="130" x2="835" y2="146" stroke="#d2e0e8" stroke-width="1"/>
+<text x="835" y="166" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">15</text>
+<line x1="965" y1="130" x2="965" y2="146" stroke="#d2e0e8" stroke-width="1"/>
+<text x="965" y="166" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">20</text>
+<line x1="697.244" y1="134" x2="957.62" y2="134" stroke="#006b57" stroke-width="4"/>
+<line x1="697.244" y1="125" x2="697.244" y2="143" stroke="#006b57" stroke-width="2"/>
+<line x1="957.62" y1="125" x2="957.62" y2="143" stroke="#006b57" stroke-width="2"/>
+<circle cx="827.432" cy="134" r="6" fill="#006b57"/>
+<line x1="705" y1="117" x2="705" y2="148" stroke="#9b440b" stroke-width="2"/>
+<text x="705" y="109" fill="#9b440b" font-size="15" font-weight="700" text-anchor="middle">Required lower bound</text>
+<line x1="34" y1="185" x2="1086" y2="185" stroke="#d2e0e8" stroke-width="1"/>
+<text x="34" y="218" fill="#102d44" font-size="19" font-weight="700" text-anchor="start">Who could share?</text>
+<text x="1086" y="218" fill="#102d44" font-size="17" font-weight="700" text-anchor="end">Utility difference by task</text>
+<text x="240" y="253" fill="#455d72" font-size="15" font-weight="600" text-anchor="middle">GPT-J</text>
+<text x="349" y="253" fill="#455d72" font-size="15" font-weight="600" text-anchor="middle">NeoX</text>
+<text x="458" y="253" fill="#455d72" font-size="15" font-weight="600" text-anchor="middle">BLOOM</text>
+<text x="567" y="253" fill="#455d72" font-size="15" font-weight="600" text-anchor="middle">OPT 66B</text>
+<text x="676" y="253" fill="#455d72" font-size="15" font-weight="600" text-anchor="middle">OPT 175B</text>
+<text x="893" y="253" fill="#455d72" font-size="16" font-weight="600" text-anchor="end">vs. private</text>
+<text x="1085" y="253" fill="#455d72" font-size="16" font-weight="600" text-anchor="end">vs. ungated</text>
+<text x="34" y="288" fill="#102d44" font-size="17" font-weight="600" text-anchor="start">BoolQ</text>
+<rect x="192" y="267" width="96" height="30" rx="5" fill="#006b57"/>
+<text x="240" y="287" fill="#f7fafc" font-size="15" font-weight="600" text-anchor="middle">Open</text>
+<rect x="301" y="267" width="96" height="30" rx="5" fill="#006b57"/>
+<text x="349" y="287" fill="#f7fafc" font-size="15" font-weight="600" text-anchor="middle">Open</text>
+<rect x="410" y="267" width="96" height="30" rx="5" fill="#006b57"/>
+<text x="458" y="287" fill="#f7fafc" font-size="15" font-weight="600" text-anchor="middle">Open</text>
+<rect x="519" y="267" width="96" height="30" rx="5" fill="#006b57"/>
+<text x="567" y="287" fill="#f7fafc" font-size="15" font-weight="600" text-anchor="middle">Open</text>
+<rect x="628" y="267" width="96" height="30" rx="5" fill="#e6eff5"/>
+<text x="676" y="287" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">Private</text>
+<text x="893" y="288" fill="#006b57" font-size="18" font-weight="700" text-anchor="end">+55.39</text>
+<text x="1085" y="288" fill="#9b440b" font-size="18" font-weight="700" text-anchor="end">-1.72</text>
+<text x="34" y="330" fill="#102d44" font-size="17" font-weight="600" text-anchor="start">IMDb</text>
+<rect x="192" y="309" width="96" height="30" rx="5" fill="#e6eff5"/>
+<text x="240" y="329" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">Private</text>
+<rect x="301" y="309" width="96" height="30" rx="5" fill="#e6eff5"/>
+<text x="349" y="329" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">Private</text>
+<rect x="410" y="309" width="96" height="30" rx="5" fill="#e6eff5"/>
+<text x="458" y="329" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">Private</text>
+<rect x="519" y="309" width="96" height="30" rx="5" fill="#006b57"/>
+<text x="567" y="329" fill="#f7fafc" font-size="15" font-weight="600" text-anchor="middle">Open</text>
+<rect x="628" y="309" width="96" height="30" rx="5" fill="#e6eff5"/>
+<text x="676" y="329" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">Private</text>
+<text x="893" y="330" fill="#006b57" font-size="18" font-weight="700" text-anchor="end">+1.94</text>
+<text x="1085" y="330" fill="#9b440b" font-size="18" font-weight="700" text-anchor="end">-9.37</text>
+<text x="34" y="372" fill="#102d44" font-size="17" font-weight="600" text-anchor="start">LegalSupport</text>
+<rect x="192" y="351" width="96" height="30" rx="5" fill="#e6eff5"/>
+<text x="240" y="371" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">Private</text>
+<rect x="301" y="351" width="96" height="30" rx="5" fill="#e6eff5"/>
+<text x="349" y="371" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">Private</text>
+<rect x="410" y="351" width="96" height="30" rx="5" fill="#e6eff5"/>
+<text x="458" y="371" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">Private</text>
+<rect x="519" y="351" width="96" height="30" rx="5" fill="#e6eff5"/>
+<text x="567" y="371" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">Private</text>
+<rect x="628" y="351" width="96" height="30" rx="5" fill="#e6eff5"/>
+<text x="676" y="371" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">Private</text>
+<text x="893" y="372" fill="#455d72" font-size="18" font-weight="700" text-anchor="end">0.00</text>
+<text x="1085" y="372" fill="#9b440b" font-size="18" font-weight="700" text-anchor="end">-15.02</text>
+<text x="34" y="414" fill="#102d44" font-size="17" font-weight="600" text-anchor="start">LSAT</text>
+<rect x="192" y="393" width="96" height="30" rx="5" fill="#e6eff5"/>
+<text x="240" y="413" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">Private</text>
+<rect x="301" y="393" width="96" height="30" rx="5" fill="#e6eff5"/>
+<text x="349" y="413" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">Private</text>
+<rect x="410" y="393" width="96" height="30" rx="5" fill="#e6eff5"/>
+<text x="458" y="413" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">Private</text>
+<rect x="519" y="393" width="96" height="30" rx="5" fill="#e6eff5"/>
+<text x="567" y="413" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">Private</text>
+<rect x="628" y="393" width="96" height="30" rx="5" fill="#e6eff5"/>
+<text x="676" y="413" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">Private</text>
+<text x="893" y="414" fill="#455d72" font-size="18" font-weight="700" text-anchor="end">0.00</text>
+<text x="1085" y="414" fill="#006b57" font-size="18" font-weight="700" text-anchor="end">+16.91</text>
+<text x="34" y="456" fill="#102d44" font-size="17" font-weight="600" text-anchor="start">bAbI</text>
+<rect x="192" y="435" width="96" height="30" rx="5" fill="#e6eff5"/>
+<text x="240" y="455" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">Private</text>
+<rect x="301" y="435" width="96" height="30" rx="5" fill="#e6eff5"/>
+<text x="349" y="455" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">Private</text>
+<rect x="410" y="435" width="96" height="30" rx="5" fill="#e6eff5"/>
+<text x="458" y="455" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">Private</text>
+<rect x="519" y="435" width="96" height="30" rx="5" fill="#e6eff5"/>
+<text x="567" y="455" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">Private</text>
+<rect x="628" y="435" width="96" height="30" rx="5" fill="#e6eff5"/>
+<text x="676" y="455" fill="#455d72" font-size="15" font-weight="400" text-anchor="middle">Private</text>
+<text x="893" y="456" fill="#455d72" font-size="18" font-weight="700" text-anchor="end">0.00</text>
+<text x="1085" y="456" fill="#9b440b" font-size="18" font-weight="700" text-anchor="end">-15.62</text>
+<line x1="34" y1="486" x2="1086" y2="486" stroke="#d2e0e8" stroke-width="1"/>
+<text x="34" y="519" fill="#102d44" font-size="18" font-weight="700" text-anchor="start">Follow-up assignments</text>
+<text x="1086" y="519" fill="#455d72" font-size="16" font-weight="400" text-anchor="end">Share of 41,160 starting positions</text>
+<text x="34" y="554" fill="#455d72" font-size="17" font-weight="400" text-anchor="start">Both private</text>
+<text x="173" y="554" fill="#102d44" font-size="21" font-weight="700" text-anchor="start">78.66%</text>
+<text x="400" y="554" fill="#455d72" font-size="17" font-weight="400" text-anchor="start">One peer</text>
+<text x="539" y="554" fill="#102d44" font-size="21" font-weight="700" text-anchor="start">2.75%</text>
+<text x="761" y="554" fill="#455d72" font-size="17" font-weight="400" text-anchor="start">Two peers</text>
+<text x="900" y="554" fill="#102d44" font-size="21" font-weight="700" text-anchor="start">18.60%</text>
+</g></svg>

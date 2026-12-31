@@ -1,0 +1,212 @@
+{
+  "boolq": {
+    "together_gpt-j-6b": {
+      "gate_groups": 145,
+      "gate_delta": 72.9885,
+      "gate_se": 43.42462,
+      "reason": "open",
+      "test_delta": 0.0,
+      "contribution": 0.0
+    },
+    "together_gpt-neox-20b": {
+      "gate_groups": 145,
+      "gate_delta": 92.52872,
+      "gate_se": 41.06459,
+      "reason": "open",
+      "test_delta": 0.0,
+      "contribution": 0.0
+    },
+    "together_bloom": {
+      "gate_groups": 145,
+      "gate_delta": 54.5977,
+      "gate_se": 39.29539,
+      "reason": "open",
+      "test_delta": 0.0,
+      "contribution": 0.0
+    },
+    "together_opt-66b": {
+      "gate_groups": 145,
+      "gate_delta": 25.28736,
+      "gate_se": 21.22594,
+      "reason": "open",
+      "test_delta": 0.0,
+      "contribution": 0.0
+    },
+    "together_opt-175b": {
+      "gate_groups": 145,
+      "gate_delta": -11.49426,
+      "gate_se": 16.28353,
+      "reason": "nonpositive",
+      "test_delta": -8.60585,
+      "contribution": -0.4432624
+    }
+  },
+  "imdb": {
+    "together_gpt-j-6b": {
+      "gate_groups": 129,
+      "gate_delta": -7.75194,
+      "gate_se": 12.82162,
+      "reason": "nonpositive",
+      "test_delta": -25.83979,
+      "contribution": -1.1820331
+    },
+    "together_gpt-neox-20b": {
+      "gate_groups": 129,
+      "gate_delta": -21.96383,
+      "gate_se": 16.44514,
+      "reason": "nonpositive",
+      "test_delta": -7.42894,
+      "contribution": -0.3398345
+    },
+    "together_bloom": {
+      "gate_groups": 129,
+      "gate_delta": -1.29199,
+      "gate_se": 11.81592,
+      "reason": "nonpositive",
+      "test_delta": -9.68992,
+      "contribution": -0.4432624
+    },
+    "together_opt-66b": {
+      "gate_groups": 129,
+      "gate_delta": 69.76744,
+      "gate_se": 22.21649,
+      "reason": "open",
+      "test_delta": 0.0,
+      "contribution": 0.0
+    },
+    "together_opt-175b": {
+      "gate_groups": 129,
+      "gate_delta": 10.33591,
+      "gate_se": 11.70949,
+      "reason": "uncertain",
+      "test_delta": -3.87597,
+      "contribution": -0.177305
+    }
+  },
+  "legal": {
+    "together_gpt-j-6b": {
+      "gate_groups": 97,
+      "gate_delta": 5.06873,
+      "gate_se": 21.50568,
+      "reason": "uncertain",
+      "test_delta": -28.98659,
+      "contribution": -0.7786291
+    },
+    "together_gpt-neox-20b": {
+      "gate_groups": 97,
+      "gate_delta": -2.79602,
+      "gate_se": 41.25011,
+      "reason": "nonpositive",
+      "test_delta": 2.39449,
+      "contribution": 0.06432
+    },
+    "together_bloom": {
+      "gate_groups": 97,
+      "gate_delta": 22.68041,
+      "gate_se": 25.22802,
+      "reason": "uncertain",
+      "test_delta": 1.44389,
+      "contribution": 0.0387855
+    },
+    "together_opt-66b": {
+      "gate_groups": 97,
+      "gate_delta": 15.72166,
+      "gate_se": 17.37122,
+      "reason": "uncertain",
+      "test_delta": -2.89958,
+      "contribution": -0.0778875
+    },
+    "together_opt-175b": {
+      "gate_groups": 97,
+      "gate_delta": -100.28641,
+      "gate_se": 46.85647,
+      "reason": "nonpositive",
+      "test_delta": -47.07227,
+      "contribution": -1.2644412
+    }
+  },
+  "lsat": {
+    "together_gpt-j-6b": {
+      "gate_groups": 14,
+      "gate_delta": -54.53514,
+      "gate_se": 23.16433,
+      "reason": "few_groups",
+      "test_delta": 28.30357,
+      "contribution": 0.1003673
+    },
+    "together_gpt-neox-20b": {
+      "gate_groups": 14,
+      "gate_delta": -34.69389,
+      "gate_se": 41.29051,
+      "reason": "few_groups",
+      "test_delta": 28.35317,
+      "contribution": 0.1005432
+    },
+    "together_bloom": {
+      "gate_groups": 14,
+      "gate_delta": 30.78236,
+      "gate_se": 29.4269,
+      "reason": "few_groups",
+      "test_delta": 5.73413,
+      "contribution": 0.0203338
+    },
+    "together_opt-66b": {
+      "gate_groups": 14,
+      "gate_delta": -52.89114,
+      "gate_se": 58.89156,
+      "reason": "few_groups",
+      "test_delta": -13.50198,
+      "contribution": -0.0478794
+    },
+    "together_opt-175b": {
+      "gate_groups": 14,
+      "gate_delta": -65.02264,
+      "gate_se": 41.90614,
+      "reason": "few_groups",
+      "test_delta": 35.68452,
+      "contribution": 0.1265409
+    }
+  },
+  "babi": {
+    "together_gpt-j-6b": {
+      "gate_groups": 28,
+      "gate_delta": -80.35716,
+      "gate_se": 76.37171,
+      "reason": "nonpositive",
+      "test_delta": 0.13617,
+      "contribution": 0.0098503
+    },
+    "together_gpt-neox-20b": {
+      "gate_groups": 28,
+      "gate_delta": -53.57143,
+      "gate_se": 86.59981,
+      "reason": "nonpositive",
+      "test_delta": -39.28377,
+      "contribution": -2.8418046
+    },
+    "together_bloom": {
+      "gate_groups": 28,
+      "gate_delta": 23.80952,
+      "gate_se": 41.74533,
+      "reason": "uncertain",
+      "test_delta": -8.78268,
+      "contribution": -0.6353428
+    },
+    "together_opt-66b": {
+      "gate_groups": 28,
+      "gate_delta": -17.85716,
+      "gate_se": 83.70257,
+      "reason": "nonpositive",
+      "test_delta": -43.35172,
+      "contribution": -3.1360816
+    },
+    "together_opt-175b": {
+      "gate_groups": 28,
+      "gate_delta": -190.4762,
+      "gate_se": 107.65604,
+      "reason": "nonpositive",
+      "test_delta": 13.157,
+      "contribution": 0.9517829
+    }
+  }
+}
