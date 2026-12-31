@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 393" role="img" aria-labelledby="t d">
+<title id="t">25,245 个决定全部不变，同伴读取减少 17.07%</title>
+<desc id="d">完整读取 100,980 次。按原顺序停读 87,364 次，按权重上限排序 83,741 次。保留全部后台核验。</desc>
+<rect width="1120" height="393" rx="16" fill="#101924"/>
+<g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="32" y="36" fill="#83bcff" font-size="16" font-weight="700" text-anchor="start">AEN   /   63      MMLU-PRO</text>
+<text x="1086" y="36" fill="#b8c9db" font-size="16" font-weight="500" text-anchor="end">历史复算    /    5 个模型    /    5,049 道题</text>
+<text x="32" y="80" fill="#f1f5fa" font-size="29" font-weight="700" text-anchor="start">25,245 个决定全部不变，同伴读取减少 17.07%</text>
+<rect x="32" y="103" width="1056.00" height="1" fill="#384a61" rx="1"/>
+<rect x="620" y="130" width="1.00" height="198" fill="#384a61" rx="1"/>
+<text x="32" y="145" fill="#f1f5fa" font-size="20" font-weight="650" text-anchor="start">同一加权规则，三种读取方式</text>
+<text x="650" y="145" fill="#f1f5fa" font-size="20" font-weight="650" text-anchor="start">按权重上限排序后，何时停读？</text>
+<text x="32" y="180" fill="#f1f5fa" font-size="17" font-weight="550" text-anchor="start">始终读完四票</text>
+<text x="584" y="180" fill="#b8c9db" font-size="17" font-weight="650" text-anchor="end">100,980 次</text>
+<rect x="32" y="190" width="552.00" height="12" fill="#253e4b" rx="1"/>
+<rect x="32" y="190" width="552.00" height="12" fill="#83bcff" rx="1"/>
+<text x="32" y="235" fill="#f1f5fa" font-size="17" font-weight="550" text-anchor="start">按模型原序读</text>
+<text x="584" y="235" fill="#b8c9db" font-size="17" font-weight="650" text-anchor="end">87,364 次</text>
+<rect x="32" y="245" width="552.00" height="12" fill="#253e4b" rx="1"/>
+<rect x="32" y="245" width="477.57" height="12" fill="#83bcff" rx="1"/>
+<text x="32" y="290" fill="#f1f5fa" font-size="17" font-weight="550" text-anchor="start">按权重上限读</text>
+<text x="584" y="290" fill="#5ddcc2" font-size="17" font-weight="650" text-anchor="end">83,741 次</text>
+<rect x="32" y="300" width="552.00" height="12" fill="#253e4b" rx="1"/>
+<rect x="32" y="300" width="457.76" height="12" fill="#5ddcc2" rx="1"/>
+<text x="650" y="176" fill="#b8c9db" font-size="16" font-weight="400" text-anchor="start">0 票</text>
+<rect x="716" y="165" width="278.00" height="12" fill="#384a61" rx="1"/>
+<rect x="716" y="165" width="0.50" height="12" fill="#5ddcc2" rx="1"/>
+<text x="1084" y="176" fill="#f1f5fa" font-size="16" font-weight="550" text-anchor="end">2</text>
+<text x="650" y="210" fill="#b8c9db" font-size="16" font-weight="400" text-anchor="start">1 票</text>
+<rect x="716" y="199" width="278.00" height="12" fill="#384a61" rx="1"/>
+<rect x="716" y="199" width="26.14" height="12" fill="#5ddcc2" rx="1"/>
+<text x="1084" y="210" fill="#f1f5fa" font-size="16" font-weight="550" text-anchor="end">2,374</text>
+<text x="650" y="244" fill="#b8c9db" font-size="16" font-weight="400" text-anchor="start">2 票</text>
+<rect x="716" y="233" width="278.00" height="12" fill="#384a61" rx="1"/>
+<rect x="716" y="233" width="31.04" height="12" fill="#5ddcc2" rx="1"/>
+<text x="1084" y="244" fill="#f1f5fa" font-size="16" font-weight="550" text-anchor="end">2,819</text>
+<text x="650" y="278" fill="#b8c9db" font-size="16" font-weight="400" text-anchor="start">3 票</text>
+<rect x="716" y="267" width="278.00" height="12" fill="#384a61" rx="1"/>
+<rect x="716" y="267" width="49.24" height="12" fill="#5ddcc2" rx="1"/>
+<text x="1084" y="278" fill="#f1f5fa" font-size="16" font-weight="550" text-anchor="end">4,471</text>
+<text x="650" y="312" fill="#b8c9db" font-size="16" font-weight="400" text-anchor="start">4 票</text>
+<rect x="716" y="301" width="278.00" height="12" fill="#384a61" rx="1"/>
+<rect x="716" y="301" width="171.56" height="12" fill="#83bcff" rx="1"/>
+<text x="1084" y="312" fill="#f1f5fa" font-size="16" font-weight="550" text-anchor="end">15,579</text>
+<rect x="32" y="336" width="1056.00" height="1" fill="#384a61" rx="1"/>
+<text x="32" y="370" fill="#b8c9db" font-size="16" font-weight="400" text-anchor="start">含 6,375 个强制全读位置。按题合并不同接收者的同伴请求后，需求减少 11.44%。未测实际推理费用和延迟。</text>
+</g></svg>
