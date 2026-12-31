@@ -1,0 +1,166 @@
+{
+  "models": [
+    "together_gpt-j-6b",
+    "together_gpt-neox-20b",
+    "together_bloom",
+    "together_opt-66b",
+    "together_opt-175b"
+  ],
+  "tasks": [
+    "boolq",
+    "imdb",
+    "legal",
+    "lsat",
+    "babi"
+  ],
+  "sizes": {
+    "boolq": [
+      [
+        242,
+        249
+      ],
+      [
+        145,
+        148
+      ],
+      [
+        581,
+        603
+      ]
+    ],
+    "imdb": [
+      [
+        215,
+        215
+      ],
+      [
+        129,
+        129
+      ],
+      [
+        516,
+        516
+      ]
+    ],
+    "legal": [
+      [
+        194,
+        343
+      ],
+      [
+        97,
+        168
+      ],
+      [
+        303,
+        489
+      ]
+    ],
+    "lsat": [
+      [
+        26,
+        152
+      ],
+      [
+        14,
+        79
+      ],
+      [
+        40,
+        230
+      ]
+    ],
+    "babi": [
+      [
+        55,
+        58
+      ],
+      [
+        28,
+        32
+      ],
+      [
+        816,
+        906
+      ]
+    ]
+  },
+  "excluded": {
+    "boolq": {
+      "overlap": 0
+    },
+    "imdb": {
+      "incomplete": 140,
+      "overlap": 0
+    },
+    "legal": {
+      "overlap": 0
+    },
+    "lsat": {
+      "overlap": 0
+    },
+    "babi": {
+      "overlap": 4
+    }
+  },
+  "archives": {
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/boolq:model=together_gpt-j-6b,data_augmentation=canonical/scenario_state.json": "bc7489c6fa5c6076248df18dfacd5211b9452332b259424e78d4ae4550670e4d",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/boolq:model=together_gpt-j-6b,data_augmentation=canonical/per_instance_stats.json": "10398d935de38b00002cf97ce27291d107d77053581a5baf0328363409d7c173",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/boolq:model=together_gpt-neox-20b,data_augmentation=canonical/scenario_state.json": "b4069818c3c291279a207d2766bef059bb457ec48b2e7db00b680461df8aedad",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/boolq:model=together_gpt-neox-20b,data_augmentation=canonical/per_instance_stats.json": "8d689e3584a04bb386de6ee59be87c328db760ab765aa07a4b5fcd227a4a2569",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/boolq:model=together_bloom,data_augmentation=canonical/scenario_state.json": "1012f3bc82d5e2b4076758c04d96224074792bd01556e34fdfa8c4ac9214da33",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/boolq:model=together_bloom,data_augmentation=canonical/per_instance_stats.json": "cdb9899975ad7e70f619884ee098d0c18cab1cd21420baca4f6ea114941b03e3",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/boolq:model=together_opt-66b,data_augmentation=canonical/scenario_state.json": "98477630e57994615034bcb02941f878c902f49e5363df0236fc3b574f82b27c",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/boolq:model=together_opt-66b,data_augmentation=canonical/per_instance_stats.json": "d929237521e70f261f139f8d21e4a2f4e31e544f0b05266b30e2fbf10e8986b8",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/boolq:model=together_opt-175b,data_augmentation=canonical/scenario_state.json": "54decc7fca31915d5a78d42f7d05a41c0ab12a7a4b78aa8c3680a6ec3c77a845",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/boolq:model=together_opt-175b,data_augmentation=canonical/per_instance_stats.json": "7fc135f1545e767efec42a1946835482a8f4ab0a4866f74a0c3086ef43751d13",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/imdb:model=together_gpt-j-6b,data_augmentation=canonical/scenario_state.json": "45de966be826a6879b25a25b4484c7d9338496e1af009d8f73ccc61262da6a2b",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/imdb:model=together_gpt-j-6b,data_augmentation=canonical/per_instance_stats.json": "fef0a315c0e0c64de276d9111b6cbf804d4d6b30a156b89b35354ffe69247a08",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/imdb:model=together_gpt-neox-20b,data_augmentation=canonical/scenario_state.json": "7beb2feea444291e4b177d6b3938f36248bbdbedc28aa12f792d6f102112dd06",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/imdb:model=together_gpt-neox-20b,data_augmentation=canonical/per_instance_stats.json": "05bae93b5d3e9305580634540a5fdfeac68d7698a31b0d96a68f6c0f5163e627",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/imdb:model=together_bloom,data_augmentation=canonical/scenario_state.json": "07f0fade0369d6e4c271660c1ecab28b8fbc7942a72879d99b7ac2acce5504a1",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/imdb:model=together_bloom,data_augmentation=canonical/per_instance_stats.json": "e9e75feb0f2eca06f21c87af3b2a6057c10afe56e5d92f0ff9f4fa750988954f",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/imdb:model=together_opt-66b,data_augmentation=canonical/scenario_state.json": "6ac22a62dbd60b5e0b0ac2ad29d7cab2027acc2dd1b507b331a2fd601cf9382c",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/imdb:model=together_opt-66b,data_augmentation=canonical/per_instance_stats.json": "4db5060b830943d5ebd68d4025940704769173e0a82fac3664908ccfc0e96513",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/imdb:model=together_opt-175b,data_augmentation=canonical/scenario_state.json": "baf68069829443cb874c563dc43d1209be9d30fd0207c618b9065f08d22bf6ab",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/imdb:model=together_opt-175b,data_augmentation=canonical/per_instance_stats.json": "34560f9d36a3d1a08fb7498183ec5aec5aa52d15d2cf1ef91b7a8885d7a900d9",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/legal_support,method=multiple_choice_joint:model=together_gpt-j-6b/scenario_state.json": "e4170373b1bb943cfeb50b39b20f32c8c34baa27eb369e224b4660b0fffe7197",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/legal_support,method=multiple_choice_joint:model=together_gpt-j-6b/per_instance_stats.json": "2d1764b661746b795bfe09aedad43e5066ebed4dec8ad9bd155af65e0ffe2e59",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/legal_support,method=multiple_choice_joint:model=together_gpt-neox-20b/scenario_state.json": "26a5b68233906a2ff875b60996f68119a03be5d1c96ec1c4daec91a87aaaa548",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/legal_support,method=multiple_choice_joint:model=together_gpt-neox-20b/per_instance_stats.json": "56e7e92b2f9bf8bc5c48e96f394a8d740989375adc9a3f38f6569970d4ef71d3",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/legal_support,method=multiple_choice_joint:model=together_bloom/scenario_state.json": "2f05a625740b4ec99925ceed2270988fd863b767254a51fab2b722e83b857f09",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/legal_support,method=multiple_choice_joint:model=together_bloom/per_instance_stats.json": "6efdcc56c6867d1d302708a0e4811937d8bc7e1996ead5302b05b062fd5cb0cb",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/legal_support,method=multiple_choice_joint:model=together_opt-66b/scenario_state.json": "27b5e05ff298740748ad7afe177d12eb351b290f6e51805476bb05b815f45cac",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/legal_support,method=multiple_choice_joint:model=together_opt-66b/per_instance_stats.json": "a33690f8d3958733dd6af10bd56d220cfa9fb1d9720490e7de1386483427421f",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/legal_support,method=multiple_choice_joint:model=together_opt-175b/scenario_state.json": "a01259180fb3c25bc12ae69976c13ee42380853eae1c1cc4673d2c5392344d2f",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/legal_support,method=multiple_choice_joint:model=together_opt-175b/per_instance_stats.json": "7759db6fa9dfa72e10170c51e8427f140f1c9c390ba03cacd8b93df4c87f635e",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/lsat_qa:task=all,method=multiple_choice_joint,model=together_gpt-j-6b/scenario_state.json": "ce8995f605bc46f8e804a46739b4f719a9e4a18ef405d48e0fb8ffbb8a256cd4",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/lsat_qa:task=all,method=multiple_choice_joint,model=together_gpt-j-6b/per_instance_stats.json": "a2aca27ca1a57b4d70997bfc17fae0ee679587530c11aca7115eb5b414c00201",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/lsat_qa:task=all,method=multiple_choice_joint,model=together_gpt-neox-20b/scenario_state.json": "525719e61147cad6dbdba0e64c814fd15bb36acbdc2f09b96ce20817529b3553",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/lsat_qa:task=all,method=multiple_choice_joint,model=together_gpt-neox-20b/per_instance_stats.json": "22508fd5e38f3a1d95e47a8999d8bd81a8f12217b678098bbd518e89491aa377",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/lsat_qa:task=all,method=multiple_choice_joint,model=together_bloom/scenario_state.json": "89038dbaf6816882e14ead1c58c4dc0234bf6f3d4695f88134f390f4c58e9c01",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/lsat_qa:task=all,method=multiple_choice_joint,model=together_bloom/per_instance_stats.json": "fb2972f860c3241517f18eefc4784e0fc66cfe172174673845db9c018770a22f",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/lsat_qa:task=all,method=multiple_choice_joint,model=together_opt-66b/scenario_state.json": "bbfd483dc453b3accdcbc4d3f92adeb38021515bd79c2a984407e84d9a0e492a",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/lsat_qa:task=all,method=multiple_choice_joint,model=together_opt-66b/per_instance_stats.json": "ef9e8e43a1e72609ee942e0e1920eaed17c72d3b3b3a065b33697e5d5be29be1",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/lsat_qa:task=all,method=multiple_choice_joint,model=together_opt-175b/scenario_state.json": "df14093e196200ace4f576d35f534d316ac6e72af77afb8c0c442f304fc91ccb",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/lsat_qa:task=all,method=multiple_choice_joint,model=together_opt-175b/per_instance_stats.json": "a66d1de378ea3f2b0511073d4497eeab717c3c9d2191dbe1b45c9aefe654a640",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/babi_qa:task=all,model=together_gpt-j-6b/scenario_state.json": "8b49529bd8602bb0993ba9376d04a5861d7eb4f2c81398c329c61669cb7bb950",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/babi_qa:task=all,model=together_gpt-j-6b/per_instance_stats.json": "4aa78d9296b4d01b0db55bb2b94f2e829414f4c5c9ec0c082e879a6c7bf12c0b",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/babi_qa:task=all,model=together_gpt-neox-20b/scenario_state.json": "2bff6f0946a75d980d1ccbabfb2ea3808a82f9ac138752d2ea41942471b9461d",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/babi_qa:task=all,model=together_gpt-neox-20b/per_instance_stats.json": "4d48eff3daa0feae9fe3b60baf3dc081266eaf218197b4fa8ca7431109a6b0f1",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/babi_qa:task=all,model=together_bloom/scenario_state.json": "6626a506d0848f88741cb84c2f5d10ead8dd2f94d3386d7ba6b4e539ea677fb6",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/babi_qa:task=all,model=together_bloom/per_instance_stats.json": "75f820ef0d0dc1d6ea8ae267b8f0c5aa54843a116d68886931ad85d3120b39b0",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/babi_qa:task=all,model=together_opt-66b/scenario_state.json": "a4815f8a5fef4ccbdff437267a172bd85d4414c46a3e9a5bb8cb1647a51a4719",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/babi_qa:task=all,model=together_opt-66b/per_instance_stats.json": "711c338fd67fcd1463231a99fa97f84a7492867e74d3a1e6e39de223268f3dd8",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/babi_qa:task=all,model=together_opt-175b/scenario_state.json": "693dabdb252f362cd57d1dc3a9cca42c2bc7e8d6075b72dd0fc0fdbea5fd50d9",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/babi_qa:task=all,model=together_opt-175b/per_instance_stats.json": "e2c56e52e375570e41c2bd3095bafe28d669daa11599931f0f0e892e6438f2ec"
+  },
+  "split": "da8e8c9b1d5a75c0ab52a063e99cadb25ff68cfbc2c14387b97c135755a183fd",
+  "layout": "37eae9e1ffd51434eddc108f3661a3a369a00d08c857aeab1fd5a71c13658932",
+  "files": {
+    "prepare.py": "824016035171b0a967bda4f150769877e7ca65cb6bc91ec63ce433f76e41002c",
+    "run.mjs": "54c605603592c419f5485128729de342a33b1cffdee62dc3afb177c930f865a2",
+    "../../../docs/study-75-plan.md": "9dee86f9318e8c3eb9782c33825562d66a7aaa7720c79231c775e315f806c7fc",
+    "../../../packages/client/src/quota.ts": "ceecca523394edc6b1c49df98df83dfc0390d53b0be2714d057aed262877c0c1"
+  }
+}
