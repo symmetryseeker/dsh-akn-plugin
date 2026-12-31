@@ -128,6 +128,19 @@ Qwen、Mistral、Yi 的接收者分项通过，Llama 和 Phi 未通过。可靠�
 
 [预登记设计](./docs/study-67-plan.md) · [质量、负迁移与通信成本](./docs/disclosure-study-67.md) · [复算材料](./scripts/studies/disclosure/)
 
+### 哪些接收者应该保留首答？
+
+第 68 轮用 Stanford HELM Lite 的 MedQA 记录分开估计票重、决定接收资格和评估效果。614 道留出题上，五方原答平均正确率为 51.76%，准入后为 61.82%，事先选定的 Phi-3 为 64.98%。**相对 Phi-3，每千位置净效用差 −2.72，近似 95% 区间 [−31.49, 26.05]，主检验未通过。**
+
+Llama 3.1 和 Mistral 启用复核，另三个接收者保留全部原答。五方均满足预设受损限制。相对全员复核，读取少 52.31%，相对只查 Phi-3 则多 6.43%。这些数字来自固定档案重放。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/admission-68-dark.svg">
+  <img src="./assets/admission-68.svg" width="1120" alt="两个模型通过准入并改善，三个模型保持原答。净效用相对预选单模型未过线。">
+</picture>
+
+[计分前方案](./docs/study-68-plan.md) · [准入、收益与错误拒绝](./docs/admission-study-68.md) · [匿名复算材料](./scripts/studies/admission/)
+
 ### Codex 使用本地经验时，哪些变化来自卡片本身？
 
 **三组 Codex 实验复核。** 在同一批 32 道任务上，通用建议通过 25 题，加同格式通用卡通过 30 题，私人卡通过 31 题。私人卡直接替换通用卡后每千题净效用为 +14.69，两个模板的结果方向相反。复杂任务中，追加同伴比私人重试少通过 2/16 题。当前证据支持先验证本地需求，再决定是否读取同伴记录。[第 46 轮成本界限与完整复算](./docs/codex-margins-study-46.md)
