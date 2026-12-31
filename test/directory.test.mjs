@@ -10,7 +10,7 @@ import { build } from 'esbuild'
 import {
   LocalKnowledgeDirectory, createContextPlan, createTaskCapsule, prepareDirectoryEvidence, decideTaskSubscription,
   recommendationDecisionDigest, auditRecommendationLifecycle, auditStoredRecommendation, reserveTaskSubscription,
-  reviewTaskSubscriptions,
+  reviewTaskSubscriptions, assessPairedRoute, pairedRouteDigest, reviewPairedRetest, createFeedbackEvent, withMeasurement,
 } from '../dist/client.js'
 
 const dir = mkdtempSync(join(tmpdir(), 'aen-directory-'))
@@ -20,14 +20,14 @@ await build({
   define: { 'import.meta.url': JSON.stringify(import.meta.url) },
   stdin: { contents: `
     export { LocalEvidenceStore } from '@aen/local-store'
-    export { finalizeProtocolObject, generateNodeKeyPair, sha256, toObjectRef } from '@aen/protocol'
+    export { canonicalJson, finalizeProtocolObject, generateNodeKeyPair, sha256, toObjectRef } from '@aen/protocol'
     export { createRevocationContribution } from '@aen/promotion'
   `, resolveDir: process.cwd() },
   tsconfig: 'tsconfig.json', platform: 'node', target: 'node22', format: 'cjs', bundle: true, outfile: bundle,
 })
 const {
   LocalEvidenceStore, finalizeProtocolObject: finalize, toObjectRef: ref,
-  generateNodeKeyPair, createRevocationContribution, sha256,
+  generateNodeKeyPair, createRevocationContribution, sha256, canonicalJson,
 } = createRequire(import.meta.url)(bundle)
 const { digest, ...base } = JSON.parse(readFileSync('test/fixtures/aexp-20260820/experience_revision.json', 'utf8'))
 const createdAt = '2024-01-01T00:00:00Z'
@@ -596,6 +596,166 @@ test('only a separate receipt counts as delivery and the ledger retains assigned
   assert.deepEqual(replay.counts, after.counts)
   assert.deepEqual(replay.evaluation, after.evaluation)
   assert.throws(() => auditStoredRecommendation(s.store, { ...checkpoint, assignments: assignments.slice(0, 2) }, access))
+})
+
+// Deliberately extreme synthetic labels to exercise the priority branch. These
+// reused fixtures are not independent observations or a study of effectiveness.
+function retestFixture(t, name) {
+  t.mock.timers.enable({ apis: ['Date'], now: Date.parse('2029-01-01T00:00:00Z') })
+  const s = setup(t, name)
+  const { input, grant, run } = subscription(s)
+  grant.roots = new Set([s.joined.digest])
+  const { design, trigger, capsule } = input
+  const readable = new Set([...grant.readable, capsule.digest])
+  const id = n => 'abc01234-0000-4000-8000-' + String(n).padStart(12, '0')
+  const now = () => new Date().toISOString()
+  const asOf = now(), windows = [], offers = []
+  const access = {
+    scopeDigest: design.scopeDigest, receiverDigest: design.receiverDigest, readable, safety: 'clear',
+    environmentDigest: sha256('host'), retrievalDigest: sha256('strong'),
+  }
+  const pools = Array.from({ length: 24 }, (_, i) => {
+    const task = createTaskCapsule({
+      taxonomy: ['x'], abstractIntent: 'case ' + i, constraints: [], acceptanceTraits: [],
+      riskClass: 'read_only', omittedSensitiveFields: ['rawPrompt'],
+    })
+    const windowId = id(3 * i), pullId = id(3 * i + 1), pushId = id(3 * i + 2)
+    const pull = run({ arm: 'pull', opportunityId: pullId, capsule: task })
+    const push = run({ opportunityId: pushId, capsule: task })
+    const { plan } = push.offer
+    offers.push(plan)
+    put(s.store, [task, plan])
+    readable.add(task.digest)
+    readable.add(plan.digest)
+    const window = { windowId, assignments: [pull.assignment, push.assignment] }
+    windows.push(window)
+    const append = [pull, push].flatMap(({ decisionDigest, offer }) => {
+      const base = { decisionDigest, receivedAt: asOf }
+      return [
+        ...(offer ? [{ ...base, kind: 'delivered', objectDigest: plan.digest }] : []),
+        { ...base, kind: 'lookup_close', requests: 0 },
+        { ...base, kind: 'grade', passed: !!offer, cost: 0 },
+      ]
+    })
+    auditStoredRecommendation(s.store, { ...window, design, asOf, append }, access)
+    return { poolDigest: sha256('pool-' + i), sharedInputs: [],
+      tasks: [{ taskDigest: sha256('task-' + i), capsuleDigest: task.digest, windowId, pullId, pushId }] }
+  })
+  const plan = {
+    design, pools, environmentDigest: access.environmentDigest, retrievalDigest: access.retrievalDigest,
+    ...windows[0].assignments[1].selected, startsAt: asOf, expiresAt: new Date(Date.now() + 120000).toISOString(),
+    minimumNet: 0.01, armCostCap: 0.25, familySize: 1, familyAlpha: 0.05,
+  }
+  const registeredDigest = pairedRouteDigest(plan)
+  const request = { plan, registeredDigest, windows, asOf, generation: 7, capsuleDigest: capsule.digest }
+  const history = (at = asOf) => assessPairedRoute(s.store, { ...request, asOf: at }, access)
+  const report = history()
+  assert.equal(report.advice, 'prioritize_retest')
+  const host = { ...access, registeredDigest, design, trigger, directory: grant, generation: 7, capsule,
+    evidenceDigest: report.evidenceDigest, maxAssignmentAgeMs: 30000, localSufficient: false }
+  const review = (changes = {}, row = {}) => reviewPairedRetest(s.store, { ...request, ...row }, { ...host, ...changes })
+  assert.equal(review(), 'prioritize_retest')
+  const seal = (i, append = []) =>
+    auditStoredRecommendation(s.store, { ...windows[i], design, asOf: now(), append }, access)
+  return { s, history, report, review, host, request, seal, offers, now }
+}
+
+test('current retest priority requires the same task generation, design, trigger, report and live ancestry', t => {
+  const { s, review, host, request } = retestFixture(t, 'retest')
+  const other = sha256('other')
+  let retained
+  const first = request.windows[0]
+  const stream = sha256(canonicalJson([host.scopeDigest, host.receiverDigest, first.windowId]))
+  const roster = sha256(canonicalJson([host.design, first.assignments]))
+  s.store.inspectCurrentRecommendations(reader =>
+    reader.recommendationCheckpoint({ stream, roster, asOf: request.asOf }, (_, deleted) => { retained = deleted }))
+  assert.throws(() => retained(s.joined.digest), /Closed/)
+  assert.equal(review({ safety: 'suspended', localSufficient: true }), 'pause')
+  assert.equal(review({ safety: 'unknown' }), 'hold')
+  assert.equal(review({ localSufficient: true }), 'hold')
+  for (const change of [
+    { generation: 9 }, { registeredDigest: other }, { evidenceDigest: other }, { trigger: 'task_start' },
+    { receiverDigest: other }, { environmentDigest: other }, { retrievalDigest: other },
+    { design: { ...host.design, stratumDigest: other } }, { design: { ...host.design, evaluatorDigest: other } },
+    { directory: null }, { directory: { ...host.directory, maxDepth: 'L1' } },
+    { directory: { ...host.directory, policyDigest: other } }, { readable: new Set() },
+    { directory: { ...host.directory, readable: new Set([...host.directory.readable].filter(d => d !== s.a.trace.digest)) } },
+  ]) assert.equal(review(change), 'revalidate')
+  assert.equal(review({}, { capsuleDigest: other }), 'revalidate')
+  const foreign = evidenceFixture(s, s.joined, { capsule: { taxonomy: ['y'] } }).input.capsule
+  host.readable.add(foreign.digest)
+  assert.equal(review({ capsule: foreign }, { capsuleDigest: foreign.digest }), 'revalidate')
+  assert.equal(review({}, { windows: request.windows.slice(1) }), 'revalidate')
+  revoke(s.store, s.root)
+  assert.equal(review(), 'revalidate')
+})
+
+test('a new seal cannot rejuvenate aged assignments, an expired capsule or an expired registration', t => {
+  const { s, review, host, request, seal, history, now } = retestFixture(t, 'retest-age')
+  const short = evidenceFixture(s, s.joined, { capsule: { ttlSeconds: 1 } }).input.capsule
+  host.readable.add(short.digest)
+  t.mock.timers.setTime(Date.parse(request.asOf) - 1)
+  assert.equal(review(), 'revalidate')
+  t.mock.timers.tick(1)
+  assert.equal(review({ capsule: short }, { capsuleDigest: short.digest }), 'prioritize_retest')
+  t.mock.timers.tick(1000)
+  assert.equal(review({ capsule: short }, { capsuleDigest: short.digest }), 'revalidate')
+  t.mock.timers.tick(28999)
+  assert.equal(review(), 'prioritize_retest')
+  t.mock.timers.tick(1)
+  request.windows.forEach((_, i) => seal(i))
+  const pin = { evidenceDigest: history(now()).evidenceDigest }
+  const updated = { asOf: now() }
+  assert.equal(review(pin, updated), 'revalidate')
+  const longer = { ...pin, maxAssignmentAgeMs: 200000 }
+  assert.equal(review(longer, updated), 'prioritize_retest')
+  const temp = evidenceFixture(s, s.joined, { capsule: { abstractIntent: 'temporary' } }).input.capsule
+  host.readable.add(temp.digest)
+  put(s.store, [temp])
+  const checkTemp = () => review({ ...longer, capsule: temp }, { ...updated, capsuleDigest: temp.digest })
+  assert.equal(checkTemp(), 'prioritize_retest')
+  s.store.deleteObjectBody({ digest: temp.digest, reason: 'synthetic fixture' })
+  assert.equal(checkTemp(), 'revalidate')
+  t.mock.timers.tick(90000)
+  assert.equal(review(longer, updated), 'revalidate')
+})
+
+test('one late harm receipt blocks a stale positive report without rewriting historical grades', t => {
+  const { s, review, host, request, seal, history, report, now, offers } = retestFixture(t, 'retest-harm')
+  const last = request.windows.length - 1
+  const row = request.windows[last].assignments[1]
+  t.mock.timers.tick(10)
+  const feedback = withMeasurement(createFeedbackEvent({
+    experienceRef: offers[last].selections[0].experienceRef, decision: 'rejected', outcome: 'harmful', now: now(),
+  }), { runId: row.opportunityId })
+  put(s.store, [feedback])
+  host.readable.add(feedback.digest)
+  seal(last, [{ decisionDigest: recommendationDecisionDigest(host.design, row), kind: 'feedback',
+    receivedAt: now(), objectDigest: feedback.digest }])
+  assert.equal(review(), 'revalidate')
+  assert.deepEqual(history(), report)
+  for (let i = 0; i < last; i++) seal(i)
+  const current = history(now())
+  assert.equal(current.counts.adverse, 1)
+  assert.deepEqual(current.observedNet, report.observedNet)
+  assert.equal(review({ evidenceDigest: current.evidenceDigest }, { asOf: now() }), 'pause')
+})
+
+test('current review cannot append, escape its snapshot or ignore a concurrent withdrawal', t => {
+  const s = setup(t, 'retest-race')
+  const other = new LocalEvidenceStore(s.path)
+  t.after(() => other.close())
+  const reader = s.store.inspectCurrentRecommendations(r => r)
+  assert.throws(() => reader.getByDigest(s.root.digest), /Closed/)
+  assert.throws(() => s.store.inspectCurrentRecommendations(r => r.recommendationCheckpoint({
+    stream: sha256('s'), roster: sha256('r'), asOf: new Date().toISOString(), append: [],
+  }, () => 1)), /unavailable/)
+  assert.throws(() => s.store.inspectCurrentRecommendations(r => {
+    assert.ok(r.getByDigest(s.root.digest))
+    revoke(other, s.root)
+    assert.ok(r.directorySnapshot(s.access.roots, s.access.readable).objects.has(s.root.digest))
+  }), /snapshot changed/)
+  assert.deepEqual(listed(s.read()), [s.other.digest])
 })
 
 function metered(t, name, limits = {}, updateRoot) {

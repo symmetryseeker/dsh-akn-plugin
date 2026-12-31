@@ -94,7 +94,10 @@ function mean(xs: Bounds[]) {
 
 /** Offline review of one frozen push policy versus matched on-demand retrieval.
  * Never writes grades, changes permissions, dispatches, or pools policy versions. */
-export function assessPairedRoute(store: LocalEvidenceStore, request: PairedRouteReview, access: PairedRouteAccess) {
+export function assessPairedRoute(
+  store: Pick<LocalEvidenceStore, 'recommendationCheckpoint' | 'getByDigest'>,
+  request: PairedRouteReview, access: PairedRouteAccess,
+) {
   const { plan, registeredDigest, asOf, windows } = structuredClone(request)
   if (pairedRouteDigest(plan) !== registeredDigest) throw new Error('Paired route commitment changed')
   if (!access.readable.has(plan.revisionDigest)) throw new Error('Paired route unavailable')

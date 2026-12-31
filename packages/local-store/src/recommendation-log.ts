@@ -47,8 +47,10 @@ function unavailable(): never { throw new Error('Recommendation checkpoint unava
 export function checkpoint<T>(
   db: DatabaseSync, request: RecommendationCheckpoint,
   inspect: (entries: readonly RecommendationRecord[], deleted: (digest: Digest) => boolean) => T,
+  latestOnly = false,
 ) {
   const { stream, roster, asOf, append } = request
+  if (latestOnly && append !== undefined) unavailable()
   const stamp = Date.parse(timestamp.parse(asOf))
   digest.parse(stream)
   digest.parse(roster)
@@ -62,6 +64,8 @@ export function checkpoint<T>(
     unavailable()
   }
 
+  if (latestOnly && db.prepare('SELECT 1 FROM local_recommendation_log_v1 WHERE stream = ? AND stamp > ? LIMIT 1')
+    .get(stream, stamp)) unavailable()
   const prior = db.prepare(`SELECT roster, stamp, batch_json, head FROM local_recommendation_log_v1
     WHERE stream = ? AND stamp <= ? ORDER BY stamp`).all(stream, stamp)
   let head: Digest | null = null

@@ -31,7 +31,8 @@ function unavailable(): never { throw new Error('Recommendation checkpoint unava
  * AEXP objects must already be in the evidence store. This index never saves
  * or reimports them and cannot fill in an absent grade from self-reports. */
 export function auditStoredRecommendation(
-  store: LocalEvidenceStore, request: JournalRequest, access: JournalAccess,
+  store: Pick<LocalEvidenceStore, 'recommendationCheckpoint' | 'getByDigest'>,
+  request: JournalRequest, access: JournalAccess,
 ) {
   const { windowId, design, assignments, asOf, append } = request
   if (access.scopeDigest !== design.scopeDigest || access.receiverDigest !== design.receiverDigest) unavailable()

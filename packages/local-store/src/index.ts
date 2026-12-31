@@ -571,6 +571,42 @@ export class LocalEvidenceStore {
     return this.#transaction(() => takeSubscription(this.#db, key, decision))
   }
 
+  /** One local read snapshot across all current checkpoints and directory dependencies.
+   * Trusted synchronous adapter only. Reject a concurrent commit, even to an unrelated stream. */
+  inspectCurrentRecommendations<T>(
+    inspect: (reader: Pick<LocalEvidenceStore, 'recommendationCheckpoint' | 'getByDigest' | 'directorySnapshot'> & {
+      deleted(digest: Digest): boolean
+    }) => T,
+  ): T {
+    const version = this.#db.prepare('PRAGMA data_version')
+    const before = version.get()!.data_version
+    let active = true
+    const check = () => { if (!active) throw new Error('Closed recommendation snapshot') }
+    let result: T
+    this.#db.exec('BEGIN')
+    try {
+      result = inspect({
+        deleted: digest => {
+          check()
+          return !!this.#db.prepare('SELECT 1 FROM local_deletion_tombstones WHERE digest = ?').get(digest)
+        },
+        recommendationCheckpoint: (request, audit) => {
+          check()
+          return checkpoint(this.#db, request, (entries, deleted) =>
+            audit(entries, digest => { check(); return deleted(digest) }), true)
+        },
+        getByDigest: digest => { check(); return this.getByDigest(digest) },
+        directorySnapshot: (roots, readable) => { check(); return this.#directorySnapshot(roots, readable, false) },
+      })
+      if (result instanceof Promise) throw new Error('Expected synchronous recommendation inspection')
+    } finally {
+      active = false
+      this.#db.exec('ROLLBACK')
+    }
+    if (version.get()!.data_version !== before) throw new Error('Recommendation snapshot changed')
+    return result
+  }
+
   /** Trusted local adapter only. A failed replay rolls back the entire batch. */
   recommendationCheckpoint<T>(
     request: RecommendationCheckpoint,
