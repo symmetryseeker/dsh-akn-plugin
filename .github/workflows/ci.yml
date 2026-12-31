@@ -388,8 +388,12 @@ jobs:
           python3 -B scripts/studies/protected/accounting.py
           python3 -B scripts/studies/protected/figure.py
           git diff --exit-code -- assets/protected-80.svg
-      - name: Verify complementary view registration
-        run: node scripts/studies/multiview/run.mjs --verify
+      - name: Verify ungraded predictions and joint opportunity bounds
+        run: |
+          node scripts/studies/multiview/run.mjs --check
+          python3 -B scripts/studies/multiview/audit.py --verify-blind
+          python3 -B scripts/studies/multiview/test_bound.py
+          test ! -e scripts/studies/multiview/targets.json
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
