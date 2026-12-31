@@ -115,6 +115,19 @@ Qwen、Mistral、Yi 的接收者分项通过，Llama 和 Phi 未通过。可靠�
 
 [计分前方案](./docs/study-66-plan.md) · [各接收者与消融](./docs/contrast-study-66.md) · [匿名数据与复算](./scripts/studies/contrast/)
 
+### 从 HellaSwag 迁移到 TruthfulQA，何时需要追加证据？
+
+第 67 轮冻结第 66 轮校准参数，重放 TruthfulQA 旧版 MC1 的 817 道题。**五个接收者的平均命中率从 39.58% 提高到 51.48%，四档加权为 43.67%。** 相对四档加权，按 38 个类别等权的每千位置净效用增加 **63.07**，近似 95% 区间 [18.25, 107.89]。四个模型改善，Mistral 从 52.75% 降至 52.26%，它的首答仍高于五方复核均值。
+
+先交换标记，出现 2 至 4 个提名时再取评分。相对一次传完所有选项，**4,085 个决定相同，应用载荷少 59.06%，多等 2,610 批**。相对仅传标记，载荷增至 4.53 倍。该结果限于公开历史判断与本地序列化。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/disclosure-67-dark.svg">
+  <img src="./assets/disclosure-67.svg" width="1120" alt="四模型提高，Mistral 退步。按需传输 148,120 字节，直接全传 361,800 字节，仅传标记 32,680 字节。">
+</picture>
+
+[预登记设计](./docs/study-67-plan.md) · [质量、负迁移与通信成本](./docs/disclosure-study-67.md) · [复算材料](./scripts/studies/disclosure/)
+
 ### Codex 使用本地经验时，哪些变化来自卡片本身？
 
 **三组 Codex 实验复核。** 在同一批 32 道任务上，通用建议通过 25 题，加同格式通用卡通过 30 题，私人卡通过 31 题。私人卡直接替换通用卡后每千题净效用为 +14.69，两个模板的结果方向相反。复杂任务中，追加同伴比私人重试少通过 2/16 题。当前证据支持先验证本地需求，再决定是否读取同伴记录。[第 46 轮成本界限与完整复算](./docs/codex-margins-study-46.md)

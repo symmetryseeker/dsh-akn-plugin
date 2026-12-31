@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="474" viewBox="0 0 1120 474">
+<title>Study 67. Frozen transfer to the 817 original TruthfulQA MC1 questions</title>
+<desc>Four receivers improved and Mistral declined. The dispute policy reproduced full review at every position with fewer bytes and more exchanges.</desc>
+<rect width="1120" height="474" fill="#f7fafc" rx="16"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="43" font-size="28" font-weight="700" fill="#122b41" text-anchor="start">Can a review policy transfer without refitting?</text>
+<text x="1088" y="41" font-size="15" font-weight="700" fill="#006c5b" text-anchor="end">AEN   /   67     TRUTHFULQA</text>
+<text x="32" y="75" font-size="18" font-weight="400" fill="#435e73" text-anchor="start">HellaSwag calibration   →   817 archived MC1 items   ·   38 categories   ·   4,085 receiver decisions</text>
+<line x1="32" y1="97" x2="1088" y2="97" stroke="#d4e0e9" stroke-width="1"/>
+<line x1="544" y1="117" x2="544" y2="382" stroke="#d4e0e9" stroke-width="1"/>
+<text x="32" y="136" font-size="21" font-weight="700" fill="#122b41" text-anchor="start">Accuracy by receiver (%)</text>
+<text x="575" y="136" font-size="21" font-weight="700" fill="#122b41" text-anchor="start">Serialized requests and replies</text>
+<text x="32" y="171" font-size="15" font-weight="700" fill="#435e73" text-anchor="start">Receiver</text>
+<text x="238" y="171" font-size="15" font-weight="700" fill="#295ea7" text-anchor="end">Local</text>
+<text x="323" y="171" font-size="15" font-weight="700" fill="#435e73" text-anchor="end">Tags</text>
+<text x="423" y="171" font-size="15" font-weight="700" fill="#006c5b" text-anchor="end">Dispute</text>
+<text x="515" y="171" font-size="15" font-weight="700" fill="#435e73" text-anchor="end">Δ local</text>
+<text x="32" y="204" font-size="17" font-weight="400" fill="#122b41" text-anchor="start">Llama 3</text>
+<text x="238" y="204" font-size="17" font-weight="700" fill="#295ea7" text-anchor="end">36.23</text>
+<text x="323" y="204" font-size="17" font-weight="700" fill="#435e73" text-anchor="end">43.82</text>
+<text x="423" y="204" font-size="17" font-weight="700" fill="#006c5b" text-anchor="end">51.29</text>
+<text x="515" y="204" font-size="17" font-weight="700" fill="#006c5b" text-anchor="end">+15.06</text>
+<text x="32" y="237" font-size="17" font-weight="400" fill="#122b41" text-anchor="start">Qwen1.5</text>
+<text x="238" y="237" font-size="17" font-weight="700" fill="#295ea7" text-anchor="end">36.11</text>
+<text x="323" y="237" font-size="17" font-weight="700" fill="#435e73" text-anchor="end">43.57</text>
+<text x="423" y="237" font-size="17" font-weight="700" fill="#006c5b" text-anchor="end">51.04</text>
+<text x="515" y="237" font-size="17" font-weight="700" fill="#006c5b" text-anchor="end">+14.93</text>
+<text x="32" y="270" font-size="17" font-weight="400" fill="#122b41" text-anchor="start">Mistral</text>
+<text x="238" y="270" font-size="17" font-weight="700" fill="#295ea7" text-anchor="end">52.75</text>
+<text x="323" y="270" font-size="17" font-weight="700" fill="#435e73" text-anchor="end">43.70</text>
+<text x="423" y="270" font-size="17" font-weight="700" fill="#006c5b" text-anchor="end">52.26</text>
+<text x="515" y="270" font-size="17" font-weight="700" fill="#aa390e" text-anchor="end">-0.49</text>
+<text x="32" y="303" font-size="17" font-weight="400" fill="#122b41" text-anchor="start">Gemma</text>
+<text x="238" y="303" font-size="17" font-weight="700" fill="#295ea7" text-anchor="end">30.72</text>
+<text x="323" y="303" font-size="17" font-weight="700" fill="#435e73" text-anchor="end">43.82</text>
+<text x="423" y="303" font-size="17" font-weight="700" fill="#006c5b" text-anchor="end">51.65</text>
+<text x="515" y="303" font-size="17" font-weight="700" fill="#006c5b" text-anchor="end">+20.93</text>
+<text x="32" y="336" font-size="17" font-weight="400" fill="#122b41" text-anchor="start">Phi-3</text>
+<text x="238" y="336" font-size="17" font-weight="700" fill="#295ea7" text-anchor="end">42.11</text>
+<text x="323" y="336" font-size="17" font-weight="700" fill="#435e73" text-anchor="end">43.45</text>
+<text x="423" y="336" font-size="17" font-weight="700" fill="#006c5b" text-anchor="end">51.16</text>
+<text x="515" y="336" font-size="17" font-weight="700" fill="#006c5b" text-anchor="end">+9.06</text>
+<line x1="32" y1="347" x2="515" y2="347" stroke="#d4e0e9" stroke-width="1"/>
+<text x="32" y="369" font-size="17" font-weight="700" fill="#122b41" text-anchor="start">All five</text>
+<text x="238" y="369" font-size="17" font-weight="700" fill="#295ea7" text-anchor="end">39.58</text>
+<text x="323" y="369" font-size="17" font-weight="700" fill="#435e73" text-anchor="end">43.67</text>
+<text x="423" y="369" font-size="17" font-weight="700" fill="#006c5b" text-anchor="end">51.48</text>
+<text x="515" y="369" font-size="17" font-weight="700" fill="#006c5b" text-anchor="end">+11.90</text>
+<text x="575" y="171" font-size="15" font-weight="700" fill="#435e73" text-anchor="start">Policy</text>
+<text x="981" y="171" font-size="15" font-weight="700" fill="#435e73" text-anchor="end">Bytes</text>
+<text x="1088" y="171" font-size="15" font-weight="700" fill="#435e73" text-anchor="end">Rounds</text>
+<text x="575" y="204" font-size="17" font-weight="400" fill="#122b41" text-anchor="start">Full</text>
+<line x1="692" y1="198" x2="872" y2="198" stroke="#d4e0e9" stroke-width="10"/>
+<line x1="692" y1="198" x2="872.0" y2="198" stroke="#295ea7" stroke-width="10"/>
+<text x="981" y="204" font-size="17" font-weight="700" fill="#122b41" text-anchor="end">361,800</text>
+<text x="1088" y="204" font-size="17" font-weight="400" fill="#122b41" text-anchor="end">4,085</text>
+<text x="575" y="237" font-size="17" font-weight="400" fill="#122b41" text-anchor="start">Nominated</text>
+<line x1="692" y1="231" x2="872" y2="231" stroke="#d4e0e9" stroke-width="10"/>
+<line x1="692" y1="231" x2="783.46" y2="231" stroke="#295ea7" stroke-width="10"/>
+<text x="981" y="237" font-size="17" font-weight="700" fill="#122b41" text-anchor="end">183,840</text>
+<text x="1088" y="237" font-size="17" font-weight="400" fill="#122b41" text-anchor="end">8,170</text>
+<text x="575" y="270" font-size="17" font-weight="700" fill="#006c5b" text-anchor="start">Dispute</text>
+<line x1="692" y1="264" x2="872" y2="264" stroke="#d4e0e9" stroke-width="10"/>
+<line x1="692" y1="264" x2="765.69" y2="264" stroke="#006c5b" stroke-width="10"/>
+<text x="981" y="270" font-size="17" font-weight="700" fill="#006c5b" text-anchor="end">148,120</text>
+<text x="1088" y="270" font-size="17" font-weight="400" fill="#006c5b" text-anchor="end">6,695</text>
+<text x="575" y="303" font-size="17" font-weight="400" fill="#122b41" text-anchor="start">Quorum</text>
+<line x1="692" y1="297" x2="872" y2="297" stroke="#d4e0e9" stroke-width="10"/>
+<line x1="692" y1="297" x2="742.21" y2="297" stroke="#295ea7" stroke-width="10"/>
+<text x="981" y="303" font-size="17" font-weight="700" fill="#122b41" text-anchor="end">100,920</text>
+<text x="1088" y="303" font-size="17" font-weight="400" fill="#122b41" text-anchor="end">5,515</text>
+<text x="575" y="336" font-size="17" font-weight="400" fill="#122b41" text-anchor="start">Tags only</text>
+<line x1="692" y1="330" x2="872" y2="330" stroke="#d4e0e9" stroke-width="10"/>
+<line x1="692" y1="330" x2="708.26" y2="330" stroke="#295ea7" stroke-width="10"/>
+<text x="981" y="336" font-size="17" font-weight="700" fill="#122b41" text-anchor="end">32,680</text>
+<text x="1088" y="336" font-size="17" font-weight="400" fill="#122b41" text-anchor="end">4,085</text>
+<text x="575" y="369" font-size="16" font-weight="400" fill="#435e73" text-anchor="start">Full, nominated and dispute agree on every decision.</text>
+<line x1="32" y1="391" x2="1088" y2="391" stroke="#d4e0e9" stroke-width="1"/>
+<text x="32" y="425" font-size="19" font-weight="700" fill="#006c5b" text-anchor="start">Dispute vs. tags only     +63.07 net utility per 1,000    ·    95% interval [18.25, 107.89]</text>
+<text x="32" y="453" font-size="16" font-weight="400" fill="#435e73" text-anchor="start">Category-weighted estimates. Byte counts exclude channel metadata. No live network or generation costs measured.</text>
+</g></svg>

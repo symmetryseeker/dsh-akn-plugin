@@ -291,8 +291,12 @@ jobs:
           python3 -B scripts/studies/contrast/audit.py
           python3 -B scripts/studies/contrast/figure.py
           git diff --exit-code -- assets/contrast-66*.svg
-      - name: Verify frozen TruthfulQA evidence disclosure plan
-        run: node scripts/studies/disclosure/run.mjs --verify
+      - name: Replay frozen TruthfulQA transfer and audit evidence transcripts
+        run: |
+          node scripts/studies/disclosure/run.mjs --check
+          python3 -B scripts/studies/disclosure/audit.py
+          python3 -B scripts/studies/disclosure/figure.py
+          git diff --exit-code -- assets/disclosure-67*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
