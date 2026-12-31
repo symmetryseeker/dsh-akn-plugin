@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="622" viewBox="0 0 1110 622" role="img" aria-labelledby="title desc">
+<title id="title">Protected review across 23 OpenML tasks</title>
+<desc id="desc">On each registered comparison two tasks cleared the useful threshold. The upper limits were eight, nine and eight tasks, all below seventeen.</desc>
+<rect width="1110" height="622" rx="18" fill="#f8fafc"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="34" y="38" font-size="15" font-weight="700" text-anchor="start" fill="#006d60">AEN   /   80      •      OPENML-CC18 SUBSET     /     ONE OUTER FOLD     /     FIVE CLASSIFIERS</text>
+<text x="34" y="84" font-size="33" font-weight="700" text-anchor="start" fill="#162f48">Too few decisions could change the result</text>
+<text x="34" y="119" font-size="18" font-weight="400" text-anchor="start" fill="#51657a">Tasks gaining more than 10 net utility units. Each comparison required at least 17 of 23 tasks.</text>
+<line x1="34" y1="141" x2="1076" y2="141" stroke="#d8e1e9" stroke-width="1"/>
+<rect x="34" y="161" width="16" height="16" rx="2" fill="#006d60"/>
+<text x="58" y="175" font-size="16" font-weight="400" text-anchor="start" fill="#162f48">Observed</text>
+<rect x="198" y="161" width="16" height="16" rx="2" fill="#9bcfc7"/>
+<text x="222" y="175" font-size="16" font-weight="400" text-anchor="start" fill="#162f48">Additional tasks possible at most</text>
+<rect x="590" y="161" width="16" height="16" rx="2" fill="#d8e1e9"/>
+<text x="614" y="175" font-size="16" font-weight="400" text-anchor="start" fill="#162f48">Out of reach for fixed outputs</text>
+<text x="962" y="175" font-size="15" font-weight="700" text-anchor="start" fill="#51657a">Actual / limit</text>
+<text x="34" y="241" font-size="18" font-weight="400" text-anchor="start" fill="#162f48">Local retrieval</text>
+<rect x="302" y="218" width="22" height="35" rx="4" fill="#006d60"/>
+<rect x="329" y="218" width="22" height="35" rx="4" fill="#006d60"/>
+<rect x="356" y="218" width="22" height="35" rx="4" fill="#9bcfc7"/>
+<rect x="383" y="218" width="22" height="35" rx="4" fill="#9bcfc7"/>
+<rect x="410" y="218" width="22" height="35" rx="4" fill="#9bcfc7"/>
+<rect x="437" y="218" width="22" height="35" rx="4" fill="#9bcfc7"/>
+<rect x="464" y="218" width="22" height="35" rx="4" fill="#9bcfc7"/>
+<rect x="491" y="218" width="22" height="35" rx="4" fill="#9bcfc7"/>
+<rect x="518" y="218" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="545" y="218" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="572" y="218" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="599" y="218" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="626" y="218" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="653" y="218" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="680" y="218" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="707" y="218" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="734" y="218" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="761" y="218" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="788" y="218" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="815" y="218" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="842" y="218" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="869" y="218" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="896" y="218" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<text x="1010" y="242" font-size="21" font-weight="700" text-anchor="middle" fill="#162f48">2 / 8</text>
+<text x="34" y="305" font-size="18" font-weight="400" text-anchor="start" fill="#162f48">Tuned private review</text>
+<rect x="302" y="282" width="22" height="35" rx="4" fill="#006d60"/>
+<rect x="329" y="282" width="22" height="35" rx="4" fill="#006d60"/>
+<rect x="356" y="282" width="22" height="35" rx="4" fill="#9bcfc7"/>
+<rect x="383" y="282" width="22" height="35" rx="4" fill="#9bcfc7"/>
+<rect x="410" y="282" width="22" height="35" rx="4" fill="#9bcfc7"/>
+<rect x="437" y="282" width="22" height="35" rx="4" fill="#9bcfc7"/>
+<rect x="464" y="282" width="22" height="35" rx="4" fill="#9bcfc7"/>
+<rect x="491" y="282" width="22" height="35" rx="4" fill="#9bcfc7"/>
+<rect x="518" y="282" width="22" height="35" rx="4" fill="#9bcfc7"/>
+<rect x="545" y="282" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="572" y="282" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="599" y="282" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="626" y="282" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="653" y="282" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="680" y="282" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="707" y="282" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="734" y="282" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="761" y="282" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="788" y="282" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="815" y="282" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="842" y="282" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="869" y="282" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="896" y="282" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<text x="1010" y="306" font-size="21" font-weight="700" text-anchor="middle" fill="#162f48">2 / 9</text>
+<text x="34" y="369" font-size="18" font-weight="400" text-anchor="start" fill="#162f48">Same-time private review</text>
+<rect x="302" y="346" width="22" height="35" rx="4" fill="#006d60"/>
+<rect x="329" y="346" width="22" height="35" rx="4" fill="#006d60"/>
+<rect x="356" y="346" width="22" height="35" rx="4" fill="#9bcfc7"/>
+<rect x="383" y="346" width="22" height="35" rx="4" fill="#9bcfc7"/>
+<rect x="410" y="346" width="22" height="35" rx="4" fill="#9bcfc7"/>
+<rect x="437" y="346" width="22" height="35" rx="4" fill="#9bcfc7"/>
+<rect x="464" y="346" width="22" height="35" rx="4" fill="#9bcfc7"/>
+<rect x="491" y="346" width="22" height="35" rx="4" fill="#9bcfc7"/>
+<rect x="518" y="346" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="545" y="346" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="572" y="346" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="599" y="346" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="626" y="346" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="653" y="346" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="680" y="346" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="707" y="346" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="734" y="346" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="761" y="346" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="788" y="346" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="815" y="346" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="842" y="346" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="869" y="346" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<rect x="896" y="346" width="22" height="35" rx="4" fill="#d8e1e9"/>
+<text x="1010" y="370" font-size="21" font-weight="700" text-anchor="middle" fill="#162f48">2 / 8</text>
+<line x1="745" y1="208" x2="745" y2="389" stroke="#a74320" stroke-width="2"/>
+<text x="745" y="202" font-size="15" font-weight="700" text-anchor="middle" fill="#a74320">17 required</text>
+<text x="34" y="418" font-size="16" font-weight="400" text-anchor="start" fill="#51657a">The limit uses all possible common labels for each test example, with predictions and reads held fixed.</text>
+<line x1="34" y1="440" x2="1076" y2="440" stroke="#d8e1e9" stroke-width="1"/>
+<text x="34" y="475" font-size="21" font-weight="700" text-anchor="start" fill="#162f48">Where the gain over local retrieval went</text>
+<text x="34" y="518" font-size="28" font-weight="700" text-anchor="start" fill="#006d60">+5.86</text>
+<text x="34" y="543" font-size="16" font-weight="400" text-anchor="start" fill="#51657a">New corrections</text>
+<text x="312" y="518" font-size="28" font-weight="700" text-anchor="start" fill="#a74320">-3.29</text>
+<text x="312" y="543" font-size="16" font-weight="400" text-anchor="start" fill="#51657a">New errors</text>
+<text x="566" y="518" font-size="28" font-weight="700" text-anchor="start" fill="#a74320">-0.16</text>
+<text x="566" y="543" font-size="16" font-weight="400" text-anchor="start" fill="#51657a">Review costs</text>
+<text x="828" y="518" font-size="28" font-weight="700" text-anchor="start" fill="#006d60">+2.40</text>
+<text x="828" y="543" font-size="16" font-weight="400" text-anchor="start" fill="#51657a">Net difference</text>
+<text x="34" y="591" font-size="16" font-weight="400" text-anchor="start" fill="#51657a">Task-weighted means. The upper bound was calculated after scoring. No threshold was changed.</text>
+</g>
+</svg>

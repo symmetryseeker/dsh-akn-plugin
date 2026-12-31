@@ -1,0 +1,548 @@
+{
+  "changed_tasks": 11,
+  "max_wins": {
+    "B": 8,
+    "P": 9,
+    "Q": 8
+  },
+  "means": {
+    "extra_cost": 0.15849095384574566,
+    "forgone": 0.5269379324786445,
+    "new_correct": 5.856851313239481,
+    "new_wrong": 3.294377119596219,
+    "protected": 0.05401778228854556,
+    "saved_cost": 0.013912924719000274
+  },
+  "requested_tasks": 11,
+  "tasks": {
+    "GesturePhaseSegmentationProcessed": {
+      "admitted": 1,
+      "changes": 89,
+      "possible": {
+        "B": true,
+        "P": true,
+        "Q": true
+      },
+      "requests": 243,
+      "terms": {
+        "extra_cost": 0.11067813765182186,
+        "forgone": 1.1133603238866396,
+        "new_correct": 8.502024291497976,
+        "new_wrong": 6.0728744939271255,
+        "protected": 0.20242914979757085,
+        "saved_cost": 0.030516194331983805
+      },
+      "upper": {
+        "B": 17.905516,
+        "P": 17.905516,
+        "Q": 18.016194
+      }
+    },
+    "Internet-Advertisements": {
+      "admitted": 0,
+      "changes": 0,
+      "possible": {
+        "B": false,
+        "P": false,
+        "Q": false
+      },
+      "requests": 0,
+      "terms": {
+        "extra_cost": 0.0,
+        "forgone": 0.0,
+        "new_correct": 0.0,
+        "new_wrong": 0.0,
+        "protected": 0.0,
+        "saved_cost": 0.0
+      },
+      "upper": {
+        "B": 0.0,
+        "P": 0.0,
+        "Q": 0.0
+      }
+    },
+    "analcatdata_authorship": {
+      "admitted": 0,
+      "changes": 0,
+      "possible": {
+        "B": false,
+        "P": false,
+        "Q": false
+      },
+      "requests": 0,
+      "terms": {
+        "extra_cost": 0.0,
+        "forgone": 0.0,
+        "new_correct": 0.0,
+        "new_wrong": 0.0,
+        "protected": 0.0,
+        "saved_cost": 0.0
+      },
+      "upper": {
+        "B": 0.0,
+        "P": 0.0,
+        "Q": 0.0
+      }
+    },
+    "cnae-9": {
+      "admitted": 3,
+      "changes": 22,
+      "possible": {
+        "B": true,
+        "P": true,
+        "Q": true
+      },
+      "requests": 246,
+      "terms": {
+        "extra_cost": 1.025,
+        "forgone": 7.407407407407407,
+        "new_correct": 40.74074074074074,
+        "new_wrong": 0.0,
+        "protected": 0.0,
+        "saved_cost": 0.075
+      },
+      "upper": {
+        "B": 39.715741,
+        "P": 39.715741,
+        "Q": 37.962963
+      }
+    },
+    "connect-4": {
+      "admitted": 0,
+      "changes": 0,
+      "possible": {
+        "B": false,
+        "P": false,
+        "Q": false
+      },
+      "requests": 0,
+      "terms": {
+        "extra_cost": 0.0,
+        "forgone": 0.0,
+        "new_correct": 0.0,
+        "new_wrong": 0.0,
+        "protected": 0.0,
+        "saved_cost": 0.0
+      },
+      "upper": {
+        "B": 0.0,
+        "P": 0.0,
+        "Q": 0.0
+      }
+    },
+    "cylinder-bands": {
+      "admitted": 1,
+      "changes": 4,
+      "possible": {
+        "B": true,
+        "P": true,
+        "Q": true
+      },
+      "requests": 25,
+      "terms": {
+        "extra_cost": 0.20833333333333334,
+        "forgone": 0.0,
+        "new_correct": 7.407407407407407,
+        "new_wrong": 11.11111111111111,
+        "protected": 0.0,
+        "saved_cost": 0.0
+      },
+      "upper": {
+        "B": 14.606481,
+        "P": 27.786111,
+        "Q": 25.925926
+      }
+    },
+    "dresses-sales": {
+      "admitted": 1,
+      "changes": 4,
+      "possible": {
+        "B": true,
+        "P": true,
+        "Q": false
+      },
+      "requests": 22,
+      "terms": {
+        "extra_cost": 0.198,
+        "forgone": 0.0,
+        "new_correct": 4.0,
+        "new_wrong": 18.0,
+        "protected": 0.0,
+        "saved_cost": 0.0
+      },
+      "upper": {
+        "B": 15.802,
+        "P": 23.919,
+        "Q": 10.0
+      }
+    },
+    "electricity": {
+      "admitted": 2,
+      "changes": 948,
+      "possible": {
+        "B": true,
+        "P": true,
+        "Q": true
+      },
+      "requests": 8600,
+      "terms": {
+        "extra_cost": 0.853927625772286,
+        "forgone": 2.5154457193292146,
+        "new_correct": 29.788172992056488,
+        "new_wrong": 18.071491615180935,
+        "protected": 0.706090026478376,
+        "saved_cost": 0.046072374227714034
+      },
+      "upper": {
+        "B": 40.981906,
+        "P": 40.981906,
+        "Q": 45.498676
+      }
+    },
+    "eucalyptus": {
+      "admitted": 0,
+      "changes": 0,
+      "possible": {
+        "B": false,
+        "P": true,
+        "Q": false
+      },
+      "requests": 0,
+      "terms": {
+        "extra_cost": 0.0,
+        "forgone": 0.0,
+        "new_correct": 0.0,
+        "new_wrong": 0.0,
+        "protected": 0.0,
+        "saved_cost": 0.0
+      },
+      "upper": {
+        "B": 0.0,
+        "P": 40.662162,
+        "Q": 0.0
+      }
+    },
+    "first-order-theorem-proving": {
+      "admitted": 1,
+      "changes": 52,
+      "possible": {
+        "B": true,
+        "P": true,
+        "Q": true
+      },
+      "requests": 238,
+      "terms": {
+        "extra_cost": 0.17879799666110183,
+        "forgone": 0.5008347245409015,
+        "new_correct": 8.013355592654424,
+        "new_wrong": 4.507512520868113,
+        "protected": 0.333889816360601,
+        "saved_cost": 0.03005008347245409
+      },
+      "upper": {
+        "B": 17.183472,
+        "P": 39.534391,
+        "Q": 20.367279
+      }
+    },
+    "har": {
+      "admitted": 1,
+      "changes": 50,
+      "possible": {
+        "B": false,
+        "P": false,
+        "Q": true
+      },
+      "requests": 1003,
+      "terms": {
+        "extra_cost": 0.4382038834951456,
+        "forgone": 0.5825242718446602,
+        "new_correct": 7.766990291262136,
+        "new_wrong": 2.621359223300971,
+        "protected": 0.0,
+        "saved_cost": 0.011796116504854369
+      },
+      "upper": {
+        "B": 9.270534,
+        "P": 9.270534,
+        "Q": 11.456311
+      }
+    },
+    "jungle_chess_2pcs_raw_endgame_complete": {
+      "admitted": 0,
+      "changes": 0,
+      "possible": {
+        "B": false,
+        "P": false,
+        "Q": false
+      },
+      "requests": 0,
+      "terms": {
+        "extra_cost": 0.0,
+        "forgone": 0.0,
+        "new_correct": 0.0,
+        "new_wrong": 0.0,
+        "protected": 0.0,
+        "saved_cost": 0.0
+      },
+      "upper": {
+        "B": 0.0,
+        "P": 0.0,
+        "Q": 0.0
+      }
+    },
+    "madelon": {
+      "admitted": 1,
+      "changes": 21,
+      "possible": {
+        "B": true,
+        "P": true,
+        "Q": true
+      },
+      "requests": 115,
+      "terms": {
+        "extra_cost": 0.19903846153846153,
+        "forgone": 0.0,
+        "new_correct": 10.0,
+        "new_wrong": 9.23076923076923,
+        "protected": 0.0,
+        "saved_cost": 0.0
+      },
+      "upper": {
+        "B": 15.954808,
+        "P": 15.954808,
+        "Q": 21.538462
+      }
+    },
+    "mfeat-fourier": {
+      "admitted": 0,
+      "changes": 0,
+      "possible": {
+        "B": false,
+        "P": false,
+        "Q": false
+      },
+      "requests": 0,
+      "terms": {
+        "extra_cost": 0.0,
+        "forgone": 0.0,
+        "new_correct": 0.0,
+        "new_wrong": 0.0,
+        "protected": 0.0,
+        "saved_cost": 0.0
+      },
+      "upper": {
+        "B": 0.0,
+        "P": 0.0,
+        "Q": 0.0
+      }
+    },
+    "nomao": {
+      "admitted": 1,
+      "changes": 100,
+      "possible": {
+        "B": false,
+        "P": false,
+        "Q": false
+      },
+      "requests": 360,
+      "terms": {
+        "extra_cost": 0.048,
+        "forgone": 0.0,
+        "new_correct": 5.155555555555556,
+        "new_wrong": 1.1555555555555554,
+        "protected": 0.0,
+        "saved_cost": 0.0
+      },
+      "upper": {
+        "B": 5.877926,
+        "P": 5.877926,
+        "Q": 6.459259
+      }
+    },
+    "ozone-level-8hr": {
+      "admitted": 0,
+      "changes": 0,
+      "possible": {
+        "B": false,
+        "P": false,
+        "Q": false
+      },
+      "requests": 0,
+      "terms": {
+        "extra_cost": 0.0,
+        "forgone": 0.0,
+        "new_correct": 0.0,
+        "new_wrong": 0.0,
+        "protected": 0.0,
+        "saved_cost": 0.0
+      },
+      "upper": {
+        "B": 0.0,
+        "P": 0.0,
+        "Q": 0.0
+      }
+    },
+    "pc4": {
+      "admitted": 0,
+      "changes": 0,
+      "possible": {
+        "B": false,
+        "P": false,
+        "Q": false
+      },
+      "requests": 0,
+      "terms": {
+        "extra_cost": 0.0,
+        "forgone": 0.0,
+        "new_correct": 0.0,
+        "new_wrong": 0.0,
+        "protected": 0.0,
+        "saved_cost": 0.0
+      },
+      "upper": {
+        "B": 0.0,
+        "P": 0.0,
+        "Q": 0.0
+      }
+    },
+    "phoneme": {
+      "admitted": 0,
+      "changes": 0,
+      "possible": {
+        "B": false,
+        "P": false,
+        "Q": false
+      },
+      "requests": 0,
+      "terms": {
+        "extra_cost": 0.0,
+        "forgone": 0.0,
+        "new_correct": 0.0,
+        "new_wrong": 0.0,
+        "protected": 0.0,
+        "saved_cost": 0.0
+      },
+      "upper": {
+        "B": 0.0,
+        "P": 0.0,
+        "Q": 0.0
+      }
+    },
+    "semeion": {
+      "admitted": 1,
+      "changes": 5,
+      "possible": {
+        "B": false,
+        "P": false,
+        "Q": false
+      },
+      "requests": 22,
+      "terms": {
+        "extra_cost": 0.061875,
+        "forgone": 0.0,
+        "new_correct": 5.0,
+        "new_wrong": 1.875,
+        "protected": 0.0,
+        "saved_cost": 0.0
+      },
+      "upper": {
+        "B": 6.188125,
+        "P": 6.188125,
+        "Q": 10.0
+      }
+    },
+    "texture": {
+      "admitted": 0,
+      "changes": 0,
+      "possible": {
+        "B": false,
+        "P": false,
+        "Q": false
+      },
+      "requests": 0,
+      "terms": {
+        "extra_cost": 0.0,
+        "forgone": 0.0,
+        "new_correct": 0.0,
+        "new_wrong": 0.0,
+        "protected": 0.0,
+        "saved_cost": 0.0
+      },
+      "upper": {
+        "B": 0.0,
+        "P": 0.0,
+        "Q": 0.0
+      }
+    },
+    "tic-tac-toe": {
+      "admitted": 1,
+      "changes": 5,
+      "possible": {
+        "B": true,
+        "P": true,
+        "Q": true
+      },
+      "requests": 69,
+      "terms": {
+        "extra_cost": 0.3234375,
+        "forgone": 0.0,
+        "new_correct": 8.333333333333334,
+        "new_wrong": 3.125,
+        "protected": 0.0,
+        "saved_cost": 0.1265625
+      },
+      "upper": {
+        "B": 10.093229,
+        "P": 10.093229,
+        "Q": 10.416667
+      }
+    },
+    "vowel": {
+      "admitted": 0,
+      "changes": 0,
+      "possible": {
+        "B": false,
+        "P": false,
+        "Q": false
+      },
+      "requests": 0,
+      "terms": {
+        "extra_cost": 0.0,
+        "forgone": 0.0,
+        "new_correct": 0.0,
+        "new_wrong": 0.0,
+        "protected": 0.0,
+        "saved_cost": 0.0
+      },
+      "upper": {
+        "B": 0.0,
+        "P": 0.0,
+        "Q": 0.0
+      }
+    },
+    "wilt": {
+      "admitted": 0,
+      "changes": 0,
+      "possible": {
+        "B": false,
+        "P": false,
+        "Q": false
+      },
+      "requests": 0,
+      "terms": {
+        "extra_cost": 0.0,
+        "forgone": 0.0,
+        "new_correct": 0.0,
+        "new_wrong": 0.0,
+        "protected": 0.0,
+        "saved_cost": 0.0
+      },
+      "upper": {
+        "B": 0.0,
+        "P": 0.0,
+        "Q": 0.0
+      }
+    }
+  }
+}
