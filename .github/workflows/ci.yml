@@ -365,6 +365,8 @@ jobs:
           python3 -B scripts/studies/dissent/flow.py
           python3 -B scripts/studies/dissent/figure.py
           git diff --exit-code -- assets/dissent-77*.svg
+      - name: Verify entity review registration
+        run: node scripts/studies/neighbor/run.mjs --verify
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
