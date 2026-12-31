@@ -1,0 +1,234 @@
+{
+  "V": [
+    [
+      {
+        "new_fix": 0,
+        "missed_fix": 0,
+        "saved_correct": 0,
+        "lost_correct": 0,
+        "starts": 48152,
+        "reassigned": 0,
+        "contribution": 0.0
+      },
+      {
+        "new_fix": 0,
+        "missed_fix": 0,
+        "saved_correct": 0,
+        "lost_correct": 0,
+        "starts": 11055,
+        "reassigned": 0,
+        "contribution": 0.0
+      }
+    ],
+    [
+      {
+        "new_fix": 358,
+        "missed_fix": 13,
+        "saved_correct": 0,
+        "lost_correct": 0,
+        "starts": 30688,
+        "reassigned": 30688,
+        "contribution": 3.5548686
+      },
+      {
+        "new_fix": 0,
+        "missed_fix": 0,
+        "saved_correct": 8,
+        "lost_correct": 49,
+        "starts": 7155,
+        "reassigned": 7155,
+        "contribution": -0.633694
+      }
+    ],
+    [
+      {
+        "new_fix": 0,
+        "missed_fix": 0,
+        "saved_correct": 0,
+        "lost_correct": 0,
+        "contribution": 0.0
+      },
+      {
+        "new_fix": 0,
+        "missed_fix": 0,
+        "saved_correct": 0,
+        "lost_correct": 0,
+        "contribution": 0.0
+      }
+    ]
+  ],
+  "B": [
+    [
+      {
+        "new_fix": 0,
+        "missed_fix": 0,
+        "saved_correct": 0,
+        "lost_correct": 0,
+        "starts": 48152,
+        "reassigned": 0,
+        "contribution": 0.0
+      },
+      {
+        "new_fix": 0,
+        "missed_fix": 0,
+        "saved_correct": 0,
+        "lost_correct": 0,
+        "starts": 11055,
+        "reassigned": 0,
+        "contribution": 0.0
+      }
+    ],
+    [
+      {
+        "new_fix": 358,
+        "missed_fix": 13,
+        "saved_correct": 0,
+        "lost_correct": 0,
+        "starts": 30688,
+        "reassigned": 30688,
+        "contribution": 3.5548686
+      },
+      {
+        "new_fix": 0,
+        "missed_fix": 0,
+        "saved_correct": 8,
+        "lost_correct": 49,
+        "starts": 7155,
+        "reassigned": 7155,
+        "contribution": -0.633694
+      }
+    ],
+    [
+      {
+        "new_fix": 0,
+        "missed_fix": 0,
+        "saved_correct": 0,
+        "lost_correct": 0,
+        "contribution": 0.0
+      },
+      {
+        "new_fix": 0,
+        "missed_fix": 0,
+        "saved_correct": 0,
+        "lost_correct": 0,
+        "contribution": 0.0
+      }
+    ]
+  ],
+  "A": [
+    [
+      {
+        "new_fix": 152,
+        "missed_fix": 2271,
+        "saved_correct": 96,
+        "lost_correct": 1836,
+        "starts": 48152,
+        "reassigned": 32384,
+        "contribution": -48.7274601
+      },
+      {
+        "new_fix": 217,
+        "missed_fix": 25,
+        "saved_correct": 245,
+        "lost_correct": 16,
+        "starts": 11055,
+        "reassigned": 7413,
+        "contribution": 5.5177743
+      }
+    ],
+    [
+      {
+        "new_fix": 355,
+        "missed_fix": 2799,
+        "saved_correct": 0,
+        "lost_correct": 0,
+        "starts": 30688,
+        "reassigned": 30688,
+        "contribution": -25.1828954
+      },
+      {
+        "new_fix": 0,
+        "missed_fix": 0,
+        "saved_correct": 302,
+        "lost_correct": 48,
+        "starts": 7155,
+        "reassigned": 7155,
+        "contribution": 3.9258114
+      }
+    ],
+    [
+      {
+        "new_fix": 0,
+        "missed_fix": 0,
+        "saved_correct": 0,
+        "lost_correct": 0,
+        "contribution": 0.0
+      },
+      {
+        "new_fix": 0,
+        "missed_fix": 0,
+        "saved_correct": 0,
+        "lost_correct": 0,
+        "contribution": 0.0
+      }
+    ]
+  ],
+  "N": [
+    [
+      {
+        "new_fix": 152,
+        "missed_fix": 2271,
+        "saved_correct": 96,
+        "lost_correct": 1836,
+        "starts": 48152,
+        "reassigned": 32384,
+        "contribution": -48.7274601
+      },
+      {
+        "new_fix": 217,
+        "missed_fix": 25,
+        "saved_correct": 245,
+        "lost_correct": 16,
+        "starts": 11055,
+        "reassigned": 7413,
+        "contribution": 5.5177743
+      }
+    ],
+    [
+      {
+        "new_fix": 355,
+        "missed_fix": 2799,
+        "saved_correct": 0,
+        "lost_correct": 0,
+        "starts": 30688,
+        "reassigned": 30688,
+        "contribution": -25.1828954
+      },
+      {
+        "new_fix": 0,
+        "missed_fix": 0,
+        "saved_correct": 302,
+        "lost_correct": 48,
+        "starts": 7155,
+        "reassigned": 7155,
+        "contribution": 3.9258114
+      }
+    ],
+    [
+      {
+        "new_fix": 0,
+        "missed_fix": 0,
+        "saved_correct": 0,
+        "lost_correct": 0,
+        "contribution": 0.0
+      },
+      {
+        "new_fix": 0,
+        "missed_fix": 0,
+        "saved_correct": 0,
+        "lost_correct": 0,
+        "contribution": 0.0
+      }
+    ]
+  ]
+}

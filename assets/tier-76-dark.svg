@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="578" viewBox="0 0 1120 578">
+<title>Study 76. Graded admission on CivilComments</title>
+<desc>Paired differences from private review and the two-level control, with separate checks on both reference labels.</desc>
+<rect width="1120" height="578" rx="16" fill="#101e2b"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="36" fill="#64e0c2" font-size="16" font-weight="700" text-anchor="start">AEN   /   76     •     CivilComments</text>
+<text x="1086" y="36" fill="#bbcee0" font-size="16" font-weight="400" text-anchor="end">5 models    /    6,470 distinct comments    /    3 prompts</text>
+<text x="34" y="79" fill="#f0f7ff" font-size="29" font-weight="700" text-anchor="start">A small gain over private review fell short of the +10 target</text>
+<line x1="34" y1="101" x2="1086" y2="101" stroke="#425970" stroke-width="1"/>
+<text x="34" y="135" fill="#f0f7ff" font-size="19" font-weight="700" text-anchor="start">Graded review vs. baseline</text>
+<text x="1086" y="135" fill="#bbcee0" font-size="16" font-weight="600" text-anchor="end">95% interval    /    Gray rows are descriptive</text>
+<line x1="607.08" y1="155" x2="607.08" y2="312" stroke="#bbcee0" stroke-width="1"/>
+<line x1="642.15" y1="155" x2="642.15" y2="312" stroke="#ffc581" stroke-width="1"/>
+<text x="607.08" y="148" fill="#bbcee0" font-size="14" font-weight="500" text-anchor="middle">0</text>
+<text x="642.15" y="148" fill="#ffc581" font-size="14" font-weight="700" text-anchor="middle">+10</text>
+<text x="34" y="177" fill="#f0f7ff" font-size="17" font-weight="400" text-anchor="start">Private majority</text>
+<line x1="615.6" y1="171" x2="619.05" y2="171" stroke="#ffc581" stroke-width="4"/>
+<line x1="615.6" y1="165" x2="615.6" y2="177" stroke="#ffc581" stroke-width="2"/>
+<line x1="619.05" y1="165" x2="619.05" y2="177" stroke="#ffc581" stroke-width="2"/>
+<circle cx="617.32" cy="171" r="6" fill="#ffc581" stroke="#101e2b"/>
+<text x="902" y="177" fill="#ffc581" font-size="18" font-weight="700" text-anchor="end">+2.92</text>
+<text x="1085" y="177" fill="#f0f7ff" font-size="16" font-weight="400" text-anchor="end">[+2.43, +3.41]</text>
+<text x="34" y="219" fill="#f0f7ff" font-size="17" font-weight="400" text-anchor="start">No one-peer option</text>
+<line x1="615.6" y1="213" x2="619.05" y2="213" stroke="#bbcee0" stroke-width="4"/>
+<line x1="615.6" y1="207" x2="615.6" y2="219" stroke="#bbcee0" stroke-width="2"/>
+<line x1="619.05" y1="207" x2="619.05" y2="219" stroke="#bbcee0" stroke-width="2"/>
+<circle cx="617.32" cy="213" r="6" fill="#bbcee0" stroke="#101e2b"/>
+<text x="902" y="219" fill="#bbcee0" font-size="18" font-weight="700" text-anchor="end">+2.92</text>
+<text x="1085" y="219" fill="#f0f7ff" font-size="16" font-weight="400" text-anchor="end">[+2.43, +3.41]</text>
+<text x="34" y="261" fill="#f0f7ff" font-size="17" font-weight="400" text-anchor="start">Receiver-wide admission</text>
+<line x1="366.38" y1="255" x2="395.51" y2="255" stroke="#bbcee0" stroke-width="4"/>
+<line x1="366.38" y1="249" x2="366.38" y2="261" stroke="#bbcee0" stroke-width="2"/>
+<line x1="395.51" y1="249" x2="395.51" y2="261" stroke="#bbcee0" stroke-width="2"/>
+<circle cx="380.95" cy="255" r="6" fill="#bbcee0" stroke="#101e2b"/>
+<text x="902" y="261" fill="#bbcee0" font-size="18" font-weight="700" text-anchor="end">-64.47</text>
+<text x="1085" y="261" fill="#f0f7ff" font-size="16" font-weight="400" text-anchor="end">[-68.62, -60.31]</text>
+<text x="34" y="303" fill="#f0f7ff" font-size="17" font-weight="400" text-anchor="start">Two strongest peers</text>
+<line x1="740.29" y1="297" x2="770.49" y2="297" stroke="#bbcee0" stroke-width="4"/>
+<line x1="740.29" y1="291" x2="740.29" y2="303" stroke="#bbcee0" stroke-width="2"/>
+<line x1="770.49" y1="291" x2="770.49" y2="303" stroke="#bbcee0" stroke-width="2"/>
+<circle cx="755.39" cy="297" r="6" fill="#bbcee0" stroke="#101e2b"/>
+<text x="902" y="303" fill="#bbcee0" font-size="18" font-weight="700" text-anchor="end">+42.28</text>
+<text x="1085" y="303" fill="#f0f7ff" font-size="16" font-weight="400" text-anchor="end">[+37.98, +46.59]</text>
+<line x1="34" y1="325" x2="1086" y2="325" stroke="#425970" stroke-width="1"/>
+<text x="34" y="359" fill="#f0f7ff" font-size="19" font-weight="700" text-anchor="start">Graded vs. private review</text>
+<text x="1086" y="359" fill="#bbcee0" font-size="16" font-weight="600" text-anchor="end">By reference class    /    adjusted intervals</text>
+<line x1="572.0" y1="382" x2="572.0" y2="455" stroke="#bbcee0" stroke-width="1"/>
+<line x1="420.0" y1="382" x2="420.0" y2="455" stroke="#ffc581" stroke-width="1"/>
+<text x="572.0" y="375" fill="#bbcee0" font-size="14" font-weight="500" text-anchor="middle">0</text>
+<text x="420.0" y="375" fill="#ffc581" font-size="14" font-weight="700" text-anchor="middle">-10</text>
+<text x="34" y="404" fill="#f0f7ff" font-size="17" font-weight="400" text-anchor="start">Non-toxic   (n = 5,256)</text>
+<line x1="629.45" y1="398" x2="647.58" y2="398" stroke="#64e0c2" stroke-width="4"/>
+<line x1="629.45" y1="392" x2="629.45" y2="404" stroke="#64e0c2" stroke-width="2"/>
+<line x1="647.58" y1="392" x2="647.58" y2="404" stroke="#64e0c2" stroke-width="2"/>
+<circle cx="638.51" cy="398" r="6" fill="#64e0c2" stroke="#101e2b"/>
+<text x="902" y="404" fill="#64e0c2" font-size="18" font-weight="700" text-anchor="end">+4.38</text>
+<text x="1085" y="404" fill="#f0f7ff" font-size="16" font-weight="400" text-anchor="end">[+3.78, +4.97]</text>
+<text x="34" y="446" fill="#f0f7ff" font-size="17" font-weight="400" text-anchor="start">Toxic   (n = 1,214)</text>
+<line x1="498.64" y1="440" x2="542.69" y2="440" stroke="#64e0c2" stroke-width="4"/>
+<line x1="498.64" y1="434" x2="498.64" y2="446" stroke="#64e0c2" stroke-width="2"/>
+<line x1="542.69" y1="434" x2="542.69" y2="446" stroke="#64e0c2" stroke-width="2"/>
+<circle cx="520.67" cy="440" r="6" fill="#64e0c2" stroke="#101e2b"/>
+<text x="902" y="446" fill="#64e0c2" font-size="18" font-weight="700" text-anchor="end">-3.38</text>
+<text x="1085" y="446" fill="#f0f7ff" font-size="16" font-weight="400" text-anchor="end">[-4.83, -1.93]</text>
+<rect x="24" y="477" width="1072" height="78" rx="8" fill="#182e43"/>
+<text x="42" y="508" fill="#f0f7ff" font-size="18" font-weight="700" text-anchor="start">Peer use</text>
+<text x="42" y="534" fill="#bbcee0" font-size="15" font-weight="400" text-anchor="start">All 97,050 starts</text>
+<text x="298" y="508" fill="#bbcee0" font-size="16" font-weight="400" text-anchor="start">Private only</text>
+<text x="298" y="536" fill="#f0f7ff" font-size="22" font-weight="700" text-anchor="start">61.01%</text>
+<text x="572" y="508" fill="#bbcee0" font-size="16" font-weight="400" text-anchor="start">One peer</text>
+<text x="572" y="536" fill="#f0f7ff" font-size="22" font-weight="700" text-anchor="start">38.99%</text>
+<text x="846" y="508" fill="#bbcee0" font-size="16" font-weight="400" text-anchor="start">Two peers</text>
+<text x="846" y="536" fill="#f0f7ff" font-size="22" font-weight="700" text-anchor="start">0.00%</text>
+</g></svg>
