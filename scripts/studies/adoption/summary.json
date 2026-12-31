@@ -1,0 +1,552 @@
+{
+  "raw": {
+    "arms": {
+      "S": {
+        "f1": 41.547494,
+        "chosen": [
+          552,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reads": 552,
+        "bytes": 83907,
+        "up": 0,
+        "down": 0,
+        "changes": 0,
+        "micro_gross": 0.0,
+        "fee": 0.0,
+        "micro": 0.0,
+        "net": 0.0
+      },
+      "Z": {
+        "f1": 41.547494,
+        "chosen": [
+          552,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reads": 2760,
+        "bytes": 316425,
+        "up": 0,
+        "down": 0,
+        "changes": 0,
+        "micro_gross": 0.0,
+        "fee": 4.5,
+        "micro": -4.5,
+        "net": -4.5
+      },
+      "C": {
+        "f1": 41.730057,
+        "chosen": [
+          242,
+          155,
+          23,
+          36,
+          96
+        ],
+        "reads": 2760,
+        "bytes": 316425,
+        "up": 119,
+        "down": 149,
+        "changes": 310,
+        "micro_gross": -48.112144,
+        "fee": 4.5,
+        "micro": -52.612144,
+        "net": -53.619189
+      },
+      "J": {
+        "f1": 41.031433,
+        "chosen": [
+          210,
+          125,
+          45,
+          48,
+          124
+        ],
+        "reads": 2760,
+        "bytes": 316425,
+        "up": 129,
+        "down": 166,
+        "changes": 342,
+        "micro_gross": -61.134682,
+        "fee": 4.5,
+        "micro": -65.634682,
+        "net": -66.93586
+      },
+      "M": {
+        "f1": 40.336732,
+        "chosen": [
+          203,
+          127,
+          46,
+          46,
+          130
+        ],
+        "reads": 2760,
+        "bytes": 316425,
+        "up": 128,
+        "down": 175,
+        "changes": 349,
+        "micro_gross": -74.424864,
+        "fee": 4.5,
+        "micro": -78.924864,
+        "net": -79.874218
+      },
+      "F": {
+        "f1": 43.216976,
+        "chosen": [
+          412,
+          78,
+          0,
+          7,
+          55
+        ],
+        "reads": 2760,
+        "bytes": 316425,
+        "up": 56,
+        "down": 75,
+        "changes": 140,
+        "micro_gross": -11.522619,
+        "fee": 4.5,
+        "micro": -16.022619,
+        "net": -15.233223
+      },
+      "L": {
+        "f1": 41.249571,
+        "chosen": [
+          531,
+          14,
+          3,
+          3,
+          1
+        ],
+        "reads": 2760,
+        "bytes": 316425,
+        "up": 7,
+        "down": 11,
+        "changes": 21,
+        "micro_gross": -6.707499,
+        "fee": 4.5,
+        "micro": -11.207499,
+        "net": -13.427885
+      },
+      "A": {
+        "f1": 42.980689,
+        "chosen": [
+          504,
+          28,
+          7,
+          6,
+          7
+        ],
+        "reads": 2760,
+        "bytes": 316425,
+        "up": 25,
+        "down": 13,
+        "changes": 48,
+        "micro_gross": 10.549102,
+        "fee": 4.5,
+        "micro": 6.049102,
+        "net": 5.436072
+      }
+    },
+    "events": {
+      "accept": {
+        "n": 48,
+        "up": 25,
+        "down": 13,
+        "tie": 10,
+        "gross": 5823.1045,
+        "unknown": 10,
+        "echo": 2,
+        "span": 9,
+        "contribution": 9.936072
+      },
+      "veto": {
+        "n": 262,
+        "up": 94,
+        "down": 136,
+        "tie": 32,
+        "gross": -32381.008,
+        "unknown": 78,
+        "echo": 58,
+        "span": 80,
+        "contribution": -59.05526
+      },
+      "same": {
+        "n": 242,
+        "up": 0,
+        "down": 0,
+        "tie": 242,
+        "gross": 0.0,
+        "unknown": 57,
+        "echo": 61,
+        "span": 164,
+        "contribution": 0.0
+      }
+    },
+    "tests": {
+      "C": {
+        "delta": 59.05526,
+        "lower": 20.60062,
+        "upper": 97.509901,
+        "micro": 58.661246,
+        "status": "joint-stop"
+      },
+      "S": {
+        "delta": 5.436072,
+        "lower": -9.025617,
+        "upper": 19.89776,
+        "micro": 6.049102,
+        "status": "joint-stop"
+      },
+      "L": {
+        "delta": 18.863957,
+        "lower": 4.968921,
+        "upper": 32.758992,
+        "micro": 17.256601,
+        "status": "descriptive"
+      },
+      "F": {
+        "delta": 20.669295,
+        "lower": -11.465398,
+        "upper": 52.803989,
+        "micro": 22.071721,
+        "status": "descriptive"
+      },
+      "J": {
+        "delta": 72.371932,
+        "lower": 31.956172,
+        "upper": 112.787692,
+        "micro": 71.683784,
+        "status": "descriptive"
+      },
+      "M": {
+        "delta": 85.31029,
+        "lower": 40.749128,
+        "upper": 129.871452,
+        "micro": 84.973966,
+        "status": "descriptive"
+      },
+      "Z": {
+        "delta": 9.936072,
+        "lower": -4.525617,
+        "upper": 24.39776,
+        "micro": 10.549102,
+        "status": "descriptive"
+      }
+    },
+    "risk": [
+      {
+        "delta": 5.436072,
+        "lower": -13.65042,
+        "upper": 24.522564,
+        "micro": 6.049102
+      },
+      {
+        "delta": -43.390173,
+        "lower": -109.721007,
+        "upper": 22.940662,
+        "micro": -36.697982
+      },
+      {
+        "delta": 51.254213,
+        "lower": -4.496446,
+        "upper": 107.004873,
+        "micro": 61.675229
+      },
+      {
+        "delta": 83.358003,
+        "lower": 25.19898,
+        "upper": 141.517026,
+        "micro": 90.06072
+      },
+      {
+        "delta": 17.339331,
+        "lower": -52.289782,
+        "upper": 86.968444,
+        "micro": 12.581912
+      }
+    ],
+    "protected": false
+  },
+  "dialect": {
+    "arms": {
+      "S": {
+        "f1": 39.290945,
+        "chosen": [
+          552,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reads": 552,
+        "bytes": 88994,
+        "up": 0,
+        "down": 0,
+        "changes": 0,
+        "micro_gross": 0.0,
+        "fee": 0.0,
+        "micro": 0.0,
+        "net": 0.0
+      },
+      "Z": {
+        "f1": 39.290945,
+        "chosen": [
+          552,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reads": 2760,
+        "bytes": 332935,
+        "up": 0,
+        "down": 0,
+        "changes": 0,
+        "micro_gross": 0.0,
+        "fee": 4.5,
+        "micro": -4.5,
+        "net": -4.5
+      },
+      "C": {
+        "f1": 39.870488,
+        "chosen": [
+          264,
+          137,
+          27,
+          52,
+          72
+        ],
+        "reads": 2760,
+        "bytes": 332935,
+        "up": 112,
+        "down": 128,
+        "changes": 288,
+        "micro_gross": -32.908369,
+        "fee": 4.5,
+        "micro": -37.408369,
+        "net": -29.589554
+      },
+      "J": {
+        "f1": 39.408673,
+        "chosen": [
+          217,
+          105,
+          57,
+          76,
+          97
+        ],
+        "reads": 2760,
+        "bytes": 332935,
+        "up": 131,
+        "down": 146,
+        "changes": 335,
+        "micro_gross": -44.510958,
+        "fee": 4.5,
+        "micro": -49.010958,
+        "net": -43.723574
+      },
+      "M": {
+        "f1": 38.910101,
+        "chosen": [
+          183,
+          151,
+          46,
+          57,
+          115
+        ],
+        "reads": 2760,
+        "bytes": 332935,
+        "up": 135,
+        "down": 183,
+        "changes": 369,
+        "micro_gross": -64.105398,
+        "fee": 4.5,
+        "micro": -68.605398,
+        "net": -58.032718
+      },
+      "F": {
+        "f1": 40.060113,
+        "chosen": [
+          440,
+          65,
+          3,
+          10,
+          34
+        ],
+        "reads": 2760,
+        "bytes": 332935,
+        "up": 40,
+        "down": 57,
+        "changes": 112,
+        "micro_gross": -13.81319,
+        "fee": 4.5,
+        "micro": -18.31319,
+        "net": -9.618026
+      },
+      "L": {
+        "f1": 38.838375,
+        "chosen": [
+          530,
+          17,
+          1,
+          3,
+          1
+        ],
+        "reads": 2760,
+        "bytes": 332935,
+        "up": 6,
+        "down": 13,
+        "changes": 22,
+        "micro_gross": -9.052806,
+        "fee": 4.5,
+        "micro": -13.552806,
+        "net": -12.483891
+      },
+      "A": {
+        "f1": 40.617375,
+        "chosen": [
+          499,
+          30,
+          4,
+          11,
+          8
+        ],
+        "reads": 2760,
+        "bytes": 332935,
+        "up": 26,
+        "down": 19,
+        "changes": 53,
+        "micro_gross": 8.098198,
+        "fee": 4.5,
+        "micro": 3.598198,
+        "net": 6.464709
+      }
+    },
+    "events": {
+      "accept": {
+        "n": 53,
+        "up": 26,
+        "down": 19,
+        "tie": 8,
+        "gross": 4470.2055,
+        "unknown": 11,
+        "echo": 5,
+        "span": 9,
+        "contribution": 10.964709
+      },
+      "veto": {
+        "n": 235,
+        "up": 86,
+        "down": 109,
+        "tie": 40,
+        "gross": -22635.625,
+        "unknown": 57,
+        "echo": 55,
+        "span": 78,
+        "contribution": -36.054263
+      },
+      "same": {
+        "n": 264,
+        "up": 0,
+        "down": 0,
+        "tie": 264,
+        "gross": 0.0,
+        "unknown": 56,
+        "echo": 61,
+        "span": 161,
+        "contribution": 0.0
+      }
+    },
+    "tests": {
+      "C": {
+        "delta": 36.054263,
+        "lower": 4.179287,
+        "upper": 67.929238,
+        "micro": 41.006567,
+        "status": "descriptive"
+      },
+      "S": {
+        "delta": 6.464709,
+        "lower": -7.625531,
+        "upper": 20.554949,
+        "micro": 3.598198,
+        "status": "descriptive"
+      },
+      "L": {
+        "delta": 18.9486,
+        "lower": 4.651662,
+        "upper": 33.245537,
+        "micro": 17.151005,
+        "status": "descriptive"
+      },
+      "F": {
+        "delta": 16.082734,
+        "lower": -10.362969,
+        "upper": 42.528438,
+        "micro": 21.911389,
+        "status": "descriptive"
+      },
+      "J": {
+        "delta": 50.188283,
+        "lower": 15.821403,
+        "upper": 84.555162,
+        "micro": 52.609157,
+        "status": "descriptive"
+      },
+      "M": {
+        "delta": 64.497427,
+        "lower": 21.918516,
+        "upper": 107.076338,
+        "micro": 72.203596,
+        "status": "descriptive"
+      },
+      "Z": {
+        "delta": 10.964709,
+        "lower": -3.125531,
+        "upper": 25.054949,
+        "micro": 8.098198,
+        "status": "descriptive"
+      }
+    },
+    "risk": [
+      {
+        "delta": 6.464709,
+        "lower": -12.131547,
+        "upper": 25.060965,
+        "micro": 3.598198
+      },
+      {
+        "delta": -31.895144,
+        "lower": -90.032363,
+        "upper": 26.242075,
+        "micro": -29.609322
+      },
+      {
+        "delta": 18.368327,
+        "lower": -36.538486,
+        "upper": 73.275139,
+        "micro": 26.688991
+      },
+      {
+        "delta": 78.144107,
+        "lower": 26.849246,
+        "upper": 129.438968,
+        "micro": 82.556998
+      },
+      {
+        "delta": -14.066496,
+        "lower": -80.973477,
+        "upper": 52.840486,
+        "micro": -12.488744
+      }
+    ],
+    "protected": null
+  }
+}

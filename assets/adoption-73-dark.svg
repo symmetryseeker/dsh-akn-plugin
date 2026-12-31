@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="542" viewBox="0 0 1120 542">
+<title>Study 73. Selective adoption of QuAC answers</title>
+<desc>The gate avoided 136 regressions and missed 94 improvements. The net gain over the calibrated single model did not meet the joint target.</desc>
+<rect width="1120" height="542" rx="16" fill="#101e2b"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="36" font-size="15" fill="#64e0c2" font-weight="700" text-anchor="start">AEN   /   STUDY 73     •     QuAC</text>
+<text x="1084" y="36" font-size="15" fill="#bbcee0" font-weight="400" text-anchor="end">5 models    /    552 original questions    /    397 article groups</text>
+<text x="34" y="80" font-size="29" fill="#f0f7ff" font-weight="700" text-anchor="start">Selective adoption avoided losses but missed useful answers</text>
+<line x1="34.00" y1="101" x2="1086.00" y2="101" stroke="#344961" stroke-width="1"/>
+<text x="34" y="137" font-size="20" fill="#f0f7ff" font-weight="700" text-anchor="start">Net utility of selective adoption against two baselines</text>
+<text x="1084" y="137" font-size="16" fill="#bbcee0" font-weight="600" text-anchor="end">Group mean and 95% interval</text>
+<line x1="372.50" y1="163" x2="372.50" y2="252" stroke="#bbcee0" stroke-width="1.5"/>
+<text x="372.5" y="274" font-size="14" fill="#bbcee0" font-weight="600" text-anchor="middle">0</text>
+<line x1="413.50" y1="163" x2="413.50" y2="252" stroke="#ffc581" stroke-width="1.5"/>
+<text x="413.5" y="274" font-size="14" fill="#ffc581" font-weight="600" text-anchor="middle">+10</text>
+<line x1="577.50" y1="163" x2="577.50" y2="252" stroke="#344961" stroke-width="1.5"/>
+<text x="577.5" y="274" font-size="14" fill="#bbcee0" font-weight="600" text-anchor="middle">50</text>
+<line x1="782.50" y1="163" x2="782.50" y2="252" stroke="#344961" stroke-width="1.5"/>
+<text x="782.5" y="274" font-size="14" fill="#bbcee0" font-weight="600" text-anchor="middle">100</text>
+<text x="34" y="188" font-size="17" fill="#f0f7ff" font-weight="600" text-anchor="start">Always adopt the review</text>
+<line x1="456.96" y1="183" x2="772.29" y2="183" stroke="#9cc3ff" stroke-width="4"/>
+<line x1="456.96" y1="174" x2="456.96" y2="192" stroke="#9cc3ff" stroke-width="3"/>
+<line x1="772.29" y1="174" x2="772.29" y2="192" stroke="#9cc3ff" stroke-width="3"/>
+<circle cx="614.63" cy="183" r="7" fill="#9cc3ff"/>
+<text x="1085" y="189" font-size="17" fill="#9cc3ff" font-weight="600" text-anchor="end">+59.06    [+20.60, +97.51]</text>
+<text x="34" y="237" font-size="17" fill="#f0f7ff" font-weight="600" text-anchor="start">Use the best on calibration</text>
+<line x1="335.49" y1="232" x2="454.08" y2="232" stroke="#ffc581" stroke-width="4"/>
+<line x1="335.49" y1="223" x2="335.49" y2="241" stroke="#ffc581" stroke-width="3"/>
+<line x1="454.08" y1="223" x2="454.08" y2="241" stroke="#ffc581" stroke-width="3"/>
+<circle cx="394.79" cy="232" r="7" fill="#ffc581"/>
+<text x="1085" y="238" font-size="17" fill="#ffc581" font-weight="600" text-anchor="end">+5.44    [-9.03, +19.90]</text>
+<text x="34" y="306" font-size="17" fill="#ffc581" font-weight="600" text-anchor="start">Both lower bounds had to exceed +10. The single-model comparison fell short.</text>
+<line x1="34.00" y1="328" x2="1086.00" y2="328" stroke="#344961" stroke-width="1"/>
+<text x="34" y="365" font-size="20" fill="#f0f7ff" font-weight="700" text-anchor="start">What happened when the review differed from the first choice?</text>
+<text x="1084" y="365" font-size="15" fill="#bbcee0" font-weight="500" text-anchor="end">242 other cases agreed</text>
+<text x="34" y="405" font-size="17" fill="#f0f7ff" font-weight="600" text-anchor="start">Accepted   48</text>
+<text x="300" y="405" font-size="18" fill="#64e0c2" font-weight="600" text-anchor="start">25 gains</text>
+<text x="600" y="405" font-size="18" fill="#ffc581" font-weight="600" text-anchor="start">13 regressions</text>
+<text x="945" y="405" font-size="18" fill="#bbcee0" font-weight="600" text-anchor="start">10 ties</text>
+<text x="34" y="447" font-size="17" fill="#f0f7ff" font-weight="600" text-anchor="start">Rejected   262</text>
+<text x="300" y="447" font-size="18" fill="#ffc581" font-weight="600" text-anchor="start">94 missed gains</text>
+<text x="600" y="447" font-size="18" fill="#64e0c2" font-weight="600" text-anchor="start">136 avoided losses</text>
+<text x="945" y="447" font-size="18" fill="#bbcee0" font-weight="600" text-anchor="start">32 ties</text>
+<line x1="34.00" y1="471" x2="1086.00" y2="471" stroke="#344961" stroke-width="1"/>
+<text x="34" y="509" font-size="16" fill="#bbcee0" font-weight="500" text-anchor="start">Token F1 rose from 41.55 to 42.98. Reading five answers incurred 4.5 extra simulated cost units per question.</text>
+</g></svg>
