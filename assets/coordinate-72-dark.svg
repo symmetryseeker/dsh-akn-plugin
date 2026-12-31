@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="532" viewBox="0 0 1120 532">
+<title>Study 72. Fewer reads on NarrativeQA with identical selections</title>
+<desc>Coordinate stopping saves 405 of 1775 reads. Net utility against the best calibrated single model is uncertain.</desc>
+<rect width="1120" height="532" rx="16" fill="#101e2b"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="36" font-size="15" fill="#64e0c2" font-weight="700" text-anchor="start">AEN   /   STUDY 72     •     NARRATIVEQA</text>
+<text x="1084" y="36" font-size="15" fill="#bbcee0" font-weight="400" text-anchor="end">5 models    /    355 held-out questions    /    354 groups</text>
+<text x="34" y="81" font-size="29" fill="#f0f7ff" font-weight="700" text-anchor="start">405 fewer reads with the same source selected on every question</text>
+<line x1="34.00" y1="102" x2="1086.00" y2="102" stroke="#344961" stroke-width="1"/>
+<text x="34" y="139" font-size="20" fill="#f0f7ff" font-weight="700" text-anchor="start">Reads across the full test set</text>
+<text x="827" y="139" font-size="16" fill="#bbcee0" font-weight="600" text-anchor="end">Reads</text>
+<text x="973" y="139" font-size="16" fill="#bbcee0" font-weight="600" text-anchor="end">Bytes</text>
+<text x="1085" y="139" font-size="16" fill="#bbcee0" font-weight="600" text-anchor="end">F1</text>
+<text x="34" y="175" font-size="17" fill="#bbcee0" font-weight="600" text-anchor="start">Read all five</text>
+<line x1="208.00" y1="170" x2="720.00" y2="170" stroke="#344961" stroke-width="16"/>
+<line x1="208.00" y1="170" x2="720.00" y2="170" stroke="#bbcee0" stroke-width="16"/>
+<text x="827" y="175" font-size="18" fill="#bbcee0" font-weight="700" text-anchor="end">1,775</text>
+<text x="973" y="175" font-size="17" fill="#f0f7ff" font-weight="500" text-anchor="end">46,058</text>
+<text x="1085" y="175" font-size="17" fill="#f0f7ff" font-weight="500" text-anchor="end">78.62</text>
+<text x="34" y="215" font-size="17" fill="#9cc3ff" font-weight="600" text-anchor="start">Identical sets</text>
+<line x1="208.00" y1="210" x2="720.00" y2="210" stroke="#344961" stroke-width="16"/>
+<line x1="208.00" y1="210" x2="610.68" y2="210" stroke="#9cc3ff" stroke-width="16"/>
+<text x="827" y="215" font-size="18" fill="#9cc3ff" font-weight="700" text-anchor="end">1,396</text>
+<text x="973" y="215" font-size="17" fill="#f0f7ff" font-weight="500" text-anchor="end">40,127</text>
+<text x="1085" y="215" font-size="17" fill="#f0f7ff" font-weight="500" text-anchor="end">78.62</text>
+<text x="34" y="255" font-size="17" fill="#64e0c2" font-weight="600" text-anchor="start">Coordinate rule</text>
+<line x1="208.00" y1="250" x2="720.00" y2="250" stroke="#344961" stroke-width="16"/>
+<line x1="208.00" y1="250" x2="603.18" y2="250" stroke="#64e0c2" stroke-width="16"/>
+<text x="827" y="255" font-size="18" fill="#64e0c2" font-weight="700" text-anchor="end">1,370</text>
+<text x="973" y="255" font-size="17" fill="#f0f7ff" font-weight="500" text-anchor="end">39,589</text>
+<text x="1085" y="255" font-size="17" fill="#f0f7ff" font-weight="500" text-anchor="end">78.62</text>
+<line x1="34.00" y1="280" x2="1086.00" y2="280" stroke="#344961" stroke-width="1"/>
+<line x1="551.00" y1="301" x2="551.00" y2="489" stroke="#344961" stroke-width="1"/>
+<text x="34" y="321" font-size="20" fill="#f0f7ff" font-weight="700" text-anchor="start">Read savings vs. full review</text>
+<text x="34" y="367" font-size="32" fill="#64e0c2" font-weight="700" text-anchor="start">22.82%</text>
+<text x="191" y="364" font-size="17" fill="#f0f7ff" font-weight="600" text-anchor="start">97.5% CI   [20.66%, 24.99%]</text>
+<text x="34" y="404" font-size="16" fill="#64e0c2" font-weight="600" text-anchor="start">The lower bound cleared the 5% target.</text>
+<text x="34" y="440" font-size="16" fill="#f0f7ff" font-weight="400" text-anchor="start">Against identical sets, another 26 reads were saved.</text>
+<text x="34" y="469" font-size="16" fill="#ffc581" font-weight="600" text-anchor="start">Lower bound of 0.84 pp fell short of the 1 pp target.</text>
+<text x="584" y="321" font-size="20" fill="#f0f7ff" font-weight="700" text-anchor="start">Net utility vs. calibrated best model</text>
+<text x="584" y="367" font-size="32" fill="#ffc581" font-weight="700" text-anchor="start">-0.62</text>
+<text x="714" y="364" font-size="17" fill="#f0f7ff" font-weight="600" text-anchor="start">97.5% CI   [-30.70, +29.46]</text>
+<text x="584" y="404" font-size="16" fill="#f0f7ff" font-weight="600" text-anchor="start">Token F1 rose from 76.77 to 78.62.</text>
+<text x="584" y="440" font-size="16" fill="#f0f7ff" font-weight="400" text-anchor="start">51 gains and 46 regressions against Gemma.</text>
+<text x="584" y="469" font-size="16" fill="#ffc581" font-weight="600" text-anchor="start">The quality test did not clear the +10 target.</text>
+<text x="34" y="512" font-size="15" fill="#bbcee0" font-weight="400" text-anchor="start">Intervals weight groups equally. Counts and F1 weight individual questions equally. Bytes cover response text only.</text>
+</g></svg>

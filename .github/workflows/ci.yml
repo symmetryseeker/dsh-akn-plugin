@@ -322,8 +322,13 @@ jobs:
           python3 -B scripts/studies/horizon/audit.py
           python3 -B scripts/studies/horizon/figure.py
           git diff --exit-code -- assets/horizon-71*.svg
-      - name: Verify registered NarrativeQA source and stopping rules
-        run: node scripts/studies/coordinate/run.mjs --verify
+      - name: Verify NarrativeQA source choices, stopping certificates and scores
+        run: |
+          node scripts/studies/coordinate/run.mjs --check
+          python3 -B scripts/studies/coordinate/audit.py
+          python3 -B scripts/studies/coordinate/attribution.py
+          python3 -B scripts/studies/coordinate/figure.py
+          git diff --exit-code -- assets/coordinate-72*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

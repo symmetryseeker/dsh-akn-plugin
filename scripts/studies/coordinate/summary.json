@@ -1,0 +1,326 @@
+{
+  "arms": {
+    "S": {
+      "f1": 76.7665,
+      "macro_f1": 76.700868,
+      "reads": 355,
+      "rounds": 1,
+      "bytes": 9614,
+      "chosen": [
+        0,
+        0,
+        0,
+        355,
+        0
+      ],
+      "hist": [
+        355,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "J": {
+      "f1": 78.592888,
+      "macro_f1": 78.532416,
+      "reads": 1775,
+      "rounds": 5,
+      "bytes": 46058,
+      "chosen": [
+        58,
+        9,
+        16,
+        253,
+        19
+      ],
+      "hist": [
+        0,
+        0,
+        0,
+        0,
+        355
+      ]
+    },
+    "U": {
+      "f1": 78.503529,
+      "macro_f1": 78.442805,
+      "reads": 1775,
+      "rounds": 5,
+      "bytes": 46058,
+      "chosen": [
+        60,
+        14,
+        20,
+        245,
+        16
+      ],
+      "hist": [
+        0,
+        0,
+        0,
+        0,
+        355
+      ]
+    },
+    "F": {
+      "f1": 78.616205,
+      "macro_f1": 78.555799,
+      "reads": 1775,
+      "rounds": 5,
+      "bytes": 46058,
+      "chosen": [
+        59,
+        14,
+        21,
+        245,
+        16
+      ],
+      "hist": [
+        0,
+        0,
+        0,
+        0,
+        355
+      ]
+    },
+    "Q": {
+      "f1": 78.616205,
+      "macro_f1": 78.555799,
+      "reads": 1396,
+      "rounds": 3.932394,
+      "bytes": 40127,
+      "chosen": [
+        59,
+        14,
+        21,
+        245,
+        16
+      ],
+      "hist": [
+        0,
+        0,
+        173,
+        33,
+        149
+      ]
+    },
+    "A": {
+      "f1": 78.616205,
+      "macro_f1": 78.555799,
+      "reads": 1370,
+      "rounds": 3.859155,
+      "bytes": 39589,
+      "chosen": [
+        59,
+        14,
+        21,
+        245,
+        16
+      ],
+      "hist": [
+        0,
+        0,
+        173,
+        59,
+        123
+      ]
+    }
+  },
+  "quality": {
+    "S": {
+      "delta": -0.618727,
+      "lower": -30.699975,
+      "upper": 29.46252,
+      "micro": -0.626492,
+      "improved": 51,
+      "worse": 46,
+      "micro_gross": 2.590058,
+      "micro_cost": 3.216549,
+      "status": "stop"
+    },
+    "J": {
+      "delta": -3.56702,
+      "lower": -17.912443,
+      "upper": 10.778403,
+      "micro": -3.553803,
+      "improved": 21,
+      "worse": 14,
+      "micro_gross": -4.837254,
+      "micro_cost": -1.283451,
+      "status": "descriptive"
+    },
+    "U": {
+      "delta": 2.413842,
+      "lower": -0.134511,
+      "upper": 4.962195,
+      "micro": 2.410211,
+      "improved": 1,
+      "worse": 0,
+      "micro_gross": 1.126761,
+      "micro_cost": -1.283451,
+      "status": "descriptive"
+    }
+  },
+  "efficiency": {
+    "F": {
+      "delta": 22.824859,
+      "lower": 20.658934,
+      "upper": 24.990784,
+      "micro": 22.816901,
+      "fewer": 232,
+      "status": "pass"
+    },
+    "Q": {
+      "delta": 1.468927,
+      "lower": 0.841343,
+      "upper": 2.09651,
+      "micro": 1.464789,
+      "fewer": 26,
+      "status": "stop"
+    }
+  },
+  "risk": [
+    {
+      "delta": 19.14827,
+      "lower": -9.644093,
+      "upper": 47.940633,
+      "micro": 19.084824,
+      "improved": 53,
+      "worse": 19,
+      "micro_gross": 22.301373,
+      "micro_cost": 3.216549
+    },
+    {
+      "delta": 27.909237,
+      "lower": -8.148158,
+      "upper": 63.966633,
+      "micro": 27.821113,
+      "improved": 75,
+      "worse": 33,
+      "micro_gross": 31.037662,
+      "micro_cost": 3.216549
+    },
+    {
+      "delta": 56.214343,
+      "lower": 19.919889,
+      "upper": 92.508798,
+      "micro": 56.046486,
+      "improved": 91,
+      "worse": 32,
+      "micro_gross": 59.263035,
+      "micro_cost": 3.216549
+    },
+    {
+      "delta": -0.618727,
+      "lower": -35.491678,
+      "upper": 34.254223,
+      "micro": -0.626492,
+      "improved": 51,
+      "worse": 46,
+      "micro_gross": 2.590058,
+      "micro_cost": 3.216549
+    },
+    {
+      "delta": 18.597812,
+      "lower": -10.328512,
+      "upper": 47.524137,
+      "micro": 18.535917,
+      "improved": 73,
+      "worse": 37,
+      "micro_gross": 21.752466,
+      "micro_cost": 3.216549
+    }
+  ],
+  "protected": false,
+  "potential": {
+    "valid": [
+      {
+        "f1": 78.033932,
+        "higher": 12,
+        "lower": 22,
+        "gain_points": 2.729972,
+        "loss_points": 6.392685
+      },
+      {
+        "f1": 73.490251,
+        "higher": 10,
+        "lower": 30,
+        "gain_points": 2.25017,
+        "loss_points": 10.456564
+      },
+      {
+        "f1": 74.31287,
+        "higher": 16,
+        "lower": 30,
+        "gain_points": 3.288872,
+        "loss_points": 10.672647
+      },
+      {
+        "f1": 81.696645,
+        "higher": 0,
+        "lower": 0,
+        "gain_points": 0.0,
+        "loss_points": 0.0
+      },
+      {
+        "f1": 77.401697,
+        "higher": 6,
+        "lower": 29,
+        "gain_points": 2.388919,
+        "loss_points": 6.683867
+      },
+      {
+        "f1": 88.521063,
+        "higher": 22,
+        "lower": 0,
+        "gain_points": 6.824417,
+        "loss_points": 0.0
+      }
+    ],
+    "test": [
+      {
+        "f1": 75.586347,
+        "higher": 50,
+        "lower": 72,
+        "gain_points": 4.621992,
+        "loss_points": 5.802145
+      },
+      {
+        "f1": 74.237032,
+        "higher": 66,
+        "lower": 94,
+        "gain_points": 6.078571,
+        "loss_points": 8.608038
+      },
+      {
+        "f1": 71.632758,
+        "higher": 54,
+        "lower": 109,
+        "gain_points": 4.896235,
+        "loss_points": 10.029977
+      },
+      {
+        "f1": 76.7665,
+        "higher": 0,
+        "lower": 0,
+        "gain_points": 0.0,
+        "loss_points": 0.0
+      },
+      {
+        "f1": 75.398967,
+        "higher": 45,
+        "lower": 88,
+        "gain_points": 4.679345,
+        "loss_points": 6.046878
+      },
+      {
+        "f1": 86.318299,
+        "higher": 103,
+        "lower": 0,
+        "gain_points": 9.551799,
+        "loss_points": 0.0
+      }
+    ]
+  }
+}
