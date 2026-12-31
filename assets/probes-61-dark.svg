@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 460" role="img" aria-labelledby="t d">
+<title id="t">反馈改变了 436 次定向选择，只有 6 个池超过收益门槛</title>
+<desc id="d">同等采用量下反馈组相对固定组平均每千位置增加 0.171。两组都低于本地首答。</desc>
+<rect width="1120" height="460" rx="16" fill="#101924"/>
+<g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="32" y="36" fill="#83bcff" font-size="16" font-weight="700" text-anchor="start">AEN   /   61      TFF SHAKESPEARE</text>
+<text x="1086" y="36" fill="#b8c9db" font-size="16" font-weight="400" text-anchor="end">离线重放    /    5,071 批    /    20,284 个位置</text>
+<text x="32" y="80" fill="#f1f5fa" font-size="29" font-weight="700" text-anchor="start">反馈改变了 436 次定向选择，只有 6 个池超过收益门槛</text>
+<rect x="32.00" y="103.00" width="1056.00" height="1.00" fill="#384a61" rx="1"/>
+<rect x="620.00" y="130.00" width="1.00" height="277.00" fill="#384a61" rx="1"/>
+<text x="32" y="145" fill="#f1f5fa" font-size="20" font-weight="650" text-anchor="start">反馈组相对固定组的净收益增量</text>
+<text x="32" y="172" fill="#b8c9db" font-size="16" font-weight="400" text-anchor="start">每千位置，按 65 个池从低到高排列</text>
+<rect x="84.00" y="189.00" width="518.00" height="1.00" fill="#384a61" rx="1"/>
+<text x="71" y="194.0" fill="#b8c9db" font-size="15" font-weight="500" text-anchor="end">+20</text>
+<rect x="84.00" y="230.50" width="518.00" height="1.00" fill="#5ddcc2" rx="1"/>
+<text x="71" y="235.5" fill="#5ddcc2" font-size="15" font-weight="500" text-anchor="end">+10</text>
+<rect x="84.00" y="272.00" width="518.00" height="1.50" fill="#384a61" rx="1"/>
+<text x="71" y="277.0" fill="#b8c9db" font-size="15" font-weight="500" text-anchor="end">0</text>
+<rect x="84.00" y="313.50" width="518.00" height="1.00" fill="#384a61" rx="1"/>
+<text x="71" y="318.5" fill="#b8c9db" font-size="15" font-weight="500" text-anchor="end">-10</text>
+<rect x="84.00" y="355.00" width="518.00" height="1.00" fill="#384a61" rx="1"/>
+<text x="71" y="360.0" fill="#b8c9db" font-size="15" font-weight="500" text-anchor="end">-20</text>
+<rect x="86.00" y="272.00" width="6.00" height="110.20" fill="#ffb084" rx="1"/>
+<rect x="93.95" y="272.00" width="6.00" height="86.14" fill="#ffb084" rx="1"/>
+<rect x="101.90" y="272.00" width="6.00" height="52.70" fill="#ffb084" rx="1"/>
+<rect x="109.85" y="272.00" width="6.00" height="51.81" fill="#ffb084" rx="1"/>
+<rect x="117.80" y="272.00" width="6.00" height="46.06" fill="#ffb084" rx="1"/>
+<rect x="125.75" y="272.00" width="6.00" height="44.82" fill="#ffb084" rx="1"/>
+<rect x="133.70" y="272.00" width="6.00" height="44.68" fill="#ffb084" rx="1"/>
+<rect x="141.65" y="272.00" width="6.00" height="34.78" fill="#ffb084" rx="1"/>
+<rect x="149.60" y="272.00" width="6.00" height="31.43" fill="#ffb084" rx="1"/>
+<rect x="157.55" y="272.00" width="6.00" height="28.30" fill="#ffb084" rx="1"/>
+<rect x="165.50" y="272.00" width="6.00" height="22.30" fill="#ffb084" rx="1"/>
+<rect x="173.45" y="272.00" width="6.00" height="20.20" fill="#ffb084" rx="1"/>
+<rect x="181.40" y="272.00" width="6.00" height="15.15" fill="#ffb084" rx="1"/>
+<rect x="189.35" y="272.00" width="6.00" height="14.95" fill="#ffb084" rx="1"/>
+<rect x="197.30" y="272.00" width="6.00" height="14.82" fill="#ffb084" rx="1"/>
+<rect x="205.25" y="272.00" width="6.00" height="12.27" fill="#ffb084" rx="1"/>
+<rect x="213.20" y="272.00" width="6.00" height="12.15" fill="#ffb084" rx="1"/>
+<rect x="221.15" y="272.00" width="6.00" height="9.79" fill="#ffb084" rx="1"/>
+<rect x="229.10" y="272.00" width="6.00" height="9.34" fill="#ffb084" rx="1"/>
+<rect x="237.05" y="272.00" width="6.00" height="7.99" fill="#ffb084" rx="1"/>
+<rect x="245.00" y="272.00" width="6.00" height="7.39" fill="#ffb084" rx="1"/>
+<rect x="252.95" y="272.00" width="6.00" height="6.69" fill="#ffb084" rx="1"/>
+<rect x="260.90" y="272.00" width="6.00" height="5.67" fill="#ffb084" rx="1"/>
+<rect x="268.85" y="272.00" width="6.00" height="4.45" fill="#ffb084" rx="1"/>
+<rect x="276.80" y="272.00" width="6.00" height="1.00" fill="#ffb084" rx="1"/>
+<rect x="284.75" y="272.00" width="6.00" height="0.99" fill="#ffb084" rx="1"/>
+<rect x="292.70" y="272.00" width="6.00" height="0.98" fill="#ffb084" rx="1"/>
+<rect x="300.65" y="272.00" width="6.00" height="0.98" fill="#ffb084" rx="1"/>
+<rect x="308.60" y="272.00" width="6.00" height="0.98" fill="#ffb084" rx="1"/>
+<rect x="316.55" y="272.00" width="6.00" height="0.96" fill="#ffb084" rx="1"/>
+<rect x="324.50" y="272.00" width="6.00" height="0.96" fill="#ffb084" rx="1"/>
+<rect x="332.45" y="272.00" width="6.00" height="0.95" fill="#ffb084" rx="1"/>
+<rect x="340.40" y="272.00" width="6.00" height="0.95" fill="#ffb084" rx="1"/>
+<rect x="348.35" y="272.00" width="6.00" height="0.95" fill="#ffb084" rx="1"/>
+<rect x="356.30" y="272.00" width="6.00" height="0.93" fill="#ffb084" rx="1"/>
+<rect x="364.25" y="272.00" width="6.00" height="0.93" fill="#ffb084" rx="1"/>
+<rect x="372.20" y="272.00" width="6.00" height="0.92" fill="#ffb084" rx="1"/>
+<rect x="380.15" y="272.00" width="6.00" height="0.90" fill="#ffb084" rx="1"/>
+<rect x="388.10" y="272.00" width="6.00" height="0.86" fill="#ffb084" rx="1"/>
+<rect x="396.05" y="272.00" width="6.00" height="0.83" fill="#ffb084" rx="1"/>
+<rect x="404.00" y="267.96" width="6.00" height="4.04" fill="#83bcff" rx="1"/>
+<rect x="411.95" y="263.12" width="6.00" height="8.88" fill="#83bcff" rx="1"/>
+<rect x="419.90" y="262.58" width="6.00" height="9.42" fill="#83bcff" rx="1"/>
+<rect x="427.85" y="261.81" width="6.00" height="10.19" fill="#83bcff" rx="1"/>
+<rect x="435.80" y="259.63" width="6.00" height="12.37" fill="#83bcff" rx="1"/>
+<rect x="443.75" y="259.35" width="6.00" height="12.65" fill="#83bcff" rx="1"/>
+<rect x="451.70" y="257.64" width="6.00" height="14.36" fill="#83bcff" rx="1"/>
+<rect x="459.65" y="256.29" width="6.00" height="15.71" fill="#83bcff" rx="1"/>
+<rect x="467.60" y="254.92" width="6.00" height="17.08" fill="#83bcff" rx="1"/>
+<rect x="475.55" y="253.77" width="6.00" height="18.23" fill="#83bcff" rx="1"/>
+<rect x="483.50" y="252.90" width="6.00" height="19.10" fill="#83bcff" rx="1"/>
+<rect x="491.45" y="249.03" width="6.00" height="22.97" fill="#83bcff" rx="1"/>
+<rect x="499.40" y="245.98" width="6.00" height="26.02" fill="#83bcff" rx="1"/>
+<rect x="507.35" y="242.46" width="6.00" height="29.54" fill="#83bcff" rx="1"/>
+<rect x="515.30" y="240.04" width="6.00" height="31.96" fill="#83bcff" rx="1"/>
+<rect x="523.25" y="239.50" width="6.00" height="32.50" fill="#83bcff" rx="1"/>
+<rect x="531.20" y="235.69" width="6.00" height="36.31" fill="#83bcff" rx="1"/>
+<rect x="539.15" y="234.98" width="6.00" height="37.02" fill="#83bcff" rx="1"/>
+<rect x="547.10" y="232.71" width="6.00" height="39.29" fill="#83bcff" rx="1"/>
+<rect x="555.05" y="226.65" width="6.00" height="45.35" fill="#5ddcc2" rx="1"/>
+<rect x="563.00" y="223.33" width="6.00" height="48.67" fill="#5ddcc2" rx="1"/>
+<rect x="570.95" y="222.77" width="6.00" height="49.23" fill="#5ddcc2" rx="1"/>
+<rect x="578.90" y="218.96" width="6.00" height="53.04" fill="#5ddcc2" rx="1"/>
+<rect x="586.85" y="191.58" width="6.00" height="80.42" fill="#5ddcc2" rx="1"/>
+<rect x="594.80" y="191.02" width="6.00" height="80.98" fill="#5ddcc2" rx="1"/>
+<text x="32" y="416" fill="#ffb084" font-size="17" font-weight="650" text-anchor="start">40 池退步</text>
+<text x="196" y="416" fill="#83bcff" font-size="17" font-weight="650" text-anchor="start">均值 +0.171</text>
+<text x="600" y="416" fill="#5ddcc2" font-size="17" font-weight="650" text-anchor="end">超过 +10 的池数    6 / 至少 43</text>
+<text x="648" y="145" fill="#f1f5fa" font-size="20" font-weight="650" text-anchor="start">采用同伴判断后，改对多少、改错多少？</text>
+<text x="648" y="172" fill="#b8c9db" font-size="16" font-weight="400" text-anchor="start">每行 5,071 次采用，均与本地首答比较</text>
+<text x="648" y="207" fill="#f1f5fa" font-size="16" font-weight="550" text-anchor="start">共同随机探测</text>
+<text x="1084" y="207" fill="#5ddcc2" font-size="16" font-weight="650" text-anchor="end">改对 500</text>
+<text x="1084" y="229" fill="#ffb084" font-size="16" font-weight="650" text-anchor="end">改错 691</text>
+<rect x="648.00" y="214.00" width="235.00" height="8.00" fill="#5ddcc2" rx="1"/>
+<rect x="648.00" y="226.00" width="324.77" height="8.00" fill="#ffb084" rx="1"/>
+<text x="648" y="279" fill="#f1f5fa" font-size="16" font-weight="550" text-anchor="start">固定策略定向采用</text>
+<text x="1084" y="279" fill="#5ddcc2" font-size="16" font-weight="650" text-anchor="end">改对 519</text>
+<text x="1084" y="301" fill="#ffb084" font-size="16" font-weight="650" text-anchor="end">改错 604</text>
+<rect x="648.00" y="286.00" width="243.93" height="8.00" fill="#5ddcc2" rx="1"/>
+<rect x="648.00" y="298.00" width="283.88" height="8.00" fill="#ffb084" rx="1"/>
+<text x="648" y="351" fill="#f1f5fa" font-size="16" font-weight="550" text-anchor="start">反馈策略定向采用</text>
+<text x="1084" y="351" fill="#5ddcc2" font-size="16" font-weight="650" text-anchor="end">改对 526</text>
+<text x="1084" y="373" fill="#ffb084" font-size="16" font-weight="650" text-anchor="end">改错 598</text>
+<rect x="648.00" y="358.00" width="247.22" height="8.00" fill="#5ddcc2" rx="1"/>
+<rect x="648.00" y="370.00" width="281.06" height="8.00" fill="#ffb084" rx="1"/>
+<text x="648" y="426" fill="#b8c9db" font-size="15" font-weight="400" text-anchor="start">两组共用的探测只列一次，定向选择按策略分列。</text>
+</g></svg>

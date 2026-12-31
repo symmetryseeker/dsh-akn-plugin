@@ -1,0 +1,43 @@
+{
+  "above_10": 6,
+  "at_least_43_power": {
+    "0.7": 0.79333544,
+    "0.75": 0.95975431
+  },
+  "batches": 5071,
+  "leave_one_out": [
+    -0.130895,
+    0.588924
+  ],
+  "mean_ceiling": 80.016127,
+  "mean_delta": 0.171321,
+  "messages_per_policy": 10142,
+  "negative": 40,
+  "pass": false,
+  "per_pool_mean": {
+    "adaptive_net": -43.6708,
+    "fixed_net": -43.842121,
+    "updates": 0.233394
+  },
+  "pools": 65,
+  "positive": 25,
+  "totals": {
+    "adaptive_correct": 8326,
+    "adaptive_gain": 1026,
+    "adaptive_loss": 1289,
+    "adaptive_net": -922453,
+    "better": 88,
+    "ceiling": 1638000,
+    "fixed_correct": 8313,
+    "fixed_gain": 1019,
+    "fixed_loss": 1295,
+    "fixed_net": -933642,
+    "local_correct": 8589,
+    "local_ok": 8589,
+    "n": 20284,
+    "switches": 436,
+    "updates": 4811,
+    "worse": 75
+  },
+  "win_lower_95": 0
+}
