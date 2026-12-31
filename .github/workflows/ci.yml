@@ -279,6 +279,8 @@ jobs:
           python3 -B scripts/studies/waves/audit.py
           python3 -B scripts/studies/waves/figure.py
           git diff --exit-code -- assets/waves-64*.svg
+      - name: Verify frozen binary planning inputs
+        run: node scripts/studies/planning/bench.mjs --verify
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

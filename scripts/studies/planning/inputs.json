@@ -1,0 +1,14 @@
+{
+  "files": {
+    "bench.mjs": "666e839a0beafe7b2dce2d2ec45fb3681b6227c4987d63da5ef51183ed78bbf7",
+    "../../../packages/client/src/binary-review.ts": "ef4aa951acd24e8f8e4b3d43cdf9b4d954e7d1ac68ace6ecfcf8c4ecb56e150a",
+    "../../../packages/client/src/review-waves.ts": "3ab1676dbce4a50c07261dcaf06e35267be85e1eb3609a7a8f70eb171d7a9bb4",
+    "../../../packages/client/src/weighted-review.ts": "2858f1efd991b42b08171d7846a99b16c4a68d754893220cf38744df02937742",
+    "../waves/panels.json": "a1ee7d65a64e5db2c20ceb687f91bb127b86122a58287c0d6eb207f9d4c08c94",
+    "../waves/summary.json": "dd6cd0422686d6029d7377f86d9a99d9f630ec47b26e5eec6e65008d63cac413",
+    "../waves/traces.csv": "9fbc4b2036eb967e1b675077914c4ff968f79a56a453f36504792816a10f2841",
+    "../waves/inputs.json": "069809c4efb5665511505ba4560b8bc88bf2bbc08873ac4d0a297f63442c08d0",
+    "../../../pnpm-lock.yaml": "5c6205578663cce3fb957fc24c894a16aa6ed7f88cfd2df1a33f6de2a1bce155",
+    "../../../docs/study-65-plan.md": "7f6d75cce2f314c611f4d77e18cdfe3e8e46341aa29f69805d4bad528c2572d1"
+  }
+}
