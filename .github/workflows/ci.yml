@@ -285,6 +285,8 @@ jobs:
           python3 -B scripts/studies/planning/audit.py
           python3 -B scripts/studies/planning/figure.py
           git diff --exit-code -- assets/planning-65*.svg
+      - name: Verify registered HellaSwag peer review inputs
+        run: node scripts/studies/contrast/run.mjs --verify
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
