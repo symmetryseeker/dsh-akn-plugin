@@ -1,0 +1,571 @@
+{
+  "arms": {
+    "L": {
+      "n": 5405,
+      "correct": 2492,
+      "gain": 0,
+      "loss": 0,
+      "changed": 0,
+      "reads": 0,
+      "silent": 5405,
+      "before": 0,
+      "regular": 0.0,
+      "net": 0.0,
+      "accuracy_pct": 46.105458,
+      "macro_accuracy_pct": 51.094306,
+      "micro_net": 0.0,
+      "macro_net": 0.0,
+      "macro_regular": 0.0,
+      "macro_before": 0.0
+    },
+    "S": {
+      "n": 5405,
+      "correct": 3461,
+      "gain": 1392,
+      "loss": 423,
+      "changed": 2269,
+      "reads": 4324,
+      "silent": 1081,
+      "before": 755231,
+      "regular": 750366.5,
+      "net": 750366.5,
+      "accuracy_pct": 64.033302,
+      "macro_accuracy_pct": 66.866619,
+      "micro_net": 138.828215,
+      "macro_net": 124.845634,
+      "macro_regular": 124.845634,
+      "macro_before": 125.745634
+    },
+    "I": {
+      "n": 5405,
+      "correct": 3054,
+      "gain": 562,
+      "loss": 0,
+      "changed": 912,
+      "reads": 912,
+      "silent": 4493,
+      "before": 561088,
+      "regular": 560062.0,
+      "net": 560062.0,
+      "accuracy_pct": 56.503238,
+      "macro_accuracy_pct": 61.558036,
+      "micro_net": 103.619241,
+      "macro_net": 104.302334,
+      "macro_regular": 104.302334,
+      "macro_before": 104.479668
+    },
+    "W": {
+      "n": 5405,
+      "correct": 3155,
+      "gain": 736,
+      "loss": 73,
+      "changed": 1233,
+      "reads": 4916,
+      "silent": 2276,
+      "before": 625267,
+      "regular": 619736.5,
+      "net": 619736.5,
+      "accuracy_pct": 58.371878,
+      "macro_accuracy_pct": 64.216665,
+      "micro_net": 114.659852,
+      "macro_net": 116.417464,
+      "macro_regular": 116.417464,
+      "macro_before": 118.000783
+    },
+    "F": {
+      "n": 5405,
+      "correct": 3088,
+      "gain": 629,
+      "loss": 33,
+      "changed": 1030,
+      "reads": 1521,
+      "silent": 4148,
+      "before": 578470,
+      "regular": 576758.875,
+      "net": 576758.875,
+      "accuracy_pct": 57.132285,
+      "macro_accuracy_pct": 62.093078,
+      "micro_net": 106.708395,
+      "macro_net": 103.649172,
+      "macro_regular": 103.649172,
+      "macro_before": 104.125286
+    },
+    "E": {
+      "n": 5405,
+      "correct": 3088,
+      "gain": 629,
+      "loss": 33,
+      "changed": 1030,
+      "reads": 1521,
+      "silent": 4148,
+      "before": 578470,
+      "regular": 576758.875,
+      "net": 574356.5,
+      "accuracy_pct": 57.132285,
+      "macro_accuracy_pct": 62.093078,
+      "micro_net": 106.263922,
+      "macro_net": 103.037189,
+      "macro_regular": 103.649172,
+      "macro_before": 104.125286
+    },
+    "A": {
+      "n": 5405,
+      "correct": 3087,
+      "gain": 620,
+      "loss": 25,
+      "changed": 999,
+      "reads": 1308,
+      "silent": 4219,
+      "before": 581501,
+      "regular": 580029.5,
+      "net": 577627.125,
+      "accuracy_pct": 57.113784,
+      "macro_accuracy_pct": 62.011445,
+      "micro_net": 106.869033,
+      "macro_net": 105.707087,
+      "macro_regular": 106.31907,
+      "macro_before": 106.599572
+    }
+  },
+  "contrasts": {
+    "F": {
+      "delta": 2.057916,
+      "lower": -7.164532,
+      "upper": 11.280363,
+      "micro": 0.160638,
+      "tasks": {
+        "abercrombie": 12.412755,
+        "corporate_lobbying": -0.512112,
+        "function_of_decision_section": -0.837169,
+        "international_citizenship_questions": -0.218284,
+        "proa": -0.555612
+      },
+      "status": "stop"
+    },
+    "E": {
+      "delta": 2.669898,
+      "lower": -6.55255,
+      "upper": 11.892346,
+      "micro": 0.605111,
+      "tasks": {
+        "abercrombie": 13.34949,
+        "corporate_lobbying": 0.0,
+        "function_of_decision_section": 0.0,
+        "international_citizenship_questions": 0.0,
+        "proa": 0.0
+      },
+      "status": "descriptive"
+    },
+    "S": {
+      "delta": -19.138547,
+      "lower": -47.601659,
+      "upper": 9.324565,
+      "micro": -31.959181,
+      "tasks": {
+        "abercrombie": -59.135204,
+        "corporate_lobbying": -19.683213,
+        "function_of_decision_section": 38.04561,
+        "international_citizenship_questions": -65.363805,
+        "proa": 10.443878
+      },
+      "status": "descriptive"
+    },
+    "I": {
+      "delta": 1.404753,
+      "lower": -3.397394,
+      "upper": 6.206899,
+      "micro": 3.249792,
+      "tasks": {
+        "abercrombie": -3.213265,
+        "corporate_lobbying": 11.848094,
+        "function_of_decision_section": -0.837169,
+        "international_citizenship_questions": -0.218284,
+        "proa": -0.555612
+      },
+      "status": "descriptive"
+    },
+    "L": {
+      "delta": 105.707087,
+      "lower": 96.024581,
+      "upper": 115.389594,
+      "micro": 106.869033,
+      "tasks": {
+        "abercrombie": 21.181122,
+        "corporate_lobbying": 175.438245,
+        "function_of_decision_section": 84.89561,
+        "international_citizenship_questions": 80.619437,
+        "proa": 166.40102
+      },
+      "status": "descriptive"
+    }
+  },
+  "risk": [
+    {
+      "delta": 255.292742,
+      "lower": 230.466876,
+      "upper": 280.118608,
+      "micro": 351.098289,
+      "tasks": {
+        "abercrombie": -1.318878,
+        "corporate_lobbying": 817.950758,
+        "function_of_decision_section": 243.131522,
+        "international_citizenship_questions": 217.355918,
+        "proa": -0.655612
+      }
+    },
+    {
+      "delta": -0.701326,
+      "lower": -0.707407,
+      "upper": -0.695245,
+      "micro": -0.530527,
+      "tasks": {
+        "abercrombie": -0.862245,
+        "corporate_lobbying": -0.612888,
+        "function_of_decision_section": -1.078102,
+        "international_citizenship_questions": -0.251866,
+        "proa": -0.701531
+      }
+    },
+    {
+      "delta": 261.718952,
+      "lower": 214.463808,
+      "upper": 308.974096,
+      "micro": 163.124306,
+      "tasks": {
+        "abercrombie": 109.857143,
+        "corporate_lobbying": -0.625969,
+        "function_of_decision_section": 184.552275,
+        "international_citizenship_questions": 180.160801,
+        "proa": 834.65051
+      }
+    },
+    {
+      "delta": -0.712808,
+      "lower": -0.716474,
+      "upper": -0.709143,
+      "micro": -0.549954,
+      "tasks": {
+        "abercrombie": -0.931122,
+        "corporate_lobbying": -0.673934,
+        "function_of_decision_section": -1.060847,
+        "international_citizenship_questions": -0.265486,
+        "proa": -0.632653
+      }
+    },
+    {
+      "delta": 12.937876,
+      "lower": -12.206647,
+      "upper": 38.082399,
+      "micro": 21.203053,
+      "tasks": {
+        "abercrombie": -0.839286,
+        "corporate_lobbying": 61.153259,
+        "function_of_decision_section": -1.066799,
+        "international_citizenship_questions": 6.097819,
+        "proa": -0.655612
+      }
+    }
+  ],
+  "protected": false,
+  "logs": {
+    "abercrombie": {
+      "fixed": "10100",
+      "final": "00000",
+      "switches": [
+        [
+          4,
+          0,
+          "1",
+          "0"
+        ],
+        [
+          24,
+          2,
+          "1",
+          "0"
+        ]
+      ],
+      "probes": [
+        {
+          "checks": 13,
+          "reads": 38,
+          "pending": 1,
+          "charge": 55.75
+        },
+        {
+          "checks": 13,
+          "reads": 26,
+          "pending": 1,
+          "charge": 42.25
+        },
+        {
+          "checks": 11,
+          "reads": 30,
+          "pending": 0,
+          "charge": 44.75
+        },
+        {
+          "checks": 13,
+          "reads": 29,
+          "pending": 1,
+          "charge": 45.625
+        },
+        {
+          "checks": 13,
+          "reads": 25,
+          "pending": 1,
+          "charge": 41.125
+        }
+      ],
+      "pending_clusters": 1,
+      "different_gate": {
+        "valid": 71,
+        "reopened": 0,
+        "paused": 71,
+        "different": 31,
+        "correct_delta": -1,
+        "gain_delta": -9,
+        "loss_delta": -8,
+        "reads_delta": -213
+      },
+      "invalid": {
+        "n": 11,
+        "correct": 6,
+        "gain": 6,
+        "loss": 0,
+        "changed": 11,
+        "reads": 11,
+        "silent": 0,
+        "before": 5989,
+        "regular": 5976.625
+      }
+    },
+    "corporate_lobbying": {
+      "fixed": "00001",
+      "final": "00001",
+      "switches": [],
+      "probes": [
+        {
+          "checks": 0,
+          "reads": 0,
+          "pending": 0,
+          "charge": 0.0
+        },
+        {
+          "checks": 67,
+          "reads": 81,
+          "pending": 1,
+          "charge": 158.125
+        },
+        {
+          "checks": 67,
+          "reads": 84,
+          "pending": 1,
+          "charge": 161.5
+        },
+        {
+          "checks": 67,
+          "reads": 95,
+          "pending": 1,
+          "charge": 173.875
+        },
+        {
+          "checks": 67,
+          "reads": 89,
+          "pending": 1,
+          "charge": 167.125
+        }
+      ],
+      "pending_clusters": 1,
+      "different_gate": {},
+      "invalid": {
+        "n": 258,
+        "correct": 214,
+        "gain": 214,
+        "loss": 0,
+        "changed": 258,
+        "reads": 258,
+        "silent": 0,
+        "before": 213742,
+        "regular": 213451.75
+      }
+    },
+    "function_of_decision_section": {
+      "fixed": "00000",
+      "final": "00000",
+      "switches": [],
+      "probes": [
+        {
+          "checks": 18,
+          "reads": 43,
+          "pending": 0,
+          "charge": 66.375
+        },
+        {
+          "checks": 52,
+          "reads": 133,
+          "pending": 1,
+          "charge": 201.625
+        },
+        {
+          "checks": 31,
+          "reads": 80,
+          "pending": 0,
+          "charge": 121.0
+        },
+        {
+          "checks": 52,
+          "reads": 132,
+          "pending": 1,
+          "charge": 200.5
+        },
+        {
+          "checks": 52,
+          "reads": 133,
+          "pending": 1,
+          "charge": 201.625
+        }
+      ],
+      "pending_clusters": 1,
+      "different_gate": {},
+      "invalid": {
+        "n": 194,
+        "correct": 81,
+        "gain": 81,
+        "loss": 0,
+        "changed": 194,
+        "reads": 194,
+        "silent": 0,
+        "before": 80806,
+        "regular": 80587.75
+      }
+    },
+    "international_citizenship_questions": {
+      "fixed": "00000",
+      "final": "00000",
+      "switches": [],
+      "probes": [
+        {
+          "checks": 82,
+          "reads": 0,
+          "pending": 2,
+          "charge": 82.0
+        },
+        {
+          "checks": 135,
+          "reads": 0,
+          "pending": 2,
+          "charge": 135.0
+        },
+        {
+          "checks": 100,
+          "reads": 0,
+          "pending": 0,
+          "charge": 100.0
+        },
+        {
+          "checks": 135,
+          "reads": 0,
+          "pending": 2,
+          "charge": 135.0
+        },
+        {
+          "checks": 133,
+          "reads": 0,
+          "pending": 2,
+          "charge": 133.0
+        }
+      ],
+      "pending_clusters": 1,
+      "different_gate": {},
+      "invalid": {
+        "n": 404,
+        "correct": 220,
+        "gain": 220,
+        "loss": 0,
+        "changed": 404,
+        "reads": 404,
+        "silent": 0,
+        "before": 219596,
+        "regular": 219141.5
+      }
+    },
+    "proa": {
+      "fixed": "00000",
+      "final": "00000",
+      "switches": [],
+      "probes": [
+        {
+          "checks": 13,
+          "reads": 17,
+          "pending": 1,
+          "charge": 32.125
+        },
+        {
+          "checks": 13,
+          "reads": 19,
+          "pending": 1,
+          "charge": 34.375
+        },
+        {
+          "checks": 2,
+          "reads": 4,
+          "pending": 0,
+          "charge": 6.5
+        },
+        {
+          "checks": 13,
+          "reads": 16,
+          "pending": 1,
+          "charge": 31.0
+        },
+        {
+          "checks": 13,
+          "reads": 17,
+          "pending": 1,
+          "charge": 32.125
+        }
+      ],
+      "pending_clusters": 1,
+      "different_gate": {},
+      "invalid": {
+        "n": 45,
+        "correct": 41,
+        "gain": 41,
+        "loss": 0,
+        "changed": 45,
+        "reads": 45,
+        "silent": 0,
+        "before": 40955,
+        "regular": 40904.375
+      }
+    }
+  },
+  "probes": {
+    "checks": 1175,
+    "reads": 1091,
+    "pending": 23,
+    "charge": 2402.375
+  },
+  "different_gate": {
+    "valid": 71,
+    "reopened": 0,
+    "paused": 71,
+    "different": 31,
+    "correct_delta": -1,
+    "gain_delta": -9,
+    "loss_delta": -8,
+    "reads_delta": -213
+  },
+  "invalid": {
+    "n": 912,
+    "correct": 562,
+    "gain": 562,
+    "loss": 0,
+    "changed": 912,
+    "reads": 912,
+    "silent": 0,
+    "before": 561088,
+    "regular": 560062.0
+  }
+}

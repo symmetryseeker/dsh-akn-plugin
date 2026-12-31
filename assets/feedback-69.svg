@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="472" viewBox="0 0 1120 472">
+<title>Study 69. Format recovery and the incremental effect of delayed feedback</title>
+<desc>Invalid-answer fallback accounts for 562 of 595 extra correct responses. The feedback contrast did not clear the registered threshold.</desc>
+<rect width="1120" height="472" rx="16" fill="#f7fafc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="44" font-size="27" fill="#102d44" font-weight="700" text-anchor="start">Where did the extra correct answers come from?</text>
+<text x="1088" y="42" font-size="15" fill="#006b57" font-weight="700" text-anchor="end">AEN   /   69     LEGALBENCH</text>
+<text x="32" y="76" font-size="18" fill="#455d72" font-weight="400" text-anchor="start">Five tasks   ·   1,081 evaluation items   ·   5,405 receiver decisions   ·   280 separate probe items</text>
+<line x1="32" y1="98" x2="1088" y2="98" stroke="#d4e1e9" stroke-width="1" stroke-dasharray="none"/>
+<line x1="548" y1="118" x2="548" y2="364" stroke="#d4e1e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="32" y="136" font-size="20" fill="#102d44" font-weight="700" text-anchor="start">Accuracy gain over local answers</text>
+<text x="32" y="166" font-size="16" fill="#455d72" font-weight="400" text-anchor="start">Net additional correct decisions</text>
+<text x="32" y="213" font-size="33" fill="#006b57" font-weight="700" text-anchor="start">94.45%</text>
+<text x="183" y="211" font-size="18" fill="#102d44" font-weight="700" text-anchor="start">from invalid-answer fallback</text>
+<line x1="32" y1="246" x2="485.38" y2="246" stroke="#006b57" stroke-width="26" stroke-dasharray="none"/>
+<line x1="485.38" y1="246" x2="512" y2="246" stroke="#315f9e" stroke-width="26" stroke-dasharray="none"/>
+<line x1="32" y1="291" x2="49" y2="291" stroke="#006b57" stroke-width="9" stroke-dasharray="none"/>
+<text x="60" y="297" font-size="17" fill="#102d44" font-weight="400" text-anchor="start">Invalid local response</text>
+<text x="512" y="297" font-size="17" fill="#006b57" font-weight="700" text-anchor="end">+562 of 595</text>
+<line x1="32" y1="327" x2="49" y2="327" stroke="#315f9e" stroke-width="9" stroke-dasharray="none"/>
+<text x="60" y="333" font-size="17" fill="#102d44" font-weight="400" text-anchor="start">Valid local response</text>
+<text x="512" y="333" font-size="17" fill="#315f9e" font-weight="700" text-anchor="end">+33 of 595</text>
+<text x="582" y="136" font-size="20" fill="#102d44" font-weight="700" text-anchor="start">Feedback vs. fixed admission</text>
+<text x="582" y="166" font-size="16" fill="#455d72" font-weight="400" text-anchor="start">Paid net utility gain per 1,000 decisions</text>
+<text x="582" y="211" font-size="21" fill="#102d44" font-weight="700" text-anchor="start">+2.06  ·  95% interval [-7.16, 11.28]</text>
+<line x1="613" y1="275" x2="1038" y2="275" stroke="#d4e1e9" stroke-width="1" stroke-dasharray="none"/>
+<line x1="613" y1="270" x2="613" y2="287" stroke="#455d72" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="613" y="308" font-size="15" fill="#455d72" font-weight="400" text-anchor="middle">-10</text>
+<line x1="698" y1="270" x2="698" y2="287" stroke="#455d72" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="698" y="308" font-size="15" fill="#455d72" font-weight="400" text-anchor="middle">-5</text>
+<line x1="783" y1="229" x2="783" y2="287" stroke="#455d72" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="783" y="308" font-size="15" fill="#455d72" font-weight="400" text-anchor="middle">0</text>
+<line x1="868" y1="270" x2="868" y2="287" stroke="#455d72" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="868" y="308" font-size="15" fill="#455d72" font-weight="400" text-anchor="middle">5</text>
+<line x1="953" y1="229" x2="953" y2="287" stroke="#9b440b" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="953" y="308" font-size="15" fill="#9b440b" font-weight="400" text-anchor="middle">10</text>
+<line x1="1038" y1="270" x2="1038" y2="287" stroke="#455d72" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="1038" y="308" font-size="15" fill="#455d72" font-weight="400" text-anchor="middle">15</text>
+<line x1="661.2" y1="250" x2="974.77" y2="250" stroke="#315f9e" stroke-width="3" stroke-dasharray="none"/>
+<line x1="661.2" y1="242" x2="661.2" y2="258" stroke="#315f9e" stroke-width="2" stroke-dasharray="none"/>
+<line x1="974.77" y1="242" x2="974.77" y2="258" stroke="#315f9e" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="817.98" cy="250" r="6" fill="#315f9e"/>
+<text x="582" y="345" font-size="18" fill="#9b440b" font-weight="700" text-anchor="start">The lower bound did not exceed +10.</text>
+<line x1="32" y1="383" x2="1088" y2="383" stroke="#d4e1e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="32" y="416" font-size="19" fill="#102d44" font-weight="700" text-anchor="start">Feedback changed 31 answers, prevented 8 new errors and missed 9 corrections.</text>
+<text x="32" y="447" font-size="16" fill="#455d72" font-weight="400" text-anchor="start">Counts are item-weighted. The utility contrast weights tasks equally and charges all probes, including late ones.</text>
+</g></svg>
