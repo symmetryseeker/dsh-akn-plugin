@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1090 606" width="1090" height="606" role="img" aria-labelledby="title desc">
+<title id="title">Study 78 · Entity review</title>
+<desc id="desc">All three primary contrasts pass. Mixed sources beat private retries. Peer review fails to beat direct retrieval. Three receiver safeguards fail.</desc>
+<rect width="1090" height="606" rx="20" fill="#f7fafb"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#172e44">
+<text x="34" y="36" font-size="15" font-weight="700" text-anchor="start" fill="#007569">AEN   /   78     •     HELM   /   ENTITY MATCHING + IMPUTATION</text>
+<text x="34" y="78" font-size="31" font-weight="700" text-anchor="start" fill="#172e44">Do other models add value to historical advice?</text>
+<text x="34" y="110" font-size="18" font-weight="400" text-anchor="start" fill="#516879">844 test items   /   405 connected groups   /   10 fixed models   /   paired 95% intervals</text>
+<line x1="34" x2="1053" y1="131" y2="131" stroke="#cdd9e1" stroke-width="1" />
+<text x="34" y="161" font-size="14" font-weight="700" text-anchor="start" fill="#516879">PRE-REGISTERED CONTRAST</text>
+<text x="1052" y="161" font-size="14" font-weight="700" text-anchor="end" fill="#516879">UTILITY DIFFERENCE   [95% CI]</text>
+<line x1="371.7" x2="371.7" y1="182" y2="472" stroke="#dbe4ed" stroke-width="1" />
+<text x="371.7" y="495" font-size="14" font-weight="400" text-anchor="middle" fill="#516879">-40</text>
+<line x1="470.5" x2="470.5" y1="182" y2="472" stroke="#a3b3c2" stroke-width="2" />
+<text x="470.5" y="495" font-size="14" font-weight="400" text-anchor="middle" fill="#516879">0</text>
+<line x1="569.3" x2="569.3" y1="182" y2="472" stroke="#dbe4ed" stroke-width="1" />
+<text x="569.3" y="495" font-size="14" font-weight="400" text-anchor="middle" fill="#516879">40</text>
+<line x1="668.1" x2="668.1" y1="182" y2="472" stroke="#dbe4ed" stroke-width="1" />
+<text x="668.1" y="495" font-size="14" font-weight="400" text-anchor="middle" fill="#516879">80</text>
+<line x1="766.9" x2="766.9" y1="182" y2="472" stroke="#dbe4ed" stroke-width="1" />
+<text x="766.9" y="495" font-size="14" font-weight="400" text-anchor="middle" fill="#516879">120</text>
+<line x1="495.2" x2="495.2" y1="178" y2="472" stroke="#ae471d" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="503.2" y="161" font-size="14" font-weight="700" text-anchor="start" fill="#ae471d">+10 threshold</text>
+<text x="34" y="211" font-size="18" font-weight="400" text-anchor="start" fill="#172e44">vs. hard checks alone</text>
+<line x1="653.07" x2="751.32" y1="205" y2="205" stroke="#007569" stroke-width="3" />
+<line x1="653.07" x2="653.07" y1="199" y2="211" stroke="#007569" stroke-width="2" />
+<line x1="751.32" x2="751.32" y1="199" y2="211" stroke="#007569" stroke-width="2" />
+<circle cx="702.2" cy="205" r="7" fill="#007569" stroke="white" stroke-width="1.4"/>
+<text x="1052" y="211" font-size="17" font-weight="700" text-anchor="end" fill="#007569">+93.80   [+73.92, +113.69]</text>
+<text x="34" y="257" font-size="18" font-weight="400" text-anchor="start" fill="#172e44">vs. majority vote</text>
+<line x1="560.7" x2="670.94" y1="251" y2="251" stroke="#007569" stroke-width="3" />
+<line x1="560.7" x2="560.7" y1="245" y2="257" stroke="#007569" stroke-width="2" />
+<line x1="670.94" x2="670.94" y1="245" y2="257" stroke="#007569" stroke-width="2" />
+<circle cx="615.82" cy="251" r="7" fill="#007569" stroke="white" stroke-width="1.4"/>
+<text x="1052" y="257" font-size="17" font-weight="700" text-anchor="end" fill="#007569">+58.83   [+36.52, +81.15]</text>
+<text x="34" y="303" font-size="18" font-weight="400" text-anchor="start" fill="#172e44">vs. keeping the first answer</text>
+<line x1="647.52" x2="745.76" y1="297" y2="297" stroke="#007569" stroke-width="3" />
+<line x1="647.52" x2="647.52" y1="291" y2="303" stroke="#007569" stroke-width="2" />
+<line x1="745.76" x2="745.76" y1="291" y2="303" stroke="#007569" stroke-width="2" />
+<circle cx="696.64" cy="297" r="7" fill="#007569" stroke="white" stroke-width="1.4"/>
+<text x="1052" y="303" font-size="17" font-weight="700" text-anchor="end" fill="#007569">+91.55   [+71.67, +111.44]</text>
+<line x1="34" x2="325" y1="325" y2="325" stroke="#bccbd4" stroke-width="1" />
+<text x="34" y="363" font-size="18" font-weight="600" text-anchor="start" fill="#172e44">Mixed vs. private retries¹</text>
+<line x1="655.58" x2="740.2" y1="357" y2="357" stroke="#007569" stroke-width="3" />
+<line x1="655.58" x2="655.58" y1="351" y2="363" stroke="#007569" stroke-width="2" />
+<line x1="740.2" x2="740.2" y1="351" y2="363" stroke="#007569" stroke-width="2" />
+<circle cx="697.89" cy="357" r="7" fill="#007569" stroke="white" stroke-width="1.4"/>
+<text x="1052" y="363" font-size="17" font-weight="700" text-anchor="end" fill="#007569">+92.06   [+74.93, +109.19]</text>
+<text x="34" y="409" font-size="18" font-weight="400" text-anchor="start" fill="#172e44">vs. filtered source ranking</text>
+<line x1="506.88" x2="621.74" y1="403" y2="403" stroke="#007569" stroke-width="3" />
+<line x1="506.88" x2="506.88" y1="397" y2="409" stroke="#007569" stroke-width="2" />
+<line x1="621.74" x2="621.74" y1="397" y2="409" stroke="#007569" stroke-width="2" />
+<circle cx="564.31" cy="403" r="7" fill="#007569" stroke="white" stroke-width="1.4"/>
+<text x="1052" y="409" font-size="17" font-weight="700" text-anchor="end" fill="#007569">+37.98   [+14.73, +61.23]</text>
+<text x="34" y="455" font-size="18" font-weight="400" text-anchor="start" fill="#172e44">vs. direct retrieval²</text>
+<line x1="376.02" x2="470.85" y1="449" y2="449" stroke="#ae471d" stroke-width="3" />
+<line x1="376.02" x2="376.02" y1="443" y2="455" stroke="#ae471d" stroke-width="2" />
+<line x1="470.85" x2="470.85" y1="443" y2="455" stroke="#ae471d" stroke-width="2" />
+<circle cx="423.44" cy="449" r="7" fill="#ae471d" stroke="white" stroke-width="1.4"/>
+<text x="1052" y="455" font-size="17" font-weight="700" text-anchor="end" fill="#ae471d">-19.05   [-38.25, +0.14]</text>
+<line x1="34" x2="1054" y1="515" y2="515" stroke="#cdd9e1" stroke-width="1" />
+<text x="34" y="543" font-size="16" font-weight="400" text-anchor="start" fill="#516879">¹ Five models with matched prompt trials. All other rows compare the ten-model review policy.</text>
+<text x="34" y="570" font-size="16" font-weight="400" text-anchor="start" fill="#516879">² Direct retrieval can supply an unseen answer. Three of ten receiver safeguards also failed.</text>
+</g>
+</svg>

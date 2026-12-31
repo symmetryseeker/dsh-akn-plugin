@@ -1,0 +1,101 @@
+{
+  "abt": {
+    "missed": 390,
+    "missed_value": 15.6479,
+    "missing": 954,
+    "net": 8.1004,
+    "panels": 29580,
+    "saved": 564,
+    "saved_value": 25.9983,
+    "strong": 25080
+  },
+  "all": {
+    "missed": 1434,
+    "missed_value": 47.6368,
+    "missing": 2370,
+    "net": -19.0543,
+    "panels": 50640,
+    "saved": 936,
+    "saved_value": 30.8325,
+    "strong": 40440
+  },
+  "beer": {
+    "missed": 60,
+    "missed_value": 15.4762,
+    "missing": 93,
+    "net": -4.631,
+    "panels": 5460,
+    "saved": 33,
+    "saved_value": 13.0952,
+    "strong": 5280
+  },
+  "buy": {
+    "missed": 0,
+    "missed_value": 0,
+    "missing": 0,
+    "net": -2.25,
+    "panels": 3900,
+    "saved": 0,
+    "saved_value": 0,
+    "strong": 720
+  },
+  "first": {
+    "missed": 189,
+    "missed_value": 10.7371,
+    "missing": 684,
+    "net": 12.6755,
+    "panels": 25320,
+    "saved": 495,
+    "saved_value": 25.6626,
+    "strong": 20220
+  },
+  "itunes": {
+    "missed": 261,
+    "missed_value": 43.0693,
+    "missing": 480,
+    "net": 8.8886,
+    "panels": 6540,
+    "saved": 219,
+    "saved_value": 54.2079,
+    "strong": 5460
+  },
+  "omit_recipient_A-O": {
+    "eleutherai_pythia-12b-v0": 86.12,
+    "lmsys_vicuna-13b-v1.3": 97.811,
+    "meta_llama-2-70b": 91.448,
+    "mosaicml_mpt-30b": 100.07,
+    "tiiuae_falcon-40b": 97.916,
+    "together_bloom": 96.707,
+    "together_gpt-j-6b": 60.294,
+    "together_gpt-neox-20b": 97.042,
+    "together_opt-175b": 94.772,
+    "together_opt-66b": 93.362
+  },
+  "omit_recipient_mixed-private": {
+    "together_bloom": 112.446,
+    "together_gpt-j-6b": 36.937,
+    "together_gpt-neox-20b": 103.462,
+    "together_opt-175b": 102.175,
+    "together_opt-66b": 105.283
+  },
+  "rest": {
+    "missed": 723,
+    "missed_value": 140.1163,
+    "missing": 843,
+    "net": -107.4826,
+    "panels": 5160,
+    "saved": 120,
+    "saved_value": 34.8837,
+    "strong": 3900
+  },
+  "second": {
+    "missed": 1245,
+    "missed_value": 84.5365,
+    "missing": 1686,
+    "net": -50.7842,
+    "panels": 25320,
+    "saved": 441,
+    "saved_value": 36.0024,
+    "strong": 20220
+  }
+}
