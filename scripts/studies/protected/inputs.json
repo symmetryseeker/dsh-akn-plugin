@@ -389,7 +389,7 @@
   "files": {
     "prepare.py": "8f1fdb3268d9e6140d6d7dfcb4fdaaea59fee737c8672b3c1631a2add5eff8df",
     "run.mjs": "21f548d5b630919779ae9ebb32a88927a9bcde810362b7730272e4372ea67910",
-    "audit.py": "24f9afa9d4ebf2f5bf7c9535b1d0acfaab627ad70226d18138660ed3be74737f",
+    "audit.py": "e2a5f8b67185c4f26b7ee43a9e1be86bfbaff7b5b4a830a03aa8646014d7b177",
     "../../../docs/study-80-plan.md": "724a1e412989076654a7aef381b54e5a38b1b6a3222a53e2a1a29b96c0f2cf73",
     "../../../packages/client/src/protected-review.ts": "2b441e60c9eb2ab7ec413421582aea1366d40793ef1b05bd7095cb2c760da011"
   }

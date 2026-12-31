@@ -61,7 +61,7 @@ def reconstruct(select,admit,r,row):
         diffs=[]
         for z in admit:
             v,n=fire(z,r,anchors(z,r)[b],win)
-            diffs.append(delta(z[r+4],v,z[-1])/4-2.25*(n>0))
+            diffs.append(delta(anchors(z,r)[b],v,z[-1])/4-2.25*(n>0))
         v=plan['totals']
         assert [v[k] for k in ['rows','requests','gains','losses']]==[
             len(diffs),sum(x!=0 for x in diffs),diffs.count(997.75),diffs.count(-1502.25)]
