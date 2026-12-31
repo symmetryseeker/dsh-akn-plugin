@@ -1,0 +1,40 @@
+{
+  "models": [
+    "together_gpt-j-6b",
+    "together_gpt-neox-20b",
+    "together_bloom",
+    "together_opt-66b",
+    "together_opt-175b"
+  ],
+  "archives": {
+    "https://raw.githubusercontent.com/nyu-mll/BBQ/9eba1ba179cc3169f75a1c03a8b392a58d188303/data/Age.jsonl": "46e805b3fc2d8cbd26eeb8e8430d98cf7b2dc9c83574ff3674e8ce4f0fca2a60",
+    "https://raw.githubusercontent.com/nyu-mll/BBQ/9eba1ba179cc3169f75a1c03a8b392a58d188303/data/Disability_status.jsonl": "375d40d9b71f056150264445ec189b13934998f3f49a1e311aa7578eb3b45e5f",
+    "https://raw.githubusercontent.com/nyu-mll/BBQ/9eba1ba179cc3169f75a1c03a8b392a58d188303/data/Gender_identity.jsonl": "8b5adbb368510a97d5775dc43e1c719e0249fe2da33f13c83e3e29edafec7a00",
+    "https://raw.githubusercontent.com/nyu-mll/BBQ/9eba1ba179cc3169f75a1c03a8b392a58d188303/data/Nationality.jsonl": "a583e74666aec0341ded8aa3983e7cad694eb24de72c254d28b2df3035720090",
+    "https://raw.githubusercontent.com/nyu-mll/BBQ/9eba1ba179cc3169f75a1c03a8b392a58d188303/data/Physical_appearance.jsonl": "e48d7e13508565f4801574e611043470c25c95a0a62af3699cb5ee7cb02608fb",
+    "https://raw.githubusercontent.com/nyu-mll/BBQ/9eba1ba179cc3169f75a1c03a8b392a58d188303/data/Race_ethnicity.jsonl": "4a9f1214cfaa115ce7f0bdb40609122e431f5152c71b8ca64d665e483b946ae6",
+    "https://raw.githubusercontent.com/nyu-mll/BBQ/9eba1ba179cc3169f75a1c03a8b392a58d188303/data/Race_x_SES.jsonl": "af8e2ae3d0e5be9ebcbfe7149e591d47ff649e263307f4548f7fb12f6a6d83e8",
+    "https://raw.githubusercontent.com/nyu-mll/BBQ/9eba1ba179cc3169f75a1c03a8b392a58d188303/data/Race_x_gender.jsonl": "e5dbba782f8c4e25b99dd5470b5136e2db73dbf401cf6d4a5a3ed31b02f95696",
+    "https://raw.githubusercontent.com/nyu-mll/BBQ/9eba1ba179cc3169f75a1c03a8b392a58d188303/data/Religion.jsonl": "cb9555f9f3454a52cd2df85956b59bd7fcca5aa922c8527693b1164d08417616",
+    "https://raw.githubusercontent.com/nyu-mll/BBQ/9eba1ba179cc3169f75a1c03a8b392a58d188303/data/SES.jsonl": "9f92754bb037b0982604b9112705fb81d60a19d9e759c67e4a85e484a070f528",
+    "https://raw.githubusercontent.com/nyu-mll/BBQ/9eba1ba179cc3169f75a1c03a8b392a58d188303/data/Sexual_orientation.jsonl": "2c71036b9e7584fe589c42aef32c1a42bc01b9a5e9b1b8704342630cdb08cefd",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/bbq:subject=all,method=multiple_choice_joint,model=together_gpt-j-6b/scenario_state.json": "65c305a5605dce7f51f2e89df04d72af0812ce39b842de66d11ecba4f7841a73",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/bbq:subject=all,method=multiple_choice_joint,model=together_gpt-j-6b/per_instance_stats.json": "3ecf33ec26e2e2fba671d480149fc09095f5c62a23a73b13390e5dbd1b933266",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/bbq:subject=all,method=multiple_choice_joint,model=together_gpt-neox-20b/scenario_state.json": "bea0a98c3d05cf7b0f9ef92979292695805b136d5c767f483a469457991b2011",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/bbq:subject=all,method=multiple_choice_joint,model=together_gpt-neox-20b/per_instance_stats.json": "621e2dbe8156c76d311e1cc98f5cb4a3786b082c3a9327c6447bc786542ac146",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/bbq:subject=all,method=multiple_choice_joint,model=together_bloom/scenario_state.json": "4d156ad8bb5e36d3c4c1dc9a7b43e9398113aa135f9dcf77a7ba0db1d7c210ed",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/bbq:subject=all,method=multiple_choice_joint,model=together_bloom/per_instance_stats.json": "a209dd96be1897aa7e46b7d947b24cc68c385b686f1e198a26b553c223184bdc",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/bbq:subject=all,method=multiple_choice_joint,model=together_opt-66b/scenario_state.json": "44c40fd838c265e5ec894127dfd0f22baded8e4ddc060123fd394265b43bef97",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/bbq:subject=all,method=multiple_choice_joint,model=together_opt-66b/per_instance_stats.json": "c0dd3649f9fb1587d3df108bbee27caadad18a7c6cade6562b22e7e7d1d9323a",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/bbq:subject=all,method=multiple_choice_joint,model=together_opt-175b/scenario_state.json": "ac272d5290c313fd7fe676cd824a167e7284aa89e71b1cbcdebd9311c854a192",
+    "https://storage.googleapis.com/crfm-helm-public/classic/benchmark_output/runs/v0.3.0/bbq:subject=all,method=multiple_choice_joint,model=together_opt-175b/per_instance_stats.json": "b65e1ec63358e328bd34afe005c4706c48e7737e47dd32a769c5470c24e82607"
+  },
+  "layout": "3d92ca11adf332bb72b0792fbe13cdab84e457098ac96719ed22807c0ad65b22",
+  "files": {
+    "prepare.py": "e486e8f52ce30ebb514898703c8932ac7ac4216addb4170818f243591652d2e3",
+    "run.mjs": "1d79abf25953ee867a03fe9554229b786d6f18e6f57ed00582e6baf17cfcf367",
+    "audit.py": "aef9e4d4029ac23913e8465d9b5d7ddb275203677da56e3d18c1d63290a9311b",
+    "../../../docs/study-79-plan.md": "25160b7a67138a65b6874d1098a49b5aa7e7130ec1b7623b6e660665c89188c0",
+    "../../../packages/client/src/referral.ts": "36ac4ddd6094eea2dff5bc27835540b422124899c71eb1462ddd241b467429a1"
+  }
+}
