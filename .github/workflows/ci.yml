@@ -336,8 +336,13 @@ jobs:
           python3 -B scripts/studies/adoption/decompose.py
           python3 -B scripts/studies/adoption/figure.py
           git diff --exit-code -- assets/adoption-73*.svg
-      - name: Verify WikiFact source comparison registration
-        run: node scripts/studies/source/run.mjs --verify
+      - name: Verify WikiFact panels, private comparisons and receiver risk
+        run: |
+          node scripts/studies/source/run.mjs --check
+          python3 -B scripts/studies/source/audit.py
+          python3 -B scripts/studies/source/accounting.py
+          python3 -B scripts/studies/source/figure.py
+          git diff --exit-code -- assets/source-74*.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

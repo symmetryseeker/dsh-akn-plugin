@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="612" viewBox="0 0 1120 612">
+<title>Study 74. Equal-budget sharing on WikiFact</title>
+<desc>Both average comparisons passed. The receiver safety check failed for BLOOM. Reviewing every source lost to a single recommendation with veto.</desc>
+<rect width="1120" height="612" rx="16" fill="#101e2b"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="37" font-size="16" fill="#64e0c2" font-weight="700" text-anchor="start">AEN    /    74      •      WikiFact</text>
+<text x="1086" y="37" font-size="16" fill="#bbcee0" font-weight="400" text-anchor="end">5 models    /    7,459 questions    /    7,449 entity groups</text>
+<text x="34" y="79" font-size="29" fill="#f0f7ff" font-weight="700" text-anchor="start">Sharing five answers improved average utility, with uneven gains</text>
+<text x="34" y="110" font-size="17" fill="#bbcee0" font-weight="400" text-anchor="start">Each model saw the same prompt. Review used five draws from one model or one draw from each of five models.</text>
+<line x1="34" y1="130" x2="1086" y2="130" stroke="#425970" stroke-width="1"/>
+<text x="34" y="160" font-size="18" fill="#f0f7ff" font-weight="700" text-anchor="start">Shared review vs. baseline</text>
+<text x="1086" y="160" font-size="16" fill="#bbcee0" font-weight="600" text-anchor="end">Net utility difference     /     95% interval</text>
+<text x="425" y="161" font-size="14" fill="#bbcee0" font-weight="400" text-anchor="middle">0</text>
+<line x1="425" y1="171" x2="425" y2="283" stroke="#bbcee0" stroke-width="1"/>
+<text x="492.5" y="161" font-size="14" fill="#bbcee0" font-weight="400" text-anchor="middle">+10 target</text>
+<line x1="492.5" y1="171" x2="492.5" y2="283" stroke="#bbcee0" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="34" y="196" font-size="17" fill="#f0f7ff" font-weight="400" text-anchor="start">Private review, same policy</text>
+<line x1="513.87" y1="190" x2="547.12" y2="190" stroke="#64e0c2" stroke-width="3"/>
+<line x1="513.87" y1="184" x2="513.87" y2="196" stroke="#64e0c2" stroke-width="2"/>
+<line x1="547.12" y1="184" x2="547.12" y2="196" stroke="#64e0c2" stroke-width="2"/>
+<circle cx="530.5" cy="190" r="6" fill="#64e0c2" stroke="#101e2b" stroke-width="1"/>
+<text x="915" y="196" font-size="18" fill="#64e0c2" font-weight="700" text-anchor="end">+15.63</text>
+<text x="1086" y="196" font-size="16" fill="#f0f7ff" font-weight="400" text-anchor="end">[+13.17, +18.09]</text>
+<text x="34" y="235" font-size="17" fill="#f0f7ff" font-weight="400" text-anchor="start">Private HELM ranking</text>
+<line x1="589.15" y1="229" x2="636.51" y2="229" stroke="#64e0c2" stroke-width="3"/>
+<line x1="589.15" y1="223" x2="589.15" y2="235" stroke="#64e0c2" stroke-width="2"/>
+<line x1="636.51" y1="223" x2="636.51" y2="235" stroke="#64e0c2" stroke-width="2"/>
+<circle cx="612.83" cy="229" r="6" fill="#64e0c2" stroke="#101e2b" stroke-width="1"/>
+<text x="915" y="235" font-size="18" fill="#64e0c2" font-weight="700" text-anchor="end">+27.83</text>
+<text x="1086" y="235" font-size="16" fill="#f0f7ff" font-weight="400" text-anchor="end">[+24.32, +31.33]</text>
+<text x="34" y="274" font-size="17" fill="#f0f7ff" font-weight="400" text-anchor="start">Shared top choice with veto</text>
+<line x1="411.74" y1="268" x2="422.89" y2="268" stroke="#ffc581" stroke-width="3"/>
+<line x1="411.74" y1="262" x2="411.74" y2="274" stroke="#ffc581" stroke-width="2"/>
+<line x1="422.89" y1="262" x2="422.89" y2="274" stroke="#ffc581" stroke-width="2"/>
+<circle cx="417.32" cy="268" r="6" fill="#ffc581" stroke="#101e2b" stroke-width="1"/>
+<text x="915" y="274" font-size="18" fill="#ffc581" font-weight="700" text-anchor="end">-1.14</text>
+<text x="1086" y="274" font-size="16" fill="#f0f7ff" font-weight="400" text-anchor="end">[-1.96, -0.31]</text>
+<line x1="34" y1="297" x2="1086" y2="297" stroke="#425970" stroke-width="1"/>
+<text x="34" y="328" font-size="18" fill="#f0f7ff" font-weight="700" text-anchor="start">Shared vs. private review</text>
+<text x="1086" y="328" font-size="16" fill="#bbcee0" font-weight="600" text-anchor="end">By receiver     /     adjusted intervals</text>
+<text x="357.5" y="328" font-size="14" fill="#bbcee0" font-weight="400" text-anchor="middle">-10 floor</text>
+<text x="425" y="328" font-size="14" fill="#bbcee0" font-weight="400" text-anchor="middle">0</text>
+<line x1="357.5" y1="340" x2="357.5" y2="513" stroke="#bbcee0" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="425" y1="340" x2="425" y2="513" stroke="#bbcee0" stroke-width="1"/>
+<text x="34" y="364" font-size="17" fill="#f0f7ff" font-weight="400" text-anchor="start">GPT-J 6B</text>
+<line x1="699.08" y1="358" x2="809.97" y2="358" stroke="#64e0c2" stroke-width="3"/>
+<line x1="699.08" y1="352" x2="699.08" y2="364" stroke="#64e0c2" stroke-width="2"/>
+<line x1="809.97" y1="352" x2="809.97" y2="364" stroke="#64e0c2" stroke-width="2"/>
+<circle cx="754.53" cy="358" r="6" fill="#64e0c2" stroke="#101e2b" stroke-width="1"/>
+<text x="915" y="364" font-size="18" fill="#64e0c2" font-weight="700" text-anchor="end">+48.82</text>
+<text x="1086" y="364" font-size="16" fill="#f0f7ff" font-weight="400" text-anchor="end">[+40.60, +57.03]</text>
+<text x="34" y="399" font-size="17" fill="#f0f7ff" font-weight="400" text-anchor="start">GPT-NeoX 20B</text>
+<line x1="457.57" y1="393" x2="548.74" y2="393" stroke="#64e0c2" stroke-width="3"/>
+<line x1="457.57" y1="387" x2="457.57" y2="399" stroke="#64e0c2" stroke-width="2"/>
+<line x1="548.74" y1="387" x2="548.74" y2="399" stroke="#64e0c2" stroke-width="2"/>
+<circle cx="503.16" cy="393" r="6" fill="#64e0c2" stroke="#101e2b" stroke-width="1"/>
+<text x="915" y="399" font-size="18" fill="#64e0c2" font-weight="700" text-anchor="end">+11.58</text>
+<text x="1086" y="399" font-size="16" fill="#f0f7ff" font-weight="400" text-anchor="end">[+4.83, +18.33]</text>
+<text x="34" y="434" font-size="17" fill="#f0f7ff" font-weight="400" text-anchor="start">BLOOM</text>
+<line x1="330.42" y1="428" x2="427.15" y2="428" stroke="#ffc581" stroke-width="3"/>
+<line x1="330.42" y1="422" x2="330.42" y2="434" stroke="#ffc581" stroke-width="2"/>
+<line x1="427.15" y1="422" x2="427.15" y2="434" stroke="#ffc581" stroke-width="2"/>
+<circle cx="378.79" cy="428" r="6" fill="#ffc581" stroke="#101e2b" stroke-width="1"/>
+<text x="915" y="434" font-size="18" fill="#ffc581" font-weight="700" text-anchor="end">-6.85</text>
+<text x="1086" y="434" font-size="16" fill="#f0f7ff" font-weight="400" text-anchor="end">[-14.01, +0.32]</text>
+<text x="34" y="469" font-size="17" fill="#f0f7ff" font-weight="400" text-anchor="start">OPT 66B</text>
+<line x1="484.23" y1="463" x2="575.37" y2="463" stroke="#64e0c2" stroke-width="3"/>
+<line x1="484.23" y1="457" x2="484.23" y2="469" stroke="#64e0c2" stroke-width="2"/>
+<line x1="575.37" y1="457" x2="575.37" y2="469" stroke="#64e0c2" stroke-width="2"/>
+<circle cx="529.8" cy="463" r="6" fill="#64e0c2" stroke="#101e2b" stroke-width="1"/>
+<text x="915" y="469" font-size="18" fill="#64e0c2" font-weight="700" text-anchor="end">+15.53</text>
+<text x="1086" y="469" font-size="16" fill="#f0f7ff" font-weight="400" text-anchor="end">[+8.77, +22.28]</text>
+<text x="34" y="504" font-size="17" fill="#f0f7ff" font-weight="400" text-anchor="start">OPT 175B</text>
+<line x1="432.31" y1="498" x2="540.11" y2="498" stroke="#64e0c2" stroke-width="3"/>
+<line x1="432.31" y1="492" x2="432.31" y2="504" stroke="#64e0c2" stroke-width="2"/>
+<line x1="540.11" y1="492" x2="540.11" y2="504" stroke="#64e0c2" stroke-width="2"/>
+<circle cx="486.21" cy="498" r="6" fill="#64e0c2" stroke="#101e2b" stroke-width="1"/>
+<text x="915" y="504" font-size="18" fill="#64e0c2" font-weight="700" text-anchor="end">+9.07</text>
+<text x="1086" y="504" font-size="16" fill="#f0f7ff" font-weight="400" text-anchor="end">[+1.08, +17.05]</text>
+<rect x="24" y="533" width="1072" height="60" rx="8" fill="#172b3e"/>
+<text x="40" y="570" font-size="17" fill="#f0f7ff" font-weight="700" text-anchor="start">Answer accuracy</text>
+<text x="235" y="570" font-size="17" fill="#bbcee0" font-weight="400" text-anchor="start">Private review</text>
+<text x="380" y="570" font-size="18" fill="#f0f7ff" font-weight="700" text-anchor="start">18.34%</text>
+<text x="487" y="570" font-size="17" fill="#bbcee0" font-weight="400" text-anchor="start">Shared review</text>
+<text x="632" y="570" font-size="18" fill="#f0f7ff" font-weight="700" text-anchor="start">20.14%</text>
+<text x="753" y="570" font-size="17" fill="#bbcee0" font-weight="400" text-anchor="start">Shared plurality</text>
+<text x="898" y="570" font-size="18" fill="#f0f7ff" font-weight="700" text-anchor="start">21.12%</text>
+</g></svg>
