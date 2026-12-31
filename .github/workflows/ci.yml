@@ -245,6 +245,10 @@ jobs:
         run: |
           node scripts/studies/feasibility/review.mjs --check
           python3 -B scripts/studies/feasibility/check.py
+      - name: Verify the dialogue pilot design and causal history selectors
+        run: |
+          python3 -B scripts/studies/dialogue/check.py
+          node scripts/studies/dialogue/screen.mjs --verify
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

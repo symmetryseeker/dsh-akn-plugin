@@ -1,0 +1,21 @@
+{
+  "phase": "development-planning-only",
+  "inputSHA256": "1e71f106069880e0f91a10962bf5fcb5e415fe3a1a711290a3c6eb67e5a0017b",
+  "pairedRouteDigest": "sha256:f7a4a993eff97a5204aeecccbc927d86b7848775261861b7f679d4a48104c89c",
+  "assumptions": {
+    "correction": 1,
+    "regression": 1.5,
+    "armCostCap": 0.005,
+    "minimumNet": 0.01,
+    "familySize": 1,
+    "familyAlpha": 0.05,
+    "savingCeiling": -0.001,
+    "pools": 745
+  },
+  "frontier": {
+    "designDigest": "sha256:b2d94b0c1720e0dab38c375852f060f147e0c0e7c814807b3099a52f9df3130f",
+    "minimumPools": 23,
+    "logThreshold": 3.68887945411,
+    "allPossibleLogEvidence": 295.098403776
+  }
+}
