@@ -1,0 +1,1643 @@
+{
+  "passed": true,
+  "safe": true,
+  "arms": {
+    "O": {
+      "n": 92700,
+      "gain": 0,
+      "harm": 0,
+      "accuracy": 0.143301,
+      "utility": 0.0,
+      "tokens": 20.8030421
+    },
+    "M": {
+      "n": 92700,
+      "gain": 2568,
+      "harm": 843,
+      "accuracy": 0.1619094,
+      "utility": 11.8114887,
+      "tokens": 62.4091262
+    },
+    "G": {
+      "n": 92700,
+      "gain": 2489,
+      "harm": 0,
+      "accuracy": 0.170151,
+      "utility": 24.6000539,
+      "tokens": 62.4091262
+    },
+    "C": {
+      "n": 92700,
+      "gain": 3754,
+      "harm": 0,
+      "accuracy": 0.1837972,
+      "utility": 38.2462244,
+      "tokens": 62.4091262
+    },
+    "D": {
+      "n": 92700,
+      "gain": 14283,
+      "harm": 0,
+      "accuracy": 0.2973786,
+      "utility": 151.8276699,
+      "tokens": 62.4091262
+    },
+    "R": {
+      "n": 92700,
+      "gain": 11503,
+      "harm": 2356,
+      "accuracy": 0.2419741,
+      "utility": 83.71548,
+      "tokens": 62.4091262
+    },
+    "F": {
+      "n": 92700,
+      "gain": 14934,
+      "harm": 177,
+      "accuracy": 0.3024919,
+      "utility": 155.986246,
+      "tokens": 62.4091262
+    },
+    "H": {
+      "n": 92700,
+      "gain": 14557,
+      "harm": 0,
+      "accuracy": 0.3003344,
+      "utility": 154.7834412,
+      "tokens": 62.4091262
+    },
+    "private": {
+      "n": 7725,
+      "gain": 678,
+      "harm": 0,
+      "accuracy": 0.1764401,
+      "utility": 85.5169903,
+      "tokens": 58.3513269
+    },
+    "mixed": {
+      "n": 92700,
+      "gain": 11487,
+      "harm": 0,
+      "accuracy": 0.212589,
+      "utility": 121.6658576,
+      "tokens": 58.3513269
+    }
+  },
+  "primary": {
+    "G": {
+      "n": 515,
+      "delta": 127.227616,
+      "low": 122.0550146,
+      "high": 132.4002173,
+      "sd": 59.8903086
+    },
+    "M": {
+      "n": 515,
+      "delta": 140.0161812,
+      "low": 134.0344665,
+      "high": 145.997896,
+      "sd": 69.2585257
+    },
+    "O": {
+      "n": 515,
+      "delta": 151.8276699,
+      "low": 145.7617265,
+      "high": 157.8936134,
+      "sd": 70.233757
+    }
+  },
+  "secondary": {
+    "mixed-private": {
+      "n": 515,
+      "delta": 36.1488673,
+      "low": 31.8782025,
+      "high": 40.4195321,
+      "sd": 49.4473506,
+      "status": "pass"
+    },
+    "D-C": {
+      "n": 515,
+      "delta": 113.5814455,
+      "low": 107.9733697,
+      "high": 119.1895213,
+      "sd": 64.9323947,
+      "status": "pass"
+    },
+    "D-R": {
+      "n": 515,
+      "delta": 68.1121899,
+      "low": 61.3279002,
+      "high": 74.8964795,
+      "sd": 78.5510377,
+      "status": "pass"
+    },
+    "D-F": {
+      "n": 515,
+      "delta": -4.1585761,
+      "low": -5.7902235,
+      "high": -2.5269286,
+      "sd": 18.8918235,
+      "status": "fail"
+    },
+    "H-D": {
+      "n": 515,
+      "delta": 2.9557713,
+      "low": 2.3422986,
+      "high": 3.569244,
+      "sd": 7.103016,
+      "status": "descriptive"
+    }
+  },
+  "cohorts": [
+    {
+      "O": {
+        "n": 46350,
+        "gain": 0,
+        "harm": 0,
+        "accuracy": 0.1979288,
+        "utility": 0.0,
+        "tokens": 20.5928803
+      },
+      "M": {
+        "n": 46350,
+        "gain": 1821,
+        "harm": 567,
+        "accuracy": 0.2249838,
+        "utility": 18.6885113,
+        "tokens": 61.7786408
+      },
+      "G": {
+        "n": 46350,
+        "gain": 1769,
+        "harm": 0,
+        "accuracy": 0.2360949,
+        "utility": 35.9161273,
+        "tokens": 61.7786408
+      },
+      "C": {
+        "n": 46350,
+        "gain": 2285,
+        "harm": 0,
+        "accuracy": 0.2472276,
+        "utility": 47.0488134,
+        "tokens": 61.7786408
+      },
+      "D": {
+        "n": 46350,
+        "gain": 10081,
+        "harm": 0,
+        "accuracy": 0.4154261,
+        "utility": 215.2473031,
+        "tokens": 61.7786408
+      },
+      "R": {
+        "n": 46350,
+        "gain": 8289,
+        "harm": 1644,
+        "accuracy": 0.3412945,
+        "utility": 123.381068,
+        "tokens": 61.7786408
+      },
+      "F": {
+        "n": 46350,
+        "gain": 10626,
+        "harm": 120,
+        "accuracy": 0.4245955,
+        "utility": 223.1221683,
+        "tokens": 61.7786408
+      },
+      "H": {
+        "n": 46350,
+        "gain": 10321,
+        "harm": 0,
+        "accuracy": 0.4206041,
+        "utility": 220.4252967,
+        "tokens": 61.7786408
+      }
+    },
+    {
+      "O": {
+        "n": 46350,
+        "gain": 0,
+        "harm": 0,
+        "accuracy": 0.0886731,
+        "utility": 0.0,
+        "tokens": 21.0132039
+      },
+      "M": {
+        "n": 46350,
+        "gain": 747,
+        "harm": 276,
+        "accuracy": 0.098835,
+        "utility": 4.934466,
+        "tokens": 63.0396117
+      },
+      "G": {
+        "n": 46350,
+        "gain": 720,
+        "harm": 0,
+        "accuracy": 0.1042071,
+        "utility": 13.2839806,
+        "tokens": 63.0396117
+      },
+      "C": {
+        "n": 46350,
+        "gain": 1469,
+        "harm": 0,
+        "accuracy": 0.1203668,
+        "utility": 29.4436354,
+        "tokens": 63.0396117
+      },
+      "D": {
+        "n": 46350,
+        "gain": 4202,
+        "harm": 0,
+        "accuracy": 0.1793312,
+        "utility": 88.4080367,
+        "tokens": 63.0396117
+      },
+      "R": {
+        "n": 46350,
+        "gain": 3214,
+        "harm": 712,
+        "accuracy": 0.1426537,
+        "utility": 44.0498921,
+        "tokens": 63.0396117
+      },
+      "F": {
+        "n": 46350,
+        "gain": 4308,
+        "harm": 57,
+        "accuracy": 0.1803883,
+        "utility": 88.8503236,
+        "tokens": 63.0396117
+      },
+      "H": {
+        "n": 46350,
+        "gain": 4236,
+        "harm": 0,
+        "accuracy": 0.1800647,
+        "utility": 89.1415858,
+        "tokens": 63.0396117
+      }
+    }
+  ],
+  "modes": {
+    "induction": {
+      "arms": {
+        "O": {
+          "n": 30900,
+          "gain": 0,
+          "harm": 0,
+          "accuracy": 0.0161165,
+          "utility": 0.0,
+          "tokens": 15.8753398
+        },
+        "M": {
+          "n": 30900,
+          "gain": 66,
+          "harm": 23,
+          "accuracy": 0.0175081,
+          "utility": -1.2305825,
+          "tokens": 47.6260194
+        },
+        "G": {
+          "n": 30900,
+          "gain": 66,
+          "harm": 0,
+          "accuracy": 0.0182524,
+          "utility": -0.1140777,
+          "tokens": 47.6260194
+        },
+        "C": {
+          "n": 30900,
+          "gain": 153,
+          "harm": 0,
+          "accuracy": 0.021068,
+          "utility": 2.7014563,
+          "tokens": 47.6260194
+        },
+        "D": {
+          "n": 30900,
+          "gain": 702,
+          "harm": 0,
+          "accuracy": 0.038835,
+          "utility": 20.4684466,
+          "tokens": 47.6260194
+        },
+        "R": {
+          "n": 30900,
+          "gain": 648,
+          "harm": 51,
+          "accuracy": 0.0354369,
+          "utility": 16.2451456,
+          "tokens": 47.6260194
+        },
+        "F": {
+          "n": 30900,
+          "gain": 726,
+          "harm": 12,
+          "accuracy": 0.0392233,
+          "utility": 20.6626214,
+          "tokens": 47.6260194
+        },
+        "H": {
+          "n": 30900,
+          "gain": 712,
+          "harm": 0,
+          "accuracy": 0.0391586,
+          "utility": 20.7920712,
+          "tokens": 47.6260194
+        },
+        "private": {
+          "n": 2575,
+          "gain": 14,
+          "harm": 0,
+          "accuracy": 0.0128155,
+          "utility": 3.1868932,
+          "tokens": 36.5040777
+        },
+        "mixed": {
+          "n": 30900,
+          "gain": 360,
+          "harm": 0,
+          "accuracy": 0.0190291,
+          "utility": 9.4004854,
+          "tokens": 36.5040777
+        }
+      },
+      "events": {
+        "single": 4266,
+        "single_fix": 636,
+        "against_two": 306,
+        "against_two_fix": 34,
+        "available": 750,
+        "missed": 48,
+        "additional_fix": 636,
+        "saved": 23
+      }
+    },
+    "pattern_match": {
+      "arms": {
+        "O": {
+          "n": 30900,
+          "gain": 0,
+          "harm": 0,
+          "accuracy": 0.2541748,
+          "utility": 0.0,
+          "tokens": 19.741165
+        },
+        "M": {
+          "n": 30900,
+          "gain": 1641,
+          "harm": 707,
+          "accuracy": 0.2844013,
+          "utility": 16.5364078,
+          "tokens": 59.2234951
+        },
+        "G": {
+          "n": 30900,
+          "gain": 1585,
+          "harm": 0,
+          "accuracy": 0.3054693,
+          "utility": 49.0444984,
+          "tokens": 59.2234951
+        },
+        "C": {
+          "n": 30900,
+          "gain": 2578,
+          "harm": 0,
+          "accuracy": 0.3376052,
+          "utility": 81.1804207,
+          "tokens": 59.2234951
+        },
+        "D": {
+          "n": 30900,
+          "gain": 7367,
+          "harm": 0,
+          "accuracy": 0.492589,
+          "utility": 236.1642395,
+          "tokens": 59.2234951
+        },
+        "R": {
+          "n": 30900,
+          "gain": 4402,
+          "harm": 2125,
+          "accuracy": 0.3278641,
+          "utility": 37.0542071,
+          "tokens": 59.2234951
+        },
+        "F": {
+          "n": 30900,
+          "gain": 7515,
+          "harm": 120,
+          "accuracy": 0.4934951,
+          "utility": 235.1286408,
+          "tokens": 59.2234951
+        },
+        "H": {
+          "n": 30900,
+          "gain": 7407,
+          "harm": 0,
+          "accuracy": 0.4938835,
+          "utility": 237.4587379,
+          "tokens": 59.2234951
+        },
+        "private": {
+          "n": 2575,
+          "gain": 385,
+          "harm": 0,
+          "accuracy": 0.3708738,
+          "utility": 147.2645631,
+          "tokens": 67.4097087
+        },
+        "mixed": {
+          "n": 30900,
+          "gain": 6366,
+          "harm": 0,
+          "accuracy": 0.4273786,
+          "utility": 203.7694175,
+          "tokens": 67.4097087
+        }
+      },
+      "events": {
+        "single": 5982,
+        "single_fix": 5782,
+        "available": 7683,
+        "missed": 316,
+        "additional_fix": 5782,
+        "against_two": 1332,
+        "against_two_fix": 1304,
+        "saved": 707,
+        "missed_majority": 56
+      }
+    },
+    "variable_substitution": {
+      "arms": {
+        "O": {
+          "n": 30900,
+          "gain": 0,
+          "harm": 0,
+          "accuracy": 0.1596117,
+          "utility": 0.0,
+          "tokens": 26.7926214
+        },
+        "M": {
+          "n": 30900,
+          "gain": 861,
+          "harm": 113,
+          "accuracy": 0.1838188,
+          "utility": 20.1286408,
+          "tokens": 80.3778641
+        },
+        "G": {
+          "n": 30900,
+          "gain": 838,
+          "harm": 0,
+          "accuracy": 0.1867314,
+          "utility": 24.8697411,
+          "tokens": 80.3778641
+        },
+        "C": {
+          "n": 30900,
+          "gain": 1023,
+          "harm": 0,
+          "accuracy": 0.1927184,
+          "utility": 30.8567961,
+          "tokens": 80.3778641
+        },
+        "D": {
+          "n": 30900,
+          "gain": 6214,
+          "harm": 0,
+          "accuracy": 0.360712,
+          "utility": 198.8503236,
+          "tokens": 80.3778641
+        },
+        "R": {
+          "n": 30900,
+          "gain": 6453,
+          "harm": 180,
+          "accuracy": 0.3626214,
+          "utility": 197.8470874,
+          "tokens": 80.3778641
+        },
+        "F": {
+          "n": 30900,
+          "gain": 6693,
+          "harm": 45,
+          "accuracy": 0.3747573,
+          "utility": 212.1674757,
+          "tokens": 80.3778641
+        },
+        "H": {
+          "n": 30900,
+          "gain": 6438,
+          "harm": 0,
+          "accuracy": 0.3679612,
+          "utility": 206.0995146,
+          "tokens": 80.3778641
+        },
+        "private": {
+          "n": 2575,
+          "gain": 279,
+          "harm": 0,
+          "accuracy": 0.1456311,
+          "utility": 106.0995146,
+          "tokens": 71.1401942
+        },
+        "mixed": {
+          "n": 30900,
+          "gain": 4761,
+          "harm": 0,
+          "accuracy": 0.1913592,
+          "utility": 151.8276699,
+          "tokens": 71.1401942
+        }
+      },
+      "events": {
+        "available": 6777,
+        "missed": 563,
+        "single": 6894,
+        "single_fix": 5376,
+        "additional_fix": 5376,
+        "saved": 113,
+        "against_two": 250,
+        "against_two_fix": 216,
+        "missed_majority": 23
+      }
+    }
+  },
+  "agents": {
+    "meta_llama-2-70b": {
+      "O": {
+        "n": 9270,
+        "gain": 0,
+        "harm": 0,
+        "accuracy": 0.4220065,
+        "utility": 0.0,
+        "tokens": 1.0
+      },
+      "M": {
+        "n": 9270,
+        "gain": 154,
+        "harm": 189,
+        "accuracy": 0.4182309,
+        "utility": -16.219795,
+        "tokens": 51.9822006
+      },
+      "G": {
+        "n": 9270,
+        "gain": 152,
+        "harm": 0,
+        "accuracy": 0.4384035,
+        "utility": 14.1469795,
+        "tokens": 51.9822006
+      },
+      "C": {
+        "n": 9270,
+        "gain": 209,
+        "harm": 0,
+        "accuracy": 0.4445523,
+        "utility": 20.2958468,
+        "tokens": 51.9822006
+      },
+      "D": {
+        "n": 9270,
+        "gain": 740,
+        "harm": 0,
+        "accuracy": 0.5018339,
+        "utility": 77.5774002,
+        "tokens": 51.9822006
+      },
+      "R": {
+        "n": 9270,
+        "gain": 291,
+        "harm": 321,
+        "accuracy": 0.4187702,
+        "utility": -22.8001618,
+        "tokens": 51.9822006
+      },
+      "F": {
+        "n": 9270,
+        "gain": 751,
+        "harm": 18,
+        "accuracy": 0.5010787,
+        "utility": 75.8514024,
+        "tokens": 51.9822006
+      },
+      "H": {
+        "n": 9270,
+        "gain": 745,
+        "harm": 0,
+        "accuracy": 0.5023732,
+        "utility": 78.1167745,
+        "tokens": 51.9822006
+      }
+    },
+    "tiiuae_falcon-40b": {
+      "O": {
+        "n": 9270,
+        "gain": 0,
+        "harm": 0,
+        "accuracy": 0.1411003,
+        "utility": 0.0,
+        "tokens": 1.0
+      },
+      "M": {
+        "n": 9270,
+        "gain": 379,
+        "harm": 88,
+        "accuracy": 0.1724919,
+        "utility": 24.3950917,
+        "tokens": 51.9822006
+      },
+      "G": {
+        "n": 9270,
+        "gain": 370,
+        "harm": 0,
+        "accuracy": 0.181014,
+        "utility": 37.6637001,
+        "tokens": 51.9822006
+      },
+      "C": {
+        "n": 9270,
+        "gain": 521,
+        "harm": 0,
+        "accuracy": 0.1973031,
+        "utility": 53.9528047,
+        "tokens": 51.9822006
+      },
+      "D": {
+        "n": 9270,
+        "gain": 2337,
+        "harm": 0,
+        "accuracy": 0.3932039,
+        "utility": 249.8535599,
+        "tokens": 51.9822006
+      },
+      "R": {
+        "n": 9270,
+        "gain": 2199,
+        "harm": 552,
+        "accuracy": 0.3187702,
+        "utility": 145.6464401,
+        "tokens": 51.9822006
+      },
+      "F": {
+        "n": 9270,
+        "gain": 2480,
+        "harm": 53,
+        "accuracy": 0.4029126,
+        "utility": 256.7036138,
+        "tokens": 51.9822006
+      },
+      "H": {
+        "n": 9270,
+        "gain": 2389,
+        "harm": 0,
+        "accuracy": 0.3988134,
+        "utility": 255.4630529,
+        "tokens": 51.9822006
+      }
+    },
+    "mosaicml_mpt-30b": {
+      "O": {
+        "n": 9270,
+        "gain": 0,
+        "harm": 0,
+        "accuracy": 0.2472492,
+        "utility": 0.0,
+        "tokens": 1.0
+      },
+      "M": {
+        "n": 9270,
+        "gain": 203,
+        "harm": 138,
+        "accuracy": 0.2542611,
+        "utility": -2.6814995,
+        "tokens": 51.9822006
+      },
+      "G": {
+        "n": 9270,
+        "gain": 191,
+        "harm": 0,
+        "accuracy": 0.2678533,
+        "utility": 18.3540992,
+        "tokens": 51.9822006
+      },
+      "C": {
+        "n": 9270,
+        "gain": 358,
+        "harm": 0,
+        "accuracy": 0.2858684,
+        "utility": 36.3692017,
+        "tokens": 51.9822006
+      },
+      "D": {
+        "n": 9270,
+        "gain": 1529,
+        "harm": 0,
+        "accuracy": 0.4121899,
+        "utility": 162.6906688,
+        "tokens": 51.9822006
+      },
+      "R": {
+        "n": 9270,
+        "gain": 804,
+        "harm": 24,
+        "accuracy": 0.3313916,
+        "utility": 80.5978964,
+        "tokens": 51.9822006
+      },
+      "F": {
+        "n": 9270,
+        "gain": 1649,
+        "harm": 15,
+        "accuracy": 0.4235167,
+        "utility": 173.2084682,
+        "tokens": 51.9822006
+      },
+      "H": {
+        "n": 9270,
+        "gain": 1553,
+        "harm": 0,
+        "accuracy": 0.4147789,
+        "utility": 165.2796656,
+        "tokens": 51.9822006
+      }
+    },
+    "lmsys_vicuna-13b-v1.3": {
+      "O": {
+        "n": 9270,
+        "gain": 0,
+        "harm": 0,
+        "accuracy": 0.1216828,
+        "utility": 0.0,
+        "tokens": 49.9644013
+      },
+      "M": {
+        "n": 9270,
+        "gain": 406,
+        "harm": 84,
+        "accuracy": 0.1564186,
+        "utility": 27.9549622,
+        "tokens": 76.4644013
+      },
+      "G": {
+        "n": 9270,
+        "gain": 390,
+        "harm": 0,
+        "accuracy": 0.163754,
+        "utility": 39.8211974,
+        "tokens": 76.4644013
+      },
+      "C": {
+        "n": 9270,
+        "gain": 620,
+        "harm": 0,
+        "accuracy": 0.1885653,
+        "utility": 64.6324164,
+        "tokens": 76.4644013
+      },
+      "D": {
+        "n": 9270,
+        "gain": 2461,
+        "harm": 0,
+        "accuracy": 0.3871629,
+        "utility": 263.2300431,
+        "tokens": 76.4644013
+      },
+      "R": {
+        "n": 9270,
+        "gain": 2301,
+        "harm": 474,
+        "accuracy": 0.3187702,
+        "utility": 169.2710356,
+        "tokens": 76.4644013
+      },
+      "F": {
+        "n": 9270,
+        "gain": 2608,
+        "harm": 18,
+        "accuracy": 0.4010787,
+        "utility": 276.175027,
+        "tokens": 76.4644013
+      },
+      "H": {
+        "n": 9270,
+        "gain": 2525,
+        "harm": 0,
+        "accuracy": 0.3940669,
+        "utility": 270.1340345,
+        "tokens": 76.4644013
+      }
+    },
+    "eleutherai_pythia-12b-v0": {
+      "O": {
+        "n": 9270,
+        "gain": 0,
+        "harm": 0,
+        "accuracy": 0.0576052,
+        "utility": 0.0,
+        "tokens": 50.0
+      },
+      "M": {
+        "n": 9270,
+        "gain": 679,
+        "harm": 68,
+        "accuracy": 0.1235167,
+        "utility": 59.9937972,
+        "tokens": 76.4822006
+      },
+      "G": {
+        "n": 9270,
+        "gain": 666,
+        "harm": 0,
+        "accuracy": 0.1294498,
+        "utility": 69.5946602,
+        "tokens": 76.4822006
+      },
+      "C": {
+        "n": 9270,
+        "gain": 577,
+        "harm": 0,
+        "accuracy": 0.119849,
+        "utility": 59.9937972,
+        "tokens": 76.4822006
+      },
+      "D": {
+        "n": 9270,
+        "gain": 3014,
+        "harm": 0,
+        "accuracy": 0.38274,
+        "utility": 322.8848436,
+        "tokens": 76.4822006
+      },
+      "R": {
+        "n": 9270,
+        "gain": 2694,
+        "harm": 273,
+        "accuracy": 0.3187702,
+        "utility": 244.1901294,
+        "tokens": 76.4822006
+      },
+      "F": {
+        "n": 9270,
+        "gain": 3138,
+        "harm": 16,
+        "accuracy": 0.3943905,
+        "utility": 333.6723301,
+        "tokens": 76.4822006
+      },
+      "H": {
+        "n": 9270,
+        "gain": 3109,
+        "harm": 0,
+        "accuracy": 0.3929881,
+        "utility": 333.1329558,
+        "tokens": 76.4822006
+      }
+    },
+    "together_gpt-j-6b": {
+      "O": {
+        "n": 9270,
+        "gain": 0,
+        "harm": 0,
+        "accuracy": 0.0349515,
+        "utility": 0.0,
+        "tokens": 24.2213592
+      },
+      "M": {
+        "n": 9270,
+        "gain": 262,
+        "harm": 9,
+        "accuracy": 0.0622438,
+        "utility": 24.556904,
+        "tokens": 64.6436893
+      },
+      "G": {
+        "n": 9270,
+        "gain": 261,
+        "harm": 0,
+        "accuracy": 0.0631068,
+        "utility": 25.9053398,
+        "tokens": 64.6436893
+      },
+      "C": {
+        "n": 9270,
+        "gain": 461,
+        "harm": 0,
+        "accuracy": 0.0846818,
+        "utility": 47.4803128,
+        "tokens": 64.6436893
+      },
+      "D": {
+        "n": 9270,
+        "gain": 1205,
+        "harm": 0,
+        "accuracy": 0.1649407,
+        "utility": 127.7392125,
+        "tokens": 64.6436893
+      },
+      "R": {
+        "n": 9270,
+        "gain": 1009,
+        "harm": 94,
+        "accuracy": 0.133657,
+        "utility": 91.385383,
+        "tokens": 64.6436893
+      },
+      "F": {
+        "n": 9270,
+        "gain": 1229,
+        "harm": 10,
+        "accuracy": 0.1664509,
+        "utility": 128.7100863,
+        "tokens": 64.6436893
+      },
+      "H": {
+        "n": 9270,
+        "gain": 1216,
+        "harm": 0,
+        "accuracy": 0.1661273,
+        "utility": 128.925836,
+        "tokens": 64.6436893
+      },
+      "private": {
+        "n": 1545,
+        "gain": 121,
+        "harm": 0,
+        "accuracy": 0.1132686,
+        "utility": 76.0671521,
+        "tokens": 70.363754
+      },
+      "mixed": {
+        "n": 18540,
+        "gain": 2980,
+        "harm": 0,
+        "accuracy": 0.195685,
+        "utility": 158.4835491,
+        "tokens": 59.3584142
+      }
+    },
+    "together_gpt-neox-20b": {
+      "O": {
+        "n": 9270,
+        "gain": 0,
+        "harm": 0,
+        "accuracy": 0.0692557,
+        "utility": 0.0,
+        "tokens": 29.1883495
+      },
+      "M": {
+        "n": 9270,
+        "gain": 173,
+        "harm": 48,
+        "accuracy": 0.08274,
+        "utility": 8.6453614,
+        "tokens": 67.1271845
+      },
+      "G": {
+        "n": 9270,
+        "gain": 171,
+        "harm": 0,
+        "accuracy": 0.0877023,
+        "utility": 16.1966019,
+        "tokens": 67.1271845
+      },
+      "C": {
+        "n": 9270,
+        "gain": 444,
+        "harm": 0,
+        "accuracy": 0.1171521,
+        "utility": 45.6464401,
+        "tokens": 67.1271845
+      },
+      "D": {
+        "n": 9270,
+        "gain": 961,
+        "harm": 0,
+        "accuracy": 0.1729234,
+        "utility": 101.4177454,
+        "tokens": 67.1271845
+      },
+      "R": {
+        "n": 9270,
+        "gain": 857,
+        "harm": 248,
+        "accuracy": 0.1349515,
+        "utility": 50.0693096,
+        "tokens": 67.1271845
+      },
+      "F": {
+        "n": 9270,
+        "gain": 987,
+        "harm": 15,
+        "accuracy": 0.17411,
+        "utility": 101.7953074,
+        "tokens": 67.1271845
+      },
+      "H": {
+        "n": 9270,
+        "gain": 966,
+        "harm": 0,
+        "accuracy": 0.1734628,
+        "utility": 101.9571197,
+        "tokens": 67.1271845
+      },
+      "private": {
+        "n": 1545,
+        "gain": 140,
+        "harm": 0,
+        "accuracy": 0.1598706,
+        "utility": 88.3648867,
+        "tokens": 81.2472492
+      },
+      "mixed": {
+        "n": 18540,
+        "gain": 2549,
+        "harm": 0,
+        "accuracy": 0.2067422,
+        "utility": 135.2365156,
+        "tokens": 62.8462783
+      }
+    },
+    "together_bloom": {
+      "O": {
+        "n": 9270,
+        "gain": 0,
+        "harm": 0,
+        "accuracy": 0.17411,
+        "utility": 0.0,
+        "tokens": 14.6433657
+      },
+      "M": {
+        "n": 9270,
+        "gain": 54,
+        "harm": 110,
+        "accuracy": 0.168069,
+        "utility": -14.22411,
+        "tokens": 59.8546926
+      },
+      "G": {
+        "n": 9270,
+        "gain": 42,
+        "harm": 0,
+        "accuracy": 0.1786408,
+        "utility": 2.2807443,
+        "tokens": 59.8546926
+      },
+      "C": {
+        "n": 9270,
+        "gain": 82,
+        "harm": 0,
+        "accuracy": 0.1829558,
+        "utility": 6.5957389,
+        "tokens": 59.8546926
+      },
+      "D": {
+        "n": 9270,
+        "gain": 333,
+        "harm": 0,
+        "accuracy": 0.2100324,
+        "utility": 33.6723301,
+        "tokens": 59.8546926
+      },
+      "R": {
+        "n": 9270,
+        "gain": 0,
+        "harm": 0,
+        "accuracy": 0.17411,
+        "utility": -2.25,
+        "tokens": 59.8546926
+      },
+      "F": {
+        "n": 9270,
+        "gain": 333,
+        "harm": 0,
+        "accuracy": 0.2100324,
+        "utility": 33.6723301,
+        "tokens": 59.8546926
+      },
+      "H": {
+        "n": 9270,
+        "gain": 333,
+        "harm": 0,
+        "accuracy": 0.2100324,
+        "utility": 33.6723301,
+        "tokens": 59.8546926
+      },
+      "private": {
+        "n": 1545,
+        "gain": 225,
+        "harm": 0,
+        "accuracy": 0.3197411,
+        "utility": 143.381068,
+        "tokens": 42.0880259
+      },
+      "mixed": {
+        "n": 18540,
+        "gain": 1098,
+        "harm": 0,
+        "accuracy": 0.2333333,
+        "utility": 56.973301,
+        "tokens": 54.4548544
+      }
+    },
+    "together_opt-66b": {
+      "O": {
+        "n": 9270,
+        "gain": 0,
+        "harm": 0,
+        "accuracy": 0.0724919,
+        "utility": 0.0,
+        "tokens": 20.5022654
+      },
+      "M": {
+        "n": 9270,
+        "gain": 161,
+        "harm": 36,
+        "accuracy": 0.0859763,
+        "utility": 9.2926106,
+        "tokens": 62.7841424
+      },
+      "G": {
+        "n": 9270,
+        "gain": 153,
+        "harm": 0,
+        "accuracy": 0.0889968,
+        "utility": 14.2548544,
+        "tokens": 62.7841424
+      },
+      "C": {
+        "n": 9270,
+        "gain": 262,
+        "harm": 0,
+        "accuracy": 0.1007551,
+        "utility": 26.0132147,
+        "tokens": 62.7841424
+      },
+      "D": {
+        "n": 9270,
+        "gain": 926,
+        "harm": 0,
+        "accuracy": 0.172384,
+        "utility": 97.6421251,
+        "tokens": 62.7841424
+      },
+      "R": {
+        "n": 9270,
+        "gain": 783,
+        "harm": 216,
+        "accuracy": 0.133657,
+        "utility": 47.2645631,
+        "tokens": 62.7841424
+      },
+      "F": {
+        "n": 9270,
+        "gain": 956,
+        "harm": 14,
+        "accuracy": 0.17411,
+        "utility": 98.6129989,
+        "tokens": 62.7841424
+      },
+      "H": {
+        "n": 9270,
+        "gain": 936,
+        "harm": 0,
+        "accuracy": 0.1734628,
+        "utility": 98.7208738,
+        "tokens": 62.7841424
+      },
+      "private": {
+        "n": 1545,
+        "gain": 82,
+        "harm": 0,
+        "accuracy": 0.1255663,
+        "utility": 50.8244337,
+        "tokens": 51.2867314
+      },
+      "mixed": {
+        "n": 18540,
+        "gain": 2637,
+        "harm": 0,
+        "accuracy": 0.2147249,
+        "utility": 139.9830097,
+        "tokens": 59.4788026
+      }
+    },
+    "together_opt-175b": {
+      "O": {
+        "n": 9270,
+        "gain": 0,
+        "harm": 0,
+        "accuracy": 0.0925566,
+        "utility": 0.0,
+        "tokens": 16.5106796
+      },
+      "M": {
+        "n": 9270,
+        "gain": 97,
+        "harm": 73,
+        "accuracy": 0.0951456,
+        "utility": -3.5984358,
+        "tokens": 60.7883495
+      },
+      "G": {
+        "n": 9270,
+        "gain": 93,
+        "harm": 0,
+        "accuracy": 0.102589,
+        "utility": 7.7823625,
+        "tokens": 60.7883495
+      },
+      "C": {
+        "n": 9270,
+        "gain": 220,
+        "harm": 0,
+        "accuracy": 0.1162891,
+        "utility": 21.4824703,
+        "tokens": 60.7883495
+      },
+      "D": {
+        "n": 9270,
+        "gain": 777,
+        "harm": 0,
+        "accuracy": 0.1763754,
+        "utility": 81.5687702,
+        "tokens": 60.7883495
+      },
+      "R": {
+        "n": 9270,
+        "gain": 565,
+        "harm": 154,
+        "accuracy": 0.1368932,
+        "utility": 33.780205,
+        "tokens": 60.7883495
+      },
+      "F": {
+        "n": 9270,
+        "gain": 803,
+        "harm": 18,
+        "accuracy": 0.1772384,
+        "utility": 81.4608954,
+        "tokens": 60.7883495
+      },
+      "H": {
+        "n": 9270,
+        "gain": 785,
+        "harm": 0,
+        "accuracy": 0.1772384,
+        "utility": 82.4317691,
+        "tokens": 60.7883495
+      },
+      "private": {
+        "n": 1545,
+        "gain": 110,
+        "harm": 0,
+        "accuracy": 0.163754,
+        "utility": 68.947411,
+        "tokens": 46.7708738
+      },
+      "mixed": {
+        "n": 18540,
+        "gain": 2223,
+        "harm": 0,
+        "accuracy": 0.2124595,
+        "utility": 117.6529126,
+        "tokens": 55.6182848
+      }
+    }
+  },
+  "flows": [
+    [
+      {
+        "selected": 8403,
+        "gain": 0,
+        "harm": 0
+      },
+      {
+        "selected": 257,
+        "gain": 215,
+        "harm": 0
+      },
+      {
+        "selected": 320,
+        "gain": 267,
+        "harm": 0
+      },
+      {
+        "selected": 198,
+        "gain": 176,
+        "harm": 0
+      },
+      {
+        "selected": 92,
+        "gain": 82,
+        "harm": 0
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ],
+    [
+      {
+        "selected": 1954,
+        "gain": 1440,
+        "harm": 0
+      },
+      {
+        "selected": 6197,
+        "gain": 0,
+        "harm": 0
+      },
+      {
+        "selected": 761,
+        "gain": 610,
+        "harm": 0
+      },
+      {
+        "selected": 238,
+        "gain": 191,
+        "harm": 0
+      },
+      {
+        "selected": 120,
+        "gain": 96,
+        "harm": 0
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ],
+    [
+      {
+        "selected": 1559,
+        "gain": 992,
+        "harm": 0
+      },
+      {
+        "selected": 399,
+        "gain": 264,
+        "harm": 0
+      },
+      {
+        "selected": 6978,
+        "gain": 0,
+        "harm": 0
+      },
+      {
+        "selected": 238,
+        "gain": 197,
+        "harm": 0
+      },
+      {
+        "selected": 96,
+        "gain": 76,
+        "harm": 0
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ],
+    [
+      {
+        "selected": 2209,
+        "gain": 1534,
+        "harm": 0
+      },
+      {
+        "selected": 463,
+        "gain": 277,
+        "harm": 0
+      },
+      {
+        "selected": 741,
+        "gain": 570,
+        "harm": 0
+      },
+      {
+        "selected": 5753,
+        "gain": 0,
+        "harm": 0
+      },
+      {
+        "selected": 104,
+        "gain": 80,
+        "harm": 0
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ],
+    [
+      {
+        "selected": 2442,
+        "gain": 1754,
+        "harm": 0
+      },
+      {
+        "selected": 611,
+        "gain": 419,
+        "harm": 0
+      },
+      {
+        "selected": 811,
+        "gain": 636,
+        "harm": 0
+      },
+      {
+        "selected": 257,
+        "gain": 205,
+        "harm": 0
+      },
+      {
+        "selected": 5149,
+        "gain": 0,
+        "harm": 0
+      },
+      {},
+      {},
+      {},
+      {},
+      {}
+    ],
+    [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {
+        "selected": 7550,
+        "gain": 0,
+        "harm": 0
+      },
+      {
+        "selected": 275,
+        "gain": 224,
+        "harm": 0
+      },
+      {
+        "selected": 1041,
+        "gain": 625,
+        "harm": 0
+      },
+      {
+        "selected": 199,
+        "gain": 178,
+        "harm": 0
+      },
+      {
+        "selected": 205,
+        "gain": 178,
+        "harm": 0
+      }
+    ],
+    [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {
+        "selected": 91,
+        "gain": 69,
+        "harm": 0
+      },
+      {
+        "selected": 7841,
+        "gain": 0,
+        "harm": 0
+      },
+      {
+        "selected": 969,
+        "gain": 566,
+        "harm": 0
+      },
+      {
+        "selected": 179,
+        "gain": 160,
+        "harm": 0
+      },
+      {
+        "selected": 190,
+        "gain": 166,
+        "harm": 0
+      }
+    ],
+    [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {
+        "selected": 51,
+        "gain": 36,
+        "harm": 0
+      },
+      {
+        "selected": 123,
+        "gain": 102,
+        "harm": 0
+      },
+      {
+        "selected": 8873,
+        "gain": 0,
+        "harm": 0
+      },
+      {
+        "selected": 106,
+        "gain": 90,
+        "harm": 0
+      },
+      {
+        "selected": 117,
+        "gain": 105,
+        "harm": 0
+      }
+    ],
+    [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {
+        "selected": 108,
+        "gain": 84,
+        "harm": 0
+      },
+      {
+        "selected": 225,
+        "gain": 179,
+        "harm": 0
+      },
+      {
+        "selected": 917,
+        "gain": 504,
+        "harm": 0
+      },
+      {
+        "selected": 7840,
+        "gain": 0,
+        "harm": 0
+      },
+      {
+        "selected": 180,
+        "gain": 159,
+        "harm": 0
+      }
+    ],
+    [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {
+        "selected": 75,
+        "gain": 51,
+        "harm": 0
+      },
+      {
+        "selected": 198,
+        "gain": 152,
+        "harm": 0
+      },
+      {
+        "selected": 861,
+        "gain": 463,
+        "harm": 0
+      },
+      {
+        "selected": 124,
+        "gain": 111,
+        "harm": 0
+      },
+      {
+        "selected": 8012,
+        "gain": 0,
+        "harm": 0
+      }
+    ]
+  ],
+  "checks": {
+    "possible": 5355,
+    "segments": 8758,
+    "syntax": 9952,
+    "options": 1635,
+    "counts": 1066,
+    "operators": 4134
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "paired": {
+    "all": {
+      "shared_only": {
+        "n": 8952,
+        "private": 0,
+        "shared": 8312,
+        "contribution": 89.6655879
+      },
+      "private_only": {
+        "n": 5874,
+        "private": 4996,
+        "shared": 0,
+        "contribution": -53.8942826
+      },
+      "both": {
+        "n": 3402,
+        "private": 3140,
+        "shared": 3175,
+        "contribution": 0.377562
+      },
+      "neither": {
+        "n": 66252,
+        "private": 0,
+        "shared": 0,
+        "contribution": 0.0
+      },
+      "correct_start": {
+        "n": 8220,
+        "private": 8220,
+        "shared": 8220,
+        "contribution": 0.0
+      }
+    },
+    "together_gpt-j-6b": {
+      "shared_only": {
+        "n": 2363,
+        "private": 0,
+        "shared": 2205,
+        "contribution": 118.9320388
+      },
+      "private_only": {
+        "n": 668,
+        "private": 656,
+        "shared": 0,
+        "contribution": -35.3829558
+      },
+      "both": {
+        "n": 796,
+        "private": 796,
+        "shared": 775,
+        "contribution": -1.1326861
+      },
+      "neither": {
+        "n": 14065,
+        "private": 0,
+        "shared": 0,
+        "contribution": 0.0
+      },
+      "correct_start": {
+        "n": 648,
+        "private": 648,
+        "shared": 648,
+        "contribution": 0.0
+      }
+    },
+    "together_gpt-neox-20b": {
+      "shared_only": {
+        "n": 1808,
+        "private": 0,
+        "shared": 1717,
+        "contribution": 92.6105717
+      },
+      "private_only": {
+        "n": 1016,
+        "private": 881,
+        "shared": 0,
+        "contribution": -47.5188781
+      },
+      "both": {
+        "n": 880,
+        "private": 799,
+        "shared": 832,
+        "contribution": 1.7799353
+      },
+      "neither": {
+        "n": 13552,
+        "private": 0,
+        "shared": 0,
+        "contribution": 0.0
+      },
+      "correct_start": {
+        "n": 1284,
+        "private": 1284,
+        "shared": 1284,
+        "contribution": 0.0
+      }
+    },
+    "together_bloom": {
+      "shared_only": {
+        "n": 576,
+        "private": 0,
+        "shared": 505,
+        "contribution": 27.2384035
+      },
+      "private_only": {
+        "n": 2812,
+        "private": 2147,
+        "shared": 0,
+        "contribution": -115.8036677
+      },
+      "both": {
+        "n": 692,
+        "private": 553,
+        "shared": 593,
+        "contribution": 2.1574973
+      },
+      "neither": {
+        "n": 11232,
+        "private": 0,
+        "shared": 0,
+        "contribution": 0.0
+      },
+      "correct_start": {
+        "n": 3228,
+        "private": 3228,
+        "shared": 3228,
+        "contribution": 0.0
+      }
+    },
+    "together_opt-66b": {
+      "shared_only": {
+        "n": 2379,
+        "private": 0,
+        "shared": 2205,
+        "contribution": 118.9320388
+      },
+      "private_only": {
+        "n": 565,
+        "private": 545,
+        "shared": 0,
+        "contribution": -29.3959008
+      },
+      "both": {
+        "n": 455,
+        "private": 439,
+        "shared": 432,
+        "contribution": -0.377562
+      },
+      "neither": {
+        "n": 13797,
+        "private": 0,
+        "shared": 0,
+        "contribution": 0.0
+      },
+      "correct_start": {
+        "n": 1344,
+        "private": 1344,
+        "shared": 1344,
+        "contribution": 0.0
+      }
+    },
+    "together_opt-175b": {
+      "shared_only": {
+        "n": 1826,
+        "private": 0,
+        "shared": 1680,
+        "contribution": 90.6148867
+      },
+      "private_only": {
+        "n": 813,
+        "private": 767,
+        "shared": 0,
+        "contribution": -41.3700108
+      },
+      "both": {
+        "n": 579,
+        "private": 553,
+        "shared": 543,
+        "contribution": -0.5393743
+      },
+      "neither": {
+        "n": 13606,
+        "private": 0,
+        "shared": 0,
+        "contribution": 0.0
+      },
+      "correct_start": {
+        "n": 1716,
+        "private": 1716,
+        "shared": 1716,
+        "contribution": 0.0
+      }
+    }
+  },
+  "routes": [
+    [
+      {
+        "selected": 13813,
+        "fix": 0
+      },
+      {
+        "selected": 894,
+        "fix": 523
+      },
+      {
+        "selected": 2522,
+        "fix": 1437
+      },
+      {
+        "selected": 509,
+        "fix": 393
+      },
+      {
+        "selected": 802,
+        "fix": 627
+      }
+    ],
+    [
+      {
+        "selected": 490,
+        "fix": 271
+      },
+      {
+        "selected": 14419,
+        "fix": 0
+      },
+      {
+        "selected": 2431,
+        "fix": 1366
+      },
+      {
+        "selected": 452,
+        "fix": 345
+      },
+      {
+        "selected": 748,
+        "fix": 567
+      }
+    ],
+    [
+      {
+        "selected": 350,
+        "fix": 201
+      },
+      {
+        "selected": 566,
+        "fix": 310
+      },
+      {
+        "selected": 16830,
+        "fix": 0
+      },
+      {
+        "selected": 313,
+        "fix": 233
+      },
+      {
+        "selected": 481,
+        "fix": 354
+      }
+    ],
+    [
+      {
+        "selected": 520,
+        "fix": 281
+      },
+      {
+        "selected": 842,
+        "fix": 480
+      },
+      {
+        "selected": 2409,
+        "fix": 1350
+      },
+      {
+        "selected": 14081,
+        "fix": 0
+      },
+      {
+        "selected": 688,
+        "fix": 526
+      }
+    ],
+    [
+      {
+        "selected": 481,
+        "fix": 254
+      },
+      {
+        "selected": 793,
+        "fix": 432
+      },
+      {
+        "selected": 2327,
+        "fix": 1272
+      },
+      {
+        "selected": 374,
+        "fix": 265
+      },
+      {
+        "selected": 14565,
+        "fix": 0
+      }
+    ]
+  ]
+}
