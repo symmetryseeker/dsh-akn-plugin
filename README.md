@@ -91,6 +91,17 @@ Qwen、Mistral、Yi 的接收者分项通过，Llama 和 Phi 未通过。可靠�
 
 [调度证明与计数方案](./docs/study-64-plan.md) · [成本情景与限制](./docs/waves-study-64.md) · [公开记录复算](./scripts/studies/waves/)
 
+### 省下的读取值得调度开销吗？
+
+第 65 轮在本地内存 SQLite 重放同一批 WinoGrande 判断。**同题缓存下，二选一调度器相对旧实现的配对耗时中位降幅为 91.14%，相对同样校验回执的全读为 19.37%。** 全部 4,375 个决定不变。若可信数据允许跳过回执协议，直接全读在十次测量中都更快。这里测量的是本地处理耗时，准确率和模型推理用量均未改变。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/planning-65-dark.svg">
+  <img src="./assets/planning-65.svg" width="1120" alt="同题缓存下每遍中位数为通用调度 407.79 毫秒，预先准备 35.54 毫秒，校验全读 46.58 毫秒，直接全读 14.36 毫秒。">
+</picture>
+
+[计时前方案](./docs/study-65-plan.md) · [实测和成本分界点](./docs/planning-study-65.md) · [计时与复算](./scripts/studies/planning/)
+
 ### Codex 使用本地经验时，哪些变化来自卡片本身？
 
 **三组 Codex 实验复核。** 在同一批 32 道任务上，通用建议通过 25 题，加同格式通用卡通过 30 题，私人卡通过 31 题。私人卡直接替换通用卡后每千题净效用为 +14.69，两个模板的结果方向相反。复杂任务中，追加同伴比私人重试少通过 2/16 题。当前证据支持先验证本地需求，再决定是否读取同伴记录。[第 46 轮成本界限与完整复算](./docs/codex-margins-study-46.md)

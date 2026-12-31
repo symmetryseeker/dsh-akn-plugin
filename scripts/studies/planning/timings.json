@@ -1,0 +1,1328 @@
+{
+  "version": "v24.14.1",
+  "platform": "win32",
+  "arch": "x64",
+  "sqlite": "3.51.2",
+  "blocks": [
+    [
+      {
+        "cell": "B_isolated",
+        "wall_ns": 454136200,
+        "cpu_us": {
+          "user": 437000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "C_isolated",
+        "wall_ns": 65890700,
+        "cpu_us": {
+          "user": 63000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "F_shared",
+        "wall_ns": 16564100,
+        "cpu_us": {
+          "user": 15000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 4375,
+        "calls": 1750,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "U_isolated",
+        "wall_ns": 123012800,
+        "cpu_us": {
+          "user": 157000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "P_shared",
+        "wall_ns": 43154600,
+        "cpu_us": {
+          "user": 46000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 4375,
+        "calls": 1750,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "P_isolated",
+        "wall_ns": 83358800,
+        "cpu_us": {
+          "user": 79000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 17500,
+        "calls": 4375,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "U_shared",
+        "wall_ns": 80842300,
+        "cpu_us": {
+          "user": 78000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "F_isolated",
+        "wall_ns": 50691300,
+        "cpu_us": {
+          "user": 62000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 17500,
+        "calls": 4375,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "C_shared",
+        "wall_ns": 35364700,
+        "cpu_us": {
+          "user": 31000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "B_shared",
+        "wall_ns": 398412200,
+        "cpu_us": {
+          "user": 407000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      }
+    ],
+    [
+      {
+        "cell": "C_isolated",
+        "wall_ns": 71492900,
+        "cpu_us": {
+          "user": 78000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "U_isolated",
+        "wall_ns": 118388600,
+        "cpu_us": {
+          "user": 109000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "B_isolated",
+        "wall_ns": 449761200,
+        "cpu_us": {
+          "user": 469000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "P_isolated",
+        "wall_ns": 80443800,
+        "cpu_us": {
+          "user": 62000,
+          "system": 16000
+        },
+        "requested": 17500,
+        "misses": 17500,
+        "calls": 4375,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "F_shared",
+        "wall_ns": 15379400,
+        "cpu_us": {
+          "user": 16000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 4375,
+        "calls": 1750,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "F_isolated",
+        "wall_ns": 44910100,
+        "cpu_us": {
+          "user": 47000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 17500,
+        "calls": 4375,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "P_shared",
+        "wall_ns": 44185200,
+        "cpu_us": {
+          "user": 47000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 4375,
+        "calls": 1750,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "B_shared",
+        "wall_ns": 396612500,
+        "cpu_us": {
+          "user": 390000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "U_shared",
+        "wall_ns": 82896400,
+        "cpu_us": {
+          "user": 94000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "C_shared",
+        "wall_ns": 34133900,
+        "cpu_us": {
+          "user": 31000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      }
+    ],
+    [
+      {
+        "cell": "U_isolated",
+        "wall_ns": 134582700,
+        "cpu_us": {
+          "user": 141000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "P_isolated",
+        "wall_ns": 91636100,
+        "cpu_us": {
+          "user": 93000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 17500,
+        "calls": 4375,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "C_isolated",
+        "wall_ns": 75224000,
+        "cpu_us": {
+          "user": 78000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "F_isolated",
+        "wall_ns": 51482200,
+        "cpu_us": {
+          "user": 47000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 17500,
+        "calls": 4375,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "B_isolated",
+        "wall_ns": 475692700,
+        "cpu_us": {
+          "user": 500000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "B_shared",
+        "wall_ns": 412737500,
+        "cpu_us": {
+          "user": 438000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "F_shared",
+        "wall_ns": 13777800,
+        "cpu_us": {
+          "user": 15000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 4375,
+        "calls": 1750,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "C_shared",
+        "wall_ns": 38435500,
+        "cpu_us": {
+          "user": 47000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "P_shared",
+        "wall_ns": 47394900,
+        "cpu_us": {
+          "user": 47000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 4375,
+        "calls": 1750,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "U_shared",
+        "wall_ns": 90721500,
+        "cpu_us": {
+          "user": 78000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      }
+    ],
+    [
+      {
+        "cell": "P_isolated",
+        "wall_ns": 84116800,
+        "cpu_us": {
+          "user": 79000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 17500,
+        "calls": 4375,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "F_isolated",
+        "wall_ns": 44613200,
+        "cpu_us": {
+          "user": 46000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 17500,
+        "calls": 4375,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "U_isolated",
+        "wall_ns": 124411800,
+        "cpu_us": {
+          "user": 125000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "B_shared",
+        "wall_ns": 391537700,
+        "cpu_us": {
+          "user": 407000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "C_isolated",
+        "wall_ns": 64112100,
+        "cpu_us": {
+          "user": 62000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "C_shared",
+        "wall_ns": 36785500,
+        "cpu_us": {
+          "user": 31000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "B_isolated",
+        "wall_ns": 442140100,
+        "cpu_us": {
+          "user": 406000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "U_shared",
+        "wall_ns": 84890700,
+        "cpu_us": {
+          "user": 78000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "F_shared",
+        "wall_ns": 13983900,
+        "cpu_us": {
+          "user": 16000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 4375,
+        "calls": 1750,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "P_shared",
+        "wall_ns": 45892700,
+        "cpu_us": {
+          "user": 47000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 4375,
+        "calls": 1750,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      }
+    ],
+    [
+      {
+        "cell": "F_isolated",
+        "wall_ns": 45980100,
+        "cpu_us": {
+          "user": 47000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 17500,
+        "calls": 4375,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "B_shared",
+        "wall_ns": 393767800,
+        "cpu_us": {
+          "user": 406000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "P_isolated",
+        "wall_ns": 83693600,
+        "cpu_us": {
+          "user": 78000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 17500,
+        "calls": 4375,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "C_shared",
+        "wall_ns": 34801400,
+        "cpu_us": {
+          "user": 47000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "U_isolated",
+        "wall_ns": 123367500,
+        "cpu_us": {
+          "user": 125000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "U_shared",
+        "wall_ns": 83724100,
+        "cpu_us": {
+          "user": 78000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "C_isolated",
+        "wall_ns": 67438400,
+        "cpu_us": {
+          "user": 63000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "P_shared",
+        "wall_ns": 44777500,
+        "cpu_us": {
+          "user": 47000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 4375,
+        "calls": 1750,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "B_isolated",
+        "wall_ns": 435946000,
+        "cpu_us": {
+          "user": 437000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "F_shared",
+        "wall_ns": 18236200,
+        "cpu_us": {
+          "user": 16000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 4375,
+        "calls": 1750,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      }
+    ],
+    [
+      {
+        "cell": "B_shared",
+        "wall_ns": 405873000,
+        "cpu_us": {
+          "user": 407000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "C_shared",
+        "wall_ns": 34240800,
+        "cpu_us": {
+          "user": 31000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "F_isolated",
+        "wall_ns": 46405200,
+        "cpu_us": {
+          "user": 31000,
+          "system": 16000
+        },
+        "requested": 17500,
+        "misses": 17500,
+        "calls": 4375,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "U_shared",
+        "wall_ns": 92041800,
+        "cpu_us": {
+          "user": 94000,
+          "system": 16000
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "P_isolated",
+        "wall_ns": 81478700,
+        "cpu_us": {
+          "user": 94000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 17500,
+        "calls": 4375,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "P_shared",
+        "wall_ns": 48529600,
+        "cpu_us": {
+          "user": 46000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 4375,
+        "calls": 1750,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "U_isolated",
+        "wall_ns": 133854100,
+        "cpu_us": {
+          "user": 94000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "F_shared",
+        "wall_ns": 14031900,
+        "cpu_us": {
+          "user": 16000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 4375,
+        "calls": 1750,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "C_isolated",
+        "wall_ns": 63710600,
+        "cpu_us": {
+          "user": 62000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "B_isolated",
+        "wall_ns": 455664500,
+        "cpu_us": {
+          "user": 407000,
+          "system": 31000
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      }
+    ],
+    [
+      {
+        "cell": "C_shared",
+        "wall_ns": 42599200,
+        "cpu_us": {
+          "user": 47000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "U_shared",
+        "wall_ns": 85101200,
+        "cpu_us": {
+          "user": 78000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "B_shared",
+        "wall_ns": 410085600,
+        "cpu_us": {
+          "user": 375000,
+          "system": 16000
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "P_shared",
+        "wall_ns": 51599000,
+        "cpu_us": {
+          "user": 31000,
+          "system": 16000
+        },
+        "requested": 17500,
+        "misses": 4375,
+        "calls": 1750,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "F_isolated",
+        "wall_ns": 47802300,
+        "cpu_us": {
+          "user": 47000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 17500,
+        "calls": 4375,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "F_shared",
+        "wall_ns": 14697700,
+        "cpu_us": {
+          "user": 16000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 4375,
+        "calls": 1750,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "P_isolated",
+        "wall_ns": 79861500,
+        "cpu_us": {
+          "user": 78000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 17500,
+        "calls": 4375,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "B_isolated",
+        "wall_ns": 456440000,
+        "cpu_us": {
+          "user": 453000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "U_isolated",
+        "wall_ns": 127113600,
+        "cpu_us": {
+          "user": 125000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "C_isolated",
+        "wall_ns": 64089700,
+        "cpu_us": {
+          "user": 47000,
+          "system": 15000
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      }
+    ],
+    [
+      {
+        "cell": "U_shared",
+        "wall_ns": 86404800,
+        "cpu_us": {
+          "user": 94000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "P_shared",
+        "wall_ns": 47259000,
+        "cpu_us": {
+          "user": 47000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 4375,
+        "calls": 1750,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "C_shared",
+        "wall_ns": 34574800,
+        "cpu_us": {
+          "user": 31000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "F_shared",
+        "wall_ns": 13043200,
+        "cpu_us": {
+          "user": 16000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 4375,
+        "calls": 1750,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "B_shared",
+        "wall_ns": 429463000,
+        "cpu_us": {
+          "user": 484000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "B_isolated",
+        "wall_ns": 463225400,
+        "cpu_us": {
+          "user": 406000,
+          "system": 15000
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "F_isolated",
+        "wall_ns": 48640700,
+        "cpu_us": {
+          "user": 47000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 17500,
+        "calls": 4375,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "C_isolated",
+        "wall_ns": 96978000,
+        "cpu_us": {
+          "user": 94000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "P_isolated",
+        "wall_ns": 87202600,
+        "cpu_us": {
+          "user": 78000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 17500,
+        "calls": 4375,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "U_isolated",
+        "wall_ns": 121909200,
+        "cpu_us": {
+          "user": 125000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      }
+    ],
+    [
+      {
+        "cell": "P_shared",
+        "wall_ns": 52724800,
+        "cpu_us": {
+          "user": 47000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 4375,
+        "calls": 1750,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "F_shared",
+        "wall_ns": 16651200,
+        "cpu_us": {
+          "user": 15000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 4375,
+        "calls": 1750,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "U_shared",
+        "wall_ns": 99977700,
+        "cpu_us": {
+          "user": 94000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "B_isolated",
+        "wall_ns": 484998800,
+        "cpu_us": {
+          "user": 469000,
+          "system": 31000
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "C_shared",
+        "wall_ns": 45622700,
+        "cpu_us": {
+          "user": 47000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "C_isolated",
+        "wall_ns": 68275200,
+        "cpu_us": {
+          "user": 62000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "B_shared",
+        "wall_ns": 415114500,
+        "cpu_us": {
+          "user": 406000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "U_isolated",
+        "wall_ns": 121975800,
+        "cpu_us": {
+          "user": 125000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "F_isolated",
+        "wall_ns": 44630700,
+        "cpu_us": {
+          "user": 47000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 17500,
+        "calls": 4375,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "P_isolated",
+        "wall_ns": 83071200,
+        "cpu_us": {
+          "user": 94000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 17500,
+        "calls": 4375,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      }
+    ],
+    [
+      {
+        "cell": "F_shared",
+        "wall_ns": 13766500,
+        "cpu_us": {
+          "user": 16000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 4375,
+        "calls": 1750,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "B_isolated",
+        "wall_ns": 450766800,
+        "cpu_us": {
+          "user": 453000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "P_shared",
+        "wall_ns": 43763200,
+        "cpu_us": {
+          "user": 47000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 4375,
+        "calls": 1750,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "C_isolated",
+        "wall_ns": 63557700,
+        "cpu_us": {
+          "user": 62000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "U_shared",
+        "wall_ns": 86122100,
+        "cpu_us": {
+          "user": 94000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "U_isolated",
+        "wall_ns": 121455100,
+        "cpu_us": {
+          "user": 125000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 11259,
+        "calls": 5722,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "C_shared",
+        "wall_ns": 35724700,
+        "cpu_us": {
+          "user": 47000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "P_isolated",
+        "wall_ns": 81266100,
+        "cpu_us": {
+          "user": 78000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 17500,
+        "calls": 4375,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      },
+      {
+        "cell": "B_shared",
+        "wall_ns": 409704700,
+        "cpu_us": {
+          "user": 406000,
+          "system": 0
+        },
+        "requested": 11259,
+        "misses": 3059,
+        "calls": 2240,
+        "waves": 5722,
+        "trace": "9e11c0973d57e333afd86bd13cbcd4d7e71b74e8c6ffa3eb3271a5cb64f36bcf"
+      },
+      {
+        "cell": "F_isolated",
+        "wall_ns": 47597700,
+        "cpu_us": {
+          "user": 47000,
+          "system": 0
+        },
+        "requested": 17500,
+        "misses": 17500,
+        "calls": 4375,
+        "waves": 4375,
+        "trace": "f38bbd3fd0569a63efbb242082249d541d9eb2b8c16da48f7eb636cb61e37242"
+      }
+    ]
+  ]
+}
