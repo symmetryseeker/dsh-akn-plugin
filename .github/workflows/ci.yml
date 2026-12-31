@@ -267,6 +267,8 @@ jobs:
           python3 -B scripts/studies/judgments/audit.py
           python3 -B scripts/studies/judgments/figure.py
           git diff --exit-code -- assets/judgments-62*.svg
+      - name: Verify the frozen weighted reading study
+        run: node scripts/studies/short-circuit/replay.mjs --verify
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

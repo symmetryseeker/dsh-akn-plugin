@@ -1,0 +1,8 @@
+{
+  "../judgments/partitions.json": "467e7619233f8c66b5d82c1417602dfa88f511352710f440838fe8c95568a146",
+  "../judgments/inputs.json": "2be78690744b9f392126de4a19439868e280627898847855aa354e9f72cec0c0",
+  "../judgments/pools.csv": "bae4aaa0ebbbec86b1aa2d6bd589f017f8207428154edcb90d218d0b97b6d2b3",
+  "../judgments/run.mjs": "a89917078046742e6f631bcd4b739ec9c596f50c07bdcbe7573e3f39189b5469",
+  "replay.mjs": "70ff9ffe1c8541f6148326a14aa23848f83a17b03d49610812d245b3b8f4eed1",
+  "../../../packages/client/src/weighted-review.ts": "2858f1efd991b42b08171d7846a99b16c4a68d754893220cf38744df02937742"
+}
