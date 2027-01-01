@@ -376,6 +376,16 @@ Llama 3.1 和 Mistral 启用复核，另三个接收者保留全部原答。五�
 
 [预登记](https://github.com/symmetryseeker/dsh-akn-plugin/blob/baba5a6dabccea6886492447322945c376c01664/docs/study-89-plan.md) · [判分前的策略](https://github.com/symmetryseeker/dsh-akn-plugin/tree/63487f2b48069313a5547ad2db198009d7167504/scripts/studies/fallback) · [风险与效用](./docs/fallback-study-89.md) · [离线复算](./scripts/studies/fallback/)
 
+### 同伴应该在什么时候读共享材料？
+
+[第 90 轮](./docs/exposure-study-90.md)在 ClashEval 的 1,029 道问题上重放六个模型的回答。让三位同伴先独立作答，再决定是否保留接收者的原判断。相对直接使用材料，六个模型在改动材料上都获益，平均提高 **9.36 个百分点**，在原文上都退步，平均下降 **10.45 个百分点**。
+
+![六个模型在改动材料上获益，在原文上损失更多，预登记混合情景下平均下降 0.54 个百分点](./assets/exposure-90.svg)
+
+按 798 组原文等权、原文与改动各半，直接使用材料的正确率为 59.51%，读前复核为 58.97%，同伴看过同一材料再复核为 60.69%。18 项主检验中只有相对无材料的 6 项通过。暂不授予读前意见默认否决权，下一步检验能否用可独立核验的证据决定何时回退。
+
+[预登记](https://github.com/symmetryseeker/dsh-akn-plugin/blob/b6d8d579ddcb110c9e475cc4a7ce5dd0a72670b9/docs/study-90-plan.md) · [判分前的决策](https://github.com/symmetryseeker/dsh-akn-plugin/tree/53b913744329c3f6cb658eb780e052b9abb5941f/scripts/studies/exposure) · [全部结果](./docs/exposure-study-90.md) · [离线复算](./scripts/studies/exposure/)
+
 ### Codex 使用本地经验时，哪些变化来自卡片本身？
 
 **三组 Codex 实验复核。** 在同一批 32 道任务上，通用建议通过 25 题，加同格式通用卡通过 30 题，私人卡通过 31 题。私人卡直接替换通用卡后每千题净效用为 +14.69，两个模板的结果方向相反。复杂任务中，追加同伴比私人重试少通过 2/16 题。当前证据支持先验证本地需求，再决定是否读取同伴记录。[第 46 轮成本界限与完整复算](./docs/codex-margins-study-46.md)

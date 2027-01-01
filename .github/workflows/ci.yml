@@ -455,6 +455,12 @@ jobs:
           node scripts/studies/fallback/audit.mjs
           python3 -B scripts/studies/fallback/figure.py
           git diff --exit-code -- assets/fallback-89.svg
+      - name: Rebuild exposure review and source-clustered ClashEval comparisons
+        run: |
+          node scripts/studies/exposure/replay.mjs --check
+          python3 -B scripts/studies/exposure/score.py --check
+          python3 -B scripts/studies/exposure/figure.py
+          git diff --exit-code -- assets/exposure-90.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
