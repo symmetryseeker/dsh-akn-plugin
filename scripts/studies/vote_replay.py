@@ -44,7 +44,16 @@ def student_p(t,df):
         for m in range(2,df):
             a,b = b, (sin(x)*cos(x)**(m-1)+(m-1)*a)/m
         return a if df==1 else b
-    return max(0,min(1,0.5-area(atan(t/sqrt(df)))/(2*area(pi/2))))
+    theta=atan(t/sqrt(df))
+    norm=2*area(pi/2)
+    p=0.5-area(theta)/norm
+    if p<1e-8:
+        # Integrate the small upper tail directly to avoid subtracting near-equals.
+        step=(pi/2-theta)/4096
+        weights=lambda i:4 if i%2 else 2
+        inner=sum(weights(i)*cos(theta+i*step)**(df-1) for i in range(1,4096))
+        p=(cos(theta)**(df-1)+inner+cos(pi/2)**(df-1))*step/(3*norm)
+    return max(0,min(1,p))
 
 
 def compare(d,margin):
@@ -63,7 +72,7 @@ def compare(d,margin):
     if margin is not None:
         valid = n>=100 and se>0
         p = student_p((mu-margin)/se,n-1) if valid else None
-        outcome.update(margin=margin,standardError=round(se,9),p=round(p,12) if valid else None,
+        outcome.update(margin=margin,standardError=round(se,9),p=(float(f'{p:.10g}') if p<1e-8 else round(p,12)) if valid else None,
                        ci95=[round(mu+s*hi*se,9) for s in (-1,1)] if valid else None,
                        passed=valid and p<.025)
     return outcome

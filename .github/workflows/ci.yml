@@ -441,6 +441,13 @@ jobs:
           node scripts/studies/exchange/audit.mjs
           python3 -B scripts/studies/exchange/figure.py
           git diff --exit-code -- assets/exchange-87.svg
+      - name: Verify guarded MATH choices, grade partitions and primary tests
+        run: |
+          node scripts/studies/adjudication/run.mjs --check
+          python3 -B scripts/studies/adjudication/score.py --check
+          node scripts/studies/adjudication/audit.mjs
+          python3 -B scripts/studies/adjudication/figure.py
+          git diff --exit-code -- assets/adjudication-88.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="630" viewBox="0 0 1120 630">
+<title>按需复核提高 MATH 正确率，双倍改错代价下的收益主要来自补答</title>
+<rect width="1120" height="630" rx="16" fill="#f7fafc"/>
+<g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="36" y="48" font-size="28" font-weight="700" fill="#152e44" text-anchor="start">MATH   小模型何时能帮大模型多答对？</text>
+<text x="36" y="82" font-size="17" font-weight="400" fill="#455f77" text-anchor="start">Llama 3 Instruct    /    128 道原题    /    160,000 组历史回答    /    按原题等权</text>
+<line x1="36" y1="106" x2="1084" y2="106" stroke="#d1dce6" stroke-width="1"/>
+<line x1="558" y1="132" x2="558" y2="501" stroke="#d1dce6" stroke-width="1"/>
+<text x="36" y="145" font-size="20" font-weight="700" fill="#152e44" text-anchor="start">两端平均正确率</text>
+<text x="591" y="145" font-size="20" font-weight="700" fill="#152e44" text-anchor="start">相对直接委托，收益来自哪里？</text>
+<line x1="203.0" y1="177" x2="203.0" y2="460" stroke="#d1dce6" stroke-width="1"/>
+<text x="203.0" y="484" font-size="14" font-weight="400" fill="#455f77" text-anchor="middle">40%</text>
+<line x1="261.0" y1="177" x2="261.0" y2="460" stroke="#d1dce6" stroke-width="1"/>
+<text x="261.0" y="484" font-size="14" font-weight="400" fill="#455f77" text-anchor="middle">44%</text>
+<line x1="319.0" y1="177" x2="319.0" y2="460" stroke="#d1dce6" stroke-width="1"/>
+<text x="319.0" y="484" font-size="14" font-weight="400" fill="#455f77" text-anchor="middle">48%</text>
+<line x1="377.0" y1="177" x2="377.0" y2="460" stroke="#d1dce6" stroke-width="1"/>
+<text x="377.0" y="484" font-size="14" font-weight="400" fill="#455f77" text-anchor="middle">52%</text>
+<line x1="435.0" y1="177" x2="435.0" y2="460" stroke="#d1dce6" stroke-width="1"/>
+<text x="435.0" y="484" font-size="14" font-weight="400" fill="#455f77" text-anchor="middle">56%</text>
+<text x="36" y="196" font-size="17" font-weight="400" fill="#455f77" text-anchor="start">各自四票</text>
+<circle cx="224.909" cy="190" r="6" fill="#455f77"/>
+<text x="530" y="196" font-size="18" font-weight="400" fill="#455f77" text-anchor="end">41.51%</text>
+<text x="36" y="239" font-size="17" font-weight="400" fill="#455f77" text-anchor="start">双向交换</text>
+<circle cx="337.161" cy="233" r="6" fill="#455f77"/>
+<text x="530" y="239" font-size="18" font-weight="400" fill="#455f77" text-anchor="end">49.25%</text>
+<text x="36" y="282" font-size="17" font-weight="400" fill="#455f77" text-anchor="start">70B 四票委托</text>
+<circle cx="380.815" cy="276" r="6" fill="#455f77"/>
+<text x="530" y="282" font-size="18" font-weight="400" fill="#455f77" text-anchor="end">52.26%</text>
+<text x="36" y="325" font-size="17" font-weight="400" fill="#455f77" text-anchor="start">只取 8B 众数</text>
+<circle cx="391.156" cy="319" r="6" fill="#455f77"/>
+<text x="530" y="325" font-size="18" font-weight="400" fill="#455f77" text-anchor="end">52.98%</text>
+<text x="36" y="368" font-size="17" font-weight="400" fill="#455f77" text-anchor="start">八票等权合并</text>
+<circle cx="392.207" cy="362" r="6" fill="#455f77"/>
+<text x="530" y="368" font-size="18" font-weight="400" fill="#455f77" text-anchor="end">53.05%</text>
+<text x="36" y="411" font-size="17" font-weight="700" fill="#006c5f" text-anchor="start">按需复核</text>
+<circle cx="396.965" cy="405" r="8" fill="#006c5f"/>
+<text x="530" y="411" font-size="18" font-weight="700" fill="#006c5f" text-anchor="end">53.38%</text>
+<text x="36" y="454" font-size="17" font-weight="700" fill="#964a21" text-anchor="start">70B 自答八次</text>
+<circle cx="429.970" cy="448" r="8" fill="#964a21"/>
+<text x="530" y="454" font-size="18" font-weight="700" fill="#964a21" text-anchor="end">55.65%</text>
+<text x="591" y="184" font-size="16" font-weight="400" fill="#455f77" text-anchor="start">每组只计一次，净值 = 纠正数 − 2 × 改错数</text>
+<text x="593" y="232" font-size="16" font-weight="700" fill="#455f77" text-anchor="start">70B 状态</text>
+<text x="805" y="232" font-size="16" font-weight="700" fill="#455f77" text-anchor="end">组数</text>
+<text x="900" y="232" font-size="16" font-weight="700" fill="#455f77" text-anchor="end">纠正</text>
+<text x="993" y="232" font-size="16" font-weight="700" fill="#455f77" text-anchor="end">改错</text>
+<text x="1081" y="232" font-size="16" font-weight="700" fill="#455f77" text-anchor="end">净值</text>
+<line x1="591" y1="245" x2="1084" y2="245" stroke="#d1dce6" stroke-width="1"/>
+<text x="593" y="275" font-size="17" font-weight="400" fill="#152e44" text-anchor="start">唯一领先</text>
+<text x="805" y="275" font-size="17" font-weight="400" fill="#152e44" text-anchor="end">89,271</text>
+<text x="900" y="275" font-size="17" font-weight="400" fill="#152e44" text-anchor="end">0</text>
+<text x="993" y="275" font-size="17" font-weight="400" fill="#152e44" text-anchor="end">0</text>
+<text x="1081" y="275" font-size="17" font-weight="700" fill="#006c5f" text-anchor="end">0</text>
+<line x1="591" y1="294" x2="1084" y2="294" stroke="#d1dce6" stroke-width="1"/>
+<text x="593" y="324" font-size="17" font-weight="400" fill="#152e44" text-anchor="start">平票</text>
+<text x="805" y="324" font-size="17" font-weight="400" fill="#152e44" text-anchor="end">68,899</text>
+<text x="900" y="324" font-size="17" font-weight="400" fill="#152e44" text-anchor="end">2,986</text>
+<text x="993" y="324" font-size="17" font-weight="400" fill="#152e44" text-anchor="end">1,489</text>
+<text x="1081" y="324" font-size="17" font-weight="700" fill="#006c5f" text-anchor="end">8</text>
+<line x1="591" y1="343" x2="1084" y2="343" stroke="#d1dce6" stroke-width="1"/>
+<text x="593" y="373" font-size="17" font-weight="400" fill="#152e44" text-anchor="start">全部缺答</text>
+<text x="805" y="373" font-size="17" font-weight="400" fill="#152e44" text-anchor="end">1,830</text>
+<text x="900" y="373" font-size="17" font-weight="400" fill="#152e44" text-anchor="end">285</text>
+<text x="993" y="373" font-size="17" font-weight="400" fill="#152e44" text-anchor="end">0</text>
+<text x="1081" y="373" font-size="17" font-weight="700" fill="#006c5f" text-anchor="end">285</text>
+<line x1="591" y1="392" x2="1084" y2="392" stroke="#d1dce6" stroke-width="1"/>
+<text x="593" y="422" font-size="17" font-weight="700" fill="#152e44" text-anchor="start">合计</text>
+<text x="805" y="422" font-size="17" font-weight="700" fill="#152e44" text-anchor="end">160,000</text>
+<text x="900" y="422" font-size="17" font-weight="700" fill="#152e44" text-anchor="end">3,271</text>
+<text x="993" y="422" font-size="17" font-weight="700" fill="#152e44" text-anchor="end">1,489</text>
+<text x="1081" y="422" font-size="17" font-weight="700" fill="#006c5f" text-anchor="end">293</text>
+<text x="591" y="481" font-size="16" font-weight="400" fill="#455f77" text-anchor="start">有唯一领先答案时，89,271 组均保留原判。</text>
+<line x1="36" y1="517" x2="1084" y2="517" stroke="#d1dce6" stroke-width="1"/>
+<text x="36" y="555" font-size="20" font-weight="700" fill="#152e44" text-anchor="start">按需复核比直接委托高 1.11 个百分点，但比 70B 自答八次低 2.28 个百分点。</text>
+<text x="36" y="596" font-size="16" font-weight="400" fill="#455f77" text-anchor="start">AEN   /   88      与完整读取后按 5 比 1 加权的答案完全一致，少读取 55.79% 的 8B 票位。未计真实费用。</text>
+</g></svg>

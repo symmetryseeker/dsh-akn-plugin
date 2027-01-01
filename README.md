@@ -356,6 +356,16 @@ Llama 3.1 和 Mistral 启用复核，另三个接收者保留全部原答。五�
 
 [公开设计](https://github.com/symmetryseeker/dsh-akn-plugin/blob/d959580c85194bba0d184a53d2c2a42c4de76abe/docs/study-87-plan.md) · [计分前锁定的选择](https://github.com/symmetryseeker/dsh-akn-plugin/tree/fc6c9908d2e4f83b1ff752f08923cbb35bbc7701/scripts/studies/exchange) · [完整结果和边界](./docs/exchange-study-87.md) · [离线复算](./scripts/studies/exchange/)
 
+### 强模型平票时，小模型能帮它选对吗？
+
+[第 88 轮](./docs/adjudication-study-88.md)重放 128 道 MATH 题。70B 有唯一领先答案时保留原判，平票或缺答时才读取 8B 的意见。两端复用最终决定，正确率为 **53.38%**。比直接采用 70B 四票结论提高 **1.11 个百分点**，比两端各自复核提高 **11.87 个百分点**，两项预登记主检验均通过。70B 独自答八次更准，达到 55.65%。
+
+![MATH 历史复核的正确率与改错代价。平票贡献 8 个未计费收益单位，补答贡献 285 个。](./assets/adjudication-88.svg)
+
+按需复核与完整读取后按 5 比 1 加权选中完全相同的回答，少读 55.79% 的 8B 票位。**补出的 1,602 份答案中仍有 1,317 份错误。** 本轮把缺答和答错都计作任务失败。高风险场景还需独立验收，不能把补答当成安全纠错。
+
+[预登记](https://github.com/symmetryseeker/dsh-akn-plugin/blob/19a73d68458a907eff0c3309dea630d4c13dc433/docs/study-88-plan.md) · [判分前的选择](https://github.com/symmetryseeker/dsh-akn-plugin/tree/27679ebbb13b3935e2410a0da4d65f4c14505e7b/scripts/studies/adjudication) · [实验报告](./docs/adjudication-study-88.md) · [离线复算](./scripts/studies/adjudication/)
+
 ### Codex 使用本地经验时，哪些变化来自卡片本身？
 
 **三组 Codex 实验复核。** 在同一批 32 道任务上，通用建议通过 25 题，加同格式通用卡通过 30 题，私人卡通过 31 题。私人卡直接替换通用卡后每千题净效用为 +14.69，两个模板的结果方向相反。复杂任务中，追加同伴比私人重试少通过 2/16 题。当前证据支持先验证本地需求，再决定是否读取同伴记录。[第 46 轮成本界限与完整复算](./docs/codex-margins-study-46.md)

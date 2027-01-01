@@ -1,0 +1,267 @@
+{
+  "questions": 128,
+  "blocks": 160000,
+  "receivers": [
+    "70B",
+    "8B"
+  ],
+  "sourceMissing": [
+    43710,
+    44324,
+    43811
+  ],
+  "invalidMarkedCorrect": 0,
+  "blockGradeConflicts": 0,
+  "vsDelegation": {
+    "unique": {
+      "blocks": 89271,
+      "Changed": 0,
+      "Gain": 0,
+      "Loss": 0
+    },
+    "tie": {
+      "blocks": 68899,
+      "Changed": 16371,
+      "Gain": 2986,
+      "Loss": 1489
+    },
+    "missing": {
+      "blocks": 1830,
+      "Changed": 1602,
+      "Gain": 285,
+      "Loss": 0
+    }
+  },
+  "weakSlots": {
+    "Q": 282916,
+    "T": 70729,
+    "W": 640000
+  },
+  "arms": {
+    "P": {
+      "correct": [
+        83621,
+        49214
+      ],
+      "missing": [
+        1830,
+        966
+      ],
+      "accuracy": 0.415109375,
+      "Qminus": {
+        "delta": 0.118659375,
+        "positive": 113,
+        "negative": 10,
+        "equal": 5,
+        "margin": 0.01,
+        "standardError": 0.01309093,
+        "p": 6.561360577e-14,
+        "ci95": [
+          0.092754787,
+          0.144563963
+        ],
+        "passed": true,
+        "gains": [
+          3271,
+          41633
+        ],
+        "losses": [
+          1489,
+          5444
+        ],
+        "utilityPer1000": 96.99375
+      }
+    },
+    "H": {
+      "correct": [
+        83621,
+        83621
+      ],
+      "missing": [
+        1830,
+        1830
+      ],
+      "accuracy": 0.52263125,
+      "Qminus": {
+        "delta": 0.0111375,
+        "positive": 63,
+        "negative": 37,
+        "equal": 28,
+        "margin": 0.005,
+        "standardError": 0.002849349,
+        "p": 0.016564253353,
+        "ci95": [
+          0.005499153,
+          0.016775847
+        ],
+        "passed": true,
+        "gains": [
+          3271,
+          3271
+        ],
+        "losses": [
+          1489,
+          1489
+        ],
+        "utilityPer1000": 1.83125
+      }
+    },
+    "A": {
+      "correct": [
+        78804,
+        78804
+      ],
+      "missing": [
+        1155,
+        1185
+      ],
+      "accuracy": 0.492525,
+      "Qminus": {
+        "delta": 0.04124375,
+        "positive": 85,
+        "negative": 33,
+        "equal": 10,
+        "gains": [
+          10529,
+          14162
+        ],
+        "losses": [
+          3930,
+          7563
+        ],
+        "utilityPer1000": 5.328125
+      }
+    },
+    "Q": {
+      "correct": [
+        85403,
+        85403
+      ],
+      "missing": [
+        228,
+        228
+      ],
+      "accuracy": 0.53376875,
+      "Qminus": {
+        "delta": 0.0,
+        "positive": 0,
+        "negative": 0,
+        "equal": 128,
+        "gains": [
+          0,
+          0
+        ],
+        "losses": [
+          0,
+          0
+        ],
+        "utilityPer1000": 0.0
+      }
+    },
+    "T": {
+      "correct": [
+        84762,
+        84762
+      ],
+      "missing": [
+        228,
+        228
+      ],
+      "accuracy": 0.5297625,
+      "Qminus": {
+        "delta": 0.00400625,
+        "positive": 59,
+        "negative": 37,
+        "equal": 32,
+        "gains": [
+          1662,
+          1662
+        ],
+        "losses": [
+          1021,
+          1021
+        ],
+        "utilityPer1000": -2.375
+      }
+    },
+    "U": {
+      "correct": [
+        84878,
+        84878
+      ],
+      "missing": [
+        228,
+        228
+      ],
+      "accuracy": 0.5304875,
+      "Qminus": {
+        "delta": 0.00328125,
+        "positive": 75,
+        "negative": 24,
+        "equal": 29,
+        "gains": [
+          2478,
+          2478
+        ],
+        "losses": [
+          1953,
+          1953
+        ],
+        "utilityPer1000": -8.925
+      }
+    },
+    "W": {
+      "correct": [
+        85403,
+        85403
+      ],
+      "missing": [
+        228,
+        228
+      ],
+      "accuracy": 0.53376875,
+      "Qminus": {
+        "delta": 0.0,
+        "positive": 0,
+        "negative": 0,
+        "equal": 128,
+        "gains": [
+          0,
+          0
+        ],
+        "losses": [
+          0,
+          0
+        ],
+        "utilityPer1000": 0.0
+      }
+    },
+    "G": {
+      "correct": [
+        89045,
+        89045
+      ],
+      "missing": [
+        551,
+        551
+      ],
+      "accuracy": 0.55653125,
+      "Qminus": {
+        "delta": -0.0227625,
+        "positive": 34,
+        "negative": 70,
+        "equal": 24,
+        "gains": [
+          4001,
+          4001
+        ],
+        "losses": [
+          7643,
+          7643
+        ],
+        "utilityPer1000": -70.53125
+      }
+    }
+  },
+  "jointPass": true
+}
