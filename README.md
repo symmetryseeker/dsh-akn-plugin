@@ -308,6 +308,16 @@ Llama 3.1 和 Mistral 启用复核，另三个接收者保留全部原答。五�
 
 [预登记](./docs/study-82-plan.md) · [计分前的固定决策](https://github.com/symmetryseeker/dsh-akn-plugin/tree/8a617eb7d9f1b1111d80fac5a31c2b07706e68e1/scripts/studies/channels) · [报告与负迁移诊断](./docs/channel-study-82.md) · [复算](./scripts/studies/channels/)
 
+### 能否在保留复核答案的同时少读一些信息？
+
+第 83 轮使用上一轮的 UEA 历史准入区做开发重放。先读每类判断的高位，只有剩余信息仍可能改变答案时才继续。相对同样允许提前停止的串行读取，**12 个家族的应用层字节平均减少 47.50%，8,508 次决定全部与完整读取一致**。每次决定的平均请求数由 1.48 增至 1.60，未计网络封套和等待时间。
+
+![各家族的载荷节省、请求增量和盈亏平衡点，右侧单列按题选源的效果](./assets/progressive-83.svg)
+
+按题选源与分层传输分别评估。相对固定两位强同伴，按题选源的净效用按家族平均为 +1.31，按全部决定平均为 −6.41。当前结果支持继续验证分层读取，尚未证明选源能普遍提升准确率。
+
+[预登记](https://github.com/symmetryseeker/dsh-akn-plugin/blob/1cd360501fd247059fe30e1157ae9fc3461120b6/docs/study-83-plan.md) · [计分前的请求路径与决策](https://github.com/symmetryseeker/dsh-akn-plugin/tree/fb749dc4905451221449e85e005adbb0790f7136/scripts/studies/progressive) · [报告与开销分析](./docs/progressive-study-83.md) · [复算](./scripts/studies/progressive/)
+
 ### Codex 使用本地经验时，哪些变化来自卡片本身？
 
 **三组 Codex 实验复核。** 在同一批 32 道任务上，通用建议通过 25 题，加同格式通用卡通过 30 题，私人卡通过 31 题。私人卡直接替换通用卡后每千题净效用为 +14.69，两个模板的结果方向相反。复杂任务中，追加同伴比私人重试少通过 2/16 题。当前证据支持先验证本地需求，再决定是否读取同伴记录。[第 46 轮成本界限与完整复算](./docs/codex-margins-study-46.md)

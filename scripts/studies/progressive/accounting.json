@@ -1,0 +1,277 @@
+{
+  "average_break_even": 64.463505,
+  "break_even": {
+    "ArticularyWordRecognition": 196.980392,
+    "BasicMotions": null,
+    "ERing": 48.0,
+    "FingerMovements": 11.897959,
+    "HandMovementDirection": 18.844444,
+    "Heartbeat": 21.153846,
+    "JapaneseVowels": 96.805556,
+    "LSST": 40.681704,
+    "NATOPS": 107.333333,
+    "RacketSports": 30.636364,
+    "SCP": 28.181891,
+    "SpokenArabicDigits": 305.0
+  },
+  "credit": 21.002566833168,
+  "debit": 19.69045221609639,
+  "details": {
+    "ArticularyWordRecognition": {
+      "bytes": [
+        18480,
+        14336,
+        4290
+      ],
+      "corrected": 6,
+      "credit": 6500,
+      "debit": 10000,
+      "extra": 51,
+      "n": 330,
+      "regressed": 10,
+      "requests": [
+        660,
+        512,
+        563
+      ],
+      "saved": 10046
+    },
+    "BasicMotions": {
+      "bytes": [
+        576,
+        342,
+        171
+      ],
+      "corrected": 0,
+      "credit": 0,
+      "debit": 0,
+      "extra": 0,
+      "n": 48,
+      "regressed": 0,
+      "requests": [
+        96,
+        57,
+        57
+      ],
+      "saved": 171
+    },
+    "ERing": {
+      "bytes": [
+        384,
+        320,
+        176
+      ],
+      "corrected": 0,
+      "credit": 0,
+      "debit": 0,
+      "extra": 3,
+      "n": 24,
+      "regressed": 0,
+      "requests": [
+        48,
+        40,
+        43
+      ],
+      "saved": 144
+    },
+    "FingerMovements": {
+      "bytes": [
+        2268,
+        2043,
+        1460
+      ],
+      "corrected": 2,
+      "credit": 2500,
+      "debit": 1000,
+      "extra": 49,
+      "n": 378,
+      "regressed": 1,
+      "requests": [
+        756,
+        681,
+        730
+      ],
+      "saved": 583
+    },
+    "HandMovementDirection": {
+      "bytes": [
+        2304,
+        2052,
+        1204
+      ],
+      "corrected": 2,
+      "credit": 3000,
+      "debit": 3500,
+      "extra": 45,
+      "n": 192,
+      "regressed": 3,
+      "requests": [
+        384,
+        342,
+        387
+      ],
+      "saved": 848
+    },
+    "Heartbeat": {
+      "bytes": [
+        1440,
+        903,
+        628
+      ],
+      "corrected": 4,
+      "credit": 5000,
+      "debit": 0,
+      "extra": 13,
+      "n": 240,
+      "regressed": 0,
+      "requests": [
+        480,
+        301,
+        314
+      ],
+      "saved": 275
+    },
+    "JapaneseVowels": {
+      "bytes": [
+        7776,
+        5676,
+        2191
+      ],
+      "corrected": 8,
+      "credit": 9500,
+      "debit": 3500,
+      "extra": 36,
+      "n": 324,
+      "regressed": 3,
+      "requests": [
+        648,
+        473,
+        509
+      ],
+      "saved": 3485
+    },
+    "LSST": {
+      "bytes": [
+        100164,
+        92191,
+        43495
+      ],
+      "corrected": 89,
+      "credit": 102500,
+      "debit": 134000,
+      "extra": 1197,
+      "n": 2946,
+      "regressed": 113,
+      "requests": [
+        5892,
+        5423,
+        6620
+      ],
+      "saved": 48696
+    },
+    "NATOPS": {
+      "bytes": [
+        3456,
+        2032,
+        1066
+      ],
+      "corrected": 6,
+      "credit": 7500,
+      "debit": 7500,
+      "extra": 9,
+      "n": 216,
+      "regressed": 6,
+      "requests": [
+        432,
+        254,
+        263
+      ],
+      "saved": 966
+    },
+    "RacketSports": {
+      "bytes": [
+        2160,
+        1512,
+        838
+      ],
+      "corrected": 13,
+      "credit": 14500,
+      "debit": 10500,
+      "extra": 22,
+      "n": 180,
+      "regressed": 10,
+      "requests": [
+        360,
+        252,
+        274
+      ],
+      "saved": 674
+    },
+    "SelfRegulationSCP1": {
+      "bytes": [
+        1908,
+        1080,
+        740
+      ],
+      "corrected": 3,
+      "credit": 4000,
+      "debit": 15500,
+      "extra": 10,
+      "n": 318,
+      "regressed": 11,
+      "requests": [
+        636,
+        360,
+        370
+      ],
+      "saved": 340
+    },
+    "SelfRegulationSCP2": {
+      "bytes": [
+        1440,
+        1317,
+        910
+      ],
+      "corrected": 0,
+      "credit": 0,
+      "debit": 0,
+      "extra": 16,
+      "n": 240,
+      "regressed": 0,
+      "requests": [
+        480,
+        439,
+        455
+      ],
+      "saved": 407
+    },
+    "SpokenArabicDigits": {
+      "bytes": [
+        79872,
+        46813,
+        15398
+      ],
+      "corrected": 11,
+      "credit": 11000,
+      "debit": 35000,
+      "extra": 103,
+      "n": 3072,
+      "regressed": 33,
+      "requests": [
+        6144,
+        3601,
+        3704
+      ],
+      "saved": 31415
+    }
+  },
+  "totals": {
+    "corrected": 144,
+    "credit": 166000,
+    "debit": 220500,
+    "extra": 1554,
+    "n": 8508,
+    "regressed": 190,
+    "saved": 98050
+  }
+}
