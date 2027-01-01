@@ -1,0 +1,931 @@
+{
+  "passed": 0,
+  "counts": {
+    "historyChecks": 3889,
+    "matchedPositions": 453,
+    "byStep": [
+      82,
+      76,
+      74,
+      74,
+      73,
+      74
+    ],
+    "drafts": 81280,
+    "fixedMatchesEstimate": 640,
+    "secondMoves": {
+      "D": 905,
+      "P": 935,
+      "F": 0,
+      "A": 0,
+      "G": 615
+    }
+  },
+  "overall": {
+    "n": 160,
+    "receivers": 640,
+    "contrasts": {
+      "P": {
+        "mean": -0.02014438,
+        "ceiling": 0.57968629,
+        "faster": 73,
+        "slower": 76,
+        "tied": 11,
+        "fasterNodes": 155,
+        "slowerNodes": 153,
+        "tiedNodes": 332,
+        "ci95": [
+          -0.05957775,
+          0.019289
+        ],
+        "p": 1.0,
+        "adjustedP": 1.0,
+        "passed": false
+      },
+      "F": {
+        "mean": 0.04177673,
+        "ceiling": 0.64039264,
+        "faster": 84,
+        "slower": 61,
+        "tied": 15,
+        "fasterNodes": 145,
+        "slowerNodes": 132,
+        "tiedNodes": 363,
+        "ci95": [
+          0.00562056,
+          0.07793291
+        ],
+        "p": 1.0,
+        "adjustedP": 1.0,
+        "passed": false
+      },
+      "A": {
+        "mean": 0.04177673,
+        "ceiling": 0.64039264,
+        "faster": 84,
+        "slower": 61,
+        "tied": 15,
+        "fasterNodes": 145,
+        "slowerNodes": 132,
+        "tiedNodes": 363,
+        "ci95": [
+          0.00562056,
+          0.07793291
+        ],
+        "p": 1.0,
+        "adjustedP": 1.0,
+        "passed": false
+      },
+      "G": {
+        "mean": 0.70158296,
+        "ceiling": 1.2960471,
+        "faster": 159,
+        "slower": 1,
+        "tied": 0,
+        "fasterNodes": 520,
+        "slowerNodes": 26,
+        "tiedNodes": 94,
+        "ci95": [
+          0.62759268,
+          0.77557324
+        ],
+        "p": 1.0,
+        "adjustedP": 1.0,
+        "passed": false
+      },
+      "B": {
+        "mean": -9.12601304,
+        "ceiling": -8.45635801,
+        "faster": 5,
+        "slower": 155,
+        "tied": 0,
+        "fasterNodes": 248,
+        "slowerNodes": 369,
+        "tiedNodes": 23,
+        "ci95": [
+          -9.87364213,
+          -8.37838396
+        ],
+        "p": 1.0,
+        "adjustedP": 1.0,
+        "passed": false
+      },
+      "I": {
+        "mean": 2.38336064,
+        "ceiling": 2.96585386,
+        "faster": 160,
+        "slower": 0,
+        "tied": 0,
+        "fasterNodes": 630,
+        "slowerNodes": 0,
+        "tiedNodes": 10
+      }
+    },
+    "meanTime": {
+      "D": 4975.353125,
+      "P": 4974.640625,
+      "F": 4977.290625,
+      "A": 4977.290625,
+      "G": 5005.553125,
+      "B": 4599.25,
+      "I": 5076.735937
+    },
+    "resources": {
+      "D": {
+        "checks": 3840,
+        "reads": 46080,
+        "peers": 32776
+      },
+      "P": {
+        "checks": 3840,
+        "reads": 46080,
+        "peers": 0
+      },
+      "F": {
+        "checks": 3840,
+        "reads": 289920,
+        "peers": 216960
+      },
+      "A": {
+        "checks": 3840,
+        "reads": 0,
+        "peers": 0
+      },
+      "G": {
+        "checks": 3840,
+        "reads": 0,
+        "peers": 0
+      },
+      "B": {
+        "checks": 3840,
+        "reads": 0,
+        "peers": 0
+      }
+    },
+    "novel": 640,
+    "initial": 0,
+    "rollback": 87,
+    "firstDivergence": [
+      138,
+      146,
+      141,
+      76,
+      34,
+      28
+    ],
+    "immediate": {
+      "faster": 149,
+      "slower": 195,
+      "equal": 219
+    },
+    "changedReturn": 559
+  },
+  "families": {
+    "dmu": {
+      "n": 80,
+      "receivers": 320,
+      "contrasts": {
+        "P": {
+          "mean": -0.02348126,
+          "ceiling": 0.50196112,
+          "faster": 34,
+          "slower": 41,
+          "tied": 5,
+          "fasterNodes": 79,
+          "slowerNodes": 79,
+          "tiedNodes": 162
+        },
+        "F": {
+          "mean": 0.03966469,
+          "ceiling": 0.56439506,
+          "faster": 39,
+          "slower": 32,
+          "tied": 9,
+          "fasterNodes": 72,
+          "slowerNodes": 69,
+          "tiedNodes": 179
+        },
+        "A": {
+          "mean": 0.03966469,
+          "ceiling": 0.56439506,
+          "faster": 39,
+          "slower": 32,
+          "tied": 9,
+          "fasterNodes": 72,
+          "slowerNodes": 69,
+          "tiedNodes": 179
+        },
+        "G": {
+          "mean": 0.65675093,
+          "ceiling": 1.1779076,
+          "faster": 79,
+          "slower": 1,
+          "tied": 0,
+          "fasterNodes": 262,
+          "slowerNodes": 15,
+          "tiedNodes": 43
+        },
+        "B": {
+          "mean": -7.46032127,
+          "ceiling": -6.88212667,
+          "faster": 5,
+          "slower": 75,
+          "tied": 0,
+          "fasterNodes": 127,
+          "slowerNodes": 181,
+          "tiedNodes": 12
+        },
+        "I": {
+          "mean": 2.13859684,
+          "ceiling": 2.65095214,
+          "faster": 80,
+          "slower": 0,
+          "tied": 0,
+          "fasterNodes": 316,
+          "slowerNodes": 0,
+          "tiedNodes": 4
+        }
+      },
+      "meanTime": {
+        "D": 6738.3375,
+        "P": 6737.21875,
+        "F": 6740.659375,
+        "A": 6740.659375,
+        "G": 6779.325,
+        "B": 6316.075,
+        "I": 6872.765625
+      },
+      "resources": {
+        "D": {
+          "checks": 1920,
+          "reads": 23040,
+          "peers": 16378
+        },
+        "P": {
+          "checks": 1920,
+          "reads": 23040,
+          "peers": 0
+        },
+        "F": {
+          "checks": 1920,
+          "reads": 144960,
+          "peers": 108480
+        },
+        "A": {
+          "checks": 1920,
+          "reads": 0,
+          "peers": 0
+        },
+        "G": {
+          "checks": 1920,
+          "reads": 0,
+          "peers": 0
+        },
+        "B": {
+          "checks": 1920,
+          "reads": 0,
+          "peers": 0
+        }
+      },
+      "novel": 320,
+      "initial": 0,
+      "rollback": 48,
+      "firstDivergence": [
+        64,
+        79,
+        64,
+        41,
+        18,
+        14
+      ],
+      "immediate": {
+        "faster": 69,
+        "slower": 101,
+        "equal": 110
+      },
+      "changedReturn": 277
+    },
+    "ta": {
+      "n": 80,
+      "receivers": 320,
+      "contrasts": {
+        "P": {
+          "mean": -0.01680749,
+          "ceiling": 0.65741145,
+          "faster": 39,
+          "slower": 35,
+          "tied": 6,
+          "fasterNodes": 76,
+          "slowerNodes": 74,
+          "tiedNodes": 170
+        },
+        "F": {
+          "mean": 0.04388877,
+          "ceiling": 0.71639022,
+          "faster": 45,
+          "slower": 29,
+          "tied": 6,
+          "fasterNodes": 73,
+          "slowerNodes": 63,
+          "tiedNodes": 184
+        },
+        "A": {
+          "mean": 0.04388877,
+          "ceiling": 0.71639022,
+          "faster": 45,
+          "slower": 29,
+          "tied": 6,
+          "fasterNodes": 73,
+          "slowerNodes": 63,
+          "tiedNodes": 184
+        },
+        "G": {
+          "mean": 0.74641498,
+          "ceiling": 1.41418661,
+          "faster": 80,
+          "slower": 0,
+          "tied": 0,
+          "fasterNodes": 258,
+          "slowerNodes": 11,
+          "tiedNodes": 51
+        },
+        "B": {
+          "mean": -10.79170482,
+          "ceiling": -10.03058936,
+          "faster": 0,
+          "slower": 80,
+          "tied": 0,
+          "fasterNodes": 121,
+          "slowerNodes": 188,
+          "tiedNodes": 11
+        },
+        "I": {
+          "mean": 2.62812444,
+          "ceiling": 3.28075558,
+          "faster": 80,
+          "slower": 0,
+          "tied": 0,
+          "fasterNodes": 314,
+          "slowerNodes": 0,
+          "tiedNodes": 6
+        }
+      },
+      "meanTime": {
+        "D": 3212.36875,
+        "P": 3212.0625,
+        "F": 3213.921875,
+        "A": 3213.921875,
+        "G": 3231.78125,
+        "B": 2882.425,
+        "I": 3280.70625
+      },
+      "resources": {
+        "D": {
+          "checks": 1920,
+          "reads": 23040,
+          "peers": 16398
+        },
+        "P": {
+          "checks": 1920,
+          "reads": 23040,
+          "peers": 0
+        },
+        "F": {
+          "checks": 1920,
+          "reads": 144960,
+          "peers": 108480
+        },
+        "A": {
+          "checks": 1920,
+          "reads": 0,
+          "peers": 0
+        },
+        "G": {
+          "checks": 1920,
+          "reads": 0,
+          "peers": 0
+        },
+        "B": {
+          "checks": 1920,
+          "reads": 0,
+          "peers": 0
+        }
+      },
+      "novel": 320,
+      "initial": 0,
+      "rollback": 39,
+      "firstDivergence": [
+        74,
+        67,
+        77,
+        35,
+        16,
+        14
+      ],
+      "immediate": {
+        "faster": 80,
+        "slower": 94,
+        "equal": 109
+      },
+      "changedReturn": 282
+    }
+  },
+  "byReceiver": {
+    "MWKR": {
+      "n": 160,
+      "receivers": 160,
+      "contrasts": {
+        "P": {
+          "mean": 0.02832212,
+          "ceiling": 0.58368918,
+          "faster": 46,
+          "slower": 40,
+          "tied": 74,
+          "fasterNodes": 46,
+          "slowerNodes": 40,
+          "tiedNodes": 74
+        },
+        "F": {
+          "mean": 0.01191016,
+          "ceiling": 0.56709119,
+          "faster": 36,
+          "slower": 36,
+          "tied": 88,
+          "fasterNodes": 36,
+          "slowerNodes": 36,
+          "tiedNodes": 88
+        },
+        "A": {
+          "mean": 0.01191016,
+          "ceiling": 0.56709119,
+          "faster": 36,
+          "slower": 36,
+          "tied": 88,
+          "fasterNodes": 36,
+          "slowerNodes": 36,
+          "tiedNodes": 88
+        },
+        "G": {
+          "mean": 0.71638445,
+          "ceiling": 1.26744879,
+          "faster": 132,
+          "slower": 7,
+          "tied": 21,
+          "fasterNodes": 132,
+          "slowerNodes": 7,
+          "tiedNodes": 21
+        },
+        "B": {
+          "mean": 0.71638445,
+          "ceiling": 1.26744879,
+          "faster": 132,
+          "slower": 7,
+          "tied": 21,
+          "fasterNodes": 132,
+          "slowerNodes": 7,
+          "tiedNodes": 21
+        },
+        "I": {
+          "mean": 2.11518072,
+          "ceiling": 2.65711358,
+          "faster": 158,
+          "slower": 0,
+          "tied": 2,
+          "fasterNodes": 158,
+          "slowerNodes": 0,
+          "tiedNodes": 2
+        }
+      },
+      "meanTime": {
+        "D": 4572.63125,
+        "P": 4573.4125,
+        "F": 4572.9875,
+        "A": 4572.9875,
+        "G": 4599.25,
+        "B": 4599.25,
+        "I": 4649.9375
+      },
+      "resources": {
+        "D": {
+          "checks": 960,
+          "reads": 11520,
+          "peers": 7767
+        },
+        "P": {
+          "checks": 960,
+          "reads": 11520,
+          "peers": 0
+        },
+        "F": {
+          "checks": 960,
+          "reads": 72480,
+          "peers": 54240
+        },
+        "A": {
+          "checks": 960,
+          "reads": 0,
+          "peers": 0
+        },
+        "G": {
+          "checks": 960,
+          "reads": 0,
+          "peers": 0
+        },
+        "B": {
+          "checks": 960,
+          "reads": 0,
+          "peers": 0
+        }
+      },
+      "novel": 160,
+      "initial": 0,
+      "rollback": 25,
+      "firstDivergence": [
+        45,
+        42,
+        48,
+        7,
+        4,
+        5
+      ],
+      "immediate": {
+        "faster": 39,
+        "slower": 41,
+        "equal": 71
+      },
+      "changedReturn": 150
+    },
+    "MOPNR": {
+      "n": 160,
+      "receivers": 160,
+      "contrasts": {
+        "P": {
+          "mean": -0.026711,
+          "ceiling": 0.46835908,
+          "faster": 37,
+          "slower": 43,
+          "tied": 80,
+          "fasterNodes": 37,
+          "slowerNodes": 43,
+          "tiedNodes": 80
+        },
+        "F": {
+          "mean": -0.0053942,
+          "ceiling": 0.48934263,
+          "faster": 36,
+          "slower": 40,
+          "tied": 84,
+          "fasterNodes": 36,
+          "slowerNodes": 40,
+          "tiedNodes": 84
+        },
+        "A": {
+          "mean": -0.0053942,
+          "ceiling": 0.48934263,
+          "faster": 36,
+          "slower": 40,
+          "tied": 84,
+          "fasterNodes": 36,
+          "slowerNodes": 40,
+          "tiedNodes": 84
+        },
+        "G": {
+          "mean": 0.66576096,
+          "ceiling": 1.15667146,
+          "faster": 124,
+          "slower": 8,
+          "tied": 28,
+          "fasterNodes": 124,
+          "slowerNodes": 8,
+          "tiedNodes": 28
+        },
+        "B": {
+          "mean": -0.43658239,
+          "ceiling": 0.05931877,
+          "faster": 80,
+          "slower": 78,
+          "tied": 2,
+          "fasterNodes": 80,
+          "slowerNodes": 78,
+          "tiedNodes": 2
+        },
+        "I": {
+          "mean": 2.26914461,
+          "ceiling": 2.75083244,
+          "faster": 160,
+          "slower": 0,
+          "tied": 0,
+          "fasterNodes": 160,
+          "slowerNodes": 0,
+          "tiedNodes": 0
+        }
+      },
+      "meanTime": {
+        "D": 4663.45,
+        "P": 4662.65625,
+        "F": 4663.94375,
+        "A": 4663.94375,
+        "G": 4689.175,
+        "B": 4599.25,
+        "I": 4751.725
+      },
+      "resources": {
+        "D": {
+          "checks": 960,
+          "reads": 11520,
+          "peers": 7683
+        },
+        "P": {
+          "checks": 960,
+          "reads": 11520,
+          "peers": 0
+        },
+        "F": {
+          "checks": 960,
+          "reads": 72480,
+          "peers": 54240
+        },
+        "A": {
+          "checks": 960,
+          "reads": 0,
+          "peers": 0
+        },
+        "G": {
+          "checks": 960,
+          "reads": 0,
+          "peers": 0
+        },
+        "B": {
+          "checks": 960,
+          "reads": 0,
+          "peers": 0
+        }
+      },
+      "novel": 160,
+      "initial": 0,
+      "rollback": 25,
+      "firstDivergence": [
+        35,
+        34,
+        31,
+        26,
+        9,
+        7
+      ],
+      "immediate": {
+        "slower": 41,
+        "equal": 66,
+        "faster": 35
+      },
+      "changedReturn": 141
+    },
+    "SPT": {
+      "n": 160,
+      "receivers": 160,
+      "contrasts": {
+        "P": {
+          "mean": -0.01968979,
+          "ceiling": 0.71292528,
+          "faster": 47,
+          "slower": 37,
+          "tied": 76,
+          "fasterNodes": 47,
+          "slowerNodes": 37,
+          "tiedNodes": 76
+        },
+        "F": {
+          "mean": 0.09545864,
+          "ceiling": 0.82623784,
+          "faster": 40,
+          "slower": 29,
+          "tied": 91,
+          "fasterNodes": 40,
+          "slowerNodes": 29,
+          "tiedNodes": 91
+        },
+        "A": {
+          "mean": 0.09545864,
+          "ceiling": 0.82623784,
+          "faster": 40,
+          "slower": 29,
+          "tied": 91,
+          "fasterNodes": 40,
+          "slowerNodes": 29,
+          "tiedNodes": 91
+        },
+        "G": {
+          "mean": 0.88980698,
+          "ceiling": 1.61497329,
+          "faster": 142,
+          "slower": 4,
+          "tied": 14,
+          "fasterNodes": 142,
+          "slowerNodes": 4,
+          "tiedNodes": 14
+        },
+        "B": {
+          "mean": -28.40187157,
+          "ceiling": -27.45654708,
+          "faster": 0,
+          "slower": 160,
+          "tied": 0,
+          "fasterNodes": 0,
+          "slowerNodes": 160,
+          "tiedNodes": 0
+        },
+        "I": {
+          "mean": 2.97158268,
+          "ceiling": 3.67783899,
+          "faster": 160,
+          "slower": 0,
+          "tied": 0,
+          "fasterNodes": 160,
+          "slowerNodes": 0,
+          "tiedNodes": 0
+        }
+      },
+      "meanTime": {
+        "D": 5784.34375,
+        "P": 5783.09375,
+        "F": 5788.19375,
+        "A": 5788.19375,
+        "G": 5829.54375,
+        "B": 4599.25,
+        "I": 5934.875
+      },
+      "resources": {
+        "D": {
+          "checks": 960,
+          "reads": 11520,
+          "peers": 8591
+        },
+        "P": {
+          "checks": 960,
+          "reads": 11520,
+          "peers": 0
+        },
+        "F": {
+          "checks": 960,
+          "reads": 72480,
+          "peers": 54240
+        },
+        "A": {
+          "checks": 960,
+          "reads": 0,
+          "peers": 0
+        },
+        "G": {
+          "checks": 960,
+          "reads": 0,
+          "peers": 0
+        },
+        "B": {
+          "checks": 960,
+          "reads": 0,
+          "peers": 0
+        }
+      },
+      "novel": 160,
+      "initial": 0,
+      "rollback": 14,
+      "firstDivergence": [
+        29,
+        34,
+        42,
+        19,
+        12,
+        9
+      ],
+      "immediate": {
+        "slower": 56,
+        "faster": 42,
+        "equal": 47
+      },
+      "changedReturn": 145
+    },
+    "ECT": {
+      "n": 160,
+      "receivers": 160,
+      "contrasts": {
+        "P": {
+          "mean": -0.06249884,
+          "ceiling": 0.55377162,
+          "faster": 25,
+          "slower": 33,
+          "tied": 102,
+          "fasterNodes": 25,
+          "slowerNodes": 33,
+          "tiedNodes": 102
+        },
+        "F": {
+          "mean": 0.06513234,
+          "ceiling": 0.67889891,
+          "faster": 33,
+          "slower": 27,
+          "tied": 100,
+          "fasterNodes": 33,
+          "slowerNodes": 27,
+          "tiedNodes": 100
+        },
+        "A": {
+          "mean": 0.06513234,
+          "ceiling": 0.67889891,
+          "faster": 33,
+          "slower": 27,
+          "tied": 100,
+          "fasterNodes": 33,
+          "slowerNodes": 27,
+          "tiedNodes": 100
+        },
+        "G": {
+          "mean": 0.53437944,
+          "ceiling": 1.14509487,
+          "faster": 122,
+          "slower": 7,
+          "tied": 31,
+          "fasterNodes": 122,
+          "slowerNodes": 7,
+          "tiedNodes": 31
+        },
+        "B": {
+          "mean": -8.38198267,
+          "ceiling": -7.69565254,
+          "faster": 36,
+          "slower": 124,
+          "tied": 0,
+          "fasterNodes": 36,
+          "slowerNodes": 124,
+          "tiedNodes": 0
+        },
+        "I": {
+          "mean": 2.17753455,
+          "ceiling": 2.77763046,
+          "faster": 152,
+          "slower": 0,
+          "tied": 8,
+          "fasterNodes": 152,
+          "slowerNodes": 0,
+          "tiedNodes": 8
+        }
+      },
+      "meanTime": {
+        "D": 4880.9875,
+        "P": 4879.4,
+        "F": 4884.0375,
+        "A": 4884.0375,
+        "G": 4904.24375,
+        "B": 4599.25,
+        "I": 4970.40625
+      },
+      "resources": {
+        "D": {
+          "checks": 960,
+          "reads": 11520,
+          "peers": 8735
+        },
+        "P": {
+          "checks": 960,
+          "reads": 11520,
+          "peers": 0
+        },
+        "F": {
+          "checks": 960,
+          "reads": 72480,
+          "peers": 54240
+        },
+        "A": {
+          "checks": 960,
+          "reads": 0,
+          "peers": 0
+        },
+        "G": {
+          "checks": 960,
+          "reads": 0,
+          "peers": 0
+        },
+        "B": {
+          "checks": 960,
+          "reads": 0,
+          "peers": 0
+        }
+      },
+      "novel": 160,
+      "initial": 0,
+      "rollback": 23,
+      "firstDivergence": [
+        29,
+        36,
+        20,
+        24,
+        9,
+        7
+      ],
+      "immediate": {
+        "slower": 57,
+        "equal": 35,
+        "faster": 33
+      },
+      "changedReturn": 123
+    }
+  }
+}

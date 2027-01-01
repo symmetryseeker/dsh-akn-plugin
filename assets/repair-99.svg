@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="665" viewBox="0 0 1100 665" role="img" aria-labelledby="title desc">
+<title id="title">Can shared evidence improve local repairs?</title>
+<desc id="desc">Across 160 reused development tasks, repair improves on the draft. Matched shared evidence trails private evidence. None of the five comparisons pass.</desc>
+<rect width="1100" height="665" rx="16" fill="#f8fbfe"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="32" y="37" font-size="14" fill="#007266" font-weight="700" text-anchor="start">AEN   /   STUDY 99      •      DEVELOPMENT REPLAY</text>
+<text x="32" y="79" font-size="29" fill="#142e40" font-weight="700" text-anchor="start">Shared repair advice did not beat private experience</text>
+<text x="32" y="110" font-size="16" fill="#476278" font-weight="400" text-anchor="start">160 reused job shops   •   Four receivers   •   Six checked edits   •   Positive values mean shorter completion time</text>
+<rect x="28" y="134" width="1044" height="132" rx="10" fill="#e6eff6"/>
+<text x="49" y="164" font-size="17" fill="#142e40" font-weight="700" text-anchor="start">From initial draft</text>
+<text x="49" y="208" font-size="30" fill="#255a89" font-weight="700" text-anchor="start">+2.383%</text>
+<text x="49" y="242" font-size="15" fill="#476278" font-weight="400" text-anchor="start">Descriptive gain after editing</text>
+<text x="385" y="164" font-size="17" fill="#142e40" font-weight="700" text-anchor="start">Over private evidence</text>
+<text x="385" y="208" font-size="30" fill="#a74219" font-weight="700" text-anchor="start">-0.020%</text>
+<text x="385" y="242" font-size="15" fill="#476278" font-weight="400" text-anchor="start">Same number of cards and edits</text>
+<text x="730" y="164" font-size="17" fill="#142e40" font-weight="700" text-anchor="start">Best possible over private</text>
+<text x="730" y="208" font-size="30" fill="#255a89" font-weight="700" text-anchor="start">+0.580%</text>
+<text x="730" y="242" font-size="15" fill="#476278" font-weight="400" text-anchor="start">Full hindsight over allowed paths</text>
+<text x="40" y="311" font-size="16" fill="#476278" font-weight="700" text-anchor="start">Comparison</text>
+<text x="407" y="311" font-size="16" fill="#476278" font-weight="700" text-anchor="middle">Mean (%)</text>
+<text x="633" y="311" font-size="16" fill="#476278" font-weight="700" text-anchor="middle">95% interval</text>
+<text x="850" y="311" font-size="16" fill="#476278" font-weight="700" text-anchor="middle">Ceiling (%)</text>
+<text x="1007" y="311" font-size="16" fill="#476278" font-weight="700" text-anchor="middle">Test</text>
+<line x1="34" y1="325" x2="1065" y2="325" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="40" y="356" font-size="17" fill="#142e40" font-weight="700" text-anchor="start">Private experience</text>
+<text x="407" y="356" font-size="17" fill="#a74219" font-weight="700" text-anchor="middle">-0.020</text>
+<text x="633" y="356" font-size="17" fill="#476278" font-weight="400" text-anchor="middle">[-0.060, 0.019]</text>
+<text x="850" y="356" font-size="17" fill="#142e40" font-weight="700" text-anchor="middle">+0.580</text>
+<text x="1007" y="356" font-size="17" fill="#476278" font-weight="400" text-anchor="middle">Fail</text>
+<line x1="34" y1="372" x2="1065" y2="372" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="40" y="403" font-size="17" fill="#142e40" font-weight="700" text-anchor="start">Fixed peer advice</text>
+<text x="407" y="403" font-size="17" fill="#255a89" font-weight="700" text-anchor="middle">+0.042</text>
+<text x="633" y="403" font-size="17" fill="#476278" font-weight="400" text-anchor="middle">[0.006, 0.078]</text>
+<text x="850" y="403" font-size="17" fill="#142e40" font-weight="700" text-anchor="middle">+0.640</text>
+<text x="1007" y="403" font-size="17" fill="#476278" font-weight="400" text-anchor="middle">Fail</text>
+<line x1="34" y1="419" x2="1065" y2="419" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="40" y="450" font-size="17" fill="#142e40" font-weight="700" text-anchor="start">Local estimate</text>
+<text x="407" y="450" font-size="17" fill="#255a89" font-weight="700" text-anchor="middle">+0.042</text>
+<text x="633" y="450" font-size="17" fill="#476278" font-weight="400" text-anchor="middle">[0.006, 0.078]</text>
+<text x="850" y="450" font-size="17" fill="#142e40" font-weight="700" text-anchor="middle">+0.640</text>
+<text x="1007" y="450" font-size="17" fill="#476278" font-weight="400" text-anchor="middle">Fail</text>
+<line x1="34" y1="466" x2="1065" y2="466" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="40" y="497" font-size="17" fill="#142e40" font-weight="700" text-anchor="start">Two edits per step</text>
+<text x="407" y="497" font-size="17" fill="#255a89" font-weight="700" text-anchor="middle">+0.702</text>
+<text x="633" y="497" font-size="17" fill="#476278" font-weight="400" text-anchor="middle">[0.628, 0.776]</text>
+<text x="850" y="497" font-size="17" fill="#142e40" font-weight="700" text-anchor="middle">+1.296</text>
+<text x="1007" y="497" font-size="17" fill="#476278" font-weight="400" text-anchor="middle">Fail</text>
+<line x1="34" y1="513" x2="1065" y2="513" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="40" y="544" font-size="17" fill="#142e40" font-weight="700" text-anchor="start">Best rule + local search</text>
+<text x="407" y="544" font-size="17" fill="#a74219" font-weight="700" text-anchor="middle">-9.126</text>
+<text x="633" y="544" font-size="17" fill="#476278" font-weight="400" text-anchor="middle">[-9.874, -8.378]</text>
+<text x="850" y="544" font-size="17" fill="#142e40" font-weight="700" text-anchor="middle">-8.456</text>
+<text x="1007" y="544" font-size="17" fill="#476278" font-weight="400" text-anchor="middle">Fail</text>
+<line x1="34" y1="559" x2="1065" y2="559" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="36" y="594" font-size="15" fill="#476278" font-weight="400" text-anchor="start">The ceiling grants a perfect choice of path, but each path still returns its best forecast. Only G allows testing two</text>
+<text x="36" y="617" font-size="15" fill="#476278" font-weight="400" text-anchor="start">edits from the current draft for each receiver. B delegates that search to the historically strongest rule.</text>
+<text x="36" y="646" font-size="15" fill="#476278" font-weight="400" text-anchor="start">Required mean gain above 1%   •   Five one-sided tests at 0.01 each   •   Unadjusted two-sided 95% intervals</text>
+</g></svg>
