@@ -29,25 +29,25 @@ def fetch(folder):
         p = folder/name
         if not p.exists():
             tmp = p.with_suffix('.partial')
-            for retry in range(5):
+            while not tmp.exists() or tmp.stat().st_size < size:
                 start = tmp.stat().st_size if tmp.exists() else 0
-                if start == size:
-                    break
-                require(start < size, 'unexpected partial size')
-                req = urllib.request.Request(BASE+name, headers={'Range':f'bytes={start}-{size-1}'})
-                try:
-                    with urllib.request.urlopen(req, timeout=60) as r:
-                        require((r.status == 200 and not start) or
-                                (r.status == 206 and r.headers.get('Content-Range') == f'bytes {start}-{size-1}/{size}'),
-                                'unexpected range')
-                        with tmp.open('ab') as f:
-                            while chunk := r.read(1024*1024):
-                                require(f.tell()+len(chunk) <= size, 'unexpected file size')
-                                f.write(chunk)
-                except OSError:
-                    if retry == 4:
-                        raise
-                    time.sleep(2**retry)
+                end = min(size, start+8388608)-1
+                req = urllib.request.Request(BASE+name, headers={'Range':f'bytes={start}-{end}'})
+                for retry in range(5):
+                    try:
+                        with urllib.request.urlopen(req, timeout=60) as r:
+                            require(r.status == 206 and r.headers.get('Content-Range') ==
+                                    f'bytes {start}-{end}/{size}', 'unexpected range')
+                            chunk = r.read(end-start+2)
+                            if len(chunk) != end-start+1:
+                                raise OSError('truncated range')
+                        break
+                    except OSError:
+                        if retry == 4:
+                            raise
+                        time.sleep(2**retry)
+                with tmp.open('ab') as f:
+                    f.write(chunk)
             require(tmp.stat().st_size == size, 'incomplete archive')
             with tmp.open('rb') as f:
                 require(hashlib.file_digest(f,'sha256').hexdigest() == sha, 'corrupt download')

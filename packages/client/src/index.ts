@@ -59,3 +59,4 @@ export { auditRecommendationWindow, boundMarginalTransfer, recommendationDecisio
 export { auditRecommendationLifecycle, bindRecommendationPlan, type RecommendationEvent } from './lifecycle.js'
 export { bindLookupPlan, type LookupRequest } from './lookup.js'
 export * from './journal.js'
+export * from './reciprocal-review.js'
