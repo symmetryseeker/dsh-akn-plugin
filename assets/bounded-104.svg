@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="711" viewBox="0 0 1110 711" role="img" aria-labelledby="title desc">
+<title id="title">Limiting the size of a forecast correction reduces harm</title>
+<desc id="desc">The only passing comparison uses identical suggestions without the cap. Compared with matched private history, the estimated improvement is slightly negative.</desc>
+<rect width="1110" height="711" rx="16" fill="#f7fafc"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="40" y="39" font-size="15" fill="#265786" font-weight="700" text-anchor="start">AEN    /    STUDY 104      •      M4 FORECASTING</text>
+<text x="1070" y="39" font-size="15" fill="#496578" font-weight="700" text-anchor="end">24,576 new series     /     3,072 networks</text>
+<text x="40" y="82" font-size="32" fill="#112f43" font-weight="700" text-anchor="start">A cap reduces harm from the same suggestions</text>
+<text x="40" y="115" font-size="17" fill="#496578" font-weight="400" text-anchor="start">Improvement in sMAPE points for bounded sharing. Positive is better. Bars show unadjusted 95% intervals.</text>
+<text x="40" y="160" font-size="14" fill="#496578" font-weight="700" text-anchor="start">COMPARATOR</text>
+<text x="537.0" y="160" font-size="14" fill="#265786" font-weight="700" text-anchor="middle">0.10 margin</text>
+<text x="965" y="160" font-size="14" fill="#496578" font-weight="700" text-anchor="end">MEAN</text>
+<text x="1068" y="160" font-size="14" fill="#496578" font-weight="700" text-anchor="end">TEST</text>
+<line x1="40" y1="175" x2="1070" y2="175" stroke="#d7e2ea" stroke-width="1" stroke-dasharray="none"/>
+<line x1="40" y1="222" x2="1070" y2="222" stroke="#d7e2ea" stroke-width="1" stroke-dasharray="none"/>
+<line x1="40" y1="269" x2="1070" y2="269" stroke="#d7e2ea" stroke-width="1" stroke-dasharray="none"/>
+<line x1="40" y1="316" x2="1070" y2="316" stroke="#d7e2ea" stroke-width="1" stroke-dasharray="none"/>
+<line x1="40" y1="363" x2="1070" y2="363" stroke="#d7e2ea" stroke-width="1" stroke-dasharray="none"/>
+<line x1="40" y1="410" x2="1070" y2="410" stroke="#d7e2ea" stroke-width="1" stroke-dasharray="none"/>
+<line x1="324.0" y1="175" x2="324.0" y2="410" stroke="#d7e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="324.0" y="431" font-size="14" fill="#496578" font-weight="400" text-anchor="middle">−0.05</text>
+<line x1="395" y1="175" x2="395" y2="410" stroke="#496578" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="395" y="431" font-size="14" fill="#496578" font-weight="400" text-anchor="middle">0</text>
+<line x1="537.0" y1="175" x2="537.0" y2="410" stroke="#d7e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="537.0" y="431" font-size="14" fill="#496578" font-weight="400" text-anchor="middle">0.1</text>
+<line x1="679.0" y1="175" x2="679.0" y2="410" stroke="#d7e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="679.0" y="431" font-size="14" fill="#496578" font-weight="400" text-anchor="middle">0.2</text>
+<line x1="821.0" y1="175" x2="821.0" y2="410" stroke="#d7e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="821.0" y="431" font-size="14" fill="#496578" font-weight="400" text-anchor="middle">0.3</text>
+<line x1="537.0" y1="169" x2="537.0" y2="410" stroke="#265786" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="40" y="204" font-size="17" fill="#112f43" font-weight="700" text-anchor="start">Matched private history</text>
+<line x1="349.95" y1="199" x2="403.49" y2="199" stroke="#496578" stroke-width="3" stroke-dasharray="none"/>
+<line x1="349.95" y1="193" x2="349.95" y2="205" stroke="#496578" stroke-width="2" stroke-dasharray="none"/>
+<line x1="403.49" y1="193" x2="403.49" y2="205" stroke="#496578" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="376.72" cy="199" r="5" fill="#496578"/>
+<text x="965" y="205" font-size="18" fill="#496578" font-weight="700" text-anchor="end">−0.013</text>
+<text x="1068" y="204" font-size="16" fill="#496578" font-weight="700" text-anchor="end">Miss</text>
+<text x="40" y="251" font-size="17" fill="#112f43" font-weight="700" text-anchor="start">Pooled nearest four</text>
+<line x1="355.63" y1="246" x2="403.87" y2="246" stroke="#496578" stroke-width="3" stroke-dasharray="none"/>
+<line x1="355.63" y1="240" x2="355.63" y2="252" stroke="#496578" stroke-width="2" stroke-dasharray="none"/>
+<line x1="403.87" y1="240" x2="403.87" y2="252" stroke="#496578" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="379.75" cy="246" r="5" fill="#496578"/>
+<text x="965" y="252" font-size="18" fill="#496578" font-weight="700" text-anchor="end">−0.011</text>
+<text x="1068" y="251" font-size="16" fill="#496578" font-weight="700" text-anchor="end">Miss</text>
+<text x="40" y="298" font-size="17" fill="#112f43" font-weight="700" text-anchor="start">Fixed delivery</text>
+<line x1="487.45" y1="293" x2="545.06" y2="293" stroke="#496578" stroke-width="3" stroke-dasharray="none"/>
+<line x1="487.45" y1="287" x2="487.45" y2="299" stroke="#496578" stroke-width="2" stroke-dasharray="none"/>
+<line x1="545.06" y1="287" x2="545.06" y2="299" stroke="#496578" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="516.26" cy="293" r="5" fill="#496578"/>
+<text x="965" y="299" font-size="18" fill="#496578" font-weight="700" text-anchor="end">+0.085</text>
+<text x="1068" y="298" font-size="16" fill="#496578" font-weight="700" text-anchor="end">Miss</text>
+<text x="40" y="345" font-size="17" fill="#112f43" font-weight="700" text-anchor="start">Private first forecast</text>
+<line x1="416.26" y1="340" x2="470.16" y2="340" stroke="#496578" stroke-width="3" stroke-dasharray="none"/>
+<line x1="416.26" y1="334" x2="416.26" y2="346" stroke="#496578" stroke-width="2" stroke-dasharray="none"/>
+<line x1="470.16" y1="334" x2="470.16" y2="346" stroke="#496578" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="443.21" cy="340" r="5" fill="#496578"/>
+<text x="965" y="346" font-size="18" fill="#496578" font-weight="700" text-anchor="end">+0.034</text>
+<text x="1068" y="345" font-size="16" fill="#496578" font-weight="700" text-anchor="end">Miss</text>
+<text x="40" y="392" font-size="17" fill="#112f43" font-weight="700" text-anchor="start">Same advice, no cap</text>
+<line x1="641.43" y1="387" x2="827.31" y2="387" stroke="#006f60" stroke-width="3" stroke-dasharray="none"/>
+<line x1="641.43" y1="381" x2="641.43" y2="393" stroke="#006f60" stroke-width="2" stroke-dasharray="none"/>
+<line x1="827.31" y1="381" x2="827.31" y2="393" stroke="#006f60" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="734.37" cy="387" r="5" fill="#006f60"/>
+<text x="965" y="393" font-size="18" fill="#006f60" font-weight="700" text-anchor="end">+0.239</text>
+<text x="1068" y="392" font-size="16" fill="#006f60" font-weight="700" text-anchor="end">Pass</text>
+<text x="40" y="465" font-size="15" fill="#496578" font-weight="400" text-anchor="start">One-sided tests above 0.10 points, Bonferroni adjusted across five comparisons.</text>
+<rect x="26" y="489" width="1058" height="200" rx="13" fill="#e8f0f5"/>
+<text x="46" y="525" font-size="21" fill="#112f43" font-weight="700" text-anchor="start">What changed relative to the private first forecast?</text>
+<text x="485" y="562" font-size="16" fill="#496578" font-weight="700" text-anchor="end">Gross gain</text>
+<text x="650" y="562" font-size="16" fill="#496578" font-weight="700" text-anchor="end">Gross harm</text>
+<text x="805" y="562" font-size="16" fill="#496578" font-weight="700" text-anchor="end">Net gain</text>
+<text x="1045" y="562" font-size="16" fill="#496578" font-weight="700" text-anchor="end">Worst regression</text>
+<text x="46" y="597" font-size="18" fill="#112f43" font-weight="700" text-anchor="start">No cap</text>
+<text x="485" y="597" font-size="18" fill="#006f60" font-weight="700" text-anchor="end">0.772</text>
+<text x="650" y="597" font-size="18" fill="#9c401f" font-weight="700" text-anchor="end">0.977</text>
+<text x="1045" y="597" font-size="18" fill="#112f43" font-weight="700" text-anchor="end">143.035</text>
+<text x="805" y="597" font-size="18" fill="#9c401f" font-weight="700" text-anchor="end">−0.205</text>
+<text x="46" y="631" font-size="18" fill="#112f43" font-weight="700" text-anchor="start">5-point cap</text>
+<text x="485" y="631" font-size="18" fill="#006f60" font-weight="700" text-anchor="end">0.402</text>
+<text x="650" y="631" font-size="18" fill="#9c401f" font-weight="700" text-anchor="end">0.368</text>
+<text x="1045" y="631" font-size="18" fill="#112f43" font-weight="700" text-anchor="end">4.997</text>
+<text x="805" y="631" font-size="18" fill="#006f60" font-weight="700" text-anchor="end">+0.034</text>
+<text x="46" y="666" font-size="15" fill="#496578" font-weight="400" text-anchor="start">Gross gain and harm average over all series, including forecasts that did not change.</text>
+</g></svg>

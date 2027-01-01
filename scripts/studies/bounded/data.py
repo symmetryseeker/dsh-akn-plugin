@@ -4,7 +4,7 @@ from pathlib import Path
 import sys
 
 OUT = Path(__file__).resolve().parent
-sys.path.insert(0,str(OUT.parent/'forecast'))
+sys.path.insert(1,str(OUT.parent/'forecast'))
 from common import FREQ, UNIT, fingerprint, rows, integers, smape, predict, load, encode, write_rows
 
 NAMES = ['Yearly','Quarterly','Monthly']

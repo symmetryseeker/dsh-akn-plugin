@@ -536,6 +536,12 @@ jobs:
           node scripts/studies/forecast-gate/capacity.mjs
           python3 -B scripts/studies/forecast-gate/figure.py
           git diff --exit-code -- assets/forecast-gate-103.svg
+      - name: Replay bounded corrections, matched private history and five network tests
+        run: |
+          node scripts/studies/bounded/route.mjs
+          python3 -B scripts/studies/bounded/analyse.py --check
+          python3 -B scripts/studies/bounded/figure.py
+          git diff --exit-code -- assets/bounded-104.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

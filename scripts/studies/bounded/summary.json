@@ -1,0 +1,2511 @@
+{
+  "networks": 3072,
+  "passes": 1,
+  "broad": false,
+  "overall": {
+    "n": 24576,
+    "outputs": {
+      "D": {
+        "smape": 12.9005209,
+        "vsAnchor": {
+          "better": 5385,
+          "worse": 5407,
+          "same": 13784
+        },
+        "gross": 0.4017355,
+        "harm": 0.3677863,
+        "maxHarm": 4.997147,
+        "beyondCap": 0,
+        "switched": 10814,
+        "changed": 10793,
+        "clamped": 5190,
+        "stepsClamped": 46428
+      },
+      "P": {
+        "smape": 12.8876461,
+        "vsAnchor": {
+          "better": 2908,
+          "worse": 2573,
+          "same": 19095
+        },
+        "gross": 0.2368168,
+        "harm": 0.1899928,
+        "maxHarm": 4.989514,
+        "beyondCap": 0,
+        "switched": 5488,
+        "changed": 5481,
+        "clamped": 3285,
+        "stepsClamped": 30404
+      },
+      "H": {
+        "smape": 12.8897813,
+        "vsAnchor": {
+          "better": 4713,
+          "worse": 4460,
+          "same": 15403
+        },
+        "gross": 0.3434827,
+        "harm": 0.2987939,
+        "maxHarm": 4.998391,
+        "beyondCap": 0,
+        "switched": 9188,
+        "changed": 9173,
+        "clamped": 4457,
+        "stepsClamped": 39580
+      },
+      "F": {
+        "smape": 12.9859138,
+        "vsAnchor": {
+          "better": 4255,
+          "worse": 5111,
+          "same": 15210
+        },
+        "gross": 0.3135676,
+        "harm": 0.3650112,
+        "maxHarm": 4.997266,
+        "beyondCap": 0,
+        "switched": 9382,
+        "changed": 9366,
+        "clamped": 4618,
+        "stepsClamped": 40950
+      },
+      "B": {
+        "smape": 12.9344702,
+        "vsAnchor": {
+          "better": 0,
+          "worse": 0,
+          "same": 24576
+        },
+        "gross": 0.0,
+        "harm": 0.0,
+        "maxHarm": 0.0,
+        "beyondCap": 0,
+        "switched": 0,
+        "changed": 0,
+        "clamped": 0,
+        "stepsClamped": 0
+      },
+      "U": {
+        "smape": 13.1395145,
+        "vsAnchor": {
+          "better": 4976,
+          "worse": 5817,
+          "same": 13783
+        },
+        "gross": 0.7718076,
+        "harm": 0.976852,
+        "maxHarm": 143.035238,
+        "beyondCap": 2338,
+        "switched": 10814,
+        "changed": 10793,
+        "clamped": 0,
+        "stepsClamped": 0
+      }
+    },
+    "contrasts": {
+      "P": {
+        "mean": -0.0128748,
+        "better": 4712,
+        "worse": 5151,
+        "same": 14713,
+        "ceiling": 1.0847987,
+        "networks": {
+          "better": 1420,
+          "worse": 1434,
+          "same": 218
+        },
+        "ci95": [
+          -0.031726,
+          0.0059765
+        ],
+        "p": 1.0,
+        "adjustedP": 1.0,
+        "passed": false
+      },
+      "H": {
+        "mean": -0.0107396,
+        "better": 4141,
+        "worse": 4392,
+        "same": 16043,
+        "ceiling": 1.0869339,
+        "networks": {
+          "better": 1299,
+          "worse": 1390,
+          "same": 383
+        },
+        "ci95": [
+          -0.0277255,
+          0.0062463
+        ],
+        "p": 1.0,
+        "adjustedP": 1.0,
+        "passed": false
+      },
+      "F": {
+        "mean": 0.0853929,
+        "better": 6130,
+        "worse": 5288,
+        "same": 13158,
+        "ceiling": 1.1830663,
+        "networks": {
+          "better": 1574,
+          "worse": 1260,
+          "same": 238
+        },
+        "ci95": [
+          0.0651066,
+          0.1056791
+        ],
+        "p": 0.9209491,
+        "adjustedP": 1.0,
+        "passed": false
+      },
+      "B": {
+        "mean": 0.0339492,
+        "better": 5385,
+        "worse": 5407,
+        "same": 13784,
+        "ceiling": 1.1316227,
+        "networks": {
+          "better": 1483,
+          "worse": 1391,
+          "same": 198
+        },
+        "ci95": [
+          0.0149699,
+          0.0529286
+        ],
+        "p": 1.0,
+        "adjustedP": 1.0,
+        "passed": false
+      },
+      "U": {
+        "mean": 0.2389936,
+        "better": 3148,
+        "worse": 2042,
+        "same": 19386,
+        "ceiling": 1.336667,
+        "networks": {
+          "better": 1449,
+          "worse": 933,
+          "same": 690
+        },
+        "ci95": [
+          0.1735435,
+          0.3044437
+        ],
+        "p": 1.607069e-05,
+        "adjustedP": 8.035347e-05,
+        "passed": true
+      }
+    }
+  },
+  "resources": {
+    "outerCards": 98304,
+    "innerOrigins": 491520,
+    "innerScores": 2457600,
+    "pairedTargets": 491520,
+    "heldOutCandidates": 245760,
+    "horizonSteps": 262144,
+    "policies": {
+      "D": {
+        "privateReads": 98304,
+        "extraReads": 98304,
+        "extraCandidates": 786432,
+        "aboveMargin": 11346,
+        "peerReads": 62137,
+        "counts": [
+          1608,
+          3554,
+          5976,
+          7121,
+          6317
+        ]
+      },
+      "P": {
+        "privateReads": 98304,
+        "extraReads": 98304,
+        "extraCandidates": 98304,
+        "aboveMargin": 14045,
+        "peerReads": 0,
+        "counts": [
+          24576,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "H": {
+        "privateReads": 98304,
+        "extraReads": 98304,
+        "extraCandidates": 786432,
+        "aboveMargin": 14344,
+        "peerReads": 64589,
+        "counts": [
+          1241,
+          3016,
+          5920,
+          7863,
+          6536
+        ]
+      },
+      "F": {
+        "privateReads": 98304,
+        "extraReads": 98304,
+        "extraCandidates": 98304,
+        "aboveMargin": 15156,
+        "peerReads": 73728,
+        "counts": [
+          0,
+          0,
+          0,
+          24576,
+          0
+        ]
+      },
+      "B": {
+        "privateReads": 98304,
+        "extraReads": 0,
+        "extraCandidates": 0,
+        "aboveMargin": 0,
+        "peerReads": 0,
+        "counts": [
+          24576,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "U": {
+        "privateReads": 98304,
+        "extraReads": 98304,
+        "extraCandidates": 786432,
+        "aboveMargin": 11346,
+        "peerReads": 62137,
+        "counts": [
+          1608,
+          3554,
+          5976,
+          7121,
+          6317
+        ]
+      }
+    }
+  },
+  "frequencies": {
+    "Yearly": {
+      "n": 8192,
+      "outputs": {
+        "D": {
+          "smape": 13.965279,
+          "vsAnchor": {
+            "better": 1060,
+            "worse": 895,
+            "same": 6237
+          },
+          "gross": 0.3186526,
+          "harm": 0.2533502,
+          "maxHarm": 4.988262,
+          "beyondCap": 0,
+          "switched": 1958,
+          "changed": 1955,
+          "clamped": 984,
+          "stepsClamped": 5318
+        },
+        "P": {
+          "smape": 14.0070415,
+          "vsAnchor": {
+            "better": 693,
+            "worse": 654,
+            "same": 6845
+          },
+          "gross": 0.2120744,
+          "harm": 0.1885345,
+          "maxHarm": 4.989514,
+          "beyondCap": 0,
+          "switched": 1349,
+          "changed": 1347,
+          "clamped": 704,
+          "stepsClamped": 3875
+        },
+        "H": {
+          "smape": 13.9928835,
+          "vsAnchor": {
+            "better": 898,
+            "worse": 777,
+            "same": 6517
+          },
+          "gross": 0.2567129,
+          "harm": 0.2190149,
+          "maxHarm": 4.998167,
+          "beyondCap": 0,
+          "switched": 1678,
+          "changed": 1675,
+          "clamped": 802,
+          "stepsClamped": 4282
+        },
+        "F": {
+          "smape": 13.997638,
+          "vsAnchor": {
+            "better": 743,
+            "worse": 661,
+            "same": 6788
+          },
+          "gross": 0.2419558,
+          "harm": 0.2090123,
+          "maxHarm": 4.997266,
+          "beyondCap": 0,
+          "switched": 1405,
+          "changed": 1404,
+          "clamped": 801,
+          "stepsClamped": 4221
+        },
+        "B": {
+          "smape": 14.0305815,
+          "vsAnchor": {
+            "better": 0,
+            "worse": 0,
+            "same": 8192
+          },
+          "gross": 0.0,
+          "harm": 0.0,
+          "maxHarm": 0.0,
+          "beyondCap": 0,
+          "switched": 0,
+          "changed": 0,
+          "clamped": 0,
+          "stepsClamped": 0
+        },
+        "U": {
+          "smape": 13.9558087,
+          "vsAnchor": {
+            "better": 998,
+            "worse": 957,
+            "same": 6237
+          },
+          "gross": 0.7361309,
+          "harm": 0.6613581,
+          "maxHarm": 134.524427,
+          "beyondCap": 654,
+          "switched": 1958,
+          "changed": 1955,
+          "clamped": 0,
+          "stepsClamped": 0
+        }
+      },
+      "contrasts": {
+        "P": {
+          "mean": 0.0417625,
+          "better": 907,
+          "worse": 819,
+          "same": 6466,
+          "ceiling": 1.026535
+        },
+        "H": {
+          "mean": 0.0276045,
+          "better": 680,
+          "worse": 633,
+          "same": 6879,
+          "ceiling": 1.012377
+        },
+        "F": {
+          "mean": 0.032359,
+          "better": 923,
+          "worse": 871,
+          "same": 6398,
+          "ceiling": 1.0171315
+        },
+        "B": {
+          "mean": 0.0653025,
+          "better": 1060,
+          "worse": 895,
+          "same": 6237,
+          "ceiling": 1.050075
+        },
+        "U": {
+          "mean": -0.0094704,
+          "better": 520,
+          "worse": 464,
+          "same": 7208,
+          "ceiling": 0.9753022
+        }
+      }
+    },
+    "Quarterly": {
+      "n": 8192,
+      "outputs": {
+        "D": {
+          "smape": 10.9610339,
+          "vsAnchor": {
+            "better": 1961,
+            "worse": 2021,
+            "same": 4210
+          },
+          "gross": 0.433049,
+          "harm": 0.395121,
+          "maxHarm": 4.997147,
+          "beyondCap": 0,
+          "switched": 3989,
+          "changed": 3983,
+          "clamped": 1747,
+          "stepsClamped": 9972
+        },
+        "P": {
+          "smape": 10.9487752,
+          "vsAnchor": {
+            "better": 929,
+            "worse": 802,
+            "same": 6461
+          },
+          "gross": 0.2065827,
+          "harm": 0.156396,
+          "maxHarm": 4.988586,
+          "beyondCap": 0,
+          "switched": 1731,
+          "changed": 1731,
+          "clamped": 895,
+          "stepsClamped": 4938
+        },
+        "H": {
+          "smape": 10.9452706,
+          "vsAnchor": {
+            "better": 1729,
+            "worse": 1653,
+            "same": 4810
+          },
+          "gross": 0.3743818,
+          "harm": 0.3206904,
+          "maxHarm": 4.998391,
+          "beyondCap": 0,
+          "switched": 3385,
+          "changed": 3382,
+          "clamped": 1482,
+          "stepsClamped": 8402
+        },
+        "F": {
+          "smape": 11.093904,
+          "vsAnchor": {
+            "better": 1553,
+            "worse": 1989,
+            "same": 4650
+          },
+          "gross": 0.3253007,
+          "harm": 0.4202427,
+          "maxHarm": 4.996616,
+          "beyondCap": 0,
+          "switched": 3543,
+          "changed": 3542,
+          "clamped": 1542,
+          "stepsClamped": 8491
+        },
+        "B": {
+          "smape": 10.9989619,
+          "vsAnchor": {
+            "better": 0,
+            "worse": 0,
+            "same": 8192
+          },
+          "gross": 0.0,
+          "harm": 0.0,
+          "maxHarm": 0.0,
+          "beyondCap": 0,
+          "switched": 0,
+          "changed": 0,
+          "clamped": 0,
+          "stepsClamped": 0
+        },
+        "U": {
+          "smape": 11.2119695,
+          "vsAnchor": {
+            "better": 1827,
+            "worse": 2156,
+            "same": 4209
+          },
+          "gross": 0.7532132,
+          "harm": 0.9662207,
+          "maxHarm": 143.035238,
+          "beyondCap": 696,
+          "switched": 3989,
+          "changed": 3983,
+          "clamped": 0,
+          "stepsClamped": 0
+        }
+      },
+      "contrasts": {
+        "P": {
+          "mean": -0.0122587,
+          "better": 1787,
+          "worse": 1958,
+          "same": 4447,
+          "ceiling": 1.0941845
+        },
+        "H": {
+          "mean": -0.0157633,
+          "better": 1574,
+          "worse": 1687,
+          "same": 4931,
+          "ceiling": 1.0906799
+        },
+        "F": {
+          "mean": 0.1328701,
+          "better": 2454,
+          "worse": 2020,
+          "same": 3718,
+          "ceiling": 1.2393133
+        },
+        "B": {
+          "mean": 0.037928,
+          "better": 1961,
+          "worse": 2021,
+          "same": 4210,
+          "ceiling": 1.1443712
+        },
+        "U": {
+          "mean": 0.2509356,
+          "better": 1050,
+          "worse": 697,
+          "same": 6445,
+          "ceiling": 1.3573788
+        }
+      }
+    },
+    "Monthly": {
+      "n": 8192,
+      "outputs": {
+        "D": {
+          "smape": 13.7752499,
+          "vsAnchor": {
+            "better": 2364,
+            "worse": 2491,
+            "same": 3337
+          },
+          "gross": 0.453505,
+          "harm": 0.4548877,
+          "maxHarm": 4.988542,
+          "beyondCap": 0,
+          "switched": 4867,
+          "changed": 4855,
+          "clamped": 2459,
+          "stepsClamped": 31138
+        },
+        "P": {
+          "smape": 13.7071217,
+          "vsAnchor": {
+            "better": 1286,
+            "worse": 1117,
+            "same": 5789
+          },
+          "gross": 0.2917934,
+          "harm": 0.225048,
+          "maxHarm": 4.971307,
+          "beyondCap": 0,
+          "switched": 2408,
+          "changed": 2403,
+          "clamped": 1686,
+          "stepsClamped": 21591
+        },
+        "H": {
+          "smape": 13.73119,
+          "vsAnchor": {
+            "better": 2086,
+            "worse": 2030,
+            "same": 4076
+          },
+          "gross": 0.3993535,
+          "harm": 0.3566764,
+          "maxHarm": 4.988542,
+          "beyondCap": 0,
+          "switched": 4125,
+          "changed": 4116,
+          "clamped": 2173,
+          "stepsClamped": 26896
+        },
+        "F": {
+          "smape": 13.8661994,
+          "vsAnchor": {
+            "better": 1959,
+            "worse": 2461,
+            "same": 3772
+          },
+          "gross": 0.3734463,
+          "harm": 0.4657786,
+          "maxHarm": 4.993314,
+          "beyondCap": 0,
+          "switched": 4434,
+          "changed": 4420,
+          "clamped": 2275,
+          "stepsClamped": 28238
+        },
+        "B": {
+          "smape": 13.7738671,
+          "vsAnchor": {
+            "better": 0,
+            "worse": 0,
+            "same": 8192
+          },
+          "gross": 0.0,
+          "harm": 0.0,
+          "maxHarm": 0.0,
+          "beyondCap": 0,
+          "switched": 0,
+          "changed": 0,
+          "clamped": 0,
+          "stepsClamped": 0
+        },
+        "U": {
+          "smape": 14.2507655,
+          "vsAnchor": {
+            "better": 2151,
+            "worse": 2704,
+            "same": 3337
+          },
+          "gross": 0.8260788,
+          "harm": 1.3029771,
+          "maxHarm": 103.954684,
+          "beyondCap": 988,
+          "switched": 4867,
+          "changed": 4855,
+          "clamped": 0,
+          "stepsClamped": 0
+        }
+      },
+      "contrasts": {
+        "P": {
+          "mean": -0.0681282,
+          "better": 2018,
+          "worse": 2374,
+          "same": 3800,
+          "ceiling": 1.1336764
+        },
+        "H": {
+          "mean": -0.0440599,
+          "better": 1887,
+          "worse": 2072,
+          "same": 4233,
+          "ceiling": 1.1577447
+        },
+        "F": {
+          "mean": 0.0909495,
+          "better": 2753,
+          "worse": 2397,
+          "same": 3042,
+          "ceiling": 1.2927541
+        },
+        "B": {
+          "mean": -0.0013828,
+          "better": 2364,
+          "worse": 2491,
+          "same": 3337,
+          "ceiling": 1.2004218
+        },
+        "U": {
+          "mean": 0.4755156,
+          "better": 1578,
+          "worse": 881,
+          "same": 5733,
+          "ceiling": 1.6773202
+        }
+      }
+    }
+  },
+  "receivers": [
+    {
+      "n": 3072,
+      "outputs": {
+        "D": {
+          "smape": 12.7088065,
+          "vsAnchor": {
+            "better": 643,
+            "worse": 686,
+            "same": 1743
+          },
+          "gross": 0.3866092,
+          "harm": 0.3725179,
+          "maxHarm": 4.988586,
+          "beyondCap": 0,
+          "switched": 1333,
+          "changed": 1329,
+          "clamped": 628,
+          "stepsClamped": 5635
+        },
+        "P": {
+          "smape": 12.6876908,
+          "vsAnchor": {
+            "better": 340,
+            "worse": 332,
+            "same": 2400
+          },
+          "gross": 0.2316145,
+          "harm": 0.1964075,
+          "maxHarm": 4.989514,
+          "beyondCap": 0,
+          "switched": 672,
+          "changed": 672,
+          "clamped": 391,
+          "stepsClamped": 3558
+        },
+        "H": {
+          "smape": 12.706249,
+          "vsAnchor": {
+            "better": 563,
+            "worse": 588,
+            "same": 1921
+          },
+          "gross": 0.3391657,
+          "harm": 0.3225169,
+          "maxHarm": 4.989413,
+          "beyondCap": 0,
+          "switched": 1153,
+          "changed": 1151,
+          "clamped": 551,
+          "stepsClamped": 4845
+        },
+        "F": {
+          "smape": 12.7623188,
+          "vsAnchor": {
+            "better": 522,
+            "worse": 668,
+            "same": 1882
+          },
+          "gross": 0.3128049,
+          "harm": 0.3522259,
+          "maxHarm": 4.992687,
+          "beyondCap": 0,
+          "switched": 1192,
+          "changed": 1190,
+          "clamped": 563,
+          "stepsClamped": 4876
+        },
+        "B": {
+          "smape": 12.7228978,
+          "vsAnchor": {
+            "better": 0,
+            "worse": 0,
+            "same": 3072
+          },
+          "gross": 0.0,
+          "harm": 0.0,
+          "maxHarm": 0.0,
+          "beyondCap": 0,
+          "switched": 0,
+          "changed": 0,
+          "clamped": 0,
+          "stepsClamped": 0
+        },
+        "U": {
+          "smape": 13.0078027,
+          "vsAnchor": {
+            "better": 591,
+            "worse": 738,
+            "same": 1743
+          },
+          "gross": 0.6986886,
+          "harm": 0.9835935,
+          "maxHarm": 84.885946,
+          "beyondCap": 296,
+          "switched": 1333,
+          "changed": 1329,
+          "clamped": 0,
+          "stepsClamped": 0
+        }
+      },
+      "contrasts": {
+        "P": {
+          "mean": -0.0211157,
+          "better": 568,
+          "worse": 645,
+          "same": 1859,
+          "ceiling": 1.0842164
+        },
+        "H": {
+          "mean": -0.0025575,
+          "better": 511,
+          "worse": 557,
+          "same": 2004,
+          "ceiling": 1.1027746
+        },
+        "F": {
+          "mean": 0.0535123,
+          "better": 767,
+          "worse": 656,
+          "same": 1649,
+          "ceiling": 1.1588444
+        },
+        "B": {
+          "mean": 0.0140913,
+          "better": 643,
+          "worse": 686,
+          "same": 1743,
+          "ceiling": 1.1194234
+        },
+        "U": {
+          "mean": 0.2989963,
+          "better": 381,
+          "worse": 247,
+          "same": 2444,
+          "ceiling": 1.4043283
+        }
+      }
+    },
+    {
+      "n": 3072,
+      "outputs": {
+        "D": {
+          "smape": 12.4138687,
+          "vsAnchor": {
+            "better": 689,
+            "worse": 655,
+            "same": 1728
+          },
+          "gross": 0.4128202,
+          "harm": 0.3526666,
+          "maxHarm": 4.983671,
+          "beyondCap": 0,
+          "switched": 1346,
+          "changed": 1344,
+          "clamped": 617,
+          "stepsClamped": 5605
+        },
+        "P": {
+          "smape": 12.435451,
+          "vsAnchor": {
+            "better": 376,
+            "worse": 316,
+            "same": 2380
+          },
+          "gross": 0.2441667,
+          "harm": 0.2055954,
+          "maxHarm": 4.981599,
+          "beyondCap": 0,
+          "switched": 693,
+          "changed": 692,
+          "clamped": 431,
+          "stepsClamped": 4134
+        },
+        "H": {
+          "smape": 12.4194046,
+          "vsAnchor": {
+            "better": 607,
+            "worse": 572,
+            "same": 1893
+          },
+          "gross": 0.3535021,
+          "harm": 0.2988845,
+          "maxHarm": 4.983671,
+          "beyondCap": 0,
+          "switched": 1181,
+          "changed": 1179,
+          "clamped": 548,
+          "stepsClamped": 4898
+        },
+        "F": {
+          "smape": 12.5063737,
+          "vsAnchor": {
+            "better": 542,
+            "worse": 626,
+            "same": 1904
+          },
+          "gross": 0.3205328,
+          "harm": 0.3528843,
+          "maxHarm": 4.975958,
+          "beyondCap": 0,
+          "switched": 1170,
+          "changed": 1168,
+          "clamped": 553,
+          "stepsClamped": 4866
+        },
+        "B": {
+          "smape": 12.4740222,
+          "vsAnchor": {
+            "better": 0,
+            "worse": 0,
+            "same": 3072
+          },
+          "gross": 0.0,
+          "harm": 0.0,
+          "maxHarm": 0.0,
+          "beyondCap": 0,
+          "switched": 0,
+          "changed": 0,
+          "clamped": 0,
+          "stepsClamped": 0
+        },
+        "U": {
+          "smape": 12.7723797,
+          "vsAnchor": {
+            "better": 628,
+            "worse": 716,
+            "same": 1728
+          },
+          "gross": 0.6890078,
+          "harm": 0.9873653,
+          "maxHarm": 103.954684,
+          "beyondCap": 280,
+          "switched": 1346,
+          "changed": 1344,
+          "clamped": 0,
+          "stepsClamped": 0
+        }
+      },
+      "contrasts": {
+        "P": {
+          "mean": 0.0215823,
+          "better": 593,
+          "worse": 608,
+          "same": 1871,
+          "ceiling": 1.0837231
+        },
+        "H": {
+          "mean": 0.0055359,
+          "better": 534,
+          "worse": 510,
+          "same": 2028,
+          "ceiling": 1.0676768
+        },
+        "F": {
+          "mean": 0.092505,
+          "better": 750,
+          "worse": 642,
+          "same": 1680,
+          "ceiling": 1.1546459
+        },
+        "B": {
+          "mean": 0.0601535,
+          "better": 689,
+          "worse": 655,
+          "same": 1728,
+          "ceiling": 1.1222944
+        },
+        "U": {
+          "mean": 0.358511,
+          "better": 366,
+          "worse": 251,
+          "same": 2455,
+          "ceiling": 1.4206518
+        }
+      }
+    },
+    {
+      "n": 3072,
+      "outputs": {
+        "D": {
+          "smape": 13.5400401,
+          "vsAnchor": {
+            "better": 669,
+            "worse": 666,
+            "same": 1737
+          },
+          "gross": 0.3985988,
+          "harm": 0.3622527,
+          "maxHarm": 4.992764,
+          "beyondCap": 0,
+          "switched": 1337,
+          "changed": 1335,
+          "clamped": 657,
+          "stepsClamped": 6086
+        },
+        "P": {
+          "smape": 13.5443437,
+          "vsAnchor": {
+            "better": 356,
+            "worse": 330,
+            "same": 2386
+          },
+          "gross": 0.2236636,
+          "harm": 0.1916211,
+          "maxHarm": 4.969886,
+          "beyondCap": 0,
+          "switched": 686,
+          "changed": 686,
+          "clamped": 406,
+          "stepsClamped": 3975
+        },
+        "H": {
+          "smape": 13.5245331,
+          "vsAnchor": {
+            "better": 596,
+            "worse": 544,
+            "same": 1932
+          },
+          "gross": 0.349916,
+          "harm": 0.2980629,
+          "maxHarm": 4.998391,
+          "beyondCap": 0,
+          "switched": 1142,
+          "changed": 1140,
+          "clamped": 580,
+          "stepsClamped": 5401
+        },
+        "F": {
+          "smape": 13.6451683,
+          "vsAnchor": {
+            "better": 518,
+            "worse": 650,
+            "same": 1904
+          },
+          "gross": 0.3193464,
+          "harm": 0.3881285,
+          "maxHarm": 4.996002,
+          "beyondCap": 0,
+          "switched": 1169,
+          "changed": 1168,
+          "clamped": 601,
+          "stepsClamped": 5560
+        },
+        "B": {
+          "smape": 13.5763861,
+          "vsAnchor": {
+            "better": 0,
+            "worse": 0,
+            "same": 3072
+          },
+          "gross": 0.0,
+          "harm": 0.0,
+          "maxHarm": 0.0,
+          "beyondCap": 0,
+          "switched": 0,
+          "changed": 0,
+          "clamped": 0,
+          "stepsClamped": 0
+        },
+        "U": {
+          "smape": 13.7514516,
+          "vsAnchor": {
+            "better": 618,
+            "worse": 717,
+            "same": 1737
+          },
+          "gross": 0.8100464,
+          "harm": 0.9851119,
+          "maxHarm": 143.035238,
+          "beyondCap": 303,
+          "switched": 1337,
+          "changed": 1335,
+          "clamped": 0,
+          "stepsClamped": 0
+        }
+      },
+      "contrasts": {
+        "P": {
+          "mean": 0.0043036,
+          "better": 585,
+          "worse": 617,
+          "same": 1870,
+          "ceiling": 1.0843877
+        },
+        "H": {
+          "mean": -0.015507,
+          "better": 486,
+          "worse": 525,
+          "same": 2061,
+          "ceiling": 1.0645771
+        },
+        "F": {
+          "mean": 0.1051282,
+          "better": 759,
+          "worse": 631,
+          "same": 1682,
+          "ceiling": 1.1852123
+        },
+        "B": {
+          "mean": 0.0363461,
+          "better": 669,
+          "worse": 666,
+          "same": 1737,
+          "ceiling": 1.1164302
+        },
+        "U": {
+          "mean": 0.2114115,
+          "better": 411,
+          "worse": 246,
+          "same": 2415,
+          "ceiling": 1.2914956
+        }
+      }
+    },
+    {
+      "n": 3072,
+      "outputs": {
+        "D": {
+          "smape": 13.2707552,
+          "vsAnchor": {
+            "better": 679,
+            "worse": 695,
+            "same": 1698
+          },
+          "gross": 0.4224688,
+          "harm": 0.3657332,
+          "maxHarm": 4.984049,
+          "beyondCap": 0,
+          "switched": 1376,
+          "changed": 1374,
+          "clamped": 666,
+          "stepsClamped": 5884
+        },
+        "P": {
+          "smape": 13.2954119,
+          "vsAnchor": {
+            "better": 344,
+            "worse": 326,
+            "same": 2402
+          },
+          "gross": 0.2123631,
+          "harm": 0.1802842,
+          "maxHarm": 4.985716,
+          "beyondCap": 0,
+          "switched": 671,
+          "changed": 670,
+          "clamped": 388,
+          "stepsClamped": 3506
+        },
+        "H": {
+          "smape": 13.2832178,
+          "vsAnchor": {
+            "better": 592,
+            "worse": 547,
+            "same": 1933
+          },
+          "gross": 0.3370006,
+          "harm": 0.2927276,
+          "maxHarm": 4.990497,
+          "beyondCap": 0,
+          "switched": 1140,
+          "changed": 1139,
+          "clamped": 564,
+          "stepsClamped": 4979
+        },
+        "F": {
+          "smape": 13.3638698,
+          "vsAnchor": {
+            "better": 561,
+            "worse": 646,
+            "same": 1865
+          },
+          "gross": 0.3244847,
+          "harm": 0.3608636,
+          "maxHarm": 4.996616,
+          "beyondCap": 0,
+          "switched": 1208,
+          "changed": 1207,
+          "clamped": 597,
+          "stepsClamped": 5281
+        },
+        "B": {
+          "smape": 13.3274908,
+          "vsAnchor": {
+            "better": 0,
+            "worse": 0,
+            "same": 3072
+          },
+          "gross": 0.0,
+          "harm": 0.0,
+          "maxHarm": 0.0,
+          "beyondCap": 0,
+          "switched": 0,
+          "changed": 0,
+          "clamped": 0,
+          "stepsClamped": 0
+        },
+        "U": {
+          "smape": 13.4906095,
+          "vsAnchor": {
+            "better": 635,
+            "worse": 739,
+            "same": 1698
+          },
+          "gross": 0.7940185,
+          "harm": 0.9571371,
+          "maxHarm": 113.804877,
+          "beyondCap": 292,
+          "switched": 1376,
+          "changed": 1374,
+          "clamped": 0,
+          "stepsClamped": 0
+        }
+      },
+      "contrasts": {
+        "P": {
+          "mean": 0.0246567,
+          "better": 596,
+          "worse": 652,
+          "same": 1824,
+          "ceiling": 1.1381008
+        },
+        "H": {
+          "mean": 0.0124626,
+          "better": 509,
+          "worse": 577,
+          "same": 1986,
+          "ceiling": 1.1259067
+        },
+        "F": {
+          "mean": 0.0931146,
+          "better": 785,
+          "worse": 673,
+          "same": 1614,
+          "ceiling": 1.2065586
+        },
+        "B": {
+          "mean": 0.0567356,
+          "better": 679,
+          "worse": 695,
+          "same": 1698,
+          "ceiling": 1.1701797
+        },
+        "U": {
+          "mean": 0.2198543,
+          "better": 393,
+          "worse": 273,
+          "same": 2406,
+          "ceiling": 1.3332983
+        }
+      }
+    },
+    {
+      "n": 3072,
+      "outputs": {
+        "D": {
+          "smape": 12.4003251,
+          "vsAnchor": {
+            "better": 663,
+            "worse": 668,
+            "same": 1741
+          },
+          "gross": 0.367823,
+          "harm": 0.351591,
+          "maxHarm": 4.982852,
+          "beyondCap": 0,
+          "switched": 1335,
+          "changed": 1331,
+          "clamped": 639,
+          "stepsClamped": 5601
+        },
+        "P": {
+          "smape": 12.3618073,
+          "vsAnchor": {
+            "better": 358,
+            "worse": 318,
+            "same": 2396
+          },
+          "gross": 0.2247827,
+          "harm": 0.1700328,
+          "maxHarm": 4.984419,
+          "beyondCap": 0,
+          "switched": 677,
+          "changed": 676,
+          "clamped": 422,
+          "stepsClamped": 3816
+        },
+        "H": {
+          "smape": 12.3791614,
+          "vsAnchor": {
+            "better": 593,
+            "worse": 555,
+            "same": 1924
+          },
+          "gross": 0.3215316,
+          "harm": 0.2841358,
+          "maxHarm": 4.992108,
+          "beyondCap": 0,
+          "switched": 1150,
+          "changed": 1148,
+          "clamped": 561,
+          "stepsClamped": 4819
+        },
+        "F": {
+          "smape": 12.487964,
+          "vsAnchor": {
+            "better": 520,
+            "worse": 622,
+            "same": 1930
+          },
+          "gross": 0.2822892,
+          "harm": 0.353696,
+          "maxHarm": 4.990624,
+          "beyondCap": 0,
+          "switched": 1143,
+          "changed": 1142,
+          "clamped": 552,
+          "stepsClamped": 4741
+        },
+        "B": {
+          "smape": 12.4165572,
+          "vsAnchor": {
+            "better": 0,
+            "worse": 0,
+            "same": 3072
+          },
+          "gross": 0.0,
+          "harm": 0.0,
+          "maxHarm": 0.0,
+          "beyondCap": 0,
+          "switched": 0,
+          "changed": 0,
+          "clamped": 0,
+          "stepsClamped": 0
+        },
+        "U": {
+          "smape": 12.7541797,
+          "vsAnchor": {
+            "better": 605,
+            "worse": 726,
+            "same": 1741
+          },
+          "gross": 0.6390536,
+          "harm": 0.976676,
+          "maxHarm": 85.883002,
+          "beyondCap": 253,
+          "switched": 1335,
+          "changed": 1331,
+          "clamped": 0,
+          "stepsClamped": 0
+        }
+      },
+      "contrasts": {
+        "P": {
+          "mean": -0.0385178,
+          "better": 587,
+          "worse": 645,
+          "same": 1840,
+          "ceiling": 1.0363159
+        },
+        "H": {
+          "mean": -0.0211638,
+          "better": 515,
+          "worse": 571,
+          "same": 1986,
+          "ceiling": 1.05367
+        },
+        "F": {
+          "mean": 0.0876389,
+          "better": 764,
+          "worse": 672,
+          "same": 1636,
+          "ceiling": 1.1624726
+        },
+        "B": {
+          "mean": 0.0162321,
+          "better": 663,
+          "worse": 668,
+          "same": 1741,
+          "ceiling": 1.0910658
+        },
+        "U": {
+          "mean": 0.3538546,
+          "better": 408,
+          "worse": 231,
+          "same": 2433,
+          "ceiling": 1.4286883
+        }
+      }
+    },
+    {
+      "n": 3072,
+      "outputs": {
+        "D": {
+          "smape": 12.6608454,
+          "vsAnchor": {
+            "better": 657,
+            "worse": 674,
+            "same": 1741
+          },
+          "gross": 0.4044255,
+          "harm": 0.3678672,
+          "maxHarm": 4.988542,
+          "beyondCap": 0,
+          "switched": 1332,
+          "changed": 1331,
+          "clamped": 622,
+          "stepsClamped": 5571
+        },
+        "P": {
+          "smape": 12.6307213,
+          "vsAnchor": {
+            "better": 376,
+            "worse": 315,
+            "same": 2381
+          },
+          "gross": 0.2539515,
+          "harm": 0.187269,
+          "maxHarm": 4.980736,
+          "beyondCap": 0,
+          "switched": 693,
+          "changed": 691,
+          "clamped": 390,
+          "stepsClamped": 3592
+        },
+        "H": {
+          "smape": 12.6457965,
+          "vsAnchor": {
+            "better": 583,
+            "worse": 559,
+            "same": 1930
+          },
+          "gross": 0.3473457,
+          "harm": 0.2957386,
+          "maxHarm": 4.988542,
+          "beyondCap": 0,
+          "switched": 1144,
+          "changed": 1142,
+          "clamped": 542,
+          "stepsClamped": 4725
+        },
+        "F": {
+          "smape": 12.7503767,
+          "vsAnchor": {
+            "better": 527,
+            "worse": 638,
+            "same": 1907
+          },
+          "gross": 0.3174185,
+          "harm": 0.3703915,
+          "maxHarm": 4.995234,
+          "beyondCap": 0,
+          "switched": 1165,
+          "changed": 1165,
+          "clamped": 562,
+          "stepsClamped": 5024
+        },
+        "B": {
+          "smape": 12.6974037,
+          "vsAnchor": {
+            "better": 0,
+            "worse": 0,
+            "same": 3072
+          },
+          "gross": 0.0,
+          "harm": 0.0,
+          "maxHarm": 0.0,
+          "beyondCap": 0,
+          "switched": 0,
+          "changed": 0,
+          "clamped": 0,
+          "stepsClamped": 0
+        },
+        "U": {
+          "smape": 12.8766676,
+          "vsAnchor": {
+            "better": 614,
+            "worse": 717,
+            "same": 1741
+          },
+          "gross": 0.8554035,
+          "harm": 1.0346674,
+          "maxHarm": 110.954082,
+          "beyondCap": 307,
+          "switched": 1332,
+          "changed": 1331,
+          "clamped": 0,
+          "stepsClamped": 0
+        }
+      },
+      "contrasts": {
+        "P": {
+          "mean": -0.0301242,
+          "better": 589,
+          "worse": 656,
+          "same": 1827,
+          "ceiling": 1.0346576
+        },
+        "H": {
+          "mean": -0.0150489,
+          "better": 520,
+          "worse": 529,
+          "same": 2023,
+          "ceiling": 1.0497329
+        },
+        "F": {
+          "mean": 0.0895313,
+          "better": 768,
+          "worse": 663,
+          "same": 1641,
+          "ceiling": 1.154313
+        },
+        "B": {
+          "mean": 0.0365583,
+          "better": 657,
+          "worse": 674,
+          "same": 1741,
+          "ceiling": 1.10134
+        },
+        "U": {
+          "mean": 0.2158222,
+          "better": 377,
+          "worse": 245,
+          "same": 2450,
+          "ceiling": 1.2806039
+        }
+      }
+    },
+    {
+      "n": 3072,
+      "outputs": {
+        "D": {
+          "smape": 12.7996308,
+          "vsAnchor": {
+            "better": 696,
+            "worse": 661,
+            "same": 1715
+          },
+          "gross": 0.3946813,
+          "harm": 0.365815,
+          "maxHarm": 4.988472,
+          "beyondCap": 0,
+          "switched": 1360,
+          "changed": 1357,
+          "clamped": 663,
+          "stepsClamped": 5759
+        },
+        "P": {
+          "smape": 12.7720846,
+          "vsAnchor": {
+            "better": 380,
+            "worse": 300,
+            "same": 2392
+          },
+          "gross": 0.238423,
+          "harm": 0.1820104,
+          "maxHarm": 4.984002,
+          "beyondCap": 0,
+          "switched": 681,
+          "changed": 680,
+          "clamped": 418,
+          "stepsClamped": 3859
+        },
+        "H": {
+          "smape": 12.7916929,
+          "vsAnchor": {
+            "better": 584,
+            "worse": 556,
+            "same": 1932
+          },
+          "gross": 0.3338061,
+          "harm": 0.2970019,
+          "maxHarm": 4.998167,
+          "beyondCap": 0,
+          "switched": 1142,
+          "changed": 1140,
+          "clamped": 541,
+          "stepsClamped": 4842
+        },
+        "F": {
+          "smape": 12.8632593,
+          "vsAnchor": {
+            "better": 540,
+            "worse": 621,
+            "same": 1911
+          },
+          "gross": 0.3199411,
+          "harm": 0.3547033,
+          "maxHarm": 4.997266,
+          "beyondCap": 0,
+          "switched": 1166,
+          "changed": 1161,
+          "clamped": 584,
+          "stepsClamped": 5123
+        },
+        "B": {
+          "smape": 12.8284971,
+          "vsAnchor": {
+            "better": 0,
+            "worse": 0,
+            "same": 3072
+          },
+          "gross": 0.0,
+          "harm": 0.0,
+          "maxHarm": 0.0,
+          "beyondCap": 0,
+          "switched": 0,
+          "changed": 0,
+          "clamped": 0,
+          "stepsClamped": 0
+        },
+        "U": {
+          "smape": 12.9869393,
+          "vsAnchor": {
+            "better": 628,
+            "worse": 729,
+            "same": 1715
+          },
+          "gross": 0.7440588,
+          "harm": 0.902501,
+          "maxHarm": 78.879023,
+          "beyondCap": 291,
+          "switched": 1360,
+          "changed": 1357,
+          "clamped": 0,
+          "stepsClamped": 0
+        }
+      },
+      "contrasts": {
+        "P": {
+          "mean": -0.0275462,
+          "better": 590,
+          "worse": 647,
+          "same": 1835,
+          "ceiling": 1.1029063
+        },
+        "H": {
+          "mean": -0.007938,
+          "better": 543,
+          "worse": 541,
+          "same": 1988,
+          "ceiling": 1.1225145
+        },
+        "F": {
+          "mean": 0.0636285,
+          "better": 771,
+          "worse": 678,
+          "same": 1623,
+          "ceiling": 1.194081
+        },
+        "B": {
+          "mean": 0.0288663,
+          "better": 696,
+          "worse": 661,
+          "same": 1715,
+          "ceiling": 1.1593188
+        },
+        "U": {
+          "mean": 0.1873084,
+          "better": 411,
+          "worse": 252,
+          "same": 2409,
+          "ceiling": 1.3177609
+        }
+      }
+    },
+    {
+      "n": 3072,
+      "outputs": {
+        "D": {
+          "smape": 13.4098956,
+          "vsAnchor": {
+            "better": 689,
+            "worse": 702,
+            "same": 1681
+          },
+          "gross": 0.4264575,
+          "harm": 0.4038468,
+          "maxHarm": 4.997147,
+          "beyondCap": 0,
+          "switched": 1395,
+          "changed": 1392,
+          "clamped": 698,
+          "stepsClamped": 6287
+        },
+        "P": {
+          "smape": 13.3736586,
+          "vsAnchor": {
+            "better": 378,
+            "worse": 336,
+            "same": 2358
+          },
+          "gross": 0.2655698,
+          "harm": 0.2067221,
+          "maxHarm": 4.976019,
+          "beyondCap": 0,
+          "switched": 715,
+          "changed": 714,
+          "clamped": 439,
+          "stepsClamped": 3964
+        },
+        "H": {
+          "smape": 13.3681955,
+          "vsAnchor": {
+            "better": 595,
+            "worse": 539,
+            "same": 1938
+          },
+          "gross": 0.3655939,
+          "harm": 0.3012831,
+          "maxHarm": 4.993328,
+          "beyondCap": 0,
+          "switched": 1136,
+          "changed": 1134,
+          "clamped": 570,
+          "stepsClamped": 5071
+        },
+        "F": {
+          "smape": 13.5079797,
+          "vsAnchor": {
+            "better": 525,
+            "worse": 640,
+            "same": 1907
+          },
+          "gross": 0.3117232,
+          "harm": 0.3871966,
+          "maxHarm": 4.993328,
+          "beyondCap": 0,
+          "switched": 1169,
+          "changed": 1165,
+          "clamped": 606,
+          "stepsClamped": 5479
+        },
+        "B": {
+          "smape": 13.4325063,
+          "vsAnchor": {
+            "better": 0,
+            "worse": 0,
+            "same": 3072
+          },
+          "gross": 0.0,
+          "harm": 0.0,
+          "maxHarm": 0.0,
+          "beyondCap": 0,
+          "switched": 0,
+          "changed": 0,
+          "clamped": 0,
+          "stepsClamped": 0
+        },
+        "U": {
+          "smape": 13.4760862,
+          "vsAnchor": {
+            "better": 657,
+            "worse": 735,
+            "same": 1680
+          },
+          "gross": 0.9441838,
+          "harm": 0.9877636,
+          "maxHarm": 128.99785,
+          "beyondCap": 316,
+          "switched": 1395,
+          "changed": 1392,
+          "clamped": 0,
+          "stepsClamped": 0
+        }
+      },
+      "contrasts": {
+        "P": {
+          "mean": -0.036237,
+          "better": 604,
+          "worse": 681,
+          "same": 1787,
+          "ceiling": 1.1140816
+        },
+        "H": {
+          "mean": -0.0417001,
+          "better": 523,
+          "worse": 582,
+          "same": 1967,
+          "ceiling": 1.1086185
+        },
+        "F": {
+          "mean": 0.0980841,
+          "better": 766,
+          "worse": 673,
+          "same": 1633,
+          "ceiling": 1.2484027
+        },
+        "B": {
+          "mean": 0.0226107,
+          "better": 689,
+          "worse": 702,
+          "same": 1681,
+          "ceiling": 1.1729293
+        },
+        "U": {
+          "mean": 0.0661906,
+          "better": 401,
+          "worse": 297,
+          "same": 2374,
+          "ceiling": 1.2165091
+        }
+      }
+    }
+  ],
+  "byPeerReads": [
+    {
+      "n": 1608,
+      "outputs": {
+        "D": {
+          "smape": 10.9968305,
+          "vsAnchor": {
+            "better": 160,
+            "worse": 168,
+            "same": 1280
+          },
+          "gross": 0.2062601,
+          "harm": 0.1971896,
+          "maxHarm": 4.966667,
+          "beyondCap": 0,
+          "switched": 329,
+          "changed": 328,
+          "clamped": 251,
+          "stepsClamped": 2320
+        },
+        "P": {
+          "smape": 10.9968305,
+          "vsAnchor": {
+            "better": 160,
+            "worse": 168,
+            "same": 1280
+          },
+          "gross": 0.2062601,
+          "harm": 0.1971896,
+          "maxHarm": 4.966667,
+          "beyondCap": 0,
+          "switched": 329,
+          "changed": 328,
+          "clamped": 251,
+          "stepsClamped": 2320
+        },
+        "H": {
+          "smape": 11.0033835,
+          "vsAnchor": {
+            "better": 190,
+            "worse": 212,
+            "same": 1206
+          },
+          "gross": 0.221072,
+          "harm": 0.2185545,
+          "maxHarm": 4.992108,
+          "beyondCap": 0,
+          "switched": 404,
+          "changed": 402,
+          "clamped": 267,
+          "stepsClamped": 2346
+        },
+        "F": {
+          "smape": 11.1952991,
+          "vsAnchor": {
+            "better": 197,
+            "worse": 375,
+            "same": 1036
+          },
+          "gross": 0.2149508,
+          "harm": 0.4043489,
+          "maxHarm": 4.962606,
+          "beyondCap": 0,
+          "switched": 573,
+          "changed": 572,
+          "clamped": 355,
+          "stepsClamped": 2858
+        },
+        "B": {
+          "smape": 11.005901,
+          "vsAnchor": {
+            "better": 0,
+            "worse": 0,
+            "same": 1608
+          },
+          "gross": 0.0,
+          "harm": 0.0,
+          "maxHarm": 0.0,
+          "beyondCap": 0,
+          "switched": 0,
+          "changed": 0,
+          "clamped": 0,
+          "stepsClamped": 0
+        },
+        "U": {
+          "smape": 11.3671965,
+          "vsAnchor": {
+            "better": 124,
+            "worse": 204,
+            "same": 1280
+          },
+          "gross": 0.4548674,
+          "harm": 0.8161629,
+          "maxHarm": 78.879023,
+          "beyondCap": 124,
+          "switched": 329,
+          "changed": 328,
+          "clamped": 0,
+          "stepsClamped": 0
+        }
+      },
+      "contrasts": {
+        "P": {
+          "mean": 0.0,
+          "better": 0,
+          "worse": 0,
+          "same": 1608,
+          "ceiling": 0.7408552
+        },
+        "H": {
+          "mean": 0.006553,
+          "better": 140,
+          "worse": 125,
+          "same": 1343,
+          "ceiling": 0.7474082
+        },
+        "F": {
+          "mean": 0.1984686,
+          "better": 393,
+          "worse": 221,
+          "same": 994,
+          "ceiling": 0.9393238
+        },
+        "B": {
+          "mean": 0.0090706,
+          "better": 160,
+          "worse": 168,
+          "same": 1280,
+          "ceiling": 0.7499258
+        },
+        "U": {
+          "mean": 0.3703661,
+          "better": 175,
+          "worse": 76,
+          "same": 1357,
+          "ceiling": 1.1112213
+        }
+      }
+    },
+    {
+      "n": 3554,
+      "outputs": {
+        "D": {
+          "smape": 12.1760659,
+          "vsAnchor": {
+            "better": 692,
+            "worse": 651,
+            "same": 2211
+          },
+          "gross": 0.3653378,
+          "harm": 0.3042829,
+          "maxHarm": 4.984049,
+          "beyondCap": 0,
+          "switched": 1345,
+          "changed": 1343,
+          "clamped": 749,
+          "stepsClamped": 6949
+        },
+        "P": {
+          "smape": 12.1704311,
+          "vsAnchor": {
+            "better": 449,
+            "worse": 367,
+            "same": 2738
+          },
+          "gross": 0.2589418,
+          "harm": 0.192252,
+          "maxHarm": 4.982852,
+          "beyondCap": 0,
+          "switched": 816,
+          "changed": 816,
+          "clamped": 549,
+          "stepsClamped": 5137
+        },
+        "H": {
+          "smape": 12.2026687,
+          "vsAnchor": {
+            "better": 605,
+            "worse": 602,
+            "same": 2347
+          },
+          "gross": 0.3043504,
+          "harm": 0.2698983,
+          "maxHarm": 4.998391,
+          "beyondCap": 0,
+          "switched": 1207,
+          "changed": 1207,
+          "clamped": 626,
+          "stepsClamped": 5930
+        },
+        "F": {
+          "smape": 12.2893436,
+          "vsAnchor": {
+            "better": 579,
+            "worse": 710,
+            "same": 2265
+          },
+          "gross": 0.3058413,
+          "harm": 0.3580641,
+          "maxHarm": 4.994544,
+          "beyondCap": 0,
+          "switched": 1292,
+          "changed": 1289,
+          "clamped": 714,
+          "stepsClamped": 6465
+        },
+        "B": {
+          "smape": 12.2371208,
+          "vsAnchor": {
+            "better": 0,
+            "worse": 0,
+            "same": 3554
+          },
+          "gross": 0.0,
+          "harm": 0.0,
+          "maxHarm": 0.0,
+          "beyondCap": 0,
+          "switched": 0,
+          "changed": 0,
+          "clamped": 0,
+          "stepsClamped": 0
+        },
+        "U": {
+          "smape": 12.378756,
+          "vsAnchor": {
+            "better": 623,
+            "worse": 720,
+            "same": 2211
+          },
+          "gross": 0.7590047,
+          "harm": 0.9006399,
+          "maxHarm": 134.524427,
+          "beyondCap": 330,
+          "switched": 1345,
+          "changed": 1343,
+          "clamped": 0,
+          "stepsClamped": 0
+        }
+      },
+      "contrasts": {
+        "P": {
+          "mean": -0.0056349,
+          "better": 441,
+          "worse": 487,
+          "same": 2626,
+          "ceiling": 0.9497063
+        },
+        "H": {
+          "mean": 0.0266028,
+          "better": 533,
+          "worse": 513,
+          "same": 2508,
+          "ceiling": 0.981944
+        },
+        "F": {
+          "mean": 0.1132776,
+          "better": 870,
+          "worse": 664,
+          "same": 2020,
+          "ceiling": 1.0686188
+        },
+        "B": {
+          "mean": 0.0610549,
+          "better": 692,
+          "worse": 651,
+          "same": 2211,
+          "ceiling": 1.0163961
+        },
+        "U": {
+          "mean": 0.2026901,
+          "better": 437,
+          "worse": 312,
+          "same": 2805,
+          "ceiling": 1.1580313
+        }
+      }
+    },
+    {
+      "n": 5976,
+      "outputs": {
+        "D": {
+          "smape": 12.6054369,
+          "vsAnchor": {
+            "better": 1331,
+            "worse": 1271,
+            "same": 3374
+          },
+          "gross": 0.390475,
+          "harm": 0.3311944,
+          "maxHarm": 4.997147,
+          "beyondCap": 0,
+          "switched": 2607,
+          "changed": 2602,
+          "clamped": 1212,
+          "stepsClamped": 10712
+        },
+        "P": {
+          "smape": 12.6052995,
+          "vsAnchor": {
+            "better": 717,
+            "worse": 595,
+            "same": 4664
+          },
+          "gross": 0.2326387,
+          "harm": 0.1732206,
+          "maxHarm": 4.984002,
+          "beyondCap": 0,
+          "switched": 1314,
+          "changed": 1312,
+          "clamped": 773,
+          "stepsClamped": 7283
+        },
+        "H": {
+          "smape": 12.6412445,
+          "vsAnchor": {
+            "better": 1129,
+            "worse": 1084,
+            "same": 3763
+          },
+          "gross": 0.3111219,
+          "harm": 0.2876489,
+          "maxHarm": 4.998167,
+          "beyondCap": 0,
+          "switched": 2217,
+          "changed": 2213,
+          "clamped": 1059,
+          "stepsClamped": 9160
+        },
+        "F": {
+          "smape": 12.7373574,
+          "vsAnchor": {
+            "better": 983,
+            "worse": 1273,
+            "same": 3720
+          },
+          "gross": 0.2852078,
+          "harm": 0.3578477,
+          "maxHarm": 4.996616,
+          "beyondCap": 0,
+          "switched": 2259,
+          "changed": 2256,
+          "clamped": 1081,
+          "stepsClamped": 9783
+        },
+        "B": {
+          "smape": 12.6647175,
+          "vsAnchor": {
+            "better": 0,
+            "worse": 0,
+            "same": 5976
+          },
+          "gross": 0.0,
+          "harm": 0.0,
+          "maxHarm": 0.0,
+          "beyondCap": 0,
+          "switched": 0,
+          "changed": 0,
+          "clamped": 0,
+          "stepsClamped": 0
+        },
+        "U": {
+          "smape": 12.7871384,
+          "vsAnchor": {
+            "better": 1228,
+            "worse": 1374,
+            "same": 3374
+          },
+          "gross": 0.7735638,
+          "harm": 0.8959846,
+          "maxHarm": 84.885946,
+          "beyondCap": 550,
+          "switched": 2607,
+          "changed": 2602,
+          "clamped": 0,
+          "stepsClamped": 0
+        }
+      },
+      "contrasts": {
+        "P": {
+          "mean": -0.0001375,
+          "better": 1125,
+          "worse": 1175,
+          "same": 3676,
+          "ceiling": 0.9898617
+        },
+        "H": {
+          "mean": 0.0358076,
+          "better": 1033,
+          "worse": 1019,
+          "same": 3924,
+          "ceiling": 1.0258068
+        },
+        "F": {
+          "mean": 0.1319205,
+          "better": 1513,
+          "worse": 1199,
+          "same": 3264,
+          "ceiling": 1.1219197
+        },
+        "B": {
+          "mean": 0.0592806,
+          "better": 1331,
+          "worse": 1271,
+          "same": 3374,
+          "ceiling": 1.0492798
+        },
+        "U": {
+          "mean": 0.1817014,
+          "better": 722,
+          "worse": 490,
+          "same": 4764,
+          "ceiling": 1.1717006
+        }
+      }
+    },
+    {
+      "n": 7121,
+      "outputs": {
+        "D": {
+          "smape": 12.9574917,
+          "vsAnchor": {
+            "better": 1705,
+            "worse": 1702,
+            "same": 3714
+          },
+          "gross": 0.4452793,
+          "harm": 0.4085343,
+          "maxHarm": 4.992764,
+          "beyondCap": 0,
+          "switched": 3412,
+          "changed": 3407,
+          "clamped": 1563,
+          "stepsClamped": 13383
+        },
+        "P": {
+          "smape": 12.9659236,
+          "vsAnchor": {
+            "better": 778,
+            "worse": 747,
+            "same": 5596
+          },
+          "gross": 0.2171622,
+          "harm": 0.1888491,
+          "maxHarm": 4.989514,
+          "beyondCap": 0,
+          "switched": 1526,
+          "changed": 1525,
+          "clamped": 845,
+          "stepsClamped": 7370
+        },
+        "H": {
+          "smape": 12.9463325,
+          "vsAnchor": {
+            "better": 1437,
+            "worse": 1359,
+            "same": 4325
+          },
+          "gross": 0.3720789,
+          "harm": 0.3241746,
+          "maxHarm": 4.992764,
+          "beyondCap": 0,
+          "switched": 2800,
+          "changed": 2796,
+          "clamped": 1269,
+          "stepsClamped": 10798
+        },
+        "F": {
+          "smape": 13.007055,
+          "vsAnchor": {
+            "better": 1319,
+            "worse": 1422,
+            "same": 4380
+          },
+          "gross": 0.3400809,
+          "harm": 0.3528991,
+          "maxHarm": 4.996002,
+          "beyondCap": 0,
+          "switched": 2745,
+          "changed": 2741,
+          "clamped": 1261,
+          "stepsClamped": 10875
+        },
+        "B": {
+          "smape": 12.9942367,
+          "vsAnchor": {
+            "better": 0,
+            "worse": 0,
+            "same": 7121
+          },
+          "gross": 0.0,
+          "harm": 0.0,
+          "maxHarm": 0.0,
+          "beyondCap": 0,
+          "switched": 0,
+          "changed": 0,
+          "clamped": 0,
+          "stepsClamped": 0
+        },
+        "U": {
+          "smape": 13.2245521,
+          "vsAnchor": {
+            "better": 1597,
+            "worse": 1810,
+            "same": 3714
+          },
+          "gross": 0.8376369,
+          "harm": 1.0679523,
+          "maxHarm": 143.035238,
+          "beyondCap": 711,
+          "switched": 3412,
+          "changed": 3407,
+          "clamped": 0,
+          "stepsClamped": 0
+        }
+      },
+      "contrasts": {
+        "P": {
+          "mean": 0.008432,
+          "better": 1597,
+          "worse": 1671,
+          "same": 3853,
+          "ceiling": 1.1712067
+        },
+        "H": {
+          "mean": -0.0111592,
+          "better": 1270,
+          "worse": 1320,
+          "same": 4531,
+          "ceiling": 1.1516155
+        },
+        "F": {
+          "mean": 0.0495633,
+          "better": 1704,
+          "worse": 1592,
+          "same": 3825,
+          "ceiling": 1.212338
+        },
+        "B": {
+          "mean": 0.0367451,
+          "better": 1705,
+          "worse": 1702,
+          "same": 3714,
+          "ceiling": 1.1995198
+        },
+        "U": {
+          "mean": 0.2670604,
+          "better": 948,
+          "worse": 615,
+          "same": 5558,
+          "ceiling": 1.4298352
+        }
+      }
+    },
+    {
+      "n": 6317,
+      "outputs": {
+        "D": {
+          "smape": 14.0076257,
+          "vsAnchor": {
+            "better": 1497,
+            "worse": 1615,
+            "same": 3205
+          },
+          "gross": 0.4335386,
+          "harm": 0.435622,
+          "maxHarm": 4.984036,
+          "beyondCap": 0,
+          "switched": 3121,
+          "changed": 3113,
+          "clamped": 1415,
+          "stepsClamped": 13064
+        },
+        "P": {
+          "smape": 13.951332,
+          "vsAnchor": {
+            "better": 804,
+            "worse": 696,
+            "same": 4817
+          },
+          "gross": 0.2582562,
+          "harm": 0.2040459,
+          "maxHarm": 4.984419,
+          "beyondCap": 0,
+          "switched": 1503,
+          "changed": 1500,
+          "clamped": 867,
+          "stepsClamped": 8294
+        },
+        "H": {
+          "smape": 13.9279136,
+          "vsAnchor": {
+            "better": 1352,
+            "worse": 1203,
+            "same": 3762
+          },
+          "gross": 0.395037,
+          "harm": 0.3174082,
+          "maxHarm": 4.992039,
+          "beyondCap": 0,
+          "switched": 2560,
+          "changed": 2555,
+          "clamped": 1236,
+          "stepsClamped": 11346
+        },
+        "F": {
+          "smape": 14.0449205,
+          "vsAnchor": {
+            "better": 1177,
+            "worse": 1331,
+            "same": 3809
+          },
+          "gross": 0.3399586,
+          "harm": 0.3793368,
+          "maxHarm": 4.997266,
+          "beyondCap": 0,
+          "switched": 2513,
+          "changed": 2508,
+          "clamped": 1207,
+          "stepsClamped": 10969
+        },
+        "B": {
+          "smape": 14.0055423,
+          "vsAnchor": {
+            "better": 0,
+            "worse": 0,
+            "same": 6317
+          },
+          "gross": 0.0,
+          "harm": 0.0,
+          "maxHarm": 0.0,
+          "beyondCap": 0,
+          "switched": 0,
+          "changed": 0,
+          "clamped": 0,
+          "stepsClamped": 0
+        },
+        "U": {
+          "smape": 14.2561633,
+          "vsAnchor": {
+            "better": 1404,
+            "worse": 1709,
+            "same": 3204
+          },
+          "gross": 0.7838191,
+          "harm": 1.0344401,
+          "maxHarm": 128.99785,
+          "beyondCap": 623,
+          "switched": 3121,
+          "changed": 3113,
+          "clamped": 0,
+          "stepsClamped": 0
+        }
+      },
+      "contrasts": {
+        "P": {
+          "mean": -0.0562936,
+          "better": 1549,
+          "worse": 1818,
+          "same": 2950,
+          "ceiling": 1.2407605
+        },
+        "H": {
+          "mean": -0.0797121,
+          "better": 1165,
+          "worse": 1415,
+          "same": 3737,
+          "ceiling": 1.217342
+        },
+        "F": {
+          "mean": 0.0372948,
+          "better": 1650,
+          "worse": 1612,
+          "same": 3055,
+          "ceiling": 1.334349
+        },
+        "B": {
+          "mean": -0.0020833,
+          "better": 1497,
+          "worse": 1615,
+          "same": 3205,
+          "ceiling": 1.2949708
+        },
+        "U": {
+          "mean": 0.2485377,
+          "better": 866,
+          "worse": 549,
+          "same": 4902,
+          "ceiling": 1.5455918
+        }
+      }
+    }
+  ]
+}
