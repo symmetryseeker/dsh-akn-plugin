@@ -8,6 +8,7 @@ import { DatabaseSync } from 'node:sqlite'
 import { after, test } from 'node:test'
 import { build } from 'esbuild'
 import {
+  evidenceChallengeDigest, prepareEvidenceChallenge,
   LocalKnowledgeDirectory, createContextPlan, createTaskCapsule, prepareDirectoryEvidence, decideTaskSubscription,
   recommendationDecisionDigest, auditRecommendationLifecycle, auditStoredRecommendation, reserveTaskSubscription,
   reviewTaskSubscriptions, assessPairedRoute, pairedRouteDigest, reviewPairedRetest, createFeedbackEvent, withMeasurement,
@@ -1108,4 +1109,176 @@ test('lost control history fails review, while deleted evidence suspends even an
   assert.deepEqual(run(), clearReview)
   s.store.deleteObjectBody({ digest: s.a.trace.digest, reason: 'erase first source' })
   assert.deepEqual(run().suspended, [a.decisionDigest])
+})
+
+function challengeFixture(s, witness = s.other) {
+  const options = { capsule: { now: new Date().toISOString() } }
+  const material = evidenceFixture(s, s.root, options)
+  const evidence = evidenceFixture(s, witness, options)
+  const c = {
+    nonce: sha256('once'), material: material.input, materialContent: material.prepare().contentDigest,
+    witness: evidence.input, witnessContent: evidence.prepare().contentDigest,
+    receiverGroup: sha256('primary'), reviewers: ['one', 'two', 'three'].map(x => sha256(x)),
+    verifier: sha256('validator'), prior: sha256('prior'), contextual: sha256('contextual'),
+  }
+  const origins = new Map([s.a.trace.digest, s.b.trace.digest, c.receiverGroup, ...c.reviewers]
+    .map(id => [id, new Set([sha256('source-' + id)])]))
+  const grant = {
+    challengeDigest: evidenceChallengeDigest(c), material: material.grant, witness: evidence.grant, origins,
+  }
+  const read = reviewer => ({
+    scope: c.material.scopeDigest, item: c.material.capsule.digest, revision: c.material.claim.revisionDigest,
+    reviewer, record: sha256('receipt-' + reviewer), exposure: 'before', answer: c.prior,
+  })
+  const proof = checkDigest => ({
+    checkDigest, verifier: c.verifier, prior: 'supported', contextual: 'refuted',
+    validFromMs: Date.now() - 1, expiresAtMs: Date.now() + 60000,
+  })
+  const prepare = () => prepareEvidenceChallenge(s.store, c, () => grant)
+  return { c, grant, read, proof, prepare }
+}
+
+test('a challenge can only revert on specific positive and negative evidence together', t => {
+  const s = setup(t, 'challenge-pair')
+  const { c, grant, read, proof, prepare } = challengeFixture(s)
+  const no = () => assert.fail('unnecessary read or proof request')
+  const allowed = ['supported', 'refuted', 'unknown']
+  for (const prior of allowed) for (const contextual of allowed) {
+    const decide = prepare()
+    const r = decide(read, (...args) => {
+      assert.equal(args.length, 1)
+      assert.match(args[0], /^sha256:[0-9a-f]{64}$/)
+      return { ...proof(args[0]), prior, contextual }
+    })
+    const action = {
+      supported: { supported: 'hold', refuted: 'revert', unknown: 'retain' },
+      refuted: { supported: 'retain', refuted: 'hold', unknown: 'retain' },
+      unknown: { supported: 'retain', refuted: 'hold', unknown: 'retain' },
+    }[prior][contextual]
+    assert.deepEqual(r, { action, reads: 3, checks: 1, challenged: true })
+    assert.throws(() => decide(no, no), /Closed/)
+  }
+  assert.equal(prepare()(read, () => null).action, 'retain')
+  const same = id => ({ ...read(id), answer: c.contextual })
+  assert.deepEqual(prepare()(same, no), { action: 'retain', reads: 3, checks: 0, challenged: false })
+  c.prior = c.contextual
+  grant.challengeDigest = evidenceChallengeDigest(c)
+  assert.deepEqual(prepare()(no, no), { action: 'retain', reads: 0, checks: 0, challenged: false })
+})
+
+test('a copied source, an indirect common ancestor or an unknown origin cannot authorize reversal', t => {
+  const s = setup(t, 'challenge-lineage')
+  const no = () => assert.fail('must not query verifier')
+  // joined has a different direct trace but derives through two branches of root.
+  for (const x of [s.root, s.joined, s.left]) {
+    const f = challengeFixture(s, x)
+    assert.deepEqual(f.prepare()(f.read, no), { action: 'retain', reads: 3, checks: 0, challenged: true })
+  }
+  const { c, grant, prepare, read } = challengeFixture(s)
+  for (const id of [c.receiverGroup, ...c.reviewers, s.a.trace.digest]) {
+    const saved = grant.origins.get(id)
+    grant.origins.delete(id)
+    assert.equal(prepare()(read, no).action, 'retain')
+    grant.origins.set(id, new Set([...saved, ...grant.origins.get(s.b.trace.digest)]))
+    assert.equal(prepare()(read, no).action, 'retain')
+    grant.origins.set(id, saved)
+  }
+  grant.origins.delete(s.b.trace.digest)
+  assert.equal(prepare()(read, no).action, 'retain')
+})
+
+test('check receipts bind the exact pair, revision, authorization and source map', t => {
+  const s = setup(t, 'challenge-binding')
+  const { c, grant, read, proof, prepare } = challengeFixture(s)
+  let old
+  assert.equal(prepare()(read, check => old = proof(check)).action, 'revert')
+  for (const change of [{ verifier: c.receiverGroup }, { checkDigest: sha256('wrong') },
+                         { validFromMs: Date.now()+60000 }, { expiresAtMs: Date.now() }]) {
+    assert.equal(prepare()(read, key => ({ ...proof(key), ...change })).action, 'hold')
+  }
+  c.prior = sha256('another prior')
+  assert.throws(() => prepare()(read, proof), /unavailable/)
+  grant.challengeDigest = evidenceChallengeDigest(c)
+  assert.equal(prepare()(read, () => old).action, 'hold')
+  assert.equal(prepare()(read, key => {
+    grant.origins.set(s.b.trace.digest, new Set([sha256('corrected source')]))
+    return proof(key)
+  }).action, 'hold')
+  c.witnessContent = sha256('different rendering')
+  grant.challengeDigest = evidenceChallengeDigest(c)
+  assert.equal(prepare()(read, () => assert.fail()).action, 'retain')
+  c.verifier = c.reviewers[0]
+  assert.throws(prepare, /Mismatched/)
+})
+
+test('both plans need separate grants, unchanged at release even after peer callbacks', t => {
+  const s = setup(t, 'challenge-grant')
+  for (const change of [g => g.readable = new Set(), g => g.maxBytes = 0,
+      g => g.maxDepth = 'L0', g => g.expiresAtMs = Date.now(), g => g.policyDigest = sha256('other'),
+      g => g.receiverDigest = sha256('foreign'), g => g.allowedSections = new Set(['card'])]) {
+    const f = challengeFixture(s)
+    change(f.grant.witness)
+    assert.equal(f.prepare()(f.read, () => assert.fail()).action, 'retain')
+    const g = challengeFixture(s)
+    assert.equal(g.prepare()(g.read, key => {
+      change(g.grant.witness)
+      return g.proof(key)
+    }).action, 'hold')
+    const h = challengeFixture(s)
+    let calls = 0
+    assert.throws(() => h.prepare()(id => {
+      calls++
+      change(h.grant.material)
+      return h.read(id)
+    }, h.proof), /unavailable/)
+    assert.equal(calls, 1)
+  }
+})
+
+test('a second SQLite connection can invalidate either lineage while verification runs', t => {
+  for (const side of ['material', 'witness']) {
+    const s = setup(t, 'challenge-revoke-' + side)
+    const writer = new LocalEvidenceStore(s.path)
+    t.after(() => writer.close())
+    const f = challengeFixture(s)
+    const attempt = () => f.prepare()(f.read, key => {
+      revoke(writer, side === 'material' ? s.a.trace : s.b.trace)
+      return f.proof(key)
+    })
+    if (side === 'material') assert.throws(attempt, /unavailable/)
+    else assert.equal(attempt().action, 'hold')
+  }
+})
+
+test('reassigning the same source set to different participants breaks the commitment', t => {
+  const { grant, prepare, read, proof, c } = challengeFixture(setup(t, 'challenge-permute'))
+  assert.equal(prepare()(read, key => {
+    const [a, b] = c.reviewers
+    const old = grant.origins.get(a)
+    grant.origins.set(a, grant.origins.get(b))
+    grant.origins.set(b, old)
+    return proof(key)
+  }).action, 'hold')
+})
+
+test('a distinct trace in a reused session or with an evidence gap is ineligible', t => {
+  for (const variant of ['session', 'gap']) {
+    const s = setup(t, 'challenge-' + variant)
+    const src = source('fresh')
+    const rebuild = ({ digest, ...body }, patch) => finalize({ ...body, ...patch })
+    const report = variant === 'session' ? src.report : rebuild(src.report, {
+      missing: [{ field: 'inputs', reason: 'not_recorded', consequence: 'cannot validate' }],
+    })
+    const sessionDigest = variant === 'session' ? s.a.episode.sessionDigest : src.episode.sessionDigest
+    const episode = rebuild(src.episode, { sessionDigest, evidenceGapReportRef: ref(report) })
+    const trace = rebuild(src.trace, { episodeDigest: episode.digest, source: { ...src.trace.source, sessionDigest } })
+    const witness = revision('witness-' + variant, trace)
+    put(s.store, [report, episode, trace, witness])
+    review(s.store, witness)
+    for (const item of [report, episode, trace, witness]) s.access.readable.add(item.digest)
+    s.access.roots.add(witness.digest)
+    const f = challengeFixture(s, witness)
+    f.grant.origins.set(trace.digest, new Set([sha256('different identity')]))
+    assert.equal(f.prepare()(f.read, () => assert.fail('ineligible witness')).action, 'retain')
+  }
 })

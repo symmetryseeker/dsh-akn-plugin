@@ -382,7 +382,9 @@ Llama 3.1 和 Mistral 启用复核，另三个接收者保留全部原答。五�
 
 ![六个模型在改动材料上获益，在原文上损失更多，预登记混合情景下平均下降 0.54 个百分点](./assets/exposure-90.svg)
 
-按 798 组原文等权、原文与改动各半，直接使用材料的正确率为 59.51%，读前复核为 58.97%，同伴看过同一材料再复核为 60.69%。18 项主检验中只有相对无材料的 6 项通过。暂不授予读前意见默认否决权，下一步检验能否用可独立核验的证据决定何时回退。
+按 798 组原文等权、原文与改动各半，直接使用材料的正确率为 59.51%，读前复核为 58.97%，同伴看过同一材料再复核为 60.69%。18 项主检验中只有相对无材料的 6 项通过。读前意见只用于提出异议。
+
+[第 91 轮的本地核验接口](./docs/evidence-challenge-91.md)将异议与回退分开。只有独立证据同时支持原答并反驳读后答案，才建议回退。若两个回答都被反驳，则暂缓。ABS 在缺少逐条对应关系时计算净收益上下界。当前验证覆盖本地治理逻辑和数学边界，尚未在新任务上测量模型收益。
 
 [预登记](https://github.com/symmetryseeker/dsh-akn-plugin/blob/b6d8d579ddcb110c9e475cc4a7ce5dd0a72670b9/docs/study-90-plan.md) · [判分前的决策](https://github.com/symmetryseeker/dsh-akn-plugin/tree/53b913744329c3f6cb658eb780e052b9abb5941f/scripts/studies/exposure) · [全部结果](./docs/exposure-study-90.md) · [离线复算](./scripts/studies/exposure/)
 
