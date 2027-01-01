@@ -405,10 +405,12 @@ jobs:
           python3 -B scripts/studies/channels/diagnose.py --check
           python3 -B scripts/studies/channels/figure.py
           git diff --exit-code -- assets/channels-82.svg
-      - name: Verify progressive review registration and completion theorem
+      - name: Replay frozen progressive packets and common-label opportunity bounds
         run: |
-          node scripts/studies/progressive/run.mjs --verify
+          node scripts/studies/progressive/run.mjs --check
           python3 -B scripts/studies/progressive/replay.py --synthetic
+          python3 -B scripts/studies/progressive/replay.py --check
+          test ! -e scripts/studies/progressive/summary.json
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

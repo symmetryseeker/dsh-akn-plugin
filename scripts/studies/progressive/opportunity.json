@@ -1,0 +1,84 @@
+{
+  "datasets": {
+    "ArticularyWordRecognition": {
+      "ceiling": 53.03030303030303,
+      "changed": 19,
+      "count": 330
+    },
+    "BasicMotions": {
+      "ceiling": 0.0,
+      "changed": 0,
+      "count": 48
+    },
+    "ERing": {
+      "ceiling": 0.0,
+      "changed": 0,
+      "count": 24
+    },
+    "FingerMovements": {
+      "ceiling": 10.582010582010582,
+      "changed": 3,
+      "count": 378
+    },
+    "HandMovementDirection": {
+      "ceiling": 93.75,
+      "changed": 16,
+      "count": 192
+    },
+    "Heartbeat": {
+      "ceiling": 20.833333333333332,
+      "changed": 4,
+      "count": 240
+    },
+    "JapaneseVowels": {
+      "ceiling": 55.55555555555556,
+      "changed": 23,
+      "count": 324
+    },
+    "LSST": {
+      "ceiling": 160.04752206381534,
+      "changed": 521,
+      "count": 2946
+    },
+    "NATOPS": {
+      "ceiling": 60.18518518518518,
+      "changed": 12,
+      "count": 216
+    },
+    "RacketSports": {
+      "ceiling": 136.11111111111111,
+      "changed": 24,
+      "count": 180
+    },
+    "SelfRegulationSCP1": {
+      "ceiling": 34.59119496855346,
+      "changed": 14,
+      "count": 318
+    },
+    "SelfRegulationSCP2": {
+      "ceiling": 0.0,
+      "changed": 0,
+      "count": 240
+    },
+    "SpokenArabicDigits": {
+      "ceiling": 17.08984375,
+      "changed": 46,
+      "count": 3072
+    }
+  },
+  "families": {
+    "ArticularyWordRecognition": 53.03030303030303,
+    "BasicMotions": 0.0,
+    "ERing": 0.0,
+    "FingerMovements": 10.582010582010582,
+    "HandMovementDirection": 93.75,
+    "Heartbeat": 20.833333333333332,
+    "JapaneseVowels": 55.55555555555556,
+    "LSST": 160.04752206381534,
+    "NATOPS": 60.18518518518518,
+    "RacketSports": 136.11111111111111,
+    "SCP": 17.29559748427673,
+    "SpokenArabicDigits": 17.08984375
+  },
+  "possible": 10
+}
