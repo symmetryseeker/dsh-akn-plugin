@@ -1,0 +1,53 @@
+{
+  "commit": "6c1067e5a57161249b17289a565178dc7a3fb3ca",
+  "blobs": {
+    "Test/Daily-test.csv": [
+      576459,
+      "141594f92a932b99000c0566d94f0130ee3ec635"
+    ],
+    "Test/Hourly-test.csv": [
+      132820,
+      "34fa4fbedbba8263e12d52f321a01235c23404d3"
+    ],
+    "Test/Monthly-test.csv": [
+      7942698,
+      "c27ca44ca20b15a40da9e96ca1867f1fff7aeecb"
+    ],
+    "Test/Quarterly-test.csv": [
+      1971754,
+      "841cd91e32a95756e1d8a639997eafa448de9150"
+    ],
+    "Test/Weekly-test.csv": [
+      44247,
+      "36cdf6284b397ecef9a054838630f51ffdf5cc1f"
+    ],
+    "Test/Yearly-test.csv": [
+      1486434,
+      "b569724085746120559790ebe26ce05b83b698a1"
+    ],
+    "Train/Daily-train.csv": [
+      95765153,
+      "2393f4c26e7e002b3df8d173d83902ab26596928"
+    ],
+    "Train/Hourly-train.csv": [
+      2347115,
+      "8c30294d79ac2b2f4c71b2769b74057d86143fbf"
+    ],
+    "Train/Monthly-train.csv": [
+      91655432,
+      "d956904cd5991422f70598453571572f5e6ba7f3"
+    ],
+    "Train/Quarterly-train.csv": [
+      38788547,
+      "94ce474ab74463e3db3edb616b5948be6af5079c"
+    ],
+    "Train/Weekly-train.csv": [
+      4015067,
+      "8760c8b31bba7da2d2e495ccb06909267a4b900a"
+    ],
+    "Train/Yearly-train.csv": [
+      25355736,
+      "639f4aa455f07fe83776ba2459be782730b45ed6"
+    ]
+  }
+}
