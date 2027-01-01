@@ -1,0 +1,512 @@
+{
+  "passed": 4,
+  "comparisons": 7,
+  "resources": {
+    "operations": 106250,
+    "orders": 2560,
+    "operationsInOrders": 1700000,
+    "logicalOffersPerArm": 10240,
+    "logicalOperationsPerArm": 6800000
+  },
+  "network": {
+    "instances": 160,
+    "windows": 2560,
+    "peer": 1774,
+    "makespan": {
+      "D": 4539.441016,
+      "P": 4871.264063,
+      "N": 4934.407812,
+      "F": 4540.74375,
+      "M": 4543.642969,
+      "B": 4583.6875
+    },
+    "pairs": {
+      "P": {
+        "reductionPct": 6.09986171,
+        "faster": 160,
+        "slower": 0,
+        "tied": 0,
+        "fasterWindows": 1657,
+        "slowerWindows": 435,
+        "changed": 2095,
+        "test": {
+          "n": 160,
+          "margin": 1,
+          "ci95": [
+            5.7554376,
+            6.44428582
+          ],
+          "p": 3.63636119e-66,
+          "adjustedP": 2.54545283e-65,
+          "passed": true
+        }
+      },
+      "N": {
+        "reductionPct": 7.35734097,
+        "faster": 160,
+        "slower": 0,
+        "tied": 0,
+        "fasterWindows": 1735,
+        "slowerWindows": 38,
+        "changed": 1774,
+        "test": {
+          "n": 160,
+          "margin": 1,
+          "ci95": [
+            7.04198331,
+            7.67269863
+          ],
+          "p": 6.67895196e-85,
+          "adjustedP": 4.67526637e-84,
+          "passed": true
+        }
+      },
+      "F": {
+        "reductionPct": 0.08895238,
+        "faster": 67,
+        "slower": 36,
+        "tied": 57,
+        "fasterWindows": 200,
+        "slowerWindows": 127,
+        "changed": 329,
+        "test": {
+          "n": 160,
+          "margin": 1,
+          "ci95": [
+            0.00214912,
+            0.17575564
+          ],
+          "p": 1.0,
+          "adjustedP": 1.0,
+          "passed": false
+        }
+      },
+      "M": {
+        "reductionPct": 0.09659354,
+        "faster": 113,
+        "slower": 47,
+        "tied": 0,
+        "fasterWindows": 1054,
+        "slowerWindows": 912,
+        "changed": 1972,
+        "test": {
+          "n": 160,
+          "margin": 1,
+          "ci95": [
+            0.02812488,
+            0.1650622
+          ],
+          "p": 1.0,
+          "adjustedP": 1.0,
+          "passed": false
+        }
+      },
+      "B": {
+        "reductionPct": 0.32143609,
+        "faster": 75,
+        "slower": 85,
+        "tied": 0,
+        "fasterWindows": 1102,
+        "slowerWindows": 1005,
+        "changed": 2115,
+        "test": {
+          "n": 160,
+          "margin": 1,
+          "ci95": [
+            -0.06195731,
+            0.70482948
+          ],
+          "p": 0.999693359,
+          "adjustedP": 1.0,
+          "passed": false
+        }
+      }
+    }
+  },
+  "families": {
+    "dmu": {
+      "instances": 80,
+      "windows": 1280,
+      "peer": 901,
+      "makespan": {
+        "D": 6188.060938,
+        "P": 6606.421875,
+        "N": 6687.603125,
+        "F": 6185.976562,
+        "M": 6194.055469,
+        "B": 6284.0625
+      },
+      "pairs": {
+        "P": {
+          "reductionPct": 5.76418133,
+          "faster": 80,
+          "slower": 0,
+          "tied": 0,
+          "fasterWindows": 851,
+          "slowerWindows": 213,
+          "changed": 1064,
+          "test": {
+            "n": 80,
+            "margin": 1,
+            "ci95": [
+              5.26052532,
+              6.26783734
+            ],
+            "p": 3.08025485e-31,
+            "adjustedP": 2.1561784e-30,
+            "passed": true
+          }
+        },
+        "N": {
+          "reductionPct": 6.929736,
+          "faster": 80,
+          "slower": 0,
+          "tied": 0,
+          "fasterWindows": 891,
+          "slowerWindows": 10,
+          "changed": 901
+        },
+        "F": {
+          "reductionPct": -0.00679957,
+          "faster": 23,
+          "slower": 22,
+          "tied": 35,
+          "fasterWindows": 78,
+          "slowerWindows": 67,
+          "changed": 145
+        },
+        "M": {
+          "reductionPct": 0.06654715,
+          "faster": 54,
+          "slower": 26,
+          "tied": 0,
+          "fasterWindows": 469,
+          "slowerWindows": 396,
+          "changed": 865
+        },
+        "B": {
+          "reductionPct": 1.05526506,
+          "faster": 44,
+          "slower": 36,
+          "tied": 0,
+          "fasterWindows": 660,
+          "slowerWindows": 442,
+          "changed": 1102
+        }
+      }
+    },
+    "ta": {
+      "instances": 80,
+      "windows": 1280,
+      "peer": 873,
+      "makespan": {
+        "D": 2890.821094,
+        "P": 3136.10625,
+        "N": 3181.2125,
+        "F": 2895.510938,
+        "M": 2893.230469,
+        "B": 2883.3125
+      },
+      "pairs": {
+        "P": {
+          "reductionPct": 6.43554208,
+          "faster": 80,
+          "slower": 0,
+          "tied": 0,
+          "fasterWindows": 806,
+          "slowerWindows": 222,
+          "changed": 1031,
+          "test": {
+            "n": 80,
+            "margin": 1,
+            "ci95": [
+              5.96645162,
+              6.90463255
+            ],
+            "p": 3.88055127e-37,
+            "adjustedP": 2.71638589e-36,
+            "passed": true
+          }
+        },
+        "N": {
+          "reductionPct": 7.78494594,
+          "faster": 80,
+          "slower": 0,
+          "tied": 0,
+          "fasterWindows": 844,
+          "slowerWindows": 28,
+          "changed": 873
+        },
+        "F": {
+          "reductionPct": 0.18470433,
+          "faster": 44,
+          "slower": 14,
+          "tied": 22,
+          "fasterWindows": 122,
+          "slowerWindows": 60,
+          "changed": 184
+        },
+        "M": {
+          "reductionPct": 0.12663994,
+          "faster": 59,
+          "slower": 21,
+          "tied": 0,
+          "fasterWindows": 585,
+          "slowerWindows": 516,
+          "changed": 1107
+        },
+        "B": {
+          "reductionPct": -0.41239289,
+          "faster": 31,
+          "slower": 49,
+          "tied": 0,
+          "fasterWindows": 442,
+          "slowerWindows": 563,
+          "changed": 1013
+        }
+      }
+    }
+  },
+  "receivers": {
+    "MWKR": {
+      "instances": 160,
+      "windows": 640,
+      "peer": 311,
+      "makespan": {
+        "D": 4528.814062,
+        "P": 4583.6875,
+        "N": 4620.675,
+        "F": 4528.814062,
+        "M": 4543.66875,
+        "B": 4583.6875
+      },
+      "pairs": {
+        "P": {
+          "reductionPct": 0.63656643,
+          "faster": 82,
+          "slower": 78,
+          "tied": 0,
+          "fasterWindows": 266,
+          "slowerWindows": 181,
+          "changed": 448
+        },
+        "N": {
+          "reductionPct": 1.51608855,
+          "faster": 115,
+          "slower": 2,
+          "tied": 43,
+          "fasterWindows": 295,
+          "slowerWindows": 15,
+          "changed": 311
+        },
+        "F": {
+          "reductionPct": 0.0,
+          "faster": 0,
+          "slower": 0,
+          "tied": 160,
+          "fasterWindows": 0,
+          "slowerWindows": 0,
+          "changed": 0
+        },
+        "M": {
+          "reductionPct": 0.41560248,
+          "faster": 94,
+          "slower": 44,
+          "tied": 22,
+          "fasterWindows": 248,
+          "slowerWindows": 129,
+          "changed": 379
+        },
+        "B": {
+          "reductionPct": 0.63656643,
+          "faster": 82,
+          "slower": 78,
+          "tied": 0,
+          "fasterWindows": 266,
+          "slowerWindows": 181,
+          "changed": 448
+        }
+      }
+    },
+    "MOPNR": {
+      "instances": 160,
+      "windows": 640,
+      "peer": 334,
+      "makespan": {
+        "D": 4529.43125,
+        "P": 4686.7125,
+        "N": 4718.4625,
+        "F": 4529.43125,
+        "M": 4543.520312,
+        "B": 4583.6875
+      },
+      "pairs": {
+        "P": {
+          "reductionPct": 1.79173335,
+          "faster": 84,
+          "slower": 76,
+          "tied": 0,
+          "fasterWindows": 286,
+          "slowerWindows": 170,
+          "changed": 457
+        },
+        "N": {
+          "reductionPct": 2.61414016,
+          "faster": 109,
+          "slower": 9,
+          "tied": 42,
+          "fasterWindows": 311,
+          "slowerWindows": 23,
+          "changed": 334
+        },
+        "F": {
+          "reductionPct": 0.0,
+          "faster": 0,
+          "slower": 0,
+          "tied": 160,
+          "fasterWindows": 0,
+          "slowerWindows": 0,
+          "changed": 0
+        },
+        "M": {
+          "reductionPct": 0.39942837,
+          "faster": 105,
+          "slower": 39,
+          "tied": 16,
+          "fasterWindows": 253,
+          "slowerWindows": 147,
+          "changed": 403
+        },
+        "B": {
+          "reductionPct": 0.61657454,
+          "faster": 86,
+          "slower": 74,
+          "tied": 0,
+          "fasterWindows": 320,
+          "slowerWindows": 231,
+          "changed": 554
+        }
+      }
+    },
+    "SPT": {
+      "instances": 160,
+      "windows": 640,
+      "peer": 638,
+      "makespan": {
+        "D": 4580.329687,
+        "P": 5429.64375,
+        "N": 5537.635938,
+        "F": 4585.540625,
+        "M": 4543.66875,
+        "B": 4583.6875
+      },
+      "pairs": {
+        "P": {
+          "reductionPct": 15.98003306,
+          "faster": 159,
+          "slower": 1,
+          "tied": 0,
+          "fasterWindows": 637,
+          "slowerWindows": 1,
+          "changed": 638
+        },
+        "N": {
+          "reductionPct": 17.72020794,
+          "faster": 160,
+          "slower": 0,
+          "tied": 0,
+          "fasterWindows": 638,
+          "slowerWindows": 0,
+          "changed": 638
+        },
+        "F": {
+          "reductionPct": 0.35580953,
+          "faster": 67,
+          "slower": 36,
+          "tied": 57,
+          "fasterWindows": 200,
+          "slowerWindows": 127,
+          "changed": 329
+        },
+        "M": {
+          "reductionPct": -0.74707618,
+          "faster": 8,
+          "slower": 138,
+          "tied": 14,
+          "fasterWindows": 213,
+          "slowerWindows": 337,
+          "changed": 550
+        },
+        "B": {
+          "reductionPct": -0.51470312,
+          "faster": 57,
+          "slower": 103,
+          "tied": 0,
+          "fasterWindows": 222,
+          "slowerWindows": 340,
+          "changed": 564
+        }
+      }
+    },
+    "ECT": {
+      "instances": 160,
+      "windows": 640,
+      "peer": 491,
+      "makespan": {
+        "D": 4519.189062,
+        "P": 4785.0125,
+        "N": 4860.857813,
+        "F": 4519.189062,
+        "M": 4543.714063,
+        "B": 4583.6875
+      },
+      "pairs": {
+        "P": {
+          "reductionPct": 5.99111399,
+          "faster": 124,
+          "slower": 36,
+          "tied": 0,
+          "fasterWindows": 468,
+          "slowerWindows": 83,
+          "changed": 552
+        },
+        "N": {
+          "reductionPct": 7.57892722,
+          "faster": 131,
+          "slower": 0,
+          "tied": 29,
+          "fasterWindows": 491,
+          "slowerWindows": 0,
+          "changed": 491
+        },
+        "F": {
+          "reductionPct": 0.0,
+          "faster": 0,
+          "slower": 0,
+          "tied": 160,
+          "fasterWindows": 0,
+          "slowerWindows": 0,
+          "changed": 0
+        },
+        "M": {
+          "reductionPct": 0.31841949,
+          "faster": 43,
+          "slower": 117,
+          "tied": 0,
+          "fasterWindows": 340,
+          "slowerWindows": 299,
+          "changed": 640
+        },
+        "B": {
+          "reductionPct": 0.5473065,
+          "faster": 76,
+          "slower": 84,
+          "tied": 0,
+          "fasterWindows": 294,
+          "slowerWindows": 253,
+          "changed": 549
+        }
+      }
+    }
+  }
+}

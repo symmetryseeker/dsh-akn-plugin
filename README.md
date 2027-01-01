@@ -432,6 +432,16 @@ Llama 3.1 和 Mistral 启用复核，另三个接收者保留全部原答。五�
 
 [计分前方案](https://github.com/symmetryseeker/dsh-akn-plugin/blob/c398d768de2468fcb929666ff20195e498a9c7fc/docs/study-96-plan.md) · [决策摘要](https://github.com/symmetryseeker/dsh-akn-plugin/blob/567cb5f67e4208d7a8ae45eec106b1c3f85a5680/scripts/studies/effects/lock.json) · [损益边界与限制](./docs/effects-study-96.md) · [离线复算](./scripts/studies/effects/)
 
+### 独立验算能找回被拒绝的同伴方案吗？
+
+[第 97 轮](./docs/dispatching-study-97.md)在 Taillard 与 DMU 两组共 160 道车间调度题上比较四个规则型节点。每个窗口只看四份方案，按分档工时验算，锁定选择后才用原始工时计算完工时间。
+
+与四次私人重试相比，平均完工时间缩短 **6.10%**，两组分别缩短 **6.44% 和 5.76%**。相对拒绝新工序顺序的对照缩短 **7.36%**。七项预登记检验通过四项。与每种规则各取一份的普通组合相比仅缩短 **0.10%**。结果支持跨规则分享可核查的方案，尚未证实按历史定向推荐有足够大的额外收益。工时分档是本研究的自定义条件。
+
+![调度任务的七项预登记比较。相对私人重试和拒绝陌生工序顺序通过，三个强对照未达百分之一门槛](./assets/dispatching-97.svg)
+
+[计分前方案及勘误](https://github.com/symmetryseeker/dsh-akn-plugin/blob/da209ac32cfa2d5597f39936f0641f9383d2a50a/docs/study-97-plan.md) · [选择摘要](https://github.com/symmetryseeker/dsh-akn-plugin/blob/0a18c22f41ee4481615f5e6f06cff0198389f08a/scripts/studies/dispatching/lock.json) · [不同接收者的改善和退步](./docs/dispatching-study-97.md) · [复算](./scripts/studies/dispatching/)
+
 ### Codex 使用本地经验时，哪些变化来自卡片本身？
 
 **三组 Codex 实验复核。** 在同一批 32 道任务上，通用建议通过 25 题，加同格式通用卡通过 30 题，私人卡通过 31 题。私人卡直接替换通用卡后每千题净效用为 +14.69，两个模板的结果方向相反。复杂任务中，追加同伴比私人重试少通过 2/16 题。当前证据支持先验证本地需求，再决定是否读取同伴记录。[第 46 轮成本界限与完整复算](./docs/codex-margins-study-46.md)

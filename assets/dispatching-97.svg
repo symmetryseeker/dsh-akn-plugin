@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="565" viewBox="0 0 1080 565" role="img" aria-labelledby="title desc">
+<title id="title">Forecast-based plan exchange in job shops</title>
+<desc id="desc">Four of seven comparisons pass. Relative to four private retries, completion time drops by 6.10 percent. Gains over fixed and diverse portfolios are below one percent.</desc>
+<rect width="1080" height="565" rx="16" fill="#fbfcff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="27" y="32" font-size="14" font-weight="700" text-anchor="start" fill="#007366">AEN    /    STUDY 97     •     JOB SHOPS    /    BUCKETED TIME ESTIMATES</text>
+<text x="27" y="69" font-size="27" font-weight="700" text-anchor="start" fill="#142b41">Which comparisons show shorter schedules?</text>
+<text x="27" y="99" font-size="16" font-weight="400" text-anchor="start" fill="#49627a">Mean makespan reduction (%)   •   160 held-out instances   •   Four rule-based dispatchers</text>
+<text x="730" y="133" font-size="14" font-weight="700" text-anchor="start" fill="#49627a">Reduction %   [95% CI]</text>
+<text x="1050" y="133" font-size="14" font-weight="700" text-anchor="end" fill="#49627a">Adj. p</text>
+<path d="M280.0 145 L280.0 457" stroke="#d7e1e9" stroke-width="1"/>
+<text x="280.0" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">-1</text>
+<path d="M326.33 145 L326.33 457" stroke="#d7e1e9" stroke-width="1"/>
+<text x="326.33" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">0</text>
+<path d="M372.67 145 L372.67 457" stroke="#d7e1e9" stroke-width="1"/>
+<text x="372.67" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">1</text>
+<path d="M419.0 145 L419.0 457" stroke="#d7e1e9" stroke-width="1"/>
+<text x="419.0" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">2</text>
+<path d="M465.33 145 L465.33 457" stroke="#d7e1e9" stroke-width="1"/>
+<text x="465.33" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">3</text>
+<path d="M511.67 145 L511.67 457" stroke="#d7e1e9" stroke-width="1"/>
+<text x="511.67" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">4</text>
+<path d="M558.0 145 L558.0 457" stroke="#d7e1e9" stroke-width="1"/>
+<text x="558.0" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">5</text>
+<path d="M604.33 145 L604.33 457" stroke="#d7e1e9" stroke-width="1"/>
+<text x="604.33" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">6</text>
+<path d="M650.67 145 L650.67 457" stroke="#d7e1e9" stroke-width="1"/>
+<text x="650.67" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">7</text>
+<path d="M697.0 145 L697.0 457" stroke="#d7e1e9" stroke-width="1"/>
+<text x="697.0" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">8</text>
+<path d="M326.33 145 L326.33 457" stroke="#49627a" stroke-width="1.5"/>
+<path d="M372.67 145 L372.67 457" stroke="#a04b14" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="27" y="163" font-size="14" font-weight="700" text-anchor="start" fill="#007366">NETWORK VS. CONTROL</text>
+<text x="27" y="379" font-size="14" font-weight="700" text-anchor="start" fill="#007366">VS. PRIVATE BY FAMILY</text>
+<text x="37" y="196" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">Four private attempts</text>
+<path d="M593.0 191 L624.92 191" stroke="#007366" stroke-width="3"/>
+<circle cx="608.96" cy="191" r="5.8" fill="#007366" stroke="#007366" stroke-width="2.5"/>
+<text x="730" y="196" font-size="14" font-weight="700" text-anchor="start" fill="#142b41">+6.100   [+5.755, +6.444]</text>
+<text x="1050" y="196" font-size="15" font-weight="700" text-anchor="end" fill="#007366">&lt;0.001</text>
+<text x="37" y="233" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">Reject new adjacencies</text>
+<path d="M652.61 228 L681.84 228" stroke="#007366" stroke-width="3"/>
+<circle cx="667.22" cy="228" r="5.8" fill="#007366" stroke="#007366" stroke-width="2.5"/>
+<text x="730" y="233" font-size="14" font-weight="700" text-anchor="start" fill="#142b41">+7.357   [+7.042, +7.673]</text>
+<text x="1050" y="233" font-size="15" font-weight="700" text-anchor="end" fill="#007366">&lt;0.001</text>
+<text x="37" y="270" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">Fixed peer pair</text>
+<path d="M326.43 265 L334.48 265" stroke="#516497" stroke-width="3"/>
+<circle cx="330.45" cy="265" r="5.8" fill="#fbfcff" stroke="#516497" stroke-width="2.5"/>
+<text x="730" y="270" font-size="14" font-weight="400" text-anchor="start" fill="#142b41">+0.089   [+0.002, +0.176]</text>
+<text x="1050" y="270" font-size="15" font-weight="400" text-anchor="end" fill="#516497">1.000</text>
+<text x="37" y="307" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">One plan per rule</text>
+<path d="M327.64 302 L333.98 302" stroke="#516497" stroke-width="3"/>
+<circle cx="330.81" cy="302" r="5.8" fill="#fbfcff" stroke="#516497" stroke-width="2.5"/>
+<text x="730" y="307" font-size="14" font-weight="400" text-anchor="start" fill="#142b41">+0.097   [+0.028, +0.165]</text>
+<text x="1050" y="307" font-size="15" font-weight="400" text-anchor="end" fill="#516497">1.000</text>
+<text x="37" y="344" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">Best historical rule</text>
+<path d="M323.46 339 L358.99 339" stroke="#516497" stroke-width="3"/>
+<circle cx="341.23" cy="339" r="5.8" fill="#fbfcff" stroke="#516497" stroke-width="2.5"/>
+<text x="730" y="344" font-size="14" font-weight="400" text-anchor="start" fill="#142b41">+0.321   [-0.062, +0.705]</text>
+<text x="1050" y="344" font-size="15" font-weight="400" text-anchor="end" fill="#516497">1.000</text>
+<text x="37" y="414" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">Taillard</text>
+<path d="M602.78 409 L646.25 409" stroke="#007366" stroke-width="3"/>
+<circle cx="624.51" cy="409" r="5.8" fill="#007366" stroke="#007366" stroke-width="2.5"/>
+<text x="730" y="414" font-size="14" font-weight="700" text-anchor="start" fill="#142b41">+6.436   [+5.966, +6.905]</text>
+<text x="1050" y="414" font-size="15" font-weight="700" text-anchor="end" fill="#007366">&lt;0.001</text>
+<text x="37" y="451" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">Demirkol et al.</text>
+<path d="M570.07 446 L616.74 446" stroke="#007366" stroke-width="3"/>
+<circle cx="593.41" cy="446" r="5.8" fill="#007366" stroke="#007366" stroke-width="2.5"/>
+<text x="730" y="451" font-size="14" font-weight="700" text-anchor="start" fill="#142b41">+5.764   [+5.261, +6.268]</text>
+<text x="1050" y="451" font-size="15" font-weight="700" text-anchor="end" fill="#007366">&lt;0.001</text>
+<path d="M27 479 L1053 479" stroke="#d7e1e9" stroke-width="1"/>
+<text x="27" y="508" font-size="15" font-weight="400" text-anchor="start" fill="#142b41">Filled marks pass the one-sided test above 1% (dashed line), Bonferroni corrected across seven tests.</text>
+<text x="27" y="537" font-size="14" font-weight="400" text-anchor="start" fill="#49627a">Intervals are unadjusted. Plans use rounded times and are evaluated with original durations after selection.</text>
+</g></svg>
