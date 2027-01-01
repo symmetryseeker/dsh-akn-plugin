@@ -1,0 +1,255 @@
+{
+  "questions": 125,
+  "opportunities": 312500,
+  "receivers": [
+    "8B",
+    "70B"
+  ],
+  "initial": [
+    {
+      "invalid": 6218,
+      "agreed": 222317,
+      "agreedWrong": 16336,
+      "agreedFixed": 9099,
+      "agreedSpoiled": 832
+    },
+    {
+      "invalid": 1374,
+      "agreed": 283894,
+      "agreedWrong": 7999,
+      "agreedFixed": 0,
+      "agreedSpoiled": 0
+    }
+  ],
+  "exchanges": {
+    "P": 0,
+    "D": 90183,
+    "A": 312500,
+    "F": 312500,
+    "C": 312500,
+    "R_expected": 90183
+  },
+  "arms": {
+    "P": {
+      "correct": [
+        256309,
+        297585
+      ],
+      "missing": [
+        0,
+        0
+      ],
+      "accuracy": 0.8862304,
+      "exchangeMinusThis": {
+        "delta": 0.0486032,
+        "positive": 82,
+        "negative": 5,
+        "equal": 38,
+        "margin": 0.01,
+        "standardError": 0.008227908,
+        "p": 3.519836e-06,
+        "ci95": [
+          0.032317865,
+          0.064888535
+        ],
+        "passed": true,
+        "transitions": [
+          {
+            "gain": 39477,
+            "loss": 3609,
+            "amongAgreements": [
+              9099,
+              832
+            ],
+            "utilityPer1000": 103.2288
+          },
+          {
+            "gain": 2459,
+            "loss": 7950,
+            "amongAgreements": [
+              0,
+              0
+            ],
+            "utilityPer1000": -43.0112
+          }
+        ],
+        "utilityPer1000": 30.1088
+      }
+    },
+    "A": {
+      "correct": [
+        292177,
+        292094
+      ],
+      "missing": [
+        0,
+        0
+      ],
+      "accuracy": 0.9348336
+    },
+    "D": {
+      "correct": [
+        283910,
+        293609
+      ],
+      "missing": [
+        0,
+        0
+      ],
+      "accuracy": 0.9240304,
+      "exchangeMinusThis": {
+        "delta": 0.0108032,
+        "positive": 72,
+        "negative": 5,
+        "equal": 48,
+        "margin": 0.005,
+        "standardError": 0.002661711,
+        "p": 0.015563576846,
+        "ci95": [
+          0.005534928,
+          0.016071472
+        ],
+        "passed": true,
+        "transitions": [
+          {
+            "gain": 9099,
+            "loss": 832,
+            "amongAgreements": [
+              9099,
+              832
+            ],
+            "utilityPer1000": 23.792
+          },
+          {
+            "gain": 985,
+            "loss": 2500,
+            "amongAgreements": [
+              0,
+              0
+            ],
+            "utilityPer1000": -12.848
+          }
+        ],
+        "utilityPer1000": 5.472
+      }
+    },
+    "F": {
+      "correct": [
+        281719,
+        292094
+      ],
+      "missing": [
+        0,
+        0
+      ],
+      "accuracy": 0.9181008,
+      "exchangeMinusThis": {
+        "delta": 0.0167328,
+        "positive": 75,
+        "negative": 5,
+        "equal": 45,
+        "transitions": [
+          {
+            "gain": 12384,
+            "loss": 1926,
+            "amongAgreements": [
+              9099,
+              832
+            ],
+            "utilityPer1000": 27.3024
+          },
+          {
+            "gain": 0,
+            "loss": 0,
+            "amongAgreements": [
+              0,
+              0
+            ],
+            "utilityPer1000": 0.0
+          }
+        ],
+        "utilityPer1000": 13.6512
+      }
+    },
+    "C": {
+      "correct": [
+        289380,
+        289257
+      ],
+      "missing": [
+        18,
+        14
+      ],
+      "accuracy": 0.9258192,
+      "exchangeMinusThis": {
+        "delta": 0.0090144,
+        "positive": 87,
+        "negative": 13,
+        "equal": 25,
+        "transitions": [
+          {
+            "gain": 5956,
+            "loss": 3159,
+            "amongAgreements": [
+              3161,
+              2110
+            ],
+            "utilityPer1000": -1.1584
+          },
+          {
+            "gain": 6002,
+            "loss": 3165,
+            "amongAgreements": [
+              0,
+              0
+            ],
+            "utilityPer1000": -1.0496
+          }
+        ],
+        "utilityPer1000": -1.104
+      }
+    },
+    "H": {
+      "correct": [
+        297585,
+        297585
+      ],
+      "missing": [
+        0,
+        0
+      ],
+      "accuracy": 0.952272,
+      "exchangeMinusThis": {
+        "delta": -0.0174384,
+        "positive": 10,
+        "negative": 51,
+        "equal": 64,
+        "transitions": [
+          {
+            "gain": 4347,
+            "loss": 9755,
+            "amongAgreements": [
+              1654,
+              3654
+            ],
+            "utilityPer1000": -48.5216
+          },
+          {
+            "gain": 2459,
+            "loss": 7950,
+            "amongAgreements": [
+              0,
+              0
+            ],
+            "utilityPer1000": -43.0112
+          }
+        ],
+        "utilityPer1000": -45.7664
+      }
+    },
+    "R": {
+      "expectedAccuracy": 0.9002565836
+    }
+  },
+  "jointPass": true
+}

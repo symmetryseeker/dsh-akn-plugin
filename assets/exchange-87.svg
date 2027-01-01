@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="628" viewBox="0 0 1120 628">
+<title>双向交换与私人复核的比较，按接收模型和原题分开计分</title>
+<rect width="1120" height="628" rx="16" fill="#f7fafb"/>
+<g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="36" y="46" font-size="26" fill="#172f45" font-weight="700" text-anchor="start">GSM8K   双向交换提高了平均准确率，收益集中在 8B</text>
+<text x="36" y="80" font-size="17" fill="#456078" font-weight="400" text-anchor="start">Llama 3 Instruct     ·     125 道原题     ·     两端各读四票     ·     正确率按原题等权</text>
+<text x="36" y="126" font-size="17" fill="#456078" font-weight="600" text-anchor="start">接收者</text>
+<text x="206" y="126" font-size="17" fill="#456078" font-weight="600" text-anchor="start">私人复核</text>
+<text x="346" y="126" font-size="17" fill="#456078" font-weight="600" text-anchor="start">双向交换</text>
+<text x="483" y="126" font-size="17" fill="#456078" font-weight="600" text-anchor="start">差值（百分点）</text>
+<line x1="642" x2="642" y1="133" y2="301" stroke="#dbe4ea" stroke-width="1"/>
+<text x="642" y="122" font-size="15" fill="#456078" font-weight="400" text-anchor="middle">-2</text>
+<line x1="700" x2="700" y1="133" y2="301" stroke="#9aafbc" stroke-width="1"/>
+<text x="700" y="122" font-size="15" fill="#456078" font-weight="400" text-anchor="middle">0</text>
+<line x1="816" x2="816" y1="133" y2="301" stroke="#dbe4ea" stroke-width="1"/>
+<text x="816" y="122" font-size="15" fill="#456078" font-weight="400" text-anchor="middle">4</text>
+<line x1="932" x2="932" y1="133" y2="301" stroke="#dbe4ea" stroke-width="1"/>
+<text x="932" y="122" font-size="15" fill="#456078" font-weight="400" text-anchor="middle">8</text>
+<line x1="1048" x2="1048" y1="133" y2="301" stroke="#dbe4ea" stroke-width="1"/>
+<text x="1048" y="122" font-size="15" fill="#456078" font-weight="400" text-anchor="middle">12</text>
+<text x="36" y="172" font-size="20" fill="#172f45" font-weight="600" text-anchor="start">8B</text>
+<text x="206" y="172" font-size="20" fill="#172f45" font-weight="400" text-anchor="start">82.02%</text>
+<text x="346" y="172" font-size="20" fill="#172f45" font-weight="400" text-anchor="start">93.50%</text>
+<text x="483" y="172" font-size="21" fill="#006957" font-weight="700" text-anchor="start">+11.48</text>
+<line x1="700" x2="1032.8550399999997" y1="165" y2="165" stroke="#006957" stroke-width="6"/>
+<circle cx="1032.8550399999997" cy="165" r="7" fill="#006957" stroke="none" stroke-width="2"/>
+<text x="36" y="227" font-size="20" fill="#172f45" font-weight="600" text-anchor="start">70B</text>
+<text x="206" y="227" font-size="20" fill="#172f45" font-weight="400" text-anchor="start">95.23%</text>
+<text x="346" y="227" font-size="20" fill="#172f45" font-weight="400" text-anchor="start">93.47%</text>
+<text x="483" y="227" font-size="21" fill="#ab4231" font-weight="700" text-anchor="start">-1.76</text>
+<line x1="700" x2="649.04352" y1="220" y2="220" stroke="#ab4231" stroke-width="6"/>
+<circle cx="649.04352" cy="220" r="7" fill="#ab4231" stroke="none" stroke-width="2"/>
+<text x="36" y="282" font-size="20" fill="#172f45" font-weight="600" text-anchor="start">两端平均</text>
+<text x="206" y="282" font-size="20" fill="#172f45" font-weight="400" text-anchor="start">88.62%</text>
+<text x="346" y="282" font-size="20" fill="#172f45" font-weight="400" text-anchor="start">93.48%</text>
+<text x="483" y="282" font-size="21" fill="#006957" font-weight="700" text-anchor="start">+4.86</text>
+<line x1="700" x2="840.94928" y1="275" y2="275" stroke="#006957" stroke-width="6"/>
+<circle cx="840.94928" cy="275" r="7" fill="#006957" stroke="none" stroke-width="2"/>
+<line x1="36" x2="1084" y1="317" y2="317" stroke="#ccd9e1" stroke-width="1"/>
+<text x="36" y="353" font-size="20" fill="#172f45" font-weight="700" text-anchor="start">预登记主检验</text>
+<text x="217" y="353" font-size="16" fill="#456078" font-weight="400" text-anchor="start">交换增益与 95% 区间（百分点）</text>
+<line x1="664" x2="703" y1="346" y2="346" stroke="#006957" stroke-width="4"/>
+<circle cx="684" cy="346" r="6" fill="#006957" stroke="none" stroke-width="2"/>
+<text x="716" y="352" font-size="15" fill="#456078" font-weight="400" text-anchor="start">题级配对均值与区间</text>
+<line x1="915" x2="915" y1="336" y2="356" stroke="#ab4231" stroke-width="3"/>
+<text x="927" y="352" font-size="15" fill="#456078" font-weight="400" text-anchor="start">最小有用增益</text>
+<text x="36" y="406" font-size="18" fill="#172f45" font-weight="600" text-anchor="start">相对私人复核</text>
+<text x="217" y="406" font-size="18" fill="#172f45" font-weight="400" text-anchor="start">+4.86  [3.23, 6.49]</text>
+<text x="458" y="406" font-size="16" fill="#ab4231" font-weight="400" text-anchor="start">门槛 +1.0</text>
+<line x1="600" x2="1069" y1="400" y2="400" stroke="#cad9e0" stroke-width="2"/>
+<line x1="816.5296955" x2="1034.7531844999999" y1="400" y2="400" stroke="#006957" stroke-width="5"/>
+<line x1="816.5296955" x2="816.5296955" y1="393" y2="407" stroke="#006957" stroke-width="2"/>
+<line x1="1034.7531844999999" x2="1034.7531844999999" y1="393" y2="407" stroke="#006957" stroke-width="2"/>
+<circle cx="925.64144" cy="400" r="7" fill="#006957" stroke="none" stroke-width="2"/>
+<line x1="667.0" x2="667.0" y1="385" y2="415" stroke="#ab4231" stroke-width="2"/>
+<text x="36" y="462" font-size="18" fill="#172f45" font-weight="600" text-anchor="start">相对分歧触发</text>
+<text x="217" y="462" font-size="18" fill="#172f45" font-weight="400" text-anchor="start">+1.08  [0.55, 1.61]</text>
+<text x="458" y="462" font-size="16" fill="#ab4231" font-weight="400" text-anchor="start">门槛 +0.5</text>
+<line x1="600" x2="1069" y1="456" y2="456" stroke="#cad9e0" stroke-width="2"/>
+<line x1="637.0840176" x2="707.6788624" y1="456" y2="456" stroke="#006957" stroke-width="5"/>
+<line x1="637.0840176" x2="637.0840176" y1="449" y2="463" stroke="#006957" stroke-width="2"/>
+<line x1="707.6788624" x2="707.6788624" y1="449" y2="463" stroke="#006957" stroke-width="2"/>
+<circle cx="672.38144" cy="456" r="7" fill="#006957" stroke="none" stroke-width="2"/>
+<line x1="633.5" x2="633.5" y1="441" y2="471" stroke="#ab4231" stroke-width="2"/>
+<text x="600" y="498" font-size="15" fill="#456078" font-weight="400" text-anchor="middle">0</text>
+<text x="667" y="498" font-size="15" fill="#456078" font-weight="400" text-anchor="middle">1</text>
+<text x="734" y="498" font-size="15" fill="#456078" font-weight="400" text-anchor="middle">2</text>
+<text x="801" y="498" font-size="15" fill="#456078" font-weight="400" text-anchor="middle">3</text>
+<text x="868" y="498" font-size="15" fill="#456078" font-weight="400" text-anchor="middle">4</text>
+<text x="935" y="498" font-size="15" fill="#456078" font-weight="400" text-anchor="middle">5</text>
+<text x="1002" y="498" font-size="15" fill="#456078" font-weight="400" text-anchor="middle">6</text>
+<text x="1069" y="498" font-size="15" fill="#456078" font-weight="400" text-anchor="middle">7</text>
+<line x1="36" x2="1084" y1="518" y2="518" stroke="#ccd9e1" stroke-width="1"/>
+<text x="36" y="556" font-size="19" fill="#172f45" font-weight="600" text-anchor="start">两端直接复用 70B 四票结论的准确率为 95.23%，高于双向交换的 93.48%。</text>
+<text x="36" y="595" font-size="16" fill="#456078" font-weight="400" text-anchor="start">AEN   /   87      Large Language Monkeys 公开输出重放。每题 2,500 次配对，统计单位仍是原题。</text>
+</g></svg>

@@ -54,3 +54,5 @@
 ## 后续证据
 
 [第 86 轮历史复算](./uncertainty-study-86.md)已核验 Agent Interaction Lab 的四项追加实验。结合[选择性分类](https://arxiv.org/abs/1705.08500)和[转交专家](https://proceedings.mlr.press/v119/mozannar20b.html)，[ABS](../packages/evaluation/src/uncertainty.ts)可从分组计数计算纠错人数的上下界，以及相同复核额度下所需的假设质量。当前未训练转交策略，也未观察独立复核的真实正确率。
+
+[第 87 轮](./exchange-study-87.md)结合[同模型自洽](https://arxiv.org/abs/2203.11171)与 [Large Language Monkeys 的多次采样](https://github.com/ScalingIntelligence/large_language_monkeys/tree/ed2bdb06bcfcbda1ed7d9c2bff87c2db10c3ee78)，在同一批历史生成内互换判断。借鉴[模型共错研究](https://github.com/nikhgarg/llm_correlated_errors_public/tree/30a2c0aa88af3f428f1f7034538373d24c209176)，保留重复样本来源身份，并检查强模型优先能否被直接委托解释。两端的收益方向相反。后续需要额外验证能否利用较弱来源的新证据纠正可靠模型的错误。
