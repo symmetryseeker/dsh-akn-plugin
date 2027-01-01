@@ -338,6 +338,14 @@ Llama 3.1 和 Mistral 启用复核，另三个接收者保留全部原答。五�
 
 [预登记](https://github.com/symmetryseeker/dsh-akn-plugin/blob/2c9c1ee83bd3c7a0e15215e91efc94f18e78a093/docs/study-85-plan.md) · [计分前锁定的 255 个会话](https://github.com/symmetryseeker/dsh-akn-plugin/tree/ba4473015e2ee7b07e99392fcdb47cef3c33bca1/scripts/studies/dispatch) · [结果与选择误差](./docs/dispatch-study-85.md) · [复算](./scripts/studies/dispatch/)
 
+### 把不确定意见写进共享记忆，能多答对多少？
+
+[第 86 轮](./docs/uncertainty-study-86.md)复算 Agent Interaction Lab 的 168 对公开运行。在五个有指定答案的条件中，三个减少了错误采纳，**没有一个增加正确判断**。正确来源组还损失了 60 次正确判断。两侧均使用该项目的共享记忆，未接入 AEN。
+
+![省略和保留不确定意见时的错误、未决和正确分布](./assets/uncertainty-86.svg)
+
+只复核未决项会漏掉一致犯错的群体。新增的 [ABS 检查](./packages/evaluation/src/uncertainty.ts)分开核算错误、正确与未决，比较同一预算下的复核机会。图中仅展示历史记录。假设复核的结果和限制见[报告](./docs/uncertainty-study-86.md)与[独立复算](./scripts/studies/uncertainty/)。
+
 ### Codex 使用本地经验时，哪些变化来自卡片本身？
 
 **三组 Codex 实验复核。** 在同一批 32 道任务上，通用建议通过 25 题，加同格式通用卡通过 30 题，私人卡通过 31 题。私人卡直接替换通用卡后每千题净效用为 +14.69，两个模板的结果方向相反。复杂任务中，追加同伴比私人重试少通过 2/16 题。当前证据支持先验证本地需求，再决定是否读取同伴记录。[第 46 轮成本界限与完整复算](./docs/codex-margins-study-46.md)
