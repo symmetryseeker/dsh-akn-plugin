@@ -17,7 +17,7 @@ export type RepairDraft = Readonly<{
   apply: (option: RepairOption) => RepairDraft
 }>
 
-type Graph = {
+export type Graph = {
   machines: number
   duration: number[]
   order: number[][]
@@ -28,9 +28,8 @@ type Graph = {
   makespan: number
 }
 
-export function boundaryOptions(graph: Graph, last?: RepairOption): readonly RepairOption[] {
+export function criticalChain(graph: Graph) {
   const {machines:m, duration, order, byMachine, topological, next, start, makespan:T} = graph
-  if (!T) return Object.freeze([])
   const n = duration.length
   const prev = new Int32Array(n).fill(-1)
   const machine = new Int32Array(n), position = new Int32Array(n)
@@ -58,6 +57,13 @@ export function boundaryOptions(graph: Graph, last?: RepairOption): readonly Rep
     v = p>=0 && end(p)===start[v] ? p : before(v)
   }
   path.reverse()
+  return {path,prev,machine,position,before,after,end,rest}
+}
+
+export function boundaryOptions(graph: Graph, last?: RepairOption): readonly RepairOption[] {
+  const {duration,order,next,start,makespan:T} = graph
+  if (!T) return Object.freeze([])
+  const {path,prev,machine,position,before,after,end,rest} = criticalChain(graph)
   const ranked: RepairOption[] = []
   const propose = (k:number) => {
     const x = path[k]!, y = path[k+1]!, a = machine[x]!, p = position[x]!

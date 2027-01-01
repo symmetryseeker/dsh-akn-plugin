@@ -1,7 +1,11 @@
+import { blockDraft } from './schedule-block.js'
+export type { BlockMode, BlockEdit, BlockDraft, BlockTrial } from './schedule-block.js'
 import { boundaryOptions, type RepairDraft, type RepairOption } from './schedule-repair.js'
 export type { RepairDraft, RepairOption } from './schedule-repair.js'
 import { z } from 'zod'
 import { canonicalJson, sha256, type Digest } from '@aen/protocol'
+
+class CyclicSchedule extends Error {}
 
 const index = z.int().nonnegative()
 const matrix = z.array(z.array(index).min(1).max(128)).min(1).max(128)
@@ -65,7 +69,7 @@ export function prepareScheduleAudit(raw:z.input<typeof instance>) {
         if(!incoming[next]) ready.push(next)
       }
     }
-    if(ready.length!==size) throw new Error('Cyclic schedule')
+    if(ready.length!==size) throw new CyclicSchedule('Cyclic schedule')
     const receipt=Object.freeze({source,attempt,makespan:longest})
     checked.set(receipt,links)
     return {receipt,order,ready,peer,start}
@@ -94,6 +98,22 @@ export function prepareScheduleAudit(raw:z.input<typeof instance>) {
       order:()=>order.map(row=>row.slice())})
   }
 
+  function beginBlockRepair(input:DispatchOffer) {
+    const graph=(checked:ReturnType<typeof analyze>)=>({
+      machines:m,duration:durations,order:checked.order,byMachine,topological:checked.ready,
+      next:checked.peer,start:checked.start,makespan:checked.receipt.makespan,
+    })
+    const initial=analyze(input)
+    const {source,attempt}=initial.receipt
+    return blockDraft(scope,graph(initial),(order)=>{
+      try { return graph(analyze({scope,source,attempt,order})) }
+      catch (error) {
+        if(error instanceof CyclicSchedule) return null
+        throw error
+      }
+    })
+  }
+
   function review(receiver:number, candidates:readonly DispatchReceipt[]) {
     index.parse(receiver)
     const rows=Array.from(candidates)
@@ -113,5 +133,5 @@ export function prepareScheduleAudit(raw:z.input<typeof instance>) {
     const selected=rows[0]!
     return Object.freeze({selected,restricted:rows.find(c=>!novel(c))!,novel:novel(selected)})
   }
-  return Object.freeze({scope,verify,review,beginRepair:(input:DispatchOffer)=>draft(input)})
+  return Object.freeze({scope,verify,review,beginBlockRepair,beginRepair:(input:DispatchOffer)=>draft(input)})
 }

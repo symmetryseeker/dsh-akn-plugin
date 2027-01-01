@@ -6,7 +6,7 @@ from dataset import HERE, SCOPE, locked, read
 from verify import check_generation, makespan
 
 
-def analyze(routes,times,order,tabu):
+def trace(routes,times,order):
     n,m = len(routes),len(order)
     job = [0]*n
     machine = [0]*m
@@ -54,6 +54,12 @@ def analyze(routes,times,order,tabu):
             break
         p -= 1
     chain.reverse()
+    return total,end,tail,chain
+
+
+def analyze(routes,times,order,tabu):
+    n = len(routes)
+    total,end,tail,chain = trace(routes,times,order)
     candidates = []
     for i,(a,k,x,px) in enumerate(chain[:-1]):
         b,l,y,py = chain[i+1]
