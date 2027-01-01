@@ -518,6 +518,12 @@ jobs:
           python3 -B scripts/studies/block/score.py --check
           python3 -B scripts/studies/block/figure.py
           git diff --exit-code -- assets/block-100.svg
+      - name: Verify peer skill provenance, matched libraries and five comparisons
+        run: |
+          node scripts/studies/skills/repeat.mjs
+          python3 -B scripts/studies/skills/score.py --check
+          python3 -B scripts/studies/skills/figure.py
+          git diff --exit-code -- assets/skills-101.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="686" viewBox="0 0 1110 686" role="img" aria-labelledby="title desc">
+<title id="title">Do peer-discovered rules improve job shops?</title>
+<desc id="desc">Two of five comparisons pass. Sharing improves over matched private rules by 0.145 percent on average. The mixed library cannot clear the one percent margin against those private rules.</desc>
+<rect width="1110" height="686" rx="16" fill="#f8fbfe"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="32" y="35" font-size="14" fill="#007264" font-weight="700" text-anchor="start">AEN   /   STUDY 101      •      DEVELOPMENT REPLAY</text>
+<text x="32" y="78" font-size="28" fill="#142e43" font-weight="700" text-anchor="start">Peer rules give a small gain over matched private rules</text>
+<text x="32" y="110" font-size="16" fill="#496078" font-weight="400" text-anchor="start">160 reused job shops   •   Four discovery nodes   •   Six rules per matched library   •   Positive = shorter time</text>
+<text x="32" y="156" font-size="15" fill="#496078" font-weight="700" text-anchor="start">Comparison</text>
+<text x="267" y="156" font-size="15" fill="#496078" font-weight="700" text-anchor="start">Mean reduction (%)</text>
+<text x="742" y="156" font-size="15" fill="#496078" font-weight="700" text-anchor="start">Mean  [95% CI]</text>
+<text x="1014" y="156" font-size="15" fill="#496078" font-weight="700" text-anchor="start">Test</text>
+<line x1="294" y1="173" x2="294" y2="392" stroke="#496078" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="294" y="416" font-size="14" fill="#496078" font-weight="400" text-anchor="middle">0</text>
+<line x1="394" y1="173" x2="394" y2="392" stroke="#9f421c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="394" y="416" font-size="14" fill="#9f421c" font-weight="700" text-anchor="middle">1</text>
+<line x1="494" y1="173" x2="494" y2="392" stroke="#d2dde8" stroke-width="1" stroke-dasharray="none"/>
+<text x="494" y="416" font-size="14" fill="#496078" font-weight="400" text-anchor="middle">2</text>
+<line x1="594" y1="173" x2="594" y2="392" stroke="#d2dde8" stroke-width="1" stroke-dasharray="none"/>
+<text x="594" y="416" font-size="14" fill="#496078" font-weight="400" text-anchor="middle">3</text>
+<line x1="694" y1="173" x2="694" y2="392" stroke="#d2dde8" stroke-width="1" stroke-dasharray="none"/>
+<text x="694" y="416" font-size="14" fill="#496078" font-weight="400" text-anchor="middle">4</text>
+<text x="32" y="198" font-size="17" fill="#142e43" font-weight="700" text-anchor="start">Private rules</text>
+<line x1="298.95" y1="192" x2="318.1" y2="192" stroke="#255780" stroke-width="3" stroke-dasharray="none"/>
+<line x1="298.95" y1="186" x2="298.95" y2="198" stroke="#255780" stroke-width="2" stroke-dasharray="none"/>
+<line x1="318.1" y1="186" x2="318.1" y2="198" stroke="#255780" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="308.53" cy="192" r="5" fill="#255780"/>
+<text x="742" y="198" font-size="16" fill="#255780" font-weight="700" text-anchor="start">+0.145  [0.050, 0.241]</text>
+<text x="1034" y="198" font-size="15" fill="#496078" font-weight="700" text-anchor="middle">Fail</text>
+<text x="32" y="244" font-size="17" fill="#142e43" font-weight="700" text-anchor="start">Fixed portfolio</text>
+<line x1="296.1" y1="238" x2="310.74" y2="238" stroke="#255780" stroke-width="3" stroke-dasharray="none"/>
+<line x1="296.1" y1="232" x2="296.1" y2="244" stroke="#255780" stroke-width="2" stroke-dasharray="none"/>
+<line x1="310.74" y1="232" x2="310.74" y2="244" stroke="#255780" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="303.42" cy="238" r="5" fill="#255780"/>
+<text x="742" y="244" font-size="16" fill="#255780" font-weight="700" text-anchor="start">+0.094  [0.021, 0.167]</text>
+<text x="1034" y="244" font-size="15" fill="#496078" font-weight="700" text-anchor="middle">Fail</text>
+<text x="32" y="290" font-size="17" fill="#142e43" font-weight="700" text-anchor="start">Full pooled library</text>
+<line x1="286.27" y1="284" x2="315.51" y2="284" stroke="#255780" stroke-width="3" stroke-dasharray="none"/>
+<line x1="286.27" y1="278" x2="286.27" y2="290" stroke="#255780" stroke-width="2" stroke-dasharray="none"/>
+<line x1="315.51" y1="278" x2="315.51" y2="290" stroke="#255780" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="300.89" cy="284" r="5" fill="#255780"/>
+<text x="742" y="290" font-size="16" fill="#255780" font-weight="700" text-anchor="start">+0.069  [-0.077, 0.215]</text>
+<text x="1034" y="290" font-size="15" fill="#496078" font-weight="700" text-anchor="middle">Fail</text>
+<text x="32" y="336" font-size="17" fill="#142e43" font-weight="700" text-anchor="start">Four private attempts</text>
+<line x1="505.84" y1="330" x2="565.17" y2="330" stroke="#007264" stroke-width="3" stroke-dasharray="none"/>
+<line x1="505.84" y1="324" x2="505.84" y2="336" stroke="#007264" stroke-width="2" stroke-dasharray="none"/>
+<line x1="565.17" y1="324" x2="565.17" y2="336" stroke="#007264" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="535.5" cy="330" r="5" fill="#007264"/>
+<text x="742" y="336" font-size="16" fill="#007264" font-weight="700" text-anchor="start">+2.415  [2.118, 2.712]</text>
+<text x="1034" y="336" font-size="15" fill="#007264" font-weight="700" text-anchor="middle">Pass</text>
+<text x="32" y="382" font-size="17" fill="#142e43" font-weight="700" text-anchor="start">One strong plan</text>
+<line x1="623.63" y1="376" x2="686.74" y2="376" stroke="#007264" stroke-width="3" stroke-dasharray="none"/>
+<line x1="623.63" y1="370" x2="623.63" y2="382" stroke="#007264" stroke-width="2" stroke-dasharray="none"/>
+<line x1="686.74" y1="370" x2="686.74" y2="382" stroke="#007264" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="655.18" cy="376" r="5" fill="#007264"/>
+<text x="742" y="382" font-size="16" fill="#007264" font-weight="700" text-anchor="start">+3.612  [3.296, 3.927]</text>
+<text x="1034" y="382" font-size="15" fill="#007264" font-weight="700" text-anchor="middle">Pass</text>
+<text x="32" y="450" font-size="15" fill="#496078" font-weight="400" text-anchor="start">Dashed line = 1% margin. Five one-sided tests with Bonferroni correction. Two-sided intervals are unadjusted.</text>
+<rect x="25" y="478" width="1060" height="183" rx="10" fill="#e6eff6"/>
+<text x="47" y="511" font-size="14" fill="#255780" font-weight="700" text-anchor="start">BEST POSSIBLE GAIN OVER PRIVATE RULES   /   HINDSIGHT ONLY</text>
+<text x="47" y="558" font-size="29" fill="#142e43" font-weight="700" text-anchor="start">0.537%</text>
+<text x="47" y="589" font-size="17" fill="#142e43" font-weight="700" text-anchor="start">Private library</text>
+<text x="47" y="615" font-size="15" fill="#496078" font-weight="400" text-anchor="start">Six rules from one node</text>
+<text x="395" y="558" font-size="29" fill="#142e43" font-weight="700" text-anchor="start">0.617%</text>
+<text x="395" y="589" font-size="17" fill="#142e43" font-weight="700" text-anchor="start">Mixed library</text>
+<text x="395" y="615" font-size="15" fill="#496078" font-weight="400" text-anchor="start">Three local and three peer rules</text>
+<text x="747" y="558" font-size="29" fill="#142e43" font-weight="700" text-anchor="start">1.121%</text>
+<text x="747" y="589" font-size="17" fill="#142e43" font-weight="700" text-anchor="start">Full pooled library</text>
+<text x="747" y="615" font-size="15" fill="#496078" font-weight="400" text-anchor="start">All thirteen distinct rules</text>
+<text x="47" y="642" font-size="15" fill="#496078" font-weight="400" text-anchor="start">Each bound chooses the best legal triple after seeing outcomes. The final plan is still selected by forecast.</text>
+</g></svg>
