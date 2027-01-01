@@ -1,0 +1,78 @@
+{
+  "source": "1dcc1563f301faa25d05b8d59606c032099e3ac4a575ad3dfb982ac95402bb1a",
+  "columns": [
+    "frequency",
+    "length",
+    "privateAction",
+    "feature0",
+    "feature1",
+    "feature2",
+    "feature3",
+    "feature4",
+    "feature5",
+    "gap",
+    "relative",
+    "ownSame",
+    "nearSame",
+    "nearPeer",
+    "allSame",
+    "ownDistance",
+    "nearDistance",
+    "matchedDistance"
+  ],
+  "fitRows": 18432,
+  "calibrationNetworks": 768,
+  "fitMicros": 596289719,
+  "tree": {
+    "column": 2,
+    "threshold": 3,
+    "left": {
+      "column": 6,
+      "threshold": 4757,
+      "left": {
+        "original": "P",
+        "size": 5405,
+        "fitMicros": 0,
+        "id": 0,
+        "route": "P",
+        "support": 667,
+        "validationSum": "0",
+        "validationSquared": "0"
+      },
+      "right": {
+        "original": "D",
+        "size": 4522,
+        "fitMicros": 435244653,
+        "id": 1,
+        "route": "D",
+        "support": 655,
+        "validationSum": "84081848",
+        "validationSquared": "4760715529985704"
+      }
+    },
+    "right": {
+      "column": 3,
+      "threshold": 652,
+      "left": {
+        "original": "P",
+        "size": 6134,
+        "fitMicros": 0,
+        "id": 2,
+        "route": "P",
+        "support": 722,
+        "validationSum": "0",
+        "validationSquared": "0"
+      },
+      "right": {
+        "original": "H",
+        "size": 2371,
+        "fitMicros": 161045066,
+        "id": 3,
+        "route": "H",
+        "support": 375,
+        "validationSum": "56499464",
+        "validationSquared": "1438387772808164"
+      }
+    }
+  }
+}
