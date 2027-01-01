@@ -1,0 +1,134 @@
+{
+  "design": {
+    "batchSize": 100,
+    "marginBps": 20,
+    "criticalMicros": {
+      "lower": 2794087,
+      "upper": 2794088
+    }
+  },
+  "digest": "8076c3bc415df38306d1a1f48de707e87db65af9eb46ee1af2ef469f2ec9c4e6",
+  "models": {
+    "DenseNet": {
+      "schedule": {
+        "status": "test-blocked",
+        "opportunities": 10000,
+        "activeBatches": 17,
+        "gainCap": 40,
+        "meanCapPP": 0.4,
+        "firstAboveLower": null,
+        "firstAboveUpper": null,
+        "peak": {
+          "sum": 40,
+          "squares": "104",
+          "numerator": "3960000000000",
+          "denominator": "880000000000"
+        },
+        "tUpper": 2.1213203
+      },
+      "answers": {
+        "status": "mean-blocked",
+        "opportunities": 10000,
+        "activeBatches": 4,
+        "gainCap": 5,
+        "meanCapPP": 0.05,
+        "firstAboveLower": null,
+        "firstAboveUpper": null,
+        "peak": null,
+        "tUpper": null
+      }
+    },
+    "r_low_acc": {
+      "schedule": {
+        "status": "open",
+        "opportunities": 10000,
+        "activeBatches": 73,
+        "gainCap": 204,
+        "meanCapPP": 2.04,
+        "firstAboveLower": 34,
+        "firstAboveUpper": 34,
+        "peak": {
+          "sum": 146,
+          "squares": "292",
+          "numerator": "157172400000000",
+          "denominator": "788400000000"
+        },
+        "tUpper": 14.1193542
+      },
+      "answers": {
+        "status": "open",
+        "opportunities": 10000,
+        "activeBatches": 73,
+        "gainCap": 184,
+        "meanCapPP": 1.84,
+        "firstAboveLower": 34,
+        "firstAboveUpper": 34,
+        "peak": {
+          "sum": 134,
+          "squares": "256",
+          "numerator": "128660400000000",
+          "denominator": "764400000000"
+        },
+        "tUpper": 12.973648
+      }
+    },
+    "PreResNet": {
+      "schedule": {
+        "status": "mean-blocked",
+        "opportunities": 10000,
+        "activeBatches": 8,
+        "gainCap": 16,
+        "meanCapPP": 0.16,
+        "firstAboveLower": null,
+        "firstAboveUpper": null,
+        "peak": null,
+        "tUpper": null
+      },
+      "answers": {
+        "status": "mean-blocked",
+        "opportunities": 10000,
+        "activeBatches": 5,
+        "gainCap": 9,
+        "meanCapPP": 0.09,
+        "firstAboveLower": null,
+        "firstAboveUpper": null,
+        "peak": null,
+        "tUpper": null
+      }
+    },
+    "ResNet": {
+      "schedule": {
+        "status": "open",
+        "opportunities": 10000,
+        "activeBatches": 24,
+        "gainCap": 54,
+        "meanCapPP": 0.54,
+        "firstAboveLower": 42,
+        "firstAboveUpper": 42,
+        "peak": {
+          "sum": 51,
+          "squares": "111",
+          "numerator": "9513900000000",
+          "denominator": "849900000000"
+        },
+        "tUpper": 3.3457646
+      },
+      "answers": {
+        "status": "open",
+        "opportunities": 10000,
+        "activeBatches": 24,
+        "gainCap": 44,
+        "meanCapPP": 0.44,
+        "firstAboveLower": 43,
+        "firstAboveUpper": 43,
+        "peak": {
+          "sum": 44,
+          "squares": "90",
+          "numerator": "5702400000000",
+          "denominator": "706400000000"
+        },
+        "tUpper": 2.841211
+      }
+    }
+  }
+}

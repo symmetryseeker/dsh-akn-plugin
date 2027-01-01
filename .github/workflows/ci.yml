@@ -466,6 +466,12 @@ jobs:
           python3 -B scripts/studies/challenge/score.py --check
           python3 -B scripts/studies/challenge/figure.py
           git diff --exit-code -- assets/challenge-92.svg
+      - name: Verify label-free batch separation with a signed dynamic program
+        run: |
+          node scripts/studies/separation/run.mjs --check
+          python3 -B scripts/studies/separation/verify.py
+          python3 -B scripts/studies/separation/figure.py
+          git diff --exit-code -- assets/separation-93.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

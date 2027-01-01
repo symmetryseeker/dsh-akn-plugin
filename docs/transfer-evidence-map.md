@@ -66,3 +66,5 @@
 [第 91 轮](./evidence-challenge-91.md)从 [FEVER](https://aclanthology.org/N18-1074/) 与[评分器](https://github.com/sheffieldnlp/fever-scorer/blob/4801615100fbf6327f8e99b5dbaefe5dd890e869/src/fever/scorer.py)借鉴三值判定与完整支持集合，从 [Chain-of-Verification](https://arxiv.org/abs/2309.11495)借鉴分开核查，从 [PROV-DM](https://www.w3.org/TR/prov-dm/#term-Primary-source)借鉴原始来源与派生关系。合成测试能核查已声明来源和使用权限，不能担保上游主张真实。下一步需把核查自身的误判与请求成本计入最终结果。
 
 [第 92 轮](./challenge-study-92.md)使用 [CIFAR-10H](https://arxiv.org/abs/1908.07086) 的[原始计数](https://github.com/jcpeterson/cifar-10h/tree/389f22d9d300ec71a4c44735d46f550c94b957ab)与 [Kerrigan 等](https://arxiv.org/abs/2109.14591)的[四模型档案](https://github.com/GavinKerrigan/conf_matrix_and_calibration/tree/3b9cf13df58861a87549fe5d36017c1387aceb08/cifar10h)。本轮不用混淆矩阵学习权重，固定名额后核验候选，不允许把标准标签当人工票传入。图像任务中第三种答案常有帮助，真实语言任务还需独立验证重新提案的可靠性。
+
+[第 93 轮](./separation-study-93.md)借鉴 [Tarone 的可达性分析](https://pubmed.ncbi.nlm.nih.gov/2364136/)和[离散边际分配](https://business.columbia.edu/sites/default/files-efs/pubfiles/4071/federgruen_greedy_procedure.pdf)，用每批正确数差的上限约束单侧配对 t，另以有符号动态规划复算。不做检验筛选，不更改原假设族。适用范围限于等批大小的正确率对比，不能替代多组织随机试验和计费评估。

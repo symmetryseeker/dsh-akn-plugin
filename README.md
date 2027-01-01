@@ -398,6 +398,10 @@ Llama 3.1 和 Mistral 启用复核，另三个接收者保留全部原答。五�
 
 [预登记](https://github.com/symmetryseeker/dsh-akn-plugin/blob/23d2cd7ea8fbbe1e7c5492938743e72e99870453/docs/study-92-plan.md) · [判分前的决策摘要](https://github.com/symmetryseeker/dsh-akn-plugin/blob/781c919a9a913b98fe68516ad2f1be9817765f68/scripts/studies/challenge/lock.json) · [对照与限制](./docs/challenge-study-92.md) · [离线复算](./scripts/studies/challenge/)
 
+**同信息排序为什么难以区分？** [第 93 轮设计诊断](./docs/separation-study-93.md)只使用判分前锁定的请求和交付记录。PreResNet 只有 16 个请求位置不同，连最低增量都达不到。DenseNet 有 40 个位置不同，却只分布在 17 批，配对 t 上限为 2.121，低于原临界值 2.794。四个比较中有两个在请求锁定时就已不可达。原检验结果与校正规则全部保留。
+
+![核验名额与交付差异的批次分布。两个接收者的预登记门槛在请求阶段已无法达到](./assets/separation-93.svg)
+
 ### Codex 使用本地经验时，哪些变化来自卡片本身？
 
 **三组 Codex 实验复核。** 在同一批 32 道任务上，通用建议通过 25 题，加同格式通用卡通过 30 题，私人卡通过 31 题。私人卡直接替换通用卡后每千题净效用为 +14.69，两个模板的结果方向相反。复杂任务中，追加同伴比私人重试少通过 2/16 题。当前证据支持先验证本地需求，再决定是否读取同伴记录。[第 46 轮成本界限与完整复算](./docs/codex-margins-study-46.md)
