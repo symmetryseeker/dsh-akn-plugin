@@ -414,6 +414,8 @@ jobs:
           python3 -B scripts/studies/progressive/accounting.py --check
           python3 -B scripts/studies/progressive/figure.py
           git diff --exit-code -- assets/progressive-83.svg
+      - name: Verify Multiverse batch transport registration
+        run: node scripts/studies/batched/run.mjs --verify
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

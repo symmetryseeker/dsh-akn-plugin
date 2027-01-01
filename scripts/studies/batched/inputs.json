@@ -1,0 +1,580 @@
+{
+  "files": {
+    "make.py": "c12ad1f6d3cccc5ed511ac15386d7c3c7b657daa73e8d0cc5eb14d5835e51a71",
+    "run.mjs": "3310a865c488889e37ae11225ce6add960a45c2eea6076e0d6508c6294c7ef51",
+    "audit.py": "f490bdb55230d914555c352bb4856f518f62ce1c9bc6a8e3ea41da3db0cd86d2",
+    "../channels/build.py": "472883996f0f557a9f5e98d513e0cc796b09ffe3b490447d3973524601b88ccf",
+    "../multiview/prepare.py": "15ed321add6bc9ec1c066e9bc2496311ec631e37eeebe69fb8c8270e632de0c0",
+    "../progressive/replay.py": "b39ddb8a2797f8b8022222ae34a7438622148dd8686fd4e8b562ec2e34c7c376",
+    "../../../packages/client/src/progressive-review.ts": "58fb9ab5dd71d556d5eebbd075c74934cd8f82893d84f062c9896006e5515001",
+    "../../../packages/client/src/batch-review.ts": "58cf01dd2e317ff1f8d85bf61a5387a96c07501b432d51078e91cf89196f85cd",
+    "../../../docs/study-84-plan.md": "979c2d705bbe407acd20a8cd45866bebd50433de3864da09ad5b0492c314aa9d"
+  },
+  "versions": [
+    "3.12.0",
+    "2.4.6",
+    "1.17.1"
+  ],
+  "tasks": [
+    {
+      "name": "AppliancesEnergy_disc",
+      "record": 18497240,
+      "classes": 2,
+      "channels": 24,
+      "removed": [
+        0,
+        0
+      ],
+      "missing": [
+        0,
+        0
+      ],
+      "counts": [
+        72,
+        23,
+        42
+      ],
+      "dictionary": "48c6850fb96edfa417519d63b078e3714a37f30779fdf9552b393d2e09d87562",
+      "split": "308e3f46a5bbc3a19ed583def3ee4ff91412553f3cfe46052fafec23c8d38f7f",
+      "sources": [
+        {
+          "role": "TRAIN",
+          "rows": 95,
+          "bytes": 3120781,
+          "sha256": "edcba32cbcf3a49e09c6216812d1645793c1dac4bbebb95a3fa9a2ec1a40e450"
+        },
+        {
+          "role": "TEST",
+          "rows": 42,
+          "bytes": 1405620,
+          "sha256": "13493f32f2af18ebc0b96f8487c19780129ce5711220c247ea68ec7af57eee64"
+        }
+      ]
+    },
+    {
+      "name": "AsphaltObstaclesCoordinates",
+      "record": 18497270,
+      "classes": 4,
+      "channels": 3,
+      "removed": [
+        0,
+        0
+      ],
+      "missing": [
+        0,
+        0
+      ],
+      "counts": [
+        294,
+        96,
+        391
+      ],
+      "dictionary": "18cbc63e9b267e285d8734bc31cdf258c5f64c80c5a844fa174c04d65d7f0c52",
+      "split": "4b227446bf988074591cc11f3271eb2bbe531178845eb774d6fccb9874036890",
+      "sources": [
+        {
+          "role": "TRAIN",
+          "rows": 390,
+          "bytes": 3279237,
+          "sha256": "0df6c58ebb7ad01fbbdb3e1ac0c1feef4a080413c3db5b83aab4dda1c37eb506"
+        },
+        {
+          "role": "TEST",
+          "rows": 391,
+          "bytes": 3306232,
+          "sha256": "e1304e7fd782498b096c5ed0c36da104c3d73473610585974eb80550f6b9449a"
+        }
+      ]
+    },
+    {
+      "name": "AtrialFibrillation",
+      "record": 11206175,
+      "classes": 3,
+      "channels": 2,
+      "removed": [
+        0,
+        0
+      ],
+      "missing": [
+        0,
+        0
+      ],
+      "counts": [
+        12,
+        3,
+        15
+      ],
+      "dictionary": "2eea51121be3ca5d73e1b3ef02ab92bd41f0a7394d5eb62d96df7f8ca71b72f4",
+      "split": "6d52df1c3894caea183c32bcd052dc306333498b82bee73a9f7fe1989567f5b2",
+      "sources": [
+        {
+          "role": "TRAIN",
+          "rows": 15,
+          "bytes": 158521,
+          "sha256": "1037b09c03dfc9d9d6af0a32208519ae4697f6c86083d80dd4f57f7fc1f2cdc9"
+        },
+        {
+          "role": "TEST",
+          "rows": 15,
+          "bytes": 159342,
+          "sha256": "fed5ef4795417dd14513aa39233676d20f9dbc8d016acc71940ef3f74368ade7"
+        }
+      ]
+    },
+    {
+      "name": "AustraliaRainfall_disc",
+      "record": 18497322,
+      "classes": 4,
+      "channels": 3,
+      "removed": [
+        0,
+        0
+      ],
+      "missing": [
+        0,
+        0
+      ],
+      "counts": [
+        639,
+        213,
+        512
+      ],
+      "dictionary": "a8d4c90b353a1e1720e451d6a2dce6b4fb8c1bc8ab083ae8193468dc044b59f2",
+      "split": "af90842409ac6834a62bca4456916865bc01d4951b6a51fae31207f4ea4ee8b4",
+      "sources": [
+        {
+          "role": "TRAIN",
+          "rows": 112186,
+          "bytes": 39744840,
+          "sha256": "09fa66f9533b6c4a8040cafd554461474e9becb1105429f8eafa9ea0210971ff"
+        },
+        {
+          "role": "TEST",
+          "rows": 48081,
+          "bytes": 17033132,
+          "sha256": "ce406adba0dfbc6f4940392e2ebbfb68aa6c1760a15f6d3e3d581a1a9aff6ff9"
+        }
+      ]
+    },
+    {
+      "name": "AutomotiveRoadTrials",
+      "record": 18497336,
+      "classes": 2,
+      "channels": 8,
+      "removed": [
+        5,
+        0
+      ],
+      "missing": [
+        0,
+        0
+      ],
+      "counts": [
+        112,
+        36,
+        77
+      ],
+      "dictionary": "08bf5baee47f632f3289b1de6d57575f98d6da64c93cbca42a3b5a074a704b1a",
+      "split": "d37a328038f77448d35d351f880030f77f596d5773a319991e8914b7937451ef",
+      "sources": [
+        {
+          "role": "TRAIN",
+          "rows": 153,
+          "bytes": 2337148,
+          "sha256": "0be299e66b1fec9c5c9fc5534fc8a1a40293d79c064d13712b7dce27e2c80dcf"
+        },
+        {
+          "role": "TEST",
+          "rows": 77,
+          "bytes": 1189965,
+          "sha256": "855ae28c3d095cdeafacaf3eaee8c2676271e3fcea47a908a6f6e141ea126932"
+        }
+      ]
+    },
+    {
+      "name": "BeijingPM10Quality_disc",
+      "record": 18497561,
+      "classes": 2,
+      "channels": 9,
+      "removed": [
+        0,
+        0
+      ],
+      "missing": [
+        37558,
+        0
+      ],
+      "counts": [
+        768,
+        256,
+        512
+      ],
+      "dictionary": "48c6850fb96edfa417519d63b078e3714a37f30779fdf9552b393d2e09d87562",
+      "split": "9a61a8de1b982c308729f1c490c353ac93454403c3b5a2120eac8512aff4cb3b",
+      "sources": [
+        {
+          "role": "TRAIN",
+          "rows": 11918,
+          "bytes": 12953671,
+          "sha256": "8b10e6ddfd7e6d676b9bb765795943baf326ac3e1d49dc5d6c1e42452b968e8c"
+        },
+        {
+          "role": "TEST",
+          "rows": 5048,
+          "bytes": 5450771,
+          "sha256": "1ae57d1c5529ec20656e51d40a805d25f7676659954e7416c01f8e9200ae1a4b"
+        }
+      ]
+    },
+    {
+      "name": "Blink",
+      "record": 18735667,
+      "classes": 2,
+      "channels": 4,
+      "removed": [
+        50,
+        50
+      ],
+      "missing": [
+        0,
+        0
+      ],
+      "counts": [
+        338,
+        112,
+        400
+      ],
+      "dictionary": "d17282ccb23954b7ba9b442ae9e7fbfc12d2e31fa565f14c9b0583b3b2f3042c",
+      "split": "199b943c66d4f03d62d1cb6f54eaabccd2a1e0bdff3d7e0e1c471cc67446a18e",
+      "sources": [
+        {
+          "role": "TRAIN",
+          "rows": 500,
+          "bytes": 18281980,
+          "sha256": "75e3bc9f7fd3876f5bf30fbdc5e21d185d3aff85b6339660f85f5f609b869ad3"
+        },
+        {
+          "role": "TEST",
+          "rows": 450,
+          "bytes": 16394961,
+          "sha256": "f513bd1f3f019a6ac460fb8c804891ad16891b34017d04e918dc7f5393faf4e0"
+        }
+      ]
+    },
+    {
+      "name": "BoneIntensitiesAgeGroup",
+      "record": 18498586,
+      "classes": 3,
+      "channels": 8,
+      "removed": [
+        0,
+        0
+      ],
+      "missing": [
+        0,
+        0
+      ],
+      "counts": [
+        452,
+        148,
+        445
+      ],
+      "dictionary": "ad53e8806d17c82d38902738d1d47d96bddaade27513466322efa0f793149dd0",
+      "split": "06f7b1f26c1eba79b729dfaeee661d673a57c1e2d02258d3a535eb37ec595f9b",
+      "sources": [
+        {
+          "role": "TRAIN",
+          "rows": 600,
+          "bytes": 7281065,
+          "sha256": "fb00e93bbac4897ba8f1d1cd2f9072d4f4e496efd91f800fe8abe9cae0eee8bb"
+        },
+        {
+          "role": "TEST",
+          "rows": 445,
+          "bytes": 5430014,
+          "sha256": "9b7a07402d1f82f4cadf54f2509270595df25c3c77d84badd0dbe1e7d9f662e2"
+        }
+      ]
+    },
+    {
+      "name": "CharacterTrajectories",
+      "record": 18723007,
+      "classes": 20,
+      "channels": 3,
+      "removed": [
+        0,
+        0
+      ],
+      "missing": [
+        0,
+        0
+      ],
+      "counts": [
+        780,
+        240,
+        512
+      ],
+      "dictionary": "7d5bcf1cd19517ca852cde7dc059c9682f931e95023db79a721b481273775139",
+      "split": "fb5b319f765821479bc0925f32c1edd7393a02de06115817366f121a6b3d9aa8",
+      "sources": [
+        {
+          "role": "TRAIN",
+          "rows": 1422,
+          "bytes": 10010170,
+          "sha256": "099a838a1a3a94ad2163162a3b17b0184d43e31c4a86c56a5b3e0382a27f43f1"
+        },
+        {
+          "role": "TEST",
+          "rows": 1436,
+          "bytes": 10070994,
+          "sha256": "9fb2c929b4d6609cee7d03d6b4190c89a6c5fad86e709abd72dfd9e68c4ee5f0"
+        }
+      ]
+    },
+    {
+      "name": "Epilepsy",
+      "record": 11206204,
+      "classes": 4,
+      "channels": 3,
+      "removed": [
+        1,
+        0
+      ],
+      "missing": [
+        0,
+        0
+      ],
+      "counts": [
+        104,
+        32,
+        138
+      ],
+      "dictionary": "50c72a95779b70a033e025c9ca176e58f27fcf0413dd5a005c82c836fcfda83b",
+      "split": "dad893f06e87c08684d35f70c594441ea3df16753f37d9e39cb1657d7a0f4a2d",
+      "sources": [
+        {
+          "role": "TRAIN",
+          "rows": 137,
+          "bytes": 463710,
+          "sha256": "e2555afb91b2484831bcc66b3b5db3a362ba0697e855cfbb041eac165e371022"
+        },
+        {
+          "role": "TEST",
+          "rows": 138,
+          "bytes": 471837,
+          "sha256": "e68e220e31a9235fd7da23bbae2e59bd8315a3cc4c2b12f803885235b61b52ac"
+        }
+      ]
+    },
+    {
+      "name": "EyesOpenShut",
+      "record": 18496872,
+      "classes": 2,
+      "channels": 14,
+      "removed": [
+        0,
+        0
+      ],
+      "missing": [
+        0,
+        0
+      ],
+      "counts": [
+        43,
+        13,
+        42
+      ],
+      "dictionary": "1e9987e996a1c529f61f4339797481b7b1138b15f18a44e06dde45eabbc67921",
+      "split": "7f56f5e46c15ba2a30163d3eddbc9224cc62f7e6fc6980899873f2818375e3e1",
+      "sources": [
+        {
+          "role": "TRAIN",
+          "rows": 56,
+          "bytes": 795443,
+          "sha256": "bda3a5294b0a9a4913367a9642f0f93ba2c98a808e31f7d1607cb0ada9f3b17f"
+        },
+        {
+          "role": "TEST",
+          "rows": 42,
+          "bytes": 596643,
+          "sha256": "35df7a2e5769828794348a5dc712a01a0c711249ae3279d9407e7998b6024078"
+        }
+      ]
+    },
+    {
+      "name": "Handwriting",
+      "record": 11206227,
+      "classes": 26,
+      "channels": 3,
+      "removed": [
+        0,
+        0
+      ],
+      "missing": [
+        0,
+        0
+      ],
+      "counts": [
+        118,
+        32,
+        512
+      ],
+      "dictionary": "ed894a7ba15eb3becaa93e132d88fd0e8051c42c88707d863537801dfed2d218",
+      "split": "505b796782f5fe60ada4d4ae7863d6201b01060290025fc21ead3233d1880a3b",
+      "sources": [
+        {
+          "role": "TRAIN",
+          "rows": 150,
+          "bytes": 591601,
+          "sha256": "c187e2288bd7f0667ab7453de436feeadb5dd417c5778a6c62b71852b50736cc"
+        },
+        {
+          "role": "TEST",
+          "rows": 850,
+          "bytes": 3343809,
+          "sha256": "156ee781ad41d58b4e5d48a907aef956f5a3756e1ab2d796c785db1a47863524"
+        }
+      ]
+    },
+    {
+      "name": "HouseholdPowerConsumption1_disc",
+      "record": 18499150,
+      "classes": 3,
+      "channels": 5,
+      "removed": [
+        0,
+        0
+      ],
+      "missing": [
+        65095,
+        0
+      ],
+      "counts": [
+        433,
+        142,
+        512
+      ],
+      "dictionary": "06ea88fa722186fb0a14c63e2be92af77db939bb22900b7d1f36ee2c82cd4c95",
+      "split": "0053ed052d28199685798ddf650506d66668b59a929104818615a5fe820ff907",
+      "sources": [
+        {
+          "role": "TRAIN",
+          "rows": 745,
+          "bytes": 25124186,
+          "sha256": "cbca3286f8d7bd32bdaa4e83458d0563af0c08a6d222a7dc5b9efe4eb8b01534"
+        },
+        {
+          "role": "TEST",
+          "rows": 686,
+          "bytes": 23092598,
+          "sha256": "f0848429c817b8a61919a605f5e7a40dc6a0764dafaa5a5dc6225d7c7826437e"
+        }
+      ]
+    },
+    {
+      "name": "Libras",
+      "record": 11206239,
+      "classes": 15,
+      "channels": 2,
+      "removed": [
+        6,
+        24
+      ],
+      "missing": [
+        0,
+        0
+      ],
+      "counts": [
+        133,
+        41,
+        156
+      ],
+      "dictionary": "ac05680d304b44cdd96b4308bd1c869d3796353a4cea3fdb141abd486dd899ad",
+      "split": "0731b64f023e7cf56195063f9b3874cffef1b65891e269baf891b7edd9e62906",
+      "sources": [
+        {
+          "role": "TRAIN",
+          "rows": 180,
+          "bytes": 133343,
+          "sha256": "e3e50019f02dccb95b930df592b36d388a3a1b5f7a222c1e8ec2bb3137ed102a"
+        },
+        {
+          "role": "TEST",
+          "rows": 180,
+          "bytes": 133315,
+          "sha256": "1aec3b3737c3bdaf82cbc25e715f4a5beb25f11fac092337c2bdc0f866934788"
+        }
+      ]
+    },
+    {
+      "name": "StandWalkJump",
+      "record": 11206278,
+      "classes": 3,
+      "channels": 4,
+      "removed": [
+        0,
+        0
+      ],
+      "missing": [
+        0,
+        0
+      ],
+      "counts": [
+        9,
+        3,
+        15
+      ],
+      "dictionary": "f63091f857ee9d9b6e84e9e3645c85463283ce83e0335068caa254c0aa7ab126",
+      "split": "b4959e39576e2bffaa331bfee52afebc1aec5ee7b2eba23f74fede409e9dd417",
+      "sources": [
+        {
+          "role": "TRAIN",
+          "rows": 12,
+          "bytes": 648190,
+          "sha256": "8c8c6ed5178ea28781f6e06f5bd5e4c032f1600570343f7f7ca596c936497237"
+        },
+        {
+          "role": "TEST",
+          "rows": 15,
+          "bytes": 809395,
+          "sha256": "2309512e424c608393a1af7296fb8b53780b54699f5146283a19411bc3419959"
+        }
+      ]
+    },
+    {
+      "name": "UIPRMD-DS-C",
+      "record": 18511325,
+      "classes": 2,
+      "channels": 66,
+      "removed": [
+        0,
+        0
+      ],
+      "missing": [
+        0,
+        0
+      ],
+      "counts": [
+        108,
+        36,
+        36
+      ],
+      "dictionary": "1e9987e996a1c529f61f4339797481b7b1138b15f18a44e06dde45eabbc67921",
+      "split": "ef7869e76799d64ee4dd189a4c81d0f2062715bbd6c18f7c693497522db7af22",
+      "sources": [
+        {
+          "role": "TRAIN",
+          "rows": 144,
+          "bytes": 14655561,
+          "sha256": "141a203d9e02bc56ca967ff4c3531cef822fccd4c67c98ec50fb479d28442a3c"
+        },
+        {
+          "role": "TEST",
+          "rows": 36,
+          "bytes": 3653945,
+          "sha256": "ad09b679c943f4682306e0e0df55365c5efc443927ebfe3cd4c9847823928b12"
+        }
+      ]
+    }
+  ]
+}
