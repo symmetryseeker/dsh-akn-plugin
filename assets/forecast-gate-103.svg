@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="632" viewBox="0 0 1110 632" role="img" aria-labelledby="title desc">
+<title id="title">Which forecasts warrant checking peer evidence?</title>
+<desc id="desc">The same five point risk cap allows review for 95.7% of daily forecasts and 1.5% of hourly forecasts. This screen uses no test outcomes.</desc>
+<rect width="1110" height="632" rx="14" fill="#f5f9fc"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="40" y="39" fill="#1e4d78" font-size="15" font-weight="700" text-anchor="start">AEN    /    STUDY 103      •      M4 FORECASTING</text>
+<text x="1070" y="39" fill="#446279" font-size="15" font-weight="700" text-anchor="end">No test outcomes used</text>
+<text x="40" y="83" fill="#153147" font-size="32" font-weight="700" text-anchor="start">A single risk cap affects frequencies differently</text>
+<text x="40" y="116" fill="#446279" font-size="16" font-weight="400" text-anchor="start">Review requires a worst-case change above 0.10 and at most 5.00 sMAPE points across five local forecasts.</text>
+<text x="40" y="167" fill="#446279" font-size="14" font-weight="700" text-anchor="start">FREQUENCY</text>
+<text x="206" y="167" fill="#446279" font-size="14" font-weight="700" text-anchor="start">SHARE ELIGIBLE FOR REVIEW</text>
+<text x="792" y="167" fill="#446279" font-size="14" font-weight="700" text-anchor="end">SHARE</text>
+<text x="942" y="167" fill="#446279" font-size="14" font-weight="700" text-anchor="end">ELIGIBLE</text>
+<text x="1068" y="167" fill="#446279" font-size="14" font-weight="700" text-anchor="end">TOTAL</text>
+<rect x="40" y="181" width="1030" height="1" fill="#ccdae4" rx="0"/>
+<text x="40" y="217" fill="#153147" font-size="18" font-weight="700" text-anchor="start">Yearly</text>
+<rect x="206" y="202" width="474" height="15" fill="#dce8ef" rx="4"/>
+<rect x="206" y="202" width="96.17" height="15" fill="#006e65" rx="3"/>
+<text x="792" y="217" fill="#006e65" font-size="18" font-weight="700" text-anchor="end">20.3%</text>
+<text x="942" y="217" fill="#153147" font-size="17" font-weight="400" text-anchor="end">831</text>
+<text x="1068" y="217" fill="#446279" font-size="17" font-weight="400" text-anchor="end">4,096</text>
+<text x="40" y="266" fill="#153147" font-size="18" font-weight="700" text-anchor="start">Quarterly</text>
+<rect x="206" y="251" width="474" height="15" fill="#dce8ef" rx="4"/>
+<rect x="206" y="251" width="223.0" height="15" fill="#006e65" rx="3"/>
+<text x="792" y="266" fill="#006e65" font-size="18" font-weight="700" text-anchor="end">47.0%</text>
+<text x="942" y="266" fill="#153147" font-size="17" font-weight="400" text-anchor="end">1,927</text>
+<text x="1068" y="266" fill="#446279" font-size="17" font-weight="400" text-anchor="end">4,096</text>
+<text x="40" y="315" fill="#153147" font-size="18" font-weight="700" text-anchor="start">Monthly</text>
+<rect x="206" y="300" width="474" height="15" fill="#dce8ef" rx="4"/>
+<rect x="206" y="300" width="189.32" height="15" fill="#006e65" rx="3"/>
+<text x="792" y="315" fill="#006e65" font-size="18" font-weight="700" text-anchor="end">39.9%</text>
+<text x="942" y="315" fill="#153147" font-size="17" font-weight="400" text-anchor="end">1,636</text>
+<text x="1068" y="315" fill="#446279" font-size="17" font-weight="400" text-anchor="end">4,096</text>
+<text x="40" y="364" fill="#153147" font-size="18" font-weight="700" text-anchor="start">Weekly</text>
+<rect x="206" y="349" width="474" height="15" fill="#dce8ef" rx="4"/>
+<rect x="206" y="349" width="154.71" height="15" fill="#006e65" rx="3"/>
+<text x="792" y="364" fill="#006e65" font-size="18" font-weight="700" text-anchor="end">32.6%</text>
+<text x="942" y="364" fill="#153147" font-size="17" font-weight="400" text-anchor="end">94</text>
+<text x="1068" y="364" fill="#446279" font-size="17" font-weight="400" text-anchor="end">288</text>
+<text x="40" y="413" fill="#153147" font-size="18" font-weight="700" text-anchor="start">Daily</text>
+<rect x="206" y="398" width="474" height="15" fill="#dce8ef" rx="4"/>
+<rect x="206" y="398" width="453.52" height="15" fill="#006e65" rx="3"/>
+<text x="792" y="413" fill="#006e65" font-size="18" font-weight="700" text-anchor="end">95.7%</text>
+<text x="942" y="413" fill="#153147" font-size="17" font-weight="400" text-anchor="end">3,919</text>
+<text x="1068" y="413" fill="#446279" font-size="17" font-weight="400" text-anchor="end">4,096</text>
+<text x="40" y="462" fill="#153147" font-size="18" font-weight="700" text-anchor="start">Hourly</text>
+<rect x="206" y="447" width="474" height="15" fill="#dce8ef" rx="4"/>
+<rect x="206" y="447" width="6.97" height="15" fill="#006e65" rx="3"/>
+<text x="792" y="462" fill="#006e65" font-size="18" font-weight="700" text-anchor="end">1.5%</text>
+<text x="942" y="462" fill="#153147" font-size="17" font-weight="400" text-anchor="end">6</text>
+<text x="1068" y="462" fill="#446279" font-size="17" font-weight="400" text-anchor="end">408</text>
+<rect x="40" y="488" width="1030" height="1" fill="#bdcfdd" rx="0"/>
+<text x="40" y="523" fill="#153147" font-size="18" font-weight="700" text-anchor="start">All series</text>
+<rect x="206" y="508" width="474" height="15" fill="#dce8ef" rx="4"/>
+<rect x="206" y="508" width="233.48" height="15" fill="#1e4d78" rx="3"/>
+<text x="792" y="523" fill="#1e4d78" font-size="18" font-weight="700" text-anchor="end">49.3%</text>
+<text x="942" y="523" fill="#153147" font-size="17" font-weight="700" text-anchor="end">8,413</text>
+<text x="1068" y="523" fill="#446279" font-size="17" font-weight="700" text-anchor="end">17,080</text>
+<rect x="26" y="550" width="1058" height="64" fill="#e7eff5" rx="10"/>
+<text x="42" y="576" fill="#153147" font-size="17" font-weight="700" text-anchor="start">Eligibility alone cannot authorize a peer read.</text>
+<text x="42" y="600" fill="#446279" font-size="15" font-weight="400" text-anchor="start">8 series have too little room to improve. 8,659 exceed the cap. All other cases still require independent evidence.</text>
+</g></svg>

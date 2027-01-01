@@ -530,6 +530,12 @@ jobs:
           python3 -B scripts/studies/forecast/score.py --check
           python3 -B scripts/studies/forecast/figure.py
           git diff --exit-code -- assets/forecast-102.svg
+      - name: Verify label-free forecast bounds and review counts
+        run: |
+          python3 -B scripts/studies/forecast-gate/check.py
+          node scripts/studies/forecast-gate/capacity.mjs
+          python3 -B scripts/studies/forecast-gate/figure.py
+          git diff --exit-code -- assets/forecast-gate-103.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

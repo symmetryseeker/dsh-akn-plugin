@@ -1,0 +1,105 @@
+{
+  "digest": "fe8f70bd5bf699abc6ab9b1a53e5be03e28634c96dc3ce8dce4033a0468f6edd",
+  "minimumMicros": 100000,
+  "limitMicros": 5000000,
+  "all": {
+    "necessary": {
+      "totalMicros": 17576485400,
+      "meanCeilingMicros": 1029069,
+      "minCountAtCap": 342,
+      "excluded": false
+    },
+    "n": 17080,
+    "low": 8,
+    "review": 8413,
+    "high": 8659,
+    "medianMicros": 5161937,
+    "p90Micros": 23964375
+  },
+  "frequencies": {
+    "Yearly": {
+      "necessary": {
+        "totalMicros": 2349586011,
+        "meanCeilingMicros": 573630,
+        "minCountAtCap": 82,
+        "excluded": false
+      },
+      "n": 4096,
+      "low": 3,
+      "review": 831,
+      "high": 3262,
+      "medianMicros": 12094503,
+      "p90Micros": 28156351
+    },
+    "Quarterly": {
+      "necessary": {
+        "totalMicros": 5304392174,
+        "meanCeilingMicros": 1295018,
+        "minCountAtCap": 82,
+        "excluded": false
+      },
+      "n": 4096,
+      "low": 1,
+      "review": 1927,
+      "high": 2168,
+      "medianMicros": 5358685,
+      "p90Micros": 19360382
+    },
+    "Monthly": {
+      "necessary": {
+        "totalMicros": 4040619631,
+        "meanCeilingMicros": 986480,
+        "minCountAtCap": 82,
+        "excluded": false
+      },
+      "n": 4096,
+      "low": 1,
+      "review": 1636,
+      "high": 2459,
+      "medianMicros": 7197345,
+      "p90Micros": 28713881
+    },
+    "Weekly": {
+      "necessary": {
+        "totalMicros": 295290080,
+        "meanCeilingMicros": 1025313,
+        "minCountAtCap": 6,
+        "excluded": false
+      },
+      "n": 288,
+      "low": 0,
+      "review": 94,
+      "high": 194,
+      "medianMicros": 7387902,
+      "p90Micros": 42839123
+    },
+    "Daily": {
+      "necessary": {
+        "totalMicros": 5563708090,
+        "meanCeilingMicros": 1358328,
+        "minCountAtCap": 82,
+        "excluded": false
+      },
+      "n": 4096,
+      "low": 3,
+      "review": 3919,
+      "high": 174,
+      "medianMicros": 1233233,
+      "p90Micros": 3122010
+    },
+    "Hourly": {
+      "necessary": {
+        "totalMicros": 22889414,
+        "meanCeilingMicros": 56102,
+        "minCountAtCap": 9,
+        "excluded": true
+      },
+      "n": 408,
+      "low": 0,
+      "review": 6,
+      "high": 402,
+      "medianMicros": 15969577,
+      "p90Micros": 89335875
+    }
+  }
+}
