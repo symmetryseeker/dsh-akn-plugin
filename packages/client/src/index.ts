@@ -60,3 +60,4 @@ export { auditRecommendationLifecycle, bindRecommendationPlan, type Recommendati
 export { bindLookupPlan, type LookupRequest } from './lookup.js'
 export * from './journal.js'
 export * from './reciprocal-review.js'
+export * from './guarded-adjudication.js'

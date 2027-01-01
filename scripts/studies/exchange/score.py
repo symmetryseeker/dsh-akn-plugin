@@ -1,9 +1,7 @@
 """Score only the frozen equivalence classes. No raw responses or remote calls."""
 from collections import Counter
 from itertools import chain
-from math import atan,cos,pi,sin,sqrt
 from pathlib import Path
-from statistics import mean,stdev
 import csv
 import json
 import sys
@@ -11,6 +9,9 @@ import sys
 from sources import require
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0,str(HERE.parent))
+from vote_replay import compare
+
 ARMS = 'PADFCH'
 
 
@@ -36,38 +37,6 @@ def predict(s):
     return {'pattern':s,'requested':str(int(request)),'P':private,'A':exchange,
             'D':exchange if request else private,'F':winner(x+v)+winner(u+y),
             'C':winner(v)+winner(u),'H':private[1]*2}
-
-
-def student_p(t,df):
-    """One-sided survival, integrating cos(theta) ** (df - 1) by reduction."""
-    def area(x):
-        a,b = x,sin(x)
-        for m in range(2,df):
-            a,b = b, (sin(x)*cos(x)**(m-1)+(m-1)*a)/m
-        return a if df==1 else b
-    return max(0,min(1,0.5-area(atan(t/sqrt(df)))/(2*area(pi/2))))
-
-
-def compare(d,margin):
-    n = len(d)
-    se = stdev(d)/sqrt(n)
-    lo,hi = 0,100
-    for _ in range(60):
-        mid = (lo+hi)/2
-        if student_p(mid,n-1) > .025:
-            lo = mid
-        else:
-            hi = mid
-    mu = mean(d)
-    outcome={'delta':round(mu,9),'positive':sum(v>0 for v in d),
-             'negative':sum(v<0 for v in d),'equal':d.count(0)}
-    if margin is not None:
-        valid = n>=100 and se>0
-        p = student_p((mu-margin)/se,n-1) if valid else None
-        outcome.update(margin=margin,standardError=round(se,9),p=round(p,12) if valid else None,
-                       ci95=[round(mu+s*hi*se,9) for s in (-1,1)] if valid else None,
-                       passed=valid and p<.025)
-    return outcome
 
 
 def evaluate():

@@ -5,9 +5,13 @@ from itertools import chain
 import json
 from pathlib import Path
 import re
+import sys
 from sources import MATH, SOURCES, fetch, hashlib, require
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0,str(HERE.parent))
+from vote_replay import archive
+
 ANSWER = re.compile(r'#### (\-?[0-9\.\,]+)')
 
 
@@ -22,34 +26,6 @@ def normalize(text):
 def answer(text):
     found = ANSWER.search(text)
     return found[1].replace(',', '') if found else None
-
-
-def archive(path):
-    # Stream a JSON array one complete problem at a time.
-    decoder = json.JSONDecoder()
-    with path.open(encoding='utf8') as f:
-        require(f.read(1) == '[', 'expected JSON array')
-        left = ''
-        first = True
-        while True:
-            left += f.read(4 * 1024**2)
-            while True:
-                left = left.lstrip()
-                if left.startswith(']'):
-                    require(not (left[1:] + f.read()).strip(), 'trailing data')
-                    return
-                start = 0 if first else 1
-                if not left or (start and not left.startswith(',')):
-                    break
-                start += len(left[start:]) - len(left[start:].lstrip())
-                try:
-                    obj, end = decoder.raw_decode(left, start)
-                except json.JSONDecodeError:
-                    break
-                first = False
-                left = left[end:]
-                yield obj
-            require(len(left) < 16000000 and f.tell() < path.stat().st_size, 'truncated or malformed array')
 
 
 def extract(folder, questions, model):
