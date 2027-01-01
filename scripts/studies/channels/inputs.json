@@ -1,0 +1,674 @@
+{
+  "files": {
+    "build.py": "472883996f0f557a9f5e98d513e0cc796b09ffe3b490447d3973524601b88ccf",
+    "run.mjs": "2c9ff8e8c542d5978006cfba532df4bc20f1650e0deb2da4135f2282b2447103",
+    "audit.py": "a5dde35c42c77b7712cd6f4d1fc292977eeb8bce1b7b57c67d3ac6d5780a7ad8",
+    "../multiview/prepare.py": "15ed321add6bc9ec1c066e9bc2496311ec631e37eeebe69fb8c8270e632de0c0",
+    "../../../docs/study-82-plan.md": "efe4e48c0a4f81b13af87031582aa98edda56205c692a70ae78a1751deb233bc",
+    "../../../packages/client/src/view-review.ts": "7a5808a397631950b9f0f6ad8fb2cdaca5dc7f43348fffa59fc9c19a6f54e87a",
+    "../../../packages/client/src/admitted-review.ts": "58ee6002ac57e1416960150cfc8a11a51f8918b778c350f7732cd40df1af85b7"
+  },
+  "versions": [
+    "3.12.0",
+    "2.4.6",
+    "1.17.1"
+  ],
+  "datasets": [
+    {
+      "name": "ArticularyWordRecognition",
+      "family": "ArticularyWordRecognition",
+      "pins": [
+        "40c54640f20aa094115a47ad1f4745f5adcc08a65085659a4a042aee1c32a6d5",
+        "b4431c96e04310c55b8f50b6f93b0e20cfa019a2d25ab2a5c844e5e0b1375995"
+      ],
+      "classes": 25,
+      "dictionary": "ce4d7e64ef22110075189ae20a1b9b4f7e0f6e6e0d58f09ea09a3b79693844ba",
+      "groups": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "removed": 0,
+      "original": [
+        275,
+        300
+      ],
+      "counts": [
+        174,
+        46,
+        55,
+        300
+      ],
+      "split": "a967cb11d898f27f1611f44e32f01af823c414b6d745367ea26438cc92792eed"
+    },
+    {
+      "name": "BasicMotions",
+      "family": "BasicMotions",
+      "pins": [
+        "3dcb66b389ba93ed2de7879bceb27548e0ea7a5ffb59888d0db36b59af2a0e28",
+        "ea93ab9f58faa6869c18bbe16a6dca0b02f174aa676af7568788a1a2a8e7e8da"
+      ],
+      "classes": 4,
+      "dictionary": "b723cf7702afababd5bd758afc3c8e027955154922c9d18a0b367b21bca821e6",
+      "groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "removed": 0,
+      "original": [
+        40,
+        40
+      ],
+      "counts": [
+        25,
+        7,
+        8,
+        40
+      ],
+      "split": "dc53bb87e7c211a01f8e533a8f42818eee595a4271f5e8ff641f1425cbe096a2"
+    },
+    {
+      "name": "ERing",
+      "family": "ERing",
+      "pins": [
+        "582d9d14bcda44a4bb4b7dc37bb210df70b57e4bf030245ebf1c28ae7e59edab",
+        "2399c7d2bc7d8b57466441e9f499afdace7ff8353b8ebff090799b22aaa8f812"
+      ],
+      "classes": 6,
+      "dictionary": "e1b7800c06d228ecdf19d34158c4a35b871cff964848f336eda6175fa53c332c",
+      "groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "removed": 0,
+      "original": [
+        30,
+        270
+      ],
+      "counts": [
+        18,
+        6,
+        6,
+        270
+      ],
+      "split": "359497907d2ead425af149439266527467b09818207c246976d1d3c128c0a107"
+    },
+    {
+      "name": "FingerMovements",
+      "family": "FingerMovements",
+      "pins": [
+        "bb8ec0c9a55c3a75f1bee488aa2118e365448d59bcfdbbb23843b31a9c2f6791",
+        "95d0ee150e5dea8f9fcb1002c509027327b4f336d9a3e630446141d7c61c5f74"
+      ],
+      "classes": 2,
+      "dictionary": "96e7ae6fca908dd4b33c795f596c58d8f56c92f36be557d65f8b5d79cf0e98a4",
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        [
+          20,
+          21,
+          22,
+          23
+        ],
+        [
+          24,
+          25,
+          26,
+          27
+        ]
+      ],
+      "removed": 0,
+      "original": [
+        316,
+        100
+      ],
+      "counts": [
+        190,
+        63,
+        63,
+        100
+      ],
+      "split": "7e2c0257aa9c3f40480d0afde9873dc2259e13782e1421807ae2fefe0c198441"
+    },
+    {
+      "name": "HandMovementDirection",
+      "family": "HandMovementDirection",
+      "pins": [
+        "f6af44ee301109b53f605e03e35201de79fbee6aa54106edb0f9428bf9851585",
+        "7142f46d18a1c53b9a32400c3b7b8e73f10fae73646ef5f3bc340253ab980eb6"
+      ],
+      "classes": 4,
+      "dictionary": "52ad649f429832858db70b02972b9910ab609e3371b6d7968bee736b9b01a6b8",
+      "groups": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ]
+      ],
+      "removed": 0,
+      "original": [
+        160,
+        74
+      ],
+      "counts": [
+        98,
+        30,
+        32,
+        74
+      ],
+      "split": "42aff4782c0473a60dab031ed0d3623a0ba3f291a644a135ecb6b96fe5d68603"
+    },
+    {
+      "name": "Heartbeat",
+      "family": "Heartbeat",
+      "pins": [
+        "4c9b4e877d94e64f70b5bb8a063c7712d41b2f09290236745c9b6db08d87513a",
+        "0891d32cf46e52d4c38c6ce3c0d00180ebd18352d4654e209972d413169a96a9"
+      ],
+      "classes": 2,
+      "dictionary": "f283b78a9370c14f6213b9dbc5eb4a6d2cde694c53899afa2a67c7868119d161",
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        [
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        [
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60
+        ]
+      ],
+      "removed": 0,
+      "original": [
+        204,
+        205
+      ],
+      "counts": [
+        124,
+        40,
+        40,
+        205
+      ],
+      "split": "4086a650eccb00412bc070d2c98641040a153340b18e2d193116792c5ce570c1"
+    },
+    {
+      "name": "JapaneseVowels",
+      "family": "JapaneseVowels",
+      "pins": [
+        "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be",
+        "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2"
+      ],
+      "classes": 9,
+      "dictionary": "4590e824e464c79094eef03d1b8580a417fa4c1a1853f9daf98c9caa8b1e4499",
+      "groups": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "removed": 0,
+      "original": [
+        270,
+        370
+      ],
+      "counts": [
+        164,
+        52,
+        54,
+        370
+      ],
+      "split": "c7dd19f3b59c0c6129d53265ef35a08e92076cdb13ff4c33c1a197adce3d7f65"
+    },
+    {
+      "name": "LSST",
+      "family": "LSST",
+      "pins": [
+        "34cd6eedbf0d555d737a052b1836d0247a699e254dafc8d2d87522301d6cd7fd",
+        "cfbd8e01f6229dbaf0b9bbdd8bd2d263c24089ce40688566defac3638eeb4894"
+      ],
+      "classes": 14,
+      "dictionary": "a8780332e9e0f7a7e5bcd084c53ddf5c7c87ce5bdef777ef02751d040be946dc",
+      "groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "removed": 0,
+      "original": [
+        2459,
+        2466
+      ],
+      "counts": [
+        753,
+        246,
+        491,
+        2466
+      ],
+      "split": "cc01955413662621965e03313c696342caf89c9ed1b3c6a43d7833421926ff5d"
+    },
+    {
+      "name": "NATOPS",
+      "family": "NATOPS",
+      "pins": [
+        "3567f0aa297e89327215ee1147537e06f7bdc51f48ac8d2c39aaa34fb1eab1b7",
+        "3a9a41a948c30d19db6b9e0ec44d946d42199c4f8724c2aa6e8b71b28612404e"
+      ],
+      "classes": 6,
+      "dictionary": "846c6ca3f56677b4c6d63df574eb29b99e7bae9111e6ad3e10f39cd492b12700",
+      "groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          12,
+          13,
+          14,
+          15
+        ],
+        [
+          16,
+          17,
+          18,
+          19
+        ],
+        [
+          20,
+          21,
+          22,
+          23
+        ]
+      ],
+      "removed": 0,
+      "original": [
+        180,
+        180
+      ],
+      "counts": [
+        111,
+        33,
+        36,
+        180
+      ],
+      "split": "10308249aa8ac2b24f82c80498263a412d198b2989734d155644decdd508bbe0"
+    },
+    {
+      "name": "RacketSports",
+      "family": "RacketSports",
+      "pins": [
+        "f5374faaaf6a1aad9ca2ec26d0e39ba61f26b8a6d6bf1766a691027c1ca6f023",
+        "c8179bbde0e45f41218ce4a46258524ae7abca7d0e7e45f4424a23d1b1d98d8d"
+      ],
+      "classes": 4,
+      "dictionary": "1dff9436a53d5aef24de4e6cc9bc55170f2d5144839a5dae568fc44968009612",
+      "groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "removed": 0,
+      "original": [
+        151,
+        152
+      ],
+      "counts": [
+        91,
+        30,
+        30,
+        152
+      ],
+      "split": "8e19c6a997a42b43f7052e9237d47f44abea8d69bb90ff94ee35365f95f7d5b8"
+    },
+    {
+      "name": "SelfRegulationSCP1",
+      "family": "SCP",
+      "pins": [
+        "3c3d53543b0c732788d03f47c1b34b36fd5f4f5415d29ebccc7323b67889444f",
+        "e4ffaf3639cf91ee979fb9083155b2d29a052c264534ed7d793e195cbaf5d943"
+      ],
+      "classes": 2,
+      "dictionary": "d0c1d0b4d854e29fc89a956cc6aed075cf9aa240bc00e0a6b792f6bd58558e7f",
+      "groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "removed": 0,
+      "original": [
+        268,
+        293
+      ],
+      "counts": [
+        162,
+        53,
+        53,
+        293
+      ],
+      "split": "2a0a64264bbfaaec9b9d06d49f932fe9ec7526082d48cb07a99891eb28071f9c"
+    },
+    {
+      "name": "SelfRegulationSCP2",
+      "family": "SCP",
+      "pins": [
+        "d0ef3a7fc63fb19d0245f87574107dd5d9f673fff21080d4d49c6f8eba7020a8",
+        "aaf7f9aef7808377d826104f0bb67c3a50d504eddfe60f6e3169190502642cde"
+      ],
+      "classes": 2,
+      "dictionary": "d0c1d0b4d854e29fc89a956cc6aed075cf9aa240bc00e0a6b792f6bd58558e7f",
+      "groups": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "removed": 0,
+      "original": [
+        200,
+        180
+      ],
+      "counts": [
+        120,
+        40,
+        40,
+        180
+      ],
+      "split": "6ceb0519fc959aac7a50ff223374c741c3a731c19de66f158ae2ea83d767038b"
+    },
+    {
+      "name": "SpokenArabicDigits",
+      "family": "SpokenArabicDigits",
+      "pins": [
+        "77c1650c5f72d418e63848cdb456ee3a27a491e95c142e9cc20855c5aa9758c4",
+        "b4c6c528c0dd3089238c925d3f697889c19013930afd151bd8caf00757292fb8"
+      ],
+      "classes": 10,
+      "dictionary": "74ae911db37a9a73aca0770ea0bd1251bde83a26b86d4bb9d1cef6e360769bf7",
+      "groups": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          12
+        ]
+      ],
+      "removed": 107,
+      "original": [
+        6599,
+        2199
+      ],
+      "counts": [
+        1150,
+        380,
+        512,
+        2174
+      ],
+      "split": "285ebf3ad62663eb994ba664470b3b11c37b2813271e49d13c92f21e869c3f9f"
+    }
+  ]
+}

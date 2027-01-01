@@ -397,6 +397,8 @@ jobs:
           python3 -B scripts/studies/multiview/test_margin.py
           python3 -B scripts/studies/multiview/figure.py
           git diff --exit-code -- assets/multiview-81.svg
+      - name: Verify frozen channel review design
+        run: node scripts/studies/channels/run.mjs --verify
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
