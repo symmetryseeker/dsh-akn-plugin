@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="676" viewBox="0 0 1110 676" role="img" aria-labelledby="title desc">
+<title id="title">Shared experience and whole-script selection</title>
+<desc id="desc">Three of seven comparisons pass. Gains over matched private experience are near zero. Even perfect choice among 27 scripts cannot deliver a one percent improvement over the best fixed operator.</desc>
+<rect width="1110" height="676" rx="16" fill="#f8fbfe"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="32" y="35" font-size="14" fill="#007465" font-weight="700" text-anchor="start">AEN   /   STUDY 100      •      DEVELOPMENT REPLAY</text>
+<text x="32" y="78" font-size="29" fill="#152e44" font-weight="700" text-anchor="start">Joint repair is strong even without shared history</text>
+<text x="32" y="110" font-size="16" fill="#465e75" font-weight="400" text-anchor="start">160 reused job shops   •   Same initial schedule   •   18 edits per policy   •   Positive = shorter completion time</text>
+<text x="32" y="156" font-size="15" fill="#465e75" font-weight="700" text-anchor="start">Comparison</text>
+<text x="262" y="156" font-size="15" fill="#465e75" font-weight="700" text-anchor="start">Mean reduction (%)</text>
+<text x="696" y="156" font-size="15" fill="#465e75" font-weight="700" text-anchor="start">Mean  [95% CI]</text>
+<text x="930" y="156" font-size="15" fill="#465e75" font-weight="700" text-anchor="start">Ceiling</text>
+<text x="1023" y="156" font-size="15" fill="#465e75" font-weight="700" text-anchor="start">Test</text>
+<line x1="324" y1="173" x2="324" y2="490" stroke="#465e75" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="324" y="514" font-size="14" fill="#465e75" font-weight="400" text-anchor="middle">0</text>
+<line x1="426" y1="173" x2="426" y2="490" stroke="#a33f1b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="426" y="514" font-size="14" fill="#a33f1b" font-weight="700" text-anchor="middle">1</text>
+<line x1="528" y1="173" x2="528" y2="490" stroke="#cfdae6" stroke-width="1" stroke-dasharray="none"/>
+<text x="528" y="514" font-size="14" fill="#465e75" font-weight="400" text-anchor="middle">2</text>
+<line x1="630" y1="173" x2="630" y2="490" stroke="#cfdae6" stroke-width="1" stroke-dasharray="none"/>
+<text x="630" y="514" font-size="14" fill="#465e75" font-weight="400" text-anchor="middle">3</text>
+<text x="32" y="200" font-size="17" fill="#152e44" font-weight="700" text-anchor="start">Private experience</text>
+<line x1="315.25" y1="194" x2="329.8" y2="194" stroke="#255783" stroke-width="3" stroke-dasharray="none"/>
+<line x1="315.25" y1="188" x2="315.25" y2="200" stroke="#255783" stroke-width="2" stroke-dasharray="none"/>
+<line x1="329.8" y1="188" x2="329.8" y2="200" stroke="#255783" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="322.53" cy="194" r="5" fill="#255783"/>
+<text x="696" y="200" font-size="16" fill="#255783" font-weight="700" text-anchor="start">-0.01  [-0.09, 0.06]</text>
+<text x="960" y="200" font-size="16" fill="#152e44" font-weight="700" text-anchor="middle">0.74%</text>
+<text x="1043" y="200" font-size="15" fill="#465e75" font-weight="700" text-anchor="middle">Fail</text>
+<text x="32" y="246" font-size="17" fill="#152e44" font-weight="700" text-anchor="start">Fixed from history</text>
+<line x1="281.86" y1="240" x2="301.23" y2="240" stroke="#a33f1b" stroke-width="3" stroke-dasharray="none"/>
+<line x1="281.86" y1="234" x2="281.86" y2="246" stroke="#a33f1b" stroke-width="2" stroke-dasharray="none"/>
+<line x1="301.23" y1="234" x2="301.23" y2="246" stroke="#a33f1b" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="291.54" cy="240" r="5" fill="#a33f1b"/>
+<text x="696" y="246" font-size="16" fill="#a33f1b" font-weight="700" text-anchor="start">-0.32  [-0.41, -0.22]</text>
+<text x="960" y="246" font-size="16" fill="#152e44" font-weight="700" text-anchor="middle">0.44%</text>
+<text x="1043" y="246" font-size="15" fill="#465e75" font-weight="700" text-anchor="middle">Fail</text>
+<text x="32" y="292" font-size="17" fill="#152e44" font-weight="700" text-anchor="start">First-stage feedback</text>
+<line x1="282.16" y1="286" x2="301.8" y2="286" stroke="#a33f1b" stroke-width="3" stroke-dasharray="none"/>
+<line x1="282.16" y1="280" x2="282.16" y2="292" stroke="#a33f1b" stroke-width="2" stroke-dasharray="none"/>
+<line x1="301.8" y1="280" x2="301.8" y2="292" stroke="#a33f1b" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="291.98" cy="286" r="5" fill="#a33f1b"/>
+<text x="696" y="292" font-size="16" fill="#a33f1b" font-weight="700" text-anchor="start">-0.31  [-0.41, -0.22]</text>
+<text x="960" y="292" font-size="16" fill="#152e44" font-weight="700" text-anchor="middle">0.44%</text>
+<text x="1043" y="292" font-size="15" fill="#465e75" font-weight="700" text-anchor="middle">Fail</text>
+<text x="32" y="338" font-size="17" fill="#152e44" font-weight="700" text-anchor="start">Adjacent swap</text>
+<line x1="581.55" y1="332" x2="627.85" y2="332" stroke="#007465" stroke-width="3" stroke-dasharray="none"/>
+<line x1="581.55" y1="326" x2="581.55" y2="338" stroke="#007465" stroke-width="2" stroke-dasharray="none"/>
+<line x1="627.85" y1="326" x2="627.85" y2="338" stroke="#007465" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="604.7" cy="332" r="5" fill="#007465"/>
+<text x="696" y="338" font-size="16" fill="#007465" font-weight="700" text-anchor="start">+2.75  [2.52, 2.98]</text>
+<text x="960" y="338" font-size="16" fill="#152e44" font-weight="700" text-anchor="middle">3.49%</text>
+<text x="1043" y="338" font-size="15" fill="#007465" font-weight="700" text-anchor="middle">Pass</text>
+<text x="32" y="384" font-size="17" fill="#152e44" font-weight="700" text-anchor="start">Block insertion</text>
+<line x1="492.0" y1="378" x2="533.88" y2="378" stroke="#007465" stroke-width="3" stroke-dasharray="none"/>
+<line x1="492.0" y1="372" x2="492.0" y2="384" stroke="#007465" stroke-width="2" stroke-dasharray="none"/>
+<line x1="533.88" y1="372" x2="533.88" y2="384" stroke="#007465" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="512.94" cy="378" r="5" fill="#007465"/>
+<text x="696" y="384" font-size="16" fill="#007465" font-weight="700" text-anchor="start">+1.85  [1.65, 2.06]</text>
+<text x="960" y="384" font-size="16" fill="#152e44" font-weight="700" text-anchor="middle">2.60%</text>
+<text x="1043" y="384" font-size="15" fill="#007465" font-weight="700" text-anchor="middle">Pass</text>
+<text x="32" y="430" font-size="17" fill="#152e44" font-weight="700" text-anchor="start">Joint repair</text>
+<line x1="281.86" y1="424" x2="301.23" y2="424" stroke="#a33f1b" stroke-width="3" stroke-dasharray="none"/>
+<line x1="281.86" y1="418" x2="281.86" y2="430" stroke="#a33f1b" stroke-width="2" stroke-dasharray="none"/>
+<line x1="301.23" y1="418" x2="301.23" y2="430" stroke="#a33f1b" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="291.54" cy="424" r="5" fill="#a33f1b"/>
+<text x="696" y="430" font-size="16" fill="#a33f1b" font-weight="700" text-anchor="start">-0.32  [-0.41, -0.22]</text>
+<text x="960" y="430" font-size="16" fill="#152e44" font-weight="700" text-anchor="middle">0.44%</text>
+<text x="1043" y="430" font-size="15" fill="#465e75" font-weight="700" text-anchor="middle">Fail</text>
+<text x="32" y="476" font-size="17" fill="#152e44" font-weight="700" text-anchor="start">Greedy search</text>
+<line x1="579.78" y1="470" x2="620.52" y2="470" stroke="#007465" stroke-width="3" stroke-dasharray="none"/>
+<line x1="579.78" y1="464" x2="579.78" y2="476" stroke="#007465" stroke-width="2" stroke-dasharray="none"/>
+<line x1="620.52" y1="464" x2="620.52" y2="476" stroke="#007465" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="600.15" cy="470" r="5" fill="#007465"/>
+<text x="696" y="476" font-size="16" fill="#007465" font-weight="700" text-anchor="start">+2.71  [2.51, 2.91]</text>
+<text x="960" y="476" font-size="16" fill="#152e44" font-weight="700" text-anchor="middle">3.44%</text>
+<text x="1043" y="476" font-size="15" fill="#007465" font-weight="700" text-anchor="middle">Pass</text>
+<rect x="25" y="536" width="1060" height="118" rx="10" fill="#e6eff6"/>
+<text x="46" y="570" font-size="17" fill="#152e44" font-weight="700" text-anchor="start">The ceiling assumes perfect hindsight over all 27 scripts. Against private experience it is only 0.74%.</text>
+<text x="46" y="603" font-size="15" fill="#465e75" font-weight="400" text-anchor="start">Dashed line = 1% margin. Seven one-sided tests with Bonferroni correction. Intervals are unadjusted.</text>
+<text x="46" y="629" font-size="15" fill="#465e75" font-weight="400" text-anchor="start">Fixed selection always chose joint repair. Equal graph-check counts allow different numbers of machine edits.</text>
+</g></svg>

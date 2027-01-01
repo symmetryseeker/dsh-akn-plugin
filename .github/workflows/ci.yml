@@ -512,6 +512,12 @@ jobs:
           python3 -B scripts/studies/repair/score.py --check
           python3 -B scripts/studies/repair/figure.py
           git diff --exit-code -- assets/repair-99.svg
+      - name: Verify block repair workflows, seven contrasts and both ceilings
+        run: |
+          node scripts/studies/block/repeat.mjs
+          python3 -B scripts/studies/block/score.py --check
+          python3 -B scripts/studies/block/figure.py
+          git diff --exit-code -- assets/block-100.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
