@@ -25,9 +25,9 @@ def verified(path, size, expected):
                 'Wrong file digest for '+path.name)
 
 
-def fetch(folder):
+def fetch(folder, sources=SOURCES):
     folder.mkdir(parents=True, exist_ok=True)
-    for name, size, expected in SOURCES.values():
+    for name, size, expected in sources.values():
         path = folder/name
         if path.exists():
             verified(path, size, expected)
