@@ -1,0 +1,14 @@
+{
+  "commit": "9826b62bc1ef4d00e70339c0d84a083d7e35ec79",
+  "sha256": {
+    "claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json": "40a2c6a246eab27db5cdefda895fbe7f44be78a23d300817248534aa606d66de",
+    "claude-3-7-sonnet-20250219_retail_default_gpt-4.1-2025-04-14_4trials.json": "ed41dbd18c080154156484e3a0122c095e324a11367a640d88e15956daed7b9d",
+    "claude-3-7-sonnet-20250219_telecom_default_gpt-4.1-2025-04-14_4trials.json": "f49e540896fe91ab8631647f02eb777ef6fed5a6ebec545f43e71d0504e227b2",
+    "gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json": "31d19e79b8ddc5934a60701f913ff5fefb41dee5e68f7b813c26254ab2e2d5c8",
+    "gpt-4.1-2025-04-14_retail_default_gpt-4.1-2025-04-14_4trials.json": "5fc5b96ada0fe46a463eaed98d1bfed9947fe073bac052290162dae18d71394e",
+    "gpt-4.1-2025-04-14_telecom_default_gpt-4.1-2025-04-14_4trials.json": "8e1793f57a9e216514dbce1f93b44b0592d5904f1c5b97ab711906782107a1f2",
+    "o4-mini-2025-04-16_airline_default_gpt-4.1-2025-04-14_4trials.json": "6a3a354c9bce42b52905af096e9cea6f555548acbb17b567fd403c356df7b4ec",
+    "o4-mini-2025-04-16_retail_default_gpt-4.1-2025-04-14_4trials.json": "7135f38bbbbd46d6babe830574c8623bb276d8fd6da316580b905cf513853f98",
+    "o4-mini-2025-04-16_telecom_default_gpt-4.1-2025-04-14_4trials.json": "1f46a6f296694bdb3ae203e6b379cdada0b8f17b648a4cf90d6343de1f1fb070"
+  }
+}

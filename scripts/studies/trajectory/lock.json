@@ -1,0 +1,82 @@
+{
+  "totals": [
+    38,
+    86,
+    86
+  ],
+  "history": [
+    [
+      {
+        "attempts": 48,
+        "domain": 0,
+        "source": 0,
+        "wins": 23
+      },
+      {
+        "attempts": 48,
+        "domain": 0,
+        "source": 1,
+        "wins": 32
+      },
+      {
+        "attempts": 48,
+        "domain": 0,
+        "source": 2,
+        "wins": 25
+      }
+    ],
+    [
+      {
+        "attempts": 112,
+        "domain": 1,
+        "source": 0,
+        "wins": 88
+      },
+      {
+        "attempts": 112,
+        "domain": 1,
+        "source": 1,
+        "wins": 83
+      },
+      {
+        "attempts": 112,
+        "domain": 1,
+        "source": 2,
+        "wins": 81
+      }
+    ],
+    [
+      {
+        "attempts": 112,
+        "domain": 2,
+        "source": 0,
+        "wins": 55
+      },
+      {
+        "attempts": 112,
+        "domain": 2,
+        "source": 1,
+        "wins": 38
+      },
+      {
+        "attempts": 112,
+        "domain": 2,
+        "source": 2,
+        "wins": 43
+      }
+    ]
+  ],
+  "peers": [
+    4583,
+    12561,
+    17167
+  ],
+  "novel": [
+    2734,
+    5932,
+    9993
+  ],
+  "inputs": "a225f1ac7882f08529240bd665e42965a5545d391d39099d091bf65614b80482",
+  "usage": "3be998e17accb328ebaecf2007230ba576563ae1e474f988d7526867e4ca9766",
+  "choices": "5f5f4b2ddc01d3b12166c364fa1120911b2cf7930cdfc2d49c5b8679bc2737c3"
+}
