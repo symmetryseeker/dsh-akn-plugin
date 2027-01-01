@@ -422,6 +422,16 @@ Llama 3.1 和 Mistral 启用复核，另三个接收者保留全部原答。五�
 
 [预登记](https://github.com/symmetryseeker/dsh-akn-plugin/blob/af656bfc65da51d5730e0aa091a922db754a71c1/docs/study-95-plan.md) · [决策摘要](https://github.com/symmetryseeker/dsh-akn-plugin/blob/8922ae44cf1b57a0037d9826b72772292421c3f7/scripts/studies/trajectory/lock.json) · [纠错与致错分解](./docs/trajectory-study-95.md) · [复算程序](./scripts/studies/trajectory/)
 
+### 同伴建议改变工具操作时，核对一次值多少？
+
+[第 96 轮](./docs/effects-study-96.md)在第 95 轮已有数据上做开发重放。要求另一个模型完整匹配变更后，相对同一份本地参照，致错窗口从 2,365 降到 518，纠错窗口也从 4,878 降到 1,868。**选中轨迹成功率下降 1.92 个百分点**。按致错损失为纠错收益两倍计算，每百窗口效用增加 1.13，校正区间为 [−1.54, 3.80]。
+
+更简单的“遇到本地未出现过的调用就退回”在这批数据上多纠正 13 个窗口、少引入 84 个错误。调整损失权重无法消除这个差距。模型间的一致性只能作为研究信号。本地审查模块另行核对完整计划、独立证据和撤回状态，不授权执行。
+
+![开发性重放，交叉核对减少致错也损失纠错，简单拒绝新调用的样本效用更高](./assets/effects-96.svg)
+
+[计分前方案](https://github.com/symmetryseeker/dsh-akn-plugin/blob/c398d768de2468fcb929666ff20195e498a9c7fc/docs/study-96-plan.md) · [决策摘要](https://github.com/symmetryseeker/dsh-akn-plugin/blob/567cb5f67e4208d7a8ae45eec106b1c3f85a5680/scripts/studies/effects/lock.json) · [损益边界与限制](./docs/effects-study-96.md) · [离线复算](./scripts/studies/effects/)
+
 ### Codex 使用本地经验时，哪些变化来自卡片本身？
 
 **三组 Codex 实验复核。** 在同一批 32 道任务上，通用建议通过 25 题，加同格式通用卡通过 30 题，私人卡通过 31 题。私人卡直接替换通用卡后每千题净效用为 +14.69，两个模板的结果方向相反。复杂任务中，追加同伴比私人重试少通过 2/16 题。当前证据支持先验证本地需求，再决定是否读取同伴记录。[第 46 轮成本界限与完整复算](./docs/codex-margins-study-46.md)

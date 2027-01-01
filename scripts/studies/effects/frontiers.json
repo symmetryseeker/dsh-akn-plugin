@@ -1,0 +1,118 @@
+{
+  "network": {
+    "againstDS": {
+      "possible": true,
+      "lowerExclusive": {
+        "numerator": "3010",
+        "denominator": "1847",
+        "source": "D"
+      },
+      "upperExclusive": {
+        "numerator": "1311",
+        "denominator": "326",
+        "source": "S"
+      },
+      "tiedSlopeBlockers": []
+    },
+    "againstN": {
+      "possible": false,
+      "lowerExclusive": {
+        "numerator": "0",
+        "denominator": "1",
+        "source": null
+      },
+      "upperExclusive": {
+        "numerator": "-13",
+        "denominator": "84",
+        "source": "N"
+      },
+      "tiedSlopeBlockers": []
+    }
+  },
+  "airline": {
+    "againstDS": {
+      "possible": true,
+      "lowerExclusive": {
+        "numerator": "27",
+        "denominator": "32",
+        "source": "D"
+      },
+      "upperExclusive": {
+        "numerator": "89",
+        "denominator": "20",
+        "source": "S"
+      },
+      "tiedSlopeBlockers": []
+    },
+    "againstN": {
+      "possible": true,
+      "lowerExclusive": {
+        "numerator": "0",
+        "denominator": "1",
+        "source": null
+      },
+      "upperExclusive": {
+        "numerator": "43",
+        "denominator": "28",
+        "source": "N"
+      },
+      "tiedSlopeBlockers": []
+    }
+  },
+  "retail": {
+    "againstDS": {
+      "possible": true,
+      "lowerExclusive": {
+        "numerator": "744",
+        "denominator": "371",
+        "source": "D"
+      },
+      "upperExclusive": {
+        "numerator": "302",
+        "denominator": "49",
+        "source": "S"
+      },
+      "tiedSlopeBlockers": []
+    },
+    "againstN": {
+      "possible": true,
+      "lowerExclusive": {
+        "numerator": "0",
+        "denominator": "1",
+        "source": null
+      },
+      "upperExclusive": null,
+      "tiedSlopeBlockers": []
+    }
+  },
+  "telecom": {
+    "againstDS": {
+      "possible": true,
+      "lowerExclusive": {
+        "numerator": "1807",
+        "denominator": "932",
+        "source": "D"
+      },
+      "upperExclusive": {
+        "numerator": "55",
+        "denominator": "21",
+        "source": "S"
+      },
+      "tiedSlopeBlockers": []
+    },
+    "againstN": {
+      "possible": false,
+      "lowerExclusive": {
+        "numerator": "0",
+        "denominator": "1",
+        "source": null
+      },
+      "upperExclusive": {
+        "numerator": "-246",
+        "denominator": "91",
+        "source": "N"
+      },
+      "tiedSlopeBlockers": []
+    }
+  }
+}

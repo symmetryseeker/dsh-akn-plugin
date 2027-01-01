@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="543" viewBox="0 0 1080 543" role="img" aria-labelledby="title desc">
+<title id="title">When should a peer change a tool operation?</title>
+<desc id="desc">Retrospective replay of 210 tasks. Matching changed operations prevents many regressions but loses corrections. Rejecting any novel call gives the highest sample utility of these four rules.</desc>
+<rect width="1080" height="543" rx="16" fill="#fbfcff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="29" y="32" font-size="14" fill="#087568" text-anchor="start" font-weight="700">AEN    /    STUDY 96     •     DEVELOPMENT REPLAY    /    τ²-BENCH</text>
+<text x="29" y="71" font-size="28" fill="#122d42" text-anchor="start" font-weight="700">Which peer suggestions are worth keeping?</text>
+<text x="29" y="101" font-size="15" fill="#486077" text-anchor="start" font-weight="400">Each correction earns 1 unit. Each regression costs 2. All changes use the same local selection as reference.</text>
+<text x="29" y="149" font-size="15" fill="#122d42" text-anchor="start" font-weight="700">Selection rule</text>
+<text x="435" y="149" font-size="15" fill="#b34627" text-anchor="middle" font-weight="700">Loss × 2</text>
+<text x="658" y="149" font-size="15" fill="#087568" text-anchor="middle" font-weight="700">Gain</text>
+<text x="897" y="149" font-size="15" fill="#122d42" text-anchor="end" font-weight="700">Net / 100</text>
+<text x="1044" y="149" font-size="15" fill="#122d42" text-anchor="end" font-weight="700">Success</text>
+<rect x="349.000" y="164" width="1.000" height="209" fill="#dbe5ec"/>
+<text x="349" y="391" font-size="13" fill="#486077" text-anchor="middle" font-weight="400">-8</text>
+<rect x="397.000" y="164" width="1.000" height="209" fill="#dbe5ec"/>
+<text x="397" y="391" font-size="13" fill="#486077" text-anchor="middle" font-weight="400">-6</text>
+<rect x="445.000" y="164" width="1.000" height="209" fill="#dbe5ec"/>
+<text x="445" y="391" font-size="13" fill="#486077" text-anchor="middle" font-weight="400">-4</text>
+<rect x="493.000" y="164" width="1.000" height="209" fill="#dbe5ec"/>
+<text x="493" y="391" font-size="13" fill="#486077" text-anchor="middle" font-weight="400">-2</text>
+<rect x="541.000" y="164" width="1.000" height="209" fill="#9aabbb"/>
+<text x="541" y="391" font-size="13" fill="#486077" text-anchor="middle" font-weight="400">0</text>
+<rect x="589.000" y="164" width="1.000" height="209" fill="#dbe5ec"/>
+<text x="589" y="391" font-size="13" fill="#486077" text-anchor="middle" font-weight="400">2</text>
+<rect x="637.000" y="164" width="1.000" height="209" fill="#dbe5ec"/>
+<text x="637" y="391" font-size="13" fill="#486077" text-anchor="middle" font-weight="400">4</text>
+<rect x="685.000" y="164" width="1.000" height="209" fill="#dbe5ec"/>
+<text x="685" y="391" font-size="13" fill="#486077" text-anchor="middle" font-weight="400">6</text>
+<rect x="733.000" y="164" width="1.000" height="209" fill="#dbe5ec"/>
+<text x="733" y="391" font-size="13" fill="#486077" text-anchor="middle" font-weight="400">8</text>
+<text x="30" y="196" font-size="16" fill="#486077" text-anchor="start" font-weight="700">D</text>
+<text x="59" y="196" font-size="16" fill="#122d42" text-anchor="start" font-weight="400">Unrestricted peer selection</text>
+<rect x="353.302" y="180" width="187.698" height="20" fill="#b34627"/>
+<rect x="541.000" y="180" width="193.571" height="20" fill="#087568"/>
+<text x="897" y="196" font-size="17" fill="#122d42" text-anchor="end" font-weight="700">+0.24</text>
+<text x="1044" y="196" font-size="16" fill="#122d42" text-anchor="end" font-weight="400">64.91%</text>
+<text x="30" y="247" font-size="16" fill="#486077" text-anchor="start" font-weight="700">S</text>
+<text x="59" y="247" font-size="16" fill="#122d42" text-anchor="start" font-weight="400">Same operations only</text>
+<rect x="525.762" y="231" width="15.238" height="20" fill="#b34627"/>
+<rect x="541.000" y="231" width="22.103" height="20" fill="#087568"/>
+<text x="897" y="247" font-size="17" fill="#122d42" text-anchor="end" font-weight="700">+0.29</text>
+<text x="1044" y="247" font-size="16" fill="#122d42" text-anchor="end" font-weight="400">61.36%</text>
+<text x="30" y="298" font-size="16" fill="#486077" text-anchor="start" font-weight="700">T</text>
+<text x="59" y="298" font-size="16" fill="#122d42" text-anchor="start" font-weight="400">Match changed operations</text>
+<rect x="499.889" y="282" width="41.111" height="20" fill="#b34627"/>
+<rect x="541.000" y="282" width="74.127" height="20" fill="#087568"/>
+<text x="897" y="298" font-size="17" fill="#122d42" text-anchor="end" font-weight="700">+1.38</text>
+<text x="1044" y="298" font-size="16" fill="#122d42" text-anchor="end" font-weight="400">62.98%</text>
+<text x="30" y="349" font-size="16" fill="#486077" text-anchor="start" font-weight="700">N</text>
+<text x="59" y="349" font-size="16" fill="#122d42" text-anchor="start" font-weight="400">Reject any novel call</text>
+<rect x="506.556" y="333" width="34.444" height="20" fill="#b34627"/>
+<rect x="541.000" y="333" width="74.643" height="20" fill="#087568"/>
+<text x="897" y="349" font-size="17" fill="#122d42" text-anchor="end" font-weight="700">+1.67</text>
+<text x="1044" y="349" font-size="16" fill="#122d42" text-anchor="end" font-weight="400">63.14%</text>
+<rect x="29.000" y="410" width="1022.000" height="1" fill="#dbe5ec"/>
+<text x="29" y="444" font-size="18" fill="#122d42" text-anchor="start" font-weight="700">Primary contrast, T vs. D     +1.13 units per 100     •     Adjusted interval [-1.54, +3.80]</text>
+<text x="29" y="480" font-size="15" fill="#486077" text-anchor="start" font-weight="400">210 paired tasks. Six Bonferroni-adjusted intervals. Prior outcomes were known when designing this replay.</text>
+<text x="29" y="510" font-size="15" fill="#486077" text-anchor="start" font-weight="400">Review costs excluded. Matching one other model does not establish independent evidence or authorization.</text>
+</g></svg>
