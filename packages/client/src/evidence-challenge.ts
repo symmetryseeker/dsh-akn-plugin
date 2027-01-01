@@ -163,9 +163,14 @@ export function prepareEvidenceChallenge(
     const now = Date.now()
     if (proof.checkDigest !== check || proof.verifier !== verifier ||
         now < proof.validFromMs || now >= proof.expiresAtMs) return finish('hold', 1)
-    if (proof.contextual === 'refuted')
-      return finish(proof.prior === 'supported' ? 'revert' : 'hold', 1)
-    if (proof.contextual === 'supported' && proof.prior === 'supported') return finish('hold', 1)
-    return finish('retain', 1)
+    return finish(resolveEvidenceAction(proof.prior, proof.contextual), 1)
   }
+}
+
+/** Decision table only. The caller must validate identity and evidence first. */
+export function resolveEvidenceAction(a: ChallengeReceipt['prior'], b: ChallengeReceipt['contextual']) {
+  const prior = verdict.parse(a), contextual = verdict.parse(b)
+  if (contextual === 'refuted') return prior === 'supported' ? 'revert' : 'hold'
+  if (contextual === 'supported' && prior === 'supported') return 'hold'
+  return 'retain'
 }

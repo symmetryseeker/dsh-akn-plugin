@@ -1,0 +1,7 @@
+{
+  "requests": "827d9a6e7977e8b2547c3ac73a921da6eb0130e53ba47279951cb91d4a09ca38",
+  "decisions": "12e620dc5bc72b27695435ec70bf70bebc1c21312638424dd9a152afc2a48808",
+  "receivers": 4,
+  "batches": 100,
+  "items": 10000
+}
