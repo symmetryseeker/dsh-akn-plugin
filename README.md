@@ -388,6 +388,16 @@ Llama 3.1 和 Mistral 启用复核，另三个接收者保留全部原答。五�
 
 [预登记](https://github.com/symmetryseeker/dsh-akn-plugin/blob/b6d8d579ddcb110c9e475cc4a7ce5dd0a72670b9/docs/study-90-plan.md) · [判分前的决策](https://github.com/symmetryseeker/dsh-akn-plugin/tree/53b913744329c3f6cb658eb780e052b9abb5941f/scripts/studies/exposure) · [全部结果](./docs/exposure-study-90.md) · [离线复算](./scripts/studies/exposure/)
 
+### 每 100 次任务只核验 5 次，哪些收益可以重现？
+
+[第 92 轮](./docs/challenge-study-92.md)用 10,000 张 CIFAR-10 测试图像、四个模型的公开预测和额外采集的 CIFAR-10H 人工判断，重放共享异议后的定向核验。每批最多核查五张。相对单独作答，四个接收者均通过预登记检验，正确率提高 **0.95 至 4.44 个百分点**。
+
+![异议后核验相对本机、直接采纳、私人求助与同信息排序分别有 4、3、2、0 个接收模型通过检验](./assets/challenge-92.svg)
+
+**16 项主检验通过 9 项。** 对照获得相同的同伴报告和核验名额时，没有一个模型能证明共享排序的额外优势。四模型融合再求助的正确率为 97.79%，高于四个接收者采用双候选核验的结果。结论限于本次图像分类重放，真实 Agent 接入及计费净收益仍待验证。
+
+[预登记](https://github.com/symmetryseeker/dsh-akn-plugin/blob/23d2cd7ea8fbbe1e7c5492938743e72e99870453/docs/study-92-plan.md) · [判分前的决策摘要](https://github.com/symmetryseeker/dsh-akn-plugin/blob/781c919a9a913b98fe68516ad2f1be9817765f68/scripts/studies/challenge/lock.json) · [对照与限制](./docs/challenge-study-92.md) · [离线复算](./scripts/studies/challenge/)
+
 ### Codex 使用本地经验时，哪些变化来自卡片本身？
 
 **三组 Codex 实验复核。** 在同一批 32 道任务上，通用建议通过 25 题，加同格式通用卡通过 30 题，私人卡通过 31 题。私人卡直接替换通用卡后每千题净效用为 +14.69，两个模板的结果方向相反。复杂任务中，追加同伴比私人重试少通过 2/16 题。当前证据支持先验证本地需求，再决定是否读取同伴记录。[第 46 轮成本界限与完整复算](./docs/codex-margins-study-46.md)

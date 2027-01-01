@@ -1,0 +1,651 @@
+{
+  "batchDigest": "df74b5e92651aa8be5858855ef4a066230742d25de8b440ab4ba5caa29e99220",
+  "frozen": {
+    "batches": 100,
+    "decisions": "12e620dc5bc72b27695435ec70bf70bebc1c21312638424dd9a152afc2a48808",
+    "items": 10000,
+    "receivers": 4,
+    "requests": "827d9a6e7977e8b2547c3ac73a921da6eb0130e53ba47279951cb91d4a09ca38"
+  },
+  "joint": false,
+  "passed": {
+    "C": 4,
+    "G": 3,
+    "L": 2,
+    "Q": 0
+  },
+  "receivers": {
+    "DenseNet": {
+      "arms": {
+        "A": {
+          "accuracyPct": 97.79,
+          "correct": 9779,
+          "held": 0,
+          "panelVotes": 25519,
+          "panels": 500,
+          "peerPositions": 30000,
+          "unpricedPer1000": 933.7,
+          "wrong": 221
+        },
+        "C": {
+          "accuracyPct": 96.68,
+          "correct": 9668,
+          "held": 0,
+          "panelVotes": 0,
+          "panels": 0,
+          "peerPositions": 0,
+          "unpricedPer1000": 900.4,
+          "wrong": 332
+        },
+        "D": {
+          "accuracyPct": 97.63,
+          "correct": 9763,
+          "held": 29,
+          "panelVotes": 17829,
+          "panels": 349,
+          "peerPositions": 30000,
+          "unpricedPer1000": 934.7,
+          "wrong": 208
+        },
+        "F": {
+          "accuracyPct": 96.11,
+          "correct": 9611,
+          "held": 0,
+          "panelVotes": 0,
+          "panels": 0,
+          "peerPositions": 30000,
+          "unpricedPer1000": 883.3,
+          "wrong": 389
+        },
+        "G": {
+          "accuracyPct": 95.63,
+          "correct": 9563,
+          "held": 0,
+          "panelVotes": 0,
+          "panels": 0,
+          "peerPositions": 30000,
+          "unpricedPer1000": 868.9,
+          "wrong": 437
+        },
+        "L": {
+          "accuracyPct": 98.09,
+          "correct": 9809,
+          "held": 0,
+          "panelVotes": 25519,
+          "panels": 500,
+          "peerPositions": 0,
+          "unpricedPer1000": 942.7,
+          "wrong": 191
+        },
+        "Q": {
+          "accuracyPct": 97.62,
+          "correct": 9762,
+          "held": 29,
+          "panelVotes": 17809,
+          "panels": 349,
+          "peerPositions": 30000,
+          "unpricedPer1000": 934.4,
+          "wrong": 209
+        },
+        "U": {
+          "accuracyPct": 97.88,
+          "correct": 9788,
+          "held": 0,
+          "panelVotes": 17829,
+          "panels": 349,
+          "peerPositions": 30000,
+          "unpricedPer1000": 936.4,
+          "wrong": 212
+        }
+      },
+      "commonRequests": 329,
+      "eligible": 392,
+      "requestBoundPctPoints": 0.4,
+      "sameRequestBatches": 83,
+      "tests": {
+        "C": {
+          "adjusted": 8.37479511e-13,
+          "ci95": [
+            0.777584162,
+            1.122415838
+          ],
+          "delta": 0.95,
+          "equal": 30,
+          "gain": 97,
+          "loss": 2,
+          "margin": 0.2,
+          "negative": 2,
+          "p": 5.234246946e-14,
+          "passed": true,
+          "positive": 68,
+          "standardError": 0.086893642
+        },
+        "G": {
+          "adjusted": 1.9566506e-23,
+          "ci95": [
+            1.736945229,
+            2.263054771
+          ],
+          "delta": 2,
+          "equal": 11,
+          "gain": 208,
+          "loss": 8,
+          "margin": 0.2,
+          "negative": 2,
+          "p": 1.222906625e-24,
+          "passed": true,
+          "positive": 87,
+          "standardError": 0.132573593
+        },
+        "L": {
+          "adjusted": 1.0,
+          "ci95": [
+            -0.643684237,
+            -0.276315763
+          ],
+          "delta": -0.46,
+          "equal": 33,
+          "gain": 40,
+          "loss": 86,
+          "margin": 0.2,
+          "negative": 53,
+          "p": 0.999999999917,
+          "passed": false,
+          "positive": 14,
+          "standardError": 0.092572658
+        },
+        "Q": {
+          "adjusted": 1.0,
+          "ci95": [
+            -0.024483168,
+            0.044483168
+          ],
+          "delta": 0.01,
+          "equal": 97,
+          "gain": 3,
+          "loss": 2,
+          "margin": 0.2,
+          "negative": 1,
+          "p": 1.0,
+          "passed": false,
+          "positive": 2,
+          "standardError": 0.017378728
+        }
+      }
+    },
+    "PreResNet": {
+      "arms": {
+        "A": {
+          "accuracyPct": 97.79,
+          "correct": 9779,
+          "held": 0,
+          "panelVotes": 25519,
+          "panels": 500,
+          "peerPositions": 30000,
+          "unpricedPer1000": 933.7,
+          "wrong": 221
+        },
+        "C": {
+          "accuracyPct": 95.06,
+          "correct": 9506,
+          "held": 0,
+          "panelVotes": 0,
+          "panels": 0,
+          "peerPositions": 0,
+          "unpricedPer1000": 851.8,
+          "wrong": 494
+        },
+        "D": {
+          "accuracyPct": 96.85,
+          "correct": 9685,
+          "held": 31,
+          "panelVotes": 17729,
+          "panels": 348,
+          "peerPositions": 30000,
+          "unpricedPer1000": 911.7,
+          "wrong": 284
+        },
+        "F": {
+          "accuracyPct": 96.11,
+          "correct": 9611,
+          "held": 0,
+          "panelVotes": 0,
+          "panels": 0,
+          "peerPositions": 30000,
+          "unpricedPer1000": 883.3,
+          "wrong": 389
+        },
+        "G": {
+          "accuracyPct": 95.78,
+          "correct": 9578,
+          "held": 0,
+          "panelVotes": 0,
+          "panels": 0,
+          "peerPositions": 30000,
+          "unpricedPer1000": 873.4,
+          "wrong": 422
+        },
+        "L": {
+          "accuracyPct": 96.86,
+          "correct": 9686,
+          "held": 0,
+          "panelVotes": 25506,
+          "panels": 500,
+          "peerPositions": 0,
+          "unpricedPer1000": 905.8,
+          "wrong": 314
+        },
+        "Q": {
+          "accuracyPct": 96.84,
+          "correct": 9684,
+          "held": 31,
+          "panelVotes": 17732,
+          "panels": 348,
+          "peerPositions": 30000,
+          "unpricedPer1000": 911.4,
+          "wrong": 285
+        },
+        "U": {
+          "accuracyPct": 97.13,
+          "correct": 9713,
+          "held": 0,
+          "panelVotes": 17729,
+          "panels": 348,
+          "peerPositions": 30000,
+          "unpricedPer1000": 913.9,
+          "wrong": 287
+        }
+      },
+      "commonRequests": 340,
+      "eligible": 383,
+      "requestBoundPctPoints": 0.16,
+      "sameRequestBatches": 92,
+      "tests": {
+        "C": {
+          "adjusted": 9.11030068e-20,
+          "ci95": [
+            1.523498212,
+            2.056501788
+          ],
+          "delta": 1.79,
+          "equal": 16,
+          "gain": 184,
+          "loss": 5,
+          "margin": 0.2,
+          "negative": 0,
+          "p": 5.693937926e-21,
+          "passed": true,
+          "positive": 84,
+          "standardError": 0.134310811
+        },
+        "G": {
+          "adjusted": 1.74289211e-11,
+          "ci95": [
+            0.854745044,
+            1.285254956
+          ],
+          "delta": 1.07,
+          "equal": 34,
+          "gain": 116,
+          "loss": 9,
+          "margin": 0.2,
+          "negative": 2,
+          "p": 1.089307568e-12,
+          "passed": true,
+          "positive": 64,
+          "standardError": 0.108483579
+        },
+        "L": {
+          "adjusted": 1.0,
+          "ci95": [
+            -0.239975224,
+            0.219975224
+          ],
+          "delta": -0.01,
+          "equal": 39,
+          "gain": 80,
+          "loss": 81,
+          "margin": 0.2,
+          "negative": 29,
+          "p": 0.963481135033,
+          "passed": false,
+          "positive": 32,
+          "standardError": 0.115902258
+        },
+        "Q": {
+          "adjusted": 1.0,
+          "ci95": [
+            -0.00984217,
+            0.02984217
+          ],
+          "delta": 0.01,
+          "equal": 99,
+          "gain": 5,
+          "loss": 4,
+          "margin": 0.2,
+          "negative": 0,
+          "p": 1,
+          "passed": false,
+          "positive": 1,
+          "standardError": 0.01
+        }
+      }
+    },
+    "ResNet": {
+      "arms": {
+        "A": {
+          "accuracyPct": 97.79,
+          "correct": 9779,
+          "held": 0,
+          "panelVotes": 25519,
+          "panels": 500,
+          "peerPositions": 30000,
+          "unpricedPer1000": 933.7,
+          "wrong": 221
+        },
+        "C": {
+          "accuracyPct": 93.89,
+          "correct": 9389,
+          "held": 0,
+          "panelVotes": 0,
+          "panels": 0,
+          "peerPositions": 0,
+          "unpricedPer1000": 816.7,
+          "wrong": 611
+        },
+        "D": {
+          "accuracyPct": 96.55,
+          "correct": 9655,
+          "held": 29,
+          "panelVotes": 18959,
+          "panels": 372,
+          "peerPositions": 30000,
+          "unpricedPer1000": 902.3,
+          "wrong": 316
+        },
+        "F": {
+          "accuracyPct": 96.11,
+          "correct": 9611,
+          "held": 0,
+          "panelVotes": 0,
+          "panels": 0,
+          "peerPositions": 30000,
+          "unpricedPer1000": 883.3,
+          "wrong": 389
+        },
+        "G": {
+          "accuracyPct": 96.03,
+          "correct": 9603,
+          "held": 0,
+          "panelVotes": 0,
+          "panels": 0,
+          "peerPositions": 30000,
+          "unpricedPer1000": 880.9,
+          "wrong": 397
+        },
+        "L": {
+          "accuracyPct": 95.9,
+          "correct": 9590,
+          "held": 0,
+          "panelVotes": 25509,
+          "panels": 500,
+          "peerPositions": 0,
+          "unpricedPer1000": 877.0,
+          "wrong": 410
+        },
+        "Q": {
+          "accuracyPct": 96.45,
+          "correct": 9645,
+          "held": 32,
+          "panelVotes": 18968,
+          "panels": 372,
+          "peerPositions": 30000,
+          "unpricedPer1000": 899.9,
+          "wrong": 323
+        },
+        "U": {
+          "accuracyPct": 96.8,
+          "correct": 9680,
+          "held": 0,
+          "panelVotes": 18959,
+          "panels": 372,
+          "peerPositions": 30000,
+          "unpricedPer1000": 904.0,
+          "wrong": 320
+        }
+      },
+      "commonRequests": 345,
+      "eligible": 439,
+      "requestBoundPctPoints": 0.54,
+      "sameRequestBatches": 76,
+      "tests": {
+        "C": {
+          "adjusted": 3.0534322e-29,
+          "ci95": [
+            2.363914759,
+            2.956085241
+          ],
+          "delta": 2.66,
+          "equal": 5,
+          "gain": 269,
+          "loss": 3,
+          "margin": 0.2,
+          "negative": 1,
+          "p": 1.908395126e-30,
+          "passed": true,
+          "positive": 94,
+          "standardError": 0.149220195
+        },
+        "G": {
+          "adjusted": 0.00177297531,
+          "ci95": [
+            0.354396243,
+            0.685603757
+          ],
+          "delta": 0.52,
+          "equal": 55,
+          "gain": 62,
+          "loss": 10,
+          "margin": 0.2,
+          "negative": 4,
+          "p": 0.000110810957,
+          "passed": true,
+          "positive": 41,
+          "standardError": 0.083460509
+        },
+        "L": {
+          "adjusted": 0.00581423605,
+          "ci95": [
+            0.394032828,
+            0.905967172
+          ],
+          "delta": 0.65,
+          "equal": 32,
+          "gain": 144,
+          "loss": 79,
+          "margin": 0.2,
+          "negative": 16,
+          "p": 0.000363389753,
+          "passed": true,
+          "positive": 52,
+          "standardError": 0.129001605
+        },
+        "Q": {
+          "adjusted": 1.0,
+          "ci95": [
+            0.017776489,
+            0.182223511
+          ],
+          "delta": 0.1,
+          "equal": 85,
+          "gain": 25,
+          "loss": 15,
+          "margin": 0.2,
+          "negative": 2,
+          "p": 0.991173757421,
+          "passed": false,
+          "positive": 13,
+          "standardError": 0.041438771
+        }
+      }
+    },
+    "r_low_acc": {
+      "arms": {
+        "A": {
+          "accuracyPct": 97.79,
+          "correct": 9779,
+          "held": 0,
+          "panelVotes": 25519,
+          "panels": 500,
+          "peerPositions": 30000,
+          "unpricedPer1000": 933.7,
+          "wrong": 221
+        },
+        "C": {
+          "accuracyPct": 88.92,
+          "correct": 8892,
+          "held": 0,
+          "panelVotes": 0,
+          "panels": 0,
+          "peerPositions": 0,
+          "unpricedPer1000": 667.6,
+          "wrong": 1108
+        },
+        "D": {
+          "accuracyPct": 93.36,
+          "correct": 9336,
+          "held": 19,
+          "panelVotes": 25361,
+          "panels": 497,
+          "peerPositions": 30000,
+          "unpricedPer1000": 804.6,
+          "wrong": 645
+        },
+        "F": {
+          "accuracyPct": 96.11,
+          "correct": 9611,
+          "held": 0,
+          "panelVotes": 0,
+          "panels": 0,
+          "peerPositions": 30000,
+          "unpricedPer1000": 883.3,
+          "wrong": 389
+        },
+        "G": {
+          "accuracyPct": 93.27,
+          "correct": 9327,
+          "held": 0,
+          "panelVotes": 0,
+          "panels": 0,
+          "peerPositions": 30000,
+          "unpricedPer1000": 798.1,
+          "wrong": 673
+        },
+        "L": {
+          "accuracyPct": 91.4,
+          "correct": 9140,
+          "held": 0,
+          "panelVotes": 25536,
+          "panels": 500,
+          "peerPositions": 0,
+          "unpricedPer1000": 742.0,
+          "wrong": 860
+        },
+        "Q": {
+          "accuracyPct": 93.14,
+          "correct": 9314,
+          "held": 28,
+          "panelVotes": 25381,
+          "panels": 497,
+          "peerPositions": 30000,
+          "unpricedPer1000": 799.8,
+          "wrong": 658
+        },
+        "U": {
+          "accuracyPct": 93.54,
+          "correct": 9354,
+          "held": 0,
+          "panelVotes": 25361,
+          "panels": 497,
+          "peerPositions": 30000,
+          "unpricedPer1000": 806.2,
+          "wrong": 646
+        }
+      },
+      "commonRequests": 395,
+      "eligible": 951,
+      "requestBoundPctPoints": 2.04,
+      "sameRequestBatches": 27,
+      "tests": {
+        "C": {
+          "adjusted": 6.34743038e-84,
+          "ci95": [
+            4.31603756,
+            4.56396244
+          ],
+          "delta": 4.44,
+          "equal": 0,
+          "gain": 444,
+          "loss": 0,
+          "margin": 0.2,
+          "negative": 0,
+          "p": 3.967143985e-85,
+          "passed": true,
+          "positive": 100,
+          "standardError": 0.062474237
+        },
+        "G": {
+          "adjusted": 1.0,
+          "ci95": [
+            -0.003939925,
+            0.183939925
+          ],
+          "delta": 0.09,
+          "equal": 77,
+          "gain": 18,
+          "loss": 9,
+          "margin": 0.2,
+          "negative": 7,
+          "p": 0.988899554687,
+          "passed": false,
+          "positive": 16,
+          "standardError": 0.047343576
+        },
+        "L": {
+          "adjusted": 2.30907165e-24,
+          "ci95": [
+            1.711050632,
+            2.208949368
+          ],
+          "delta": 1.96,
+          "equal": 12,
+          "gain": 265,
+          "loss": 69,
+          "margin": 0.2,
+          "negative": 1,
+          "p": 1.443169781e-25,
+          "passed": true,
+          "positive": 87,
+          "standardError": 0.125464792
+        },
+        "Q": {
+          "adjusted": 1.0,
+          "ci95": [
+            0.101751404,
+            0.338248596
+          ],
+          "delta": 0.22,
+          "equal": 71,
+          "gain": 98,
+          "loss": 76,
+          "margin": 0.2,
+          "negative": 5,
+          "p": 0.368940989273,
+          "passed": false,
+          "positive": 24,
+          "standardError": 0.05959459
+        }
+      }
+    }
+  }
+}

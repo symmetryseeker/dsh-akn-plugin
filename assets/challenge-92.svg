@@ -1,0 +1,78 @@
+<svg width="1180" height="666" viewBox="0 0 1180 666" xmlns="http://www.w3.org/2000/svg">
+<title>异议后核验相对四组对照的正确率差，16 项主检验通过 9 项</title>
+<rect width="1180" height="666" rx="14" fill="#f6fafc"/>
+<g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="34" y="46" fill="#142d43" text-anchor="start" font-size="28" font-weight="700">有限核验预算下，哪些收益通过了检验？</text>
+<text x="34" y="82" fill="#455f76" text-anchor="start" font-size="17" font-weight="400">CIFAR-10H    /    10,000 张图像    /    每批 100 张，最多核验 5 张    /    表内为正确率差（百分点）</text>
+<path d="M34 108 H1146" stroke="#c9dae4"/>
+<text x="34" y="148" fill="#142d43" text-anchor="start" font-size="19" font-weight="700">接收模型</text>
+<text x="34" y="176" fill="#455f76" text-anchor="start" font-size="15" font-weight="400">异议后核验正确率</text>
+<text x="326" y="148" fill="#142d43" text-anchor="middle" font-size="19" font-weight="700">相对单独作答</text>
+<text x="326" y="175" fill="#036554" text-anchor="middle" font-size="17" font-weight="700">4 / 4 通过</text>
+<text x="34" y="230" fill="#142d43" text-anchor="start" font-size="19" font-weight="700">DenseNet</text>
+<text x="34" y="259" fill="#455f76" text-anchor="start" font-size="18" font-weight="400">97.63%</text>
+<rect x="216" y="196" width="220" height="81" rx="8" fill="#d5f0e8"/>
+<text x="326" y="231" fill="#036554" text-anchor="middle" font-size="24" font-weight="700">+0.95</text>
+<text x="326" y="259" fill="#142d43" text-anchor="middle" font-size="16" font-weight="400">[0.78, 1.12]</text>
+<text x="34" y="321" fill="#142d43" text-anchor="start" font-size="19" font-weight="700">r_low_acc</text>
+<text x="34" y="350" fill="#455f76" text-anchor="start" font-size="18" font-weight="400">93.36%</text>
+<rect x="216" y="287" width="220" height="81" rx="8" fill="#d5f0e8"/>
+<text x="326" y="322" fill="#036554" text-anchor="middle" font-size="24" font-weight="700">+4.44</text>
+<text x="326" y="350" fill="#142d43" text-anchor="middle" font-size="16" font-weight="400">[4.32, 4.56]</text>
+<text x="34" y="412" fill="#142d43" text-anchor="start" font-size="19" font-weight="700">PreResNet</text>
+<text x="34" y="441" fill="#455f76" text-anchor="start" font-size="18" font-weight="400">96.85%</text>
+<rect x="216" y="378" width="220" height="81" rx="8" fill="#d5f0e8"/>
+<text x="326" y="413" fill="#036554" text-anchor="middle" font-size="24" font-weight="700">+1.79</text>
+<text x="326" y="441" fill="#142d43" text-anchor="middle" font-size="16" font-weight="400">[1.52, 2.06]</text>
+<text x="34" y="503" fill="#142d43" text-anchor="start" font-size="19" font-weight="700">ResNet</text>
+<text x="34" y="532" fill="#455f76" text-anchor="start" font-size="18" font-weight="400">96.55%</text>
+<rect x="216" y="469" width="220" height="81" rx="8" fill="#d5f0e8"/>
+<text x="326" y="504" fill="#036554" text-anchor="middle" font-size="24" font-weight="700">+2.66</text>
+<text x="326" y="532" fill="#142d43" text-anchor="middle" font-size="16" font-weight="400">[2.36, 2.96]</text>
+<text x="558" y="148" fill="#142d43" text-anchor="middle" font-size="19" font-weight="700">相对直接采纳</text>
+<text x="558" y="175" fill="#036554" text-anchor="middle" font-size="17" font-weight="700">3 / 4 通过</text>
+<rect x="448" y="196" width="220" height="81" rx="8" fill="#d5f0e8"/>
+<text x="558" y="231" fill="#036554" text-anchor="middle" font-size="24" font-weight="700">+2.00</text>
+<text x="558" y="259" fill="#142d43" text-anchor="middle" font-size="16" font-weight="400">[1.74, 2.26]</text>
+<rect x="448" y="287" width="220" height="81" rx="8" fill="#e9eff4"/>
+<text x="558" y="322" fill="#455f76" text-anchor="middle" font-size="24" font-weight="700">+0.09</text>
+<text x="558" y="350" fill="#142d43" text-anchor="middle" font-size="16" font-weight="400">[−0.004, 0.18]</text>
+<rect x="448" y="378" width="220" height="81" rx="8" fill="#d5f0e8"/>
+<text x="558" y="413" fill="#036554" text-anchor="middle" font-size="24" font-weight="700">+1.07</text>
+<text x="558" y="441" fill="#142d43" text-anchor="middle" font-size="16" font-weight="400">[0.85, 1.29]</text>
+<rect x="448" y="469" width="220" height="81" rx="8" fill="#d5f0e8"/>
+<text x="558" y="504" fill="#036554" text-anchor="middle" font-size="24" font-weight="700">+0.52</text>
+<text x="558" y="532" fill="#142d43" text-anchor="middle" font-size="16" font-weight="400">[0.35, 0.69]</text>
+<text x="790" y="148" fill="#142d43" text-anchor="middle" font-size="19" font-weight="700">相对私人求助</text>
+<text x="790" y="175" fill="#036554" text-anchor="middle" font-size="17" font-weight="700">2 / 4 通过</text>
+<rect x="680" y="196" width="220" height="81" rx="8" fill="#e9eff4"/>
+<text x="790" y="231" fill="#9e3f1d" text-anchor="middle" font-size="24" font-weight="700">−0.46</text>
+<text x="790" y="259" fill="#142d43" text-anchor="middle" font-size="16" font-weight="400">[−0.64, −0.28]</text>
+<rect x="680" y="287" width="220" height="81" rx="8" fill="#d5f0e8"/>
+<text x="790" y="322" fill="#036554" text-anchor="middle" font-size="24" font-weight="700">+1.96</text>
+<text x="790" y="350" fill="#142d43" text-anchor="middle" font-size="16" font-weight="400">[1.71, 2.21]</text>
+<rect x="680" y="378" width="220" height="81" rx="8" fill="#e9eff4"/>
+<text x="790" y="413" fill="#9e3f1d" text-anchor="middle" font-size="24" font-weight="700">−0.01</text>
+<text x="790" y="441" fill="#142d43" text-anchor="middle" font-size="16" font-weight="400">[−0.24, 0.22]</text>
+<rect x="680" y="469" width="220" height="81" rx="8" fill="#d5f0e8"/>
+<text x="790" y="504" fill="#036554" text-anchor="middle" font-size="24" font-weight="700">+0.65</text>
+<text x="790" y="532" fill="#142d43" text-anchor="middle" font-size="16" font-weight="400">[0.39, 0.91]</text>
+<text x="1022" y="148" fill="#142d43" text-anchor="middle" font-size="19" font-weight="700">相对同信息排序</text>
+<text x="1022" y="175" fill="#455f76" text-anchor="middle" font-size="17" font-weight="700">0 / 4 通过</text>
+<rect x="912" y="196" width="220" height="81" rx="8" fill="#e9eff4"/>
+<text x="1022" y="231" fill="#455f76" text-anchor="middle" font-size="24" font-weight="700">+0.01</text>
+<text x="1022" y="259" fill="#142d43" text-anchor="middle" font-size="16" font-weight="400">[−0.02, 0.04]</text>
+<rect x="912" y="287" width="220" height="81" rx="8" fill="#e9eff4"/>
+<text x="1022" y="322" fill="#455f76" text-anchor="middle" font-size="24" font-weight="700">+0.22</text>
+<text x="1022" y="350" fill="#142d43" text-anchor="middle" font-size="16" font-weight="400">[0.10, 0.34]</text>
+<rect x="912" y="378" width="220" height="81" rx="8" fill="#e9eff4"/>
+<text x="1022" y="413" fill="#455f76" text-anchor="middle" font-size="24" font-weight="700">+0.01</text>
+<text x="1022" y="441" fill="#142d43" text-anchor="middle" font-size="16" font-weight="400">[−0.01, 0.03]</text>
+<rect x="912" y="469" width="220" height="81" rx="8" fill="#e9eff4"/>
+<text x="1022" y="504" fill="#455f76" text-anchor="middle" font-size="24" font-weight="700">+0.10</text>
+<text x="1022" y="532" fill="#142d43" text-anchor="middle" font-size="16" font-weight="400">[0.02, 0.18]</text>
+<rect x="34" y="577" width="17" height="17" rx="3" fill="#d5f0e8" stroke="#036554"/>
+<text x="62" y="592" fill="#142d43" text-anchor="start" font-size="16" font-weight="400">绿色表示经 16 项校正后，提升超过预登记的 0.20 个百分点。括号内为各自未校正的双侧 95% 区间。</text>
+<text x="34" y="630" fill="#455f76" text-anchor="start" font-size="16" font-weight="400">同信息排序与异议后核验获得完全相同的候选、名额和判据，排序时只看接收者自身的不确定性。</text>
+</g>
+</svg>
