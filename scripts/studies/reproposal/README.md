@@ -11,7 +11,7 @@ The split uses original images. All four perturbations stay together. The first 
 Use Node 24, pnpm with the locked dependencies, Python 3.12, NumPy and SciPy. All commands run from the repository root. For Windows PowerShell, use curl.exe for curl. The three public files come from the [Steyvers et al. OSF deposit](https://osf.io/2ntrf/) and are checked against its published SHA-256 values. Keep those files local. Only the selected fields enter the computation. No participant identifier, confidence, latency, image name or individual rating is in a committed output.
 
 ```sh
-python -c "from pathlib import Path; Path('.work/94').mkdir(parents=True,exist_ok=True)"
+mkdir .work/94
 curl -fsSL https://osf.io/download/up8dj/ -o .work/94/up8dj.csv
 curl -fsSL https://osf.io/download/6hb3y/ -o .work/94/6hb3y.csv
 curl -fsSL https://osf.io/download/k2syr/ -o .work/94/k2syr.csv
@@ -29,3 +29,28 @@ The archive has 28,997 responses across 4,800 positions. There are 4,603 panels 
 ## Scoring
 
 The final join requires a separate copy of the public decision lock. [grade.py](./grade.py) checks both local digests and the lock, then checks that all classifier rows and the human archive agree on the reference class across all views of each image. No scoring uses the majority as ground truth.
+
+```sh
+git show 7185e85f65674e316f61902a2f3058fb1ec4e6b1:scripts/studies/reproposal/lock.json > .work/94/public-lock.json
+python -B scripts/studies/reproposal/grade.py .work/94 --check
+python -B scripts/studies/reproposal/crosscheck.py .work/94
+```
+
+On older Windows PowerShell, use Python to preserve Git's bytes instead of redirecting git show.
+
+```sh
+python -c "import subprocess,pathlib; pathlib.Path('.work/94/public-lock.json').write_bytes(subprocess.check_output(['git','show','7185e85f65674e316f61902a2f3058fb1ec4e6b1:scripts/studies/reproposal/lock.json']))"
+```
+
+## Verify the release without the underlying archives
+
+```sh
+node scripts/studies/reproposal/audit.mjs
+python -B scripts/studies/reproposal/score.py --check
+python -B scripts/studies/reproposal/figure.py
+git diff --exit-code -- assets/reproposal-94.svg
+```
+
+[batches.csv](./batches.csv) has 100 batches per condition, four levels per batch and ten views per row. The seven single-letter columns are correct counts. C uses the original model pool and V the most frequent class with ties settled by model pool and then index. R restricts the fitted context rule to the first two candidates. U requires a strict majority. F fixes both coefficients at one. K fits globally per condition. D fits separately per level and condition. Diff counts different final answers, Gain and Loss count corrections and regressions of D against the named control. Both answers can be wrong. Reads and votes are shared by all arms other than C.
+
+[summary.json](./summary.json) includes the eight comparisons and descriptive level breakdowns. [Study report](../../../docs/reproposal-study-94.md) discusses interpretation and transfer limits.

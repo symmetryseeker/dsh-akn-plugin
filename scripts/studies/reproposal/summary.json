@@ -1,0 +1,520 @@
+{
+  "passed": 4,
+  "comparisons": 8,
+  "states": {
+    "baseline": {
+      "reads": 1000,
+      "votes": 6036,
+      "correct": {
+        "C": 1917,
+        "V": 2573,
+        "U": 2479,
+        "R": 2053,
+        "F": 2564,
+        "K": 2572,
+        "D": 2577
+      },
+      "contrasts": {
+        "R": {
+          "changed": 651,
+          "gains": 540,
+          "losses": 16,
+          "deltaPP": 13.1,
+          "test": {
+            "delta": 13.1,
+            "positive": 99,
+            "negative": 0,
+            "equal": 1,
+            "margin": 0.25,
+            "standardError": 0.445403007,
+            "p": 2.747947531e-50,
+            "ci95": [
+              12.216223804,
+              13.983776196
+            ],
+            "passed": true,
+            "adjustedP": 2.1983580248e-49
+          }
+        },
+        "U": {
+          "changed": 230,
+          "gains": 112,
+          "losses": 14,
+          "deltaPP": 2.45,
+          "test": {
+            "delta": 2.45,
+            "positive": 61,
+            "negative": 4,
+            "equal": 35,
+            "margin": 0.25,
+            "standardError": 0.307687694,
+            "p": 7.543903988e-11,
+            "ci95": [
+              1.839480861,
+              3.060519139
+            ],
+            "passed": true,
+            "adjustedP": 6.0351231904e-10
+          }
+        },
+        "F": {
+          "changed": 65,
+          "gains": 25,
+          "losses": 12,
+          "deltaPP": 0.325,
+          "test": {
+            "delta": 0.325,
+            "positive": 19,
+            "negative": 9,
+            "equal": 72,
+            "margin": 0.25,
+            "standardError": 0.149303941,
+            "p": 0.308275105688,
+            "ci95": [
+              0.02874859,
+              0.62125141
+            ],
+            "passed": false,
+            "adjustedP": 1
+          }
+        },
+        "K": {
+          "changed": 14,
+          "gains": 7,
+          "losses": 2,
+          "deltaPP": 0.125,
+          "test": {
+            "delta": 0.125,
+            "positive": 6,
+            "negative": 2,
+            "equal": 92,
+            "margin": 0.25,
+            "standardError": 0.082380921,
+            "p": 0.933816336732,
+            "ci95": [
+              -0.03846162,
+              0.28846162
+            ],
+            "passed": false,
+            "adjustedP": 1
+          }
+        }
+      },
+      "levels": {
+        "80": {
+          "reads": 108,
+          "votes": 651,
+          "correct": {
+            "C": 780,
+            "V": 843,
+            "U": 840,
+            "R": 803,
+            "F": 844,
+            "K": 843,
+            "D": 844
+          },
+          "contrasts": {
+            "R": {
+              "changed": 42,
+              "gains": 41,
+              "losses": 0,
+              "deltaPP": 4.1
+            },
+            "U": {
+              "changed": 7,
+              "gains": 5,
+              "losses": 1,
+              "deltaPP": 0.4
+            },
+            "F": {
+              "changed": 0,
+              "gains": 0,
+              "losses": 0,
+              "deltaPP": 0.0
+            },
+            "K": {
+              "changed": 1,
+              "gains": 1,
+              "losses": 0,
+              "deltaPP": 0.1
+            }
+          }
+        },
+        "95": {
+          "reads": 206,
+          "votes": 1238,
+          "correct": {
+            "C": 599,
+            "V": 724,
+            "U": 713,
+            "R": 640,
+            "F": 727,
+            "K": 726,
+            "D": 726
+          },
+          "contrasts": {
+            "R": {
+              "changed": 108,
+              "gains": 90,
+              "losses": 4,
+              "deltaPP": 8.6
+            },
+            "U": {
+              "changed": 33,
+              "gains": 14,
+              "losses": 1,
+              "deltaPP": 1.3
+            },
+            "F": {
+              "changed": 7,
+              "gains": 1,
+              "losses": 2,
+              "deltaPP": -0.1
+            },
+            "K": {
+              "changed": 0,
+              "gains": 0,
+              "losses": 0,
+              "deltaPP": 0.0
+            }
+          }
+        },
+        "110": {
+          "reads": 324,
+          "votes": 1965,
+          "correct": {
+            "C": 368,
+            "V": 597,
+            "U": 570,
+            "R": 415,
+            "F": 597,
+            "K": 598,
+            "D": 598
+          },
+          "contrasts": {
+            "R": {
+              "changed": 214,
+              "gains": 186,
+              "losses": 3,
+              "deltaPP": 18.3
+            },
+            "U": {
+              "changed": 57,
+              "gains": 30,
+              "losses": 2,
+              "deltaPP": 2.8
+            },
+            "F": {
+              "changed": 14,
+              "gains": 4,
+              "losses": 3,
+              "deltaPP": 0.1
+            },
+            "K": {
+              "changed": 0,
+              "gains": 0,
+              "losses": 0,
+              "deltaPP": 0.0
+            }
+          }
+        },
+        "125": {
+          "reads": 362,
+          "votes": 2182,
+          "correct": {
+            "C": 170,
+            "V": 409,
+            "U": 356,
+            "R": 195,
+            "F": 396,
+            "K": 405,
+            "D": 409
+          },
+          "contrasts": {
+            "R": {
+              "changed": 287,
+              "gains": 223,
+              "losses": 9,
+              "deltaPP": 21.4
+            },
+            "U": {
+              "changed": 133,
+              "gains": 63,
+              "losses": 10,
+              "deltaPP": 5.3
+            },
+            "F": {
+              "changed": 44,
+              "gains": 20,
+              "losses": 7,
+              "deltaPP": 1.3
+            },
+            "K": {
+              "changed": 13,
+              "gains": 6,
+              "losses": 2,
+              "deltaPP": 0.4
+            }
+          }
+        }
+      }
+    },
+    "epoch01": {
+      "reads": 1000,
+      "votes": 6032,
+      "correct": {
+        "C": 3266,
+        "V": 3480,
+        "U": 3467,
+        "R": 3419,
+        "F": 3514,
+        "K": 3514,
+        "D": 3515
+      },
+      "contrasts": {
+        "R": {
+          "changed": 185,
+          "gains": 124,
+          "losses": 28,
+          "deltaPP": 2.4,
+          "test": {
+            "delta": 2.4,
+            "positive": 53,
+            "negative": 11,
+            "equal": 36,
+            "margin": 0.25,
+            "standardError": 0.39714893,
+            "p": 2.16125e-07,
+            "ci95": [
+              1.61197036,
+              3.18802964
+            ],
+            "passed": true,
+            "adjustedP": 1.729e-06
+          }
+        },
+        "U": {
+          "changed": 189,
+          "gains": 89,
+          "losses": 41,
+          "deltaPP": 1.2,
+          "test": {
+            "delta": 1.2,
+            "positive": 45,
+            "negative": 18,
+            "equal": 37,
+            "margin": 0.25,
+            "standardError": 0.3187729,
+            "p": 0.001812351281,
+            "ci95": [
+              0.567485409,
+              1.832514591
+            ],
+            "passed": true,
+            "adjustedP": 0.014498810248
+          }
+        },
+        "F": {
+          "changed": 48,
+          "gains": 16,
+          "losses": 15,
+          "deltaPP": 0.025,
+          "test": {
+            "delta": 0.025,
+            "positive": 13,
+            "negative": 12,
+            "equal": 75,
+            "margin": 0.25,
+            "standardError": 0.139872778,
+            "p": 0.944556345107,
+            "ci95": [
+              -0.252537937,
+              0.302537937
+            ],
+            "passed": false,
+            "adjustedP": 1
+          }
+        },
+        "K": {
+          "changed": 48,
+          "gains": 16,
+          "losses": 15,
+          "deltaPP": 0.025,
+          "test": {
+            "delta": 0.025,
+            "positive": 13,
+            "negative": 12,
+            "equal": 75,
+            "margin": 0.25,
+            "standardError": 0.139872778,
+            "p": 0.944556345107,
+            "ci95": [
+              -0.252537937,
+              0.302537937
+            ],
+            "passed": false,
+            "adjustedP": 1
+          }
+        }
+      },
+      "levels": {
+        "80": {
+          "reads": 161,
+          "votes": 970,
+          "correct": {
+            "C": 876,
+            "V": 935,
+            "U": 931,
+            "R": 917,
+            "F": 940,
+            "K": 940,
+            "D": 940
+          },
+          "contrasts": {
+            "R": {
+              "changed": 35,
+              "gains": 28,
+              "losses": 5,
+              "deltaPP": 2.3
+            },
+            "U": {
+              "changed": 16,
+              "gains": 11,
+              "losses": 2,
+              "deltaPP": 0.9
+            },
+            "F": {
+              "changed": 0,
+              "gains": 0,
+              "losses": 0,
+              "deltaPP": 0.0
+            },
+            "K": {
+              "changed": 0,
+              "gains": 0,
+              "losses": 0,
+              "deltaPP": 0.0
+            }
+          }
+        },
+        "95": {
+          "reads": 190,
+          "votes": 1146,
+          "correct": {
+            "C": 854,
+            "V": 913,
+            "U": 906,
+            "R": 882,
+            "F": 916,
+            "K": 916,
+            "D": 916
+          },
+          "contrasts": {
+            "R": {
+              "changed": 52,
+              "gains": 38,
+              "losses": 4,
+              "deltaPP": 3.4
+            },
+            "U": {
+              "changed": 30,
+              "gains": 16,
+              "losses": 6,
+              "deltaPP": 1.0
+            },
+            "F": {
+              "changed": 0,
+              "gains": 0,
+              "losses": 0,
+              "deltaPP": 0.0
+            },
+            "K": {
+              "changed": 0,
+              "gains": 0,
+              "losses": 0,
+              "deltaPP": 0.0
+            }
+          }
+        },
+        "110": {
+          "reads": 258,
+          "votes": 1559,
+          "correct": {
+            "C": 815,
+            "V": 869,
+            "U": 858,
+            "R": 853,
+            "F": 874,
+            "K": 874,
+            "D": 874
+          },
+          "contrasts": {
+            "R": {
+              "changed": 50,
+              "gains": 30,
+              "losses": 9,
+              "deltaPP": 2.1
+            },
+            "U": {
+              "changed": 58,
+              "gains": 27,
+              "losses": 11,
+              "deltaPP": 1.6
+            },
+            "F": {
+              "changed": 0,
+              "gains": 0,
+              "losses": 0,
+              "deltaPP": 0.0
+            },
+            "K": {
+              "changed": 0,
+              "gains": 0,
+              "losses": 0,
+              "deltaPP": 0.0
+            }
+          }
+        },
+        "125": {
+          "reads": 391,
+          "votes": 2357,
+          "correct": {
+            "C": 721,
+            "V": 763,
+            "U": 772,
+            "R": 767,
+            "F": 784,
+            "K": 784,
+            "D": 785
+          },
+          "contrasts": {
+            "R": {
+              "changed": 48,
+              "gains": 28,
+              "losses": 10,
+              "deltaPP": 1.8
+            },
+            "U": {
+              "changed": 85,
+              "gains": 35,
+              "losses": 22,
+              "deltaPP": 1.3
+            },
+            "F": {
+              "changed": 48,
+              "gains": 16,
+              "losses": 15,
+              "deltaPP": 0.1
+            },
+            "K": {
+              "changed": 48,
+              "gains": 16,
+              "losses": 15,
+              "deltaPP": 0.1
+            }
+          }
+        }
+      }
+    }
+  }
+}

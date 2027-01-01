@@ -402,6 +402,16 @@ Llama 3.1 和 Mistral 启用复核，另三个接收者保留全部原答。五�
 
 ![核验名额与交付差异的批次分布。两个接收者的预登记门槛在请求阶段已无法达到](./assets/separation-93.svg)
 
+### 如果核验提出了前两名之外的答案，接收方该不该考虑？
+
+[第 94 轮](./docs/reproposal-study-94.md)在 ImageNet-16H 上重放两套五模型预测。用 200 张原图校准，留出 1,000 张原图检验，每批只核验四分之一的位置。各干预读取完全相同的人工判断。允许新候选参与评分，较仅限前两名的相同规则分别提高 **13.10 和 2.40 个百分点**。相对严格多数决分别提高 **2.45 和 1.20 个百分点**。
+
+八项预登记检验通过四项。相对固定融合和统一校准，分环境校准的四项增量均未达标。结果支持在这个图像任务中放开候选范围，尚未证明不同 Agent 接入 AEN 后能普遍受益。
+
+![ImageNet-16H 两套模型的八项配对检验，允许新候选相对仅限前两名均有显著提升，分环境校准相对强融合未通过](./assets/reproposal-94.svg)
+
+[预登记](https://github.com/symmetryseeker/dsh-akn-plugin/blob/e026ba96ce598600c5a0e7e6c851d61ae3799409/docs/study-94-plan.md) · [计分前锁定的决策摘要](https://github.com/symmetryseeker/dsh-akn-plugin/blob/7185e85f65674e316f61902a2f3058fb1ec4e6b1/scripts/studies/reproposal/lock.json) · [分组结果和限制](./docs/reproposal-study-94.md) · [离线复算](./scripts/studies/reproposal/)
+
 ### Codex 使用本地经验时，哪些变化来自卡片本身？
 
 **三组 Codex 实验复核。** 在同一批 32 道任务上，通用建议通过 25 题，加同格式通用卡通过 30 题，私人卡通过 31 题。私人卡直接替换通用卡后每千题净效用为 +14.69，两个模板的结果方向相反。复杂任务中，追加同伴比私人重试少通过 2/16 题。当前证据支持先验证本地需求，再决定是否读取同伴记录。[第 46 轮成本界限与完整复算](./docs/codex-margins-study-46.md)

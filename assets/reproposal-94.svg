@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="575" viewBox="0 0 1080 575" role="img" aria-labelledby="title desc">
+<title id="title">Reopening the candidate set on ImageNet-16H</title>
+<desc id="desc">Eight paired comparisons against four controls on the same requests. Whiskers are unadjusted 95 percent intervals. Filled marks meet the adjusted test above 0.25 points.</desc>
+<rect width="1080" height="575" rx="16" fill="#fbfcff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="27" y="32" font-size="14" font-weight="700" text-anchor="start" fill="#007366">AEN    /    STUDY 94     •     IMAGENET-16H</text>
+<text x="27" y="69" font-size="27" font-weight="700" text-anchor="start" fill="#142b41">When does reopening the candidate set help?</text>
+<text x="27" y="98" font-size="16" font-weight="400" text-anchor="start" fill="#49627a">Accuracy change vs. each control (percentage points)   •   100 paired batches per condition</text>
+<text x="730" y="132" font-size="14" font-weight="700" text-anchor="start" fill="#49627a">Change   [95% CI]</text>
+<text x="1050" y="132" font-size="14" font-weight="700" text-anchor="end" fill="#49627a">Adj. p</text>
+<path d="M297.31 144 L297.31 470" stroke="#d7e1e9" stroke-width="1"/>
+<text x="297.31" y="132" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">0</text>
+<path d="M351.94 144 L351.94 470" stroke="#d7e1e9" stroke-width="1"/>
+<text x="351.94" y="132" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">2</text>
+<path d="M406.56 144 L406.56 470" stroke="#d7e1e9" stroke-width="1"/>
+<text x="406.56" y="132" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">4</text>
+<path d="M461.19 144 L461.19 470" stroke="#d7e1e9" stroke-width="1"/>
+<text x="461.19" y="132" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">6</text>
+<path d="M515.81 144 L515.81 470" stroke="#d7e1e9" stroke-width="1"/>
+<text x="515.81" y="132" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">8</text>
+<path d="M570.44 144 L570.44 470" stroke="#d7e1e9" stroke-width="1"/>
+<text x="570.44" y="132" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">10</text>
+<path d="M625.06 144 L625.06 470" stroke="#d7e1e9" stroke-width="1"/>
+<text x="625.06" y="132" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">12</text>
+<path d="M679.69 144 L679.69 470" stroke="#d7e1e9" stroke-width="1"/>
+<text x="679.69" y="132" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">14</text>
+<path d="M297.31 144 L297.31 470" stroke="#49627a" stroke-width="1.5"/>
+<path d="M304.14 144 L304.14 470" stroke="#a04b14" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="27" y="163" font-size="14" font-weight="700" text-anchor="start" fill="#007366">BASELINE</text>
+<text x="38" y="195" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">Top two only</text>
+<path d="M630.97 190 L679.24 190" stroke="#007366" stroke-width="3"/>
+<circle cx="655.11" cy="190" r="5.8" fill="#007366" stroke="#007366" stroke-width="2.5"/>
+<text x="730" y="195" font-size="15" font-weight="700" text-anchor="start" fill="#142b41">+13.100   [+12.22, +13.98]</text>
+<text x="1050" y="195" font-size="15" font-weight="700" text-anchor="end" fill="#007366">&lt;0.001</text>
+<text x="38" y="230" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">Strict majority</text>
+<path d="M347.55 225 L380.9 225" stroke="#007366" stroke-width="3"/>
+<circle cx="364.23" cy="225" r="5.8" fill="#007366" stroke="#007366" stroke-width="2.5"/>
+<text x="730" y="230" font-size="15" font-weight="700" text-anchor="start" fill="#142b41">+2.450   [+1.84, +3.06]</text>
+<text x="1050" y="230" font-size="15" font-weight="700" text-anchor="end" fill="#007366">&lt;0.001</text>
+<text x="38" y="265" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">Fixed fusion</text>
+<path d="M298.1 260 L314.28 260" stroke="#516497" stroke-width="3"/>
+<circle cx="306.19" cy="260" r="5.8" fill="#fbfcff" stroke="#516497" stroke-width="2.5"/>
+<text x="730" y="265" font-size="15" font-weight="400" text-anchor="start" fill="#142b41">+0.325   [+0.03, +0.62]</text>
+<text x="1050" y="265" font-size="15" font-weight="400" text-anchor="end" fill="#516497">1.000</text>
+<text x="38" y="300" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">Pooled calibration</text>
+<path d="M296.26 295 L305.19 295" stroke="#516497" stroke-width="3"/>
+<circle cx="300.73" cy="295" r="5.8" fill="#fbfcff" stroke="#516497" stroke-width="2.5"/>
+<text x="730" y="300" font-size="15" font-weight="400" text-anchor="start" fill="#142b41">+0.125   [-0.04, +0.29]</text>
+<text x="1050" y="300" font-size="15" font-weight="400" text-anchor="end" fill="#516497">1.000</text>
+<text x="27" y="334" font-size="14" font-weight="700" text-anchor="start" fill="#007366">EPOCH01</text>
+<text x="38" y="366" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">Top two only</text>
+<path d="M341.34 361 L384.39 361" stroke="#007366" stroke-width="3"/>
+<circle cx="362.86" cy="361" r="5.8" fill="#007366" stroke="#007366" stroke-width="2.5"/>
+<text x="730" y="366" font-size="15" font-weight="700" text-anchor="start" fill="#142b41">+2.400   [+1.61, +3.19]</text>
+<text x="1050" y="366" font-size="15" font-weight="700" text-anchor="end" fill="#007366">&lt;0.001</text>
+<text x="38" y="401" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">Strict majority</text>
+<path d="M312.81 396 L347.36 396" stroke="#007366" stroke-width="3"/>
+<circle cx="330.09" cy="396" r="5.8" fill="#007366" stroke="#007366" stroke-width="2.5"/>
+<text x="730" y="401" font-size="15" font-weight="700" text-anchor="start" fill="#142b41">+1.200   [+0.57, +1.83]</text>
+<text x="1050" y="401" font-size="15" font-weight="700" text-anchor="end" fill="#007366">0.014</text>
+<text x="38" y="436" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">Fixed fusion</text>
+<path d="M290.42 431 L305.58 431" stroke="#516497" stroke-width="3"/>
+<circle cx="298.0" cy="431" r="5.8" fill="#fbfcff" stroke="#516497" stroke-width="2.5"/>
+<text x="730" y="436" font-size="15" font-weight="400" text-anchor="start" fill="#142b41">+0.025   [-0.25, +0.30]</text>
+<text x="1050" y="436" font-size="15" font-weight="400" text-anchor="end" fill="#516497">1.000</text>
+<text x="38" y="471" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">Pooled calibration</text>
+<path d="M290.42 466 L305.58 466" stroke="#516497" stroke-width="3"/>
+<circle cx="298.0" cy="466" r="5.8" fill="#fbfcff" stroke="#516497" stroke-width="2.5"/>
+<text x="730" y="471" font-size="15" font-weight="400" text-anchor="start" fill="#142b41">+0.025   [-0.25, +0.30]</text>
+<text x="1050" y="471" font-size="15" font-weight="400" text-anchor="end" fill="#516497">1.000</text>
+<path d="M27 489 L1053 489" stroke="#d7e1e9" stroke-width="1"/>
+<text x="27" y="518" font-size="15" font-weight="400" text-anchor="start" fill="#142b41">Filled marks pass the one-sided test above +0.25 pp (dashed line), Bonferroni corrected across eight tests.</text>
+<text x="27" y="548" font-size="14" font-weight="400" text-anchor="start" fill="#49627a">Intervals are unadjusted. The same 1,000 images underlie both conditions and all four perturbation levels.</text>
+</g></svg>
