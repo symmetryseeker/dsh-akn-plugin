@@ -328,6 +328,16 @@ Llama 3.1 和 Mistral 启用复核，另三个接收者保留全部原答。五�
 
 [预登记](https://github.com/symmetryseeker/dsh-akn-plugin/blob/e99c80180fa379e38b2372399c26e399dae28631/docs/study-84-plan.md) · [计分前固定的概率报告](https://github.com/symmetryseeker/dsh-akn-plugin/tree/c20985eae6d8a262d01760958fa64a16129dab8f/scripts/studies/batched/panels) · [报告与请求预算](./docs/batched-study-84.md) · [复算](./scripts/studies/batched/)
 
+### 哪些收益来自分层读取，哪些来自自适应选择？
+
+第 85 轮在 17 个新的 UCR 任务家族上，先用历史判断估算补读概率，再选择串行或分层路径。15,870 次决定全部与完整读取一致。相对精确串行，平均节省 **34.97%** 传输字节，13/17 个家族超过 10%，单项 p = 0.02452。相对每位接收者事后最省的固定方式，平均多用 0.91%，没有家族节省超过 1%。**双主检验未通过。**
+
+![自适应传输相对串行的节省与相对最优固定策略的增量和上限](./assets/dispatch-85.svg)
+
+即使每个会话都选中最便宜的路径，也只有 4/17 个家族能达到第二项目标。新加入的[策略收益上限检查](./packages/client/src/switching-opportunity.ts)用于在开发数据上识别这种限制。[共享经验研究对照](./docs/transfer-evidence-map.md)说明如何保留质疑、避免重复转述形成虚假共识，以及如何把通信成本与真实任务纠错分开检验。
+
+[预登记](https://github.com/symmetryseeker/dsh-akn-plugin/blob/2c9c1ee83bd3c7a0e15215e91efc94f18e78a093/docs/study-85-plan.md) · [计分前锁定的 255 个会话](https://github.com/symmetryseeker/dsh-akn-plugin/tree/ba4473015e2ee7b07e99392fcdb47cef3c33bca1/scripts/studies/dispatch) · [结果与选择误差](./docs/dispatch-study-85.md) · [复算](./scripts/studies/dispatch/)
+
 ### Codex 使用本地经验时，哪些变化来自卡片本身？
 
 **三组 Codex 实验复核。** 在同一批 32 道任务上，通用建议通过 25 题，加同格式通用卡通过 30 题，私人卡通过 31 题。私人卡直接替换通用卡后每千题净效用为 +14.69，两个模板的结果方向相反。复杂任务中，追加同伴比私人重试少通过 2/16 题。当前证据支持先验证本地需求，再决定是否读取同伴记录。[第 46 轮成本界限与完整复算](./docs/codex-margins-study-46.md)

@@ -1,0 +1,2646 @@
+{
+  "choices": {
+    "pipeline": 238,
+    "serial": 17
+  },
+  "effects": {
+    "AB": {
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "loss": 4,
+      "mean": 2.963912505182739e-05,
+      "median": 0.0,
+      "over": 1,
+      "tail": 0.9999923706054688,
+      "worst": -0.015079242960455454
+    },
+    "AE": {
+      "interval": [
+        0.13359295631561124,
+        0.5735487792523554
+      ],
+      "loss": 1,
+      "mean": 0.34969207190478074,
+      "median": 0.369548436896951,
+      "over": 13,
+      "tail": 0.0245208740234375,
+      "worst": -0.0656891495601173
+    },
+    "AH": {
+      "interval": [
+        -0.005573905862923204,
+        0.0
+      ],
+      "loss": 6,
+      "mean": -0.00908130589122457,
+      "median": 0.0,
+      "over": 0,
+      "tail": 1.0,
+      "worst": -0.11108846310640033
+    },
+    "BE": {
+      "interval": [
+        0.13359295631561124,
+        0.5735487792523554
+      ],
+      "loss": 1,
+      "mean": 0.3490530840879183,
+      "median": 0.3749517560787341,
+      "over": 13,
+      "tail": 0.0245208740234375,
+      "worst": -0.09970674486803519
+    },
+    "IE": {
+      "interval": [
+        0.15103284795123603,
+        0.5735487792523554
+      ],
+      "loss": 0,
+      "mean": 0.3627616282654396,
+      "median": 0.37726746429949826,
+      "over": 14,
+      "tail": 0.0063629150390625,
+      "worst": 0.04926686217008798
+    },
+    "IH": {
+      "interval": [
+        0.0,
+        0.008764777823073788
+      ],
+      "loss": 0,
+      "mean": 0.006526911705150757,
+      "median": 0.0034129692832764505,
+      "over": 4,
+      "tail": 0.9936370849609375,
+      "worst": 0.0
+    }
+  },
+  "mae": {
+    "pipeline": 101.57620392156863,
+    "serial": 72.495568627451
+  },
+  "passed": false,
+  "tasks": {
+    "Adiac": {
+      "mae": {
+        "pipeline": 250.95213333333334,
+        "serial": 69.02940000000007
+      },
+      "sessions": [
+        {
+          "mode": "serial",
+          "pipeline": 94,
+          "receiver": 0,
+          "regret": 31,
+          "rows": 1,
+          "selected": 125,
+          "serial": 125
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 224,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 4,
+          "selected": 224,
+          "serial": 472
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 590,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 16,
+          "selected": 590,
+          "serial": 1177
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 2078,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 64,
+          "selected": 2078,
+          "serial": 4186
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 6536,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 256,
+          "selected": 6536,
+          "serial": 16522
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 94,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 1,
+          "selected": 94,
+          "serial": 125
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 348,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 4,
+          "selected": 348,
+          "serial": 472
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 626,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 16,
+          "selected": 626,
+          "serial": 1177
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1742,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 64,
+          "selected": 1742,
+          "serial": 4112
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 5804,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 256,
+          "selected": 5804,
+          "serial": 16411
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 188,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 1,
+          "selected": 188,
+          "serial": 250
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 218,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 4,
+          "selected": 218,
+          "serial": 435
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 555,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 16,
+          "selected": 555,
+          "serial": 1288
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1670,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 64,
+          "selected": 1670,
+          "serial": 4371
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 6626,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 256,
+          "selected": 6626,
+          "serial": 16855
+        }
+      ],
+      "total": {
+        "A": 27424,
+        "B": 27393,
+        "E": 67978,
+        "H": 27393,
+        "I": 27393
+      }
+    },
+    "ArrowHead": {
+      "mae": {
+        "pipeline": 89.3234,
+        "serial": 21.74173333333334
+      },
+      "sessions": [
+        {
+          "mode": "pipeline",
+          "pipeline": 90,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 1,
+          "selected": 90,
+          "serial": 91
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 186,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 4,
+          "selected": 186,
+          "serial": 191
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 216,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 16,
+          "selected": 216,
+          "serial": 235
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 356,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 64,
+          "selected": 356,
+          "serial": 427
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 610,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 89,
+          "selected": 610,
+          "serial": 723
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 90,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 1,
+          "selected": 90,
+          "serial": 91
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 276,
+          "receiver": 1,
+          "regret": 85,
+          "rows": 4,
+          "selected": 276,
+          "serial": 191
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 216,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 16,
+          "selected": 216,
+          "serial": 235
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 562,
+          "receiver": 1,
+          "regret": 126,
+          "rows": 64,
+          "selected": 562,
+          "serial": 436
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 806,
+          "receiver": 1,
+          "regret": 74,
+          "rows": 89,
+          "selected": 806,
+          "serial": 732
+        },
+        {
+          "mode": "serial",
+          "pipeline": 90,
+          "receiver": 2,
+          "regret": 1,
+          "rows": 1,
+          "selected": 91,
+          "serial": 91
+        },
+        {
+          "mode": "serial",
+          "pipeline": 366,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 4,
+          "selected": 191,
+          "serial": 191
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 222,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 16,
+          "selected": 222,
+          "serial": 244
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 594,
+          "receiver": 2,
+          "regret": 134,
+          "rows": 64,
+          "selected": 594,
+          "serial": 460
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 945,
+          "receiver": 2,
+          "regret": 168,
+          "rows": 89,
+          "selected": 945,
+          "serial": 777
+        }
+      ],
+      "total": {
+        "A": 5451,
+        "B": 5625,
+        "E": 5115,
+        "H": 4906,
+        "I": 4863
+      }
+    },
+    "CBF": {
+      "mae": {
+        "pipeline": 78.28546666666665,
+        "serial": 45.89086666666666
+      },
+      "sessions": [
+        {
+          "mode": "pipeline",
+          "pipeline": 90,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 1,
+          "selected": 90,
+          "serial": 91
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 188,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 4,
+          "selected": 188,
+          "serial": 191
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 220,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 16,
+          "selected": 220,
+          "serial": 238
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 374,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 64,
+          "selected": 374,
+          "serial": 463
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1538,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 256,
+          "selected": 1538,
+          "serial": 1849
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 90,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 1,
+          "selected": 90,
+          "serial": 91
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 186,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 4,
+          "selected": 186,
+          "serial": 191
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 224,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 16,
+          "selected": 224,
+          "serial": 238
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 374,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 64,
+          "selected": 374,
+          "serial": 463
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1508,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 256,
+          "selected": 1508,
+          "serial": 1849
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 90,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 1,
+          "selected": 90,
+          "serial": 91
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 190,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 4,
+          "selected": 190,
+          "serial": 194
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 220,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 16,
+          "selected": 220,
+          "serial": 241
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 564,
+          "receiver": 2,
+          "regret": 116,
+          "rows": 64,
+          "selected": 564,
+          "serial": 448
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1860,
+          "receiver": 2,
+          "regret": 8,
+          "rows": 256,
+          "selected": 1860,
+          "serial": 1852
+        }
+      ],
+      "total": {
+        "A": 7716,
+        "B": 7716,
+        "E": 8490,
+        "H": 7618,
+        "I": 7592
+      }
+    },
+    "CinCECGTorso": {
+      "mae": {
+        "pipeline": 74.70633333333333,
+        "serial": 37.74453333333334
+      },
+      "sessions": [
+        {
+          "mode": "pipeline",
+          "pipeline": 90,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 1,
+          "selected": 90,
+          "serial": 93
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 188,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 4,
+          "selected": 188,
+          "serial": 206
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 222,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 16,
+          "selected": 222,
+          "serial": 288
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 458,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 64,
+          "selected": 458,
+          "serial": 615
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1722,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 256,
+          "selected": 1722,
+          "serial": 2340
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 90,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 1,
+          "selected": 90,
+          "serial": 93
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 186,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 4,
+          "selected": 186,
+          "serial": 201
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 216,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 16,
+          "selected": 216,
+          "serial": 273
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 330,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 64,
+          "selected": 330,
+          "serial": 540
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1394,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 256,
+          "selected": 1394,
+          "serial": 2195
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 90,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 1,
+          "selected": 90,
+          "serial": 93
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 190,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 4,
+          "selected": 190,
+          "serial": 211
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 314,
+          "receiver": 2,
+          "regret": 26,
+          "rows": 16,
+          "selected": 314,
+          "serial": 288
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 562,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 64,
+          "selected": 562,
+          "serial": 615
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1788,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 256,
+          "selected": 1788,
+          "serial": 2550
+        }
+      ],
+      "total": {
+        "A": 7840,
+        "B": 7840,
+        "E": 10601,
+        "H": 7840,
+        "I": 7814
+      }
+    },
+    "Crop": {
+      "mae": {
+        "pipeline": 87.21699999999997,
+        "serial": 66.32993333333339
+      },
+      "sessions": [
+        {
+          "mode": "pipeline",
+          "pipeline": 93,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 1,
+          "selected": 93,
+          "serial": 114
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 201,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 4,
+          "selected": 201,
+          "serial": 306
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 512,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 16,
+          "selected": 512,
+          "serial": 724
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 919,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 64,
+          "selected": 919,
+          "serial": 2530
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 3660,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 256,
+          "selected": 3660,
+          "serial": 10250
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 93,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 1,
+          "selected": 93,
+          "serial": 114
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 201,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 4,
+          "selected": 201,
+          "serial": 306
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 288,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 16,
+          "selected": 288,
+          "serial": 724
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 927,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 64,
+          "selected": 927,
+          "serial": 2452
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 3586,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 256,
+          "selected": 3586,
+          "serial": 10224
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 186,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 1,
+          "selected": 186,
+          "serial": 228
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 201,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 4,
+          "selected": 201,
+          "serial": 306
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 527,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 16,
+          "selected": 527,
+          "serial": 802
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1001,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 64,
+          "selected": 1001,
+          "serial": 2556
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 3373,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 256,
+          "selected": 3373,
+          "serial": 9834
+        }
+      ],
+      "total": {
+        "A": 15768,
+        "B": 15768,
+        "E": 41470,
+        "H": 15768,
+        "I": 15768
+      }
+    },
+    "ECG5000": {
+      "mae": {
+        "pipeline": 39.059400000000025,
+        "serial": 50.721466666666686
+      },
+      "sessions": [
+        {
+          "mode": "pipeline",
+          "pipeline": 90,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 1,
+          "selected": 90,
+          "serial": 94
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 96,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 4,
+          "selected": 96,
+          "serial": 112
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 212,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 16,
+          "selected": 212,
+          "serial": 280
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 322,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 64,
+          "selected": 322,
+          "serial": 586
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1187,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 256,
+          "selected": 1187,
+          "serial": 2130
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 90,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 1,
+          "selected": 90,
+          "serial": 94
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 96,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 4,
+          "selected": 96,
+          "serial": 112
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 212,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 16,
+          "selected": 212,
+          "serial": 280
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 322,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 64,
+          "selected": 322,
+          "serial": 586
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1090,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 256,
+          "selected": 1090,
+          "serial": 2130
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 90,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 1,
+          "selected": 90,
+          "serial": 94
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 96,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 4,
+          "selected": 96,
+          "serial": 112
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 121,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 16,
+          "selected": 121,
+          "serial": 185
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 320,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 64,
+          "selected": 320,
+          "serial": 580
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1303,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 256,
+          "selected": 1303,
+          "serial": 2338
+        }
+      ],
+      "total": {
+        "A": 5647,
+        "B": 5647,
+        "E": 9713,
+        "H": 5647,
+        "I": 5647
+      }
+    },
+    "GestureMidAirD1": {
+      "mae": {
+        "pipeline": 88.84406666666666,
+        "serial": 97.74406666666668
+      },
+      "sessions": [
+        {
+          "mode": "pipeline",
+          "pipeline": 186,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 1,
+          "selected": 186,
+          "serial": 232
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 206,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 4,
+          "selected": 206,
+          "serial": 344
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 288,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 16,
+          "selected": 288,
+          "serial": 794
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1120,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 64,
+          "selected": 1120,
+          "serial": 2990
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 867,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 45,
+          "selected": 867,
+          "serial": 2118
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 186,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 1,
+          "selected": 186,
+          "serial": 232
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 206,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 4,
+          "selected": 206,
+          "serial": 344
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 288,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 16,
+          "selected": 288,
+          "serial": 794
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1070,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 64,
+          "selected": 1070,
+          "serial": 2990
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 917,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 45,
+          "selected": 917,
+          "serial": 2090
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 186,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 1,
+          "selected": 186,
+          "serial": 232
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 211,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 4,
+          "selected": 211,
+          "serial": 372
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 536,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 16,
+          "selected": 536,
+          "serial": 906
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1265,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 64,
+          "selected": 1265,
+          "serial": 3102
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 887,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 45,
+          "selected": 887,
+          "serial": 2202
+        }
+      ],
+      "total": {
+        "A": 8419,
+        "B": 8419,
+        "E": 19742,
+        "H": 8419,
+        "I": 8419
+      }
+    },
+    "HandOutlines": {
+      "mae": {
+        "pipeline": 20.721800000000005,
+        "serial": 22.102600000000002
+      },
+      "sessions": [
+        {
+          "mode": "pipeline",
+          "pipeline": 89,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 1,
+          "selected": 89,
+          "serial": 90
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 92,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 4,
+          "selected": 92,
+          "serial": 96
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 195,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 16,
+          "selected": 195,
+          "serial": 212
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 353,
+          "receiver": 0,
+          "regret": 29,
+          "rows": 64,
+          "selected": 353,
+          "serial": 324
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1130,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 256,
+          "selected": 1130,
+          "serial": 1304
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 89,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 1,
+          "selected": 89,
+          "serial": 90
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 92,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 4,
+          "selected": 92,
+          "serial": 96
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 195,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 16,
+          "selected": 195,
+          "serial": 212
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 257,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 64,
+          "selected": 257,
+          "serial": 324
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1034,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 256,
+          "selected": 1034,
+          "serial": 1302
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 89,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 1,
+          "selected": 89,
+          "serial": 90
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 92,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 4,
+          "selected": 92,
+          "serial": 96
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 195,
+          "receiver": 2,
+          "regret": 74,
+          "rows": 16,
+          "selected": 195,
+          "serial": 121
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 261,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 64,
+          "selected": 261,
+          "serial": 330
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 954,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 256,
+          "selected": 954,
+          "serial": 1219
+        }
+      ],
+      "total": {
+        "A": 5117,
+        "B": 5117,
+        "E": 5906,
+        "H": 5117,
+        "I": 5014
+      }
+    },
+    "InlineSkate": {
+      "mae": {
+        "pipeline": 88.72559999999999,
+        "serial": 5.333333333333333
+      },
+      "sessions": [
+        {
+          "mode": "serial",
+          "pipeline": 182,
+          "receiver": 0,
+          "regret": 10,
+          "rows": 1,
+          "selected": 192,
+          "serial": 192
+        },
+        {
+          "mode": "serial",
+          "pipeline": 197,
+          "receiver": 0,
+          "regret": 35,
+          "rows": 4,
+          "selected": 232,
+          "serial": 232
+        },
+        {
+          "mode": "serial",
+          "pipeline": 369,
+          "receiver": 0,
+          "regret": 65,
+          "rows": 16,
+          "selected": 434,
+          "serial": 434
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 675,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 64,
+          "selected": 675,
+          "serial": 1214
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 2680,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 256,
+          "selected": 2680,
+          "serial": 4824
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 182,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 1,
+          "selected": 182,
+          "serial": 192
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 197,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 4,
+          "selected": 197,
+          "serial": 232
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 369,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 16,
+          "selected": 369,
+          "serial": 434
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 574,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 64,
+          "selected": 574,
+          "serial": 1214
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 2445,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 256,
+          "selected": 2445,
+          "serial": 4824
+        },
+        {
+          "mode": "serial",
+          "pipeline": 182,
+          "receiver": 2,
+          "regret": 10,
+          "rows": 1,
+          "selected": 192,
+          "serial": 192
+        },
+        {
+          "mode": "serial",
+          "pipeline": 200,
+          "receiver": 2,
+          "regret": 40,
+          "rows": 4,
+          "selected": 240,
+          "serial": 240
+        },
+        {
+          "mode": "serial",
+          "pipeline": 482,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 16,
+          "selected": 434,
+          "serial": 434
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 926,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 64,
+          "selected": 926,
+          "serial": 1214
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 3296,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 256,
+          "selected": 3296,
+          "serial": 4856
+        }
+      ],
+      "total": {
+        "A": 13068,
+        "B": 12956,
+        "E": 20728,
+        "H": 12956,
+        "I": 12908
+      }
+    },
+    "Mallat": {
+      "mae": {
+        "pipeline": 137.25966666666665,
+        "serial": 119.6168666666667
+      },
+      "sessions": [
+        {
+          "mode": "pipeline",
+          "pipeline": 91,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 1,
+          "selected": 91,
+          "serial": 97
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 100,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 4,
+          "selected": 100,
+          "serial": 124
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 241,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 16,
+          "selected": 241,
+          "serial": 358
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 625,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 64,
+          "selected": 625,
+          "serial": 865
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1983,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 256,
+          "selected": 1983,
+          "serial": 3514
+        },
+        {
+          "mode": "serial",
+          "pipeline": 91,
+          "receiver": 1,
+          "regret": 6,
+          "rows": 1,
+          "selected": 97,
+          "serial": 97
+        },
+        {
+          "mode": "serial",
+          "pipeline": 100,
+          "receiver": 1,
+          "regret": 24,
+          "rows": 4,
+          "selected": 124,
+          "serial": 124
+        },
+        {
+          "mode": "serial",
+          "pipeline": 334,
+          "receiver": 1,
+          "regret": 24,
+          "rows": 16,
+          "selected": 358,
+          "serial": 358
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 638,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 64,
+          "selected": 638,
+          "serial": 874
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1940,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 256,
+          "selected": 1940,
+          "serial": 3505
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 91,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 1,
+          "selected": 91,
+          "serial": 97
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 191,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 4,
+          "selected": 191,
+          "serial": 221
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 247,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 16,
+          "selected": 247,
+          "serial": 385
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 668,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 64,
+          "selected": 668,
+          "serial": 982
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 2348,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 256,
+          "selected": 2348,
+          "serial": 3973
+        }
+      ],
+      "total": {
+        "A": 9742,
+        "B": 9688,
+        "E": 15574,
+        "H": 9688,
+        "I": 9688
+      }
+    },
+    "MoteStrain": {
+      "mae": {
+        "pipeline": 127.4666,
+        "serial": 95.89993333333334
+      },
+      "sessions": [
+        {
+          "mode": "pipeline",
+          "pipeline": 89,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 1,
+          "selected": 89,
+          "serial": 90
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 92,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 4,
+          "selected": 92,
+          "serial": 96
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 195,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 16,
+          "selected": 195,
+          "serial": 212
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 257,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 64,
+          "selected": 257,
+          "serial": 324
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1251,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 256,
+          "selected": 1251,
+          "serial": 1304
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 89,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 1,
+          "selected": 89,
+          "serial": 90
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 92,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 4,
+          "selected": 92,
+          "serial": 96
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 105,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 16,
+          "selected": 105,
+          "serial": 121
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 257,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 64,
+          "selected": 257,
+          "serial": 324
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1346,
+          "receiver": 1,
+          "regret": 40,
+          "rows": 256,
+          "selected": 1346,
+          "serial": 1306
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 178,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 1,
+          "selected": 178,
+          "serial": 180
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 92,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 4,
+          "selected": 92,
+          "serial": 96
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 198,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 16,
+          "selected": 198,
+          "serial": 218
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 265,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 64,
+          "selected": 265,
+          "serial": 340
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1291,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 256,
+          "selected": 1291,
+          "serial": 1390
+        }
+      ],
+      "total": {
+        "A": 5797,
+        "B": 5797,
+        "E": 6187,
+        "H": 5797,
+        "I": 5757
+      }
+    },
+    "NonInvasiveFetalECGThorax1": {
+      "mae": {
+        "pipeline": 104.50146666666667,
+        "serial": 160.02466666666672
+      },
+      "sessions": [
+        {
+          "mode": "pipeline",
+          "pipeline": 94,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 1,
+          "selected": 94,
+          "serial": 129
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 212,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 4,
+          "selected": 212,
+          "serial": 422
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 286,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 16,
+          "selected": 286,
+          "serial": 916
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 888,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 64,
+          "selected": 888,
+          "serial": 3429
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 3577,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 256,
+          "selected": 3577,
+          "serial": 14085
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 94,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 1,
+          "selected": 94,
+          "serial": 129
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 206,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 4,
+          "selected": 206,
+          "serial": 381
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 286,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 16,
+          "selected": 286,
+          "serial": 916
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 924,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 64,
+          "selected": 924,
+          "serial": 3306
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 3170,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 256,
+          "selected": 3170,
+          "serial": 13511
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 188,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 1,
+          "selected": 188,
+          "serial": 258
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 511,
+          "receiver": 2,
+          "regret": 89,
+          "rows": 4,
+          "selected": 511,
+          "serial": 422
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 304,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 16,
+          "selected": 304,
+          "serial": 998
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1089,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 64,
+          "selected": 1089,
+          "serial": 3634
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 4075,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 256,
+          "selected": 4075,
+          "serial": 14987
+        }
+      ],
+      "total": {
+        "A": 15904,
+        "B": 15904,
+        "E": 57523,
+        "H": 15904,
+        "I": 15815
+      }
+    },
+    "PLAID": {
+      "mae": {
+        "pipeline": 86.93100000000003,
+        "serial": 43.25719999999995
+      },
+      "sessions": [
+        {
+          "mode": "pipeline",
+          "pipeline": 91,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 1,
+          "selected": 91,
+          "serial": 101
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 194,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 4,
+          "selected": 194,
+          "serial": 254
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 455,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 16,
+          "selected": 455,
+          "serial": 464
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 547,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 64,
+          "selected": 547,
+          "serial": 1256
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 2424,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 256,
+          "selected": 2424,
+          "serial": 5245
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 91,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 1,
+          "selected": 91,
+          "serial": 101
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 393,
+          "receiver": 1,
+          "regret": 139,
+          "rows": 4,
+          "selected": 393,
+          "serial": 254
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 442,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 16,
+          "selected": 442,
+          "serial": 464
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 649,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 64,
+          "selected": 649,
+          "serial": 1243
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 2160,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 256,
+          "selected": 2160,
+          "serial": 5258
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 280,
+          "receiver": 2,
+          "regret": 78,
+          "rows": 1,
+          "selected": 280,
+          "serial": 202
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 390,
+          "receiver": 2,
+          "regret": 136,
+          "rows": 4,
+          "selected": 390,
+          "serial": 254
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 259,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 16,
+          "selected": 259,
+          "serial": 529
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 712,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 64,
+          "selected": 712,
+          "serial": 1399
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 2639,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 256,
+          "selected": 2639,
+          "serial": 5674
+        }
+      ],
+      "total": {
+        "A": 11726,
+        "B": 11726,
+        "E": 22698,
+        "H": 11726,
+        "I": 11373
+      }
+    },
+    "ShapesAll": {
+      "mae": {
+        "pipeline": 160.47000000000003,
+        "serial": 206.4694000000001
+      },
+      "sessions": [
+        {
+          "mode": "pipeline",
+          "pipeline": 95,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 1,
+          "selected": 95,
+          "serial": 144
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 116,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 4,
+          "selected": 116,
+          "serial": 312
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 353,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 16,
+          "selected": 353,
+          "serial": 1578
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1263,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 64,
+          "selected": 1263,
+          "serial": 4894
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 4561,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 256,
+          "selected": 4561,
+          "serial": 18848
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 95,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 1,
+          "selected": 95,
+          "serial": 144
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 116,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 4,
+          "selected": 116,
+          "serial": 312
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 353,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 16,
+          "selected": 353,
+          "serial": 1522
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1447,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 64,
+          "selected": 1447,
+          "serial": 4950
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 4347,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 256,
+          "selected": 4347,
+          "serial": 18568
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 95,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 1,
+          "selected": 95,
+          "serial": 144
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 211,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 4,
+          "selected": 211,
+          "serial": 456
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 480,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 16,
+          "selected": 480,
+          "serial": 1410
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1395,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 64,
+          "selected": 1395,
+          "serial": 4894
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 4684,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 256,
+          "selected": 4684,
+          "serial": 20528
+        }
+      ],
+      "total": {
+        "A": 19611,
+        "B": 19611,
+        "E": 78704,
+        "H": 19611,
+        "I": 19611
+      }
+    },
+    "StarLightCurves": {
+      "mae": {
+        "pipeline": 63.314800000000005,
+        "serial": 34.2066
+      },
+      "sessions": [
+        {
+          "mode": "pipeline",
+          "pipeline": 90,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 1,
+          "selected": 90,
+          "serial": 91
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 96,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 4,
+          "selected": 96,
+          "serial": 100
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 121,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 16,
+          "selected": 121,
+          "serial": 137
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 324,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 64,
+          "selected": 324,
+          "serial": 391
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1319,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 256,
+          "selected": 1319,
+          "serial": 1579
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 90,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 1,
+          "selected": 90,
+          "serial": 91
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 96,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 4,
+          "selected": 96,
+          "serial": 100
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 121,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 16,
+          "selected": 121,
+          "serial": 137
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 223,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 64,
+          "selected": 223,
+          "serial": 287
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1495,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 256,
+          "selected": 1495,
+          "serial": 1552
+        },
+        {
+          "mode": "serial",
+          "pipeline": 90,
+          "receiver": 2,
+          "regret": 1,
+          "rows": 1,
+          "selected": 91,
+          "serial": 91
+        },
+        {
+          "mode": "serial",
+          "pipeline": 276,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 4,
+          "selected": 191,
+          "serial": 191
+        },
+        {
+          "mode": "serial",
+          "pipeline": 218,
+          "receiver": 2,
+          "regret": 20,
+          "rows": 16,
+          "selected": 238,
+          "serial": 238
+        },
+        {
+          "mode": "serial",
+          "pipeline": 342,
+          "receiver": 2,
+          "regret": 76,
+          "rows": 64,
+          "selected": 418,
+          "serial": 418
+        },
+        {
+          "mode": "serial",
+          "pipeline": 1598,
+          "receiver": 2,
+          "regret": 86,
+          "rows": 256,
+          "selected": 1684,
+          "serial": 1684
+        }
+      ],
+      "total": {
+        "A": 6597,
+        "B": 6499,
+        "E": 7087,
+        "H": 6499,
+        "I": 6414
+      }
+    },
+    "Symbols": {
+      "mae": {
+        "pipeline": 229.01673333333332,
+        "serial": 155.6454
+      },
+      "sessions": [
+        {
+          "mode": "pipeline",
+          "pipeline": 91,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 1,
+          "selected": 91,
+          "serial": 95
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 100,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 4,
+          "selected": 100,
+          "serial": 116
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 241,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 16,
+          "selected": 241,
+          "serial": 318
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 412,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 64,
+          "selected": 412,
+          "serial": 701
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 2020,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 256,
+          "selected": 2020,
+          "serial": 2818
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 91,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 1,
+          "selected": 91,
+          "serial": 95
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 100,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 4,
+          "selected": 100,
+          "serial": 116
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 241,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 16,
+          "selected": 241,
+          "serial": 318
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 415,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 64,
+          "selected": 415,
+          "serial": 701
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 1883,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 256,
+          "selected": 1883,
+          "serial": 2818
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 182,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 1,
+          "selected": 182,
+          "serial": 190
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 287,
+          "receiver": 2,
+          "regret": 69,
+          "rows": 4,
+          "selected": 287,
+          "serial": 218
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 441,
+          "receiver": 2,
+          "regret": 88,
+          "rows": 16,
+          "selected": 441,
+          "serial": 353
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 781,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 64,
+          "selected": 781,
+          "serial": 939
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 2558,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 256,
+          "selected": 2558,
+          "serial": 3623
+        }
+      ],
+      "total": {
+        "A": 9843,
+        "B": 9843,
+        "E": 13419,
+        "H": 9843,
+        "I": 9686
+      }
+    },
+    "ToeSegmentation1": {
+      "mae": {
+        "pipeline": 0.0,
+        "serial": 0.6666666666666666
+      },
+      "sessions": [
+        {
+          "mode": "pipeline",
+          "pipeline": 178,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 1,
+          "selected": 178,
+          "serial": 180
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 184,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 4,
+          "selected": 184,
+          "serial": 190
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 210,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 16,
+          "selected": 210,
+          "serial": 242
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 318,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 64,
+          "selected": 318,
+          "serial": 442
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 634,
+          "receiver": 0,
+          "regret": 0,
+          "rows": 127,
+          "selected": 634,
+          "serial": 884
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 178,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 1,
+          "selected": 178,
+          "serial": 180
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 184,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 4,
+          "selected": 184,
+          "serial": 192
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 210,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 16,
+          "selected": 210,
+          "serial": 242
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 318,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 64,
+          "selected": 318,
+          "serial": 446
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 634,
+          "receiver": 1,
+          "regret": 0,
+          "rows": 127,
+          "selected": 634,
+          "serial": 888
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 178,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 1,
+          "selected": 178,
+          "serial": 180
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 184,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 4,
+          "selected": 184,
+          "serial": 192
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 210,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 16,
+          "selected": 210,
+          "serial": 242
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 318,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 64,
+          "selected": 318,
+          "serial": 446
+        },
+        {
+          "mode": "pipeline",
+          "pipeline": 634,
+          "receiver": 2,
+          "regret": 0,
+          "rows": 127,
+          "selected": 634,
+          "serial": 888
+        }
+      ],
+      "total": {
+        "A": 4572,
+        "B": 4572,
+        "E": 5834,
+        "H": 4572,
+        "I": 4572
+      }
+    }
+  },
+  "ties": 0,
+  "totals": {
+    "A": 180242,
+    "B": 180121,
+    "E": 396769,
+    "H": 179304,
+    "I": 178334
+  },
+  "wrong": 31
+}

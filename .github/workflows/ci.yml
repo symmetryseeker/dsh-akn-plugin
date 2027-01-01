@@ -421,11 +421,13 @@ jobs:
           python3 -B scripts/studies/batched/budget.py --check
           python3 -B scripts/studies/batched/figure.py
           git diff --exit-code -- assets/batched-84.svg
-      - name: Verify historical forecasts before dispatch scoring
+      - name: Verify UCR transport forecasts, session decisions and switching limits
         run: |
-          node scripts/studies/dispatch/run.mjs --plans
-          test ! -e scripts/studies/dispatch/frames.json
-          test ! -e scripts/studies/dispatch/summary.json
+          node scripts/studies/dispatch/run.mjs --check
+          python3 -B scripts/studies/dispatch/audit.py --check
+          node scripts/studies/dispatch/accounting.mjs
+          python3 -B scripts/studies/dispatch/figure.py
+          git diff --exit-code -- assets/dispatch-85.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

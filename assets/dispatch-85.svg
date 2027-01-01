@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="861" viewBox="0 0 1230 861" role="img" aria-labelledby="t d">
+<title id="t">Study 85. Savings over serial review versus gains from switching.</title>
+<desc id="d">Adaptive dispatch saved over ten percent against serial on thirteen tasks. None saved over one percent against the best fixed route by receiver. Perfect switching could clear that target in only four tasks.</desc>
+<rect width="1230" height="861" rx="17" fill="#f6fafb"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="32" y="36" font-size="15" font-weight="700" fill="#006f64" text-anchor="start">AEN   /   STUDY 85       UCR TIME SERIES    •    17 TASK FAMILIES</text>
+<text x="32" y="78" font-size="31" font-weight="700" fill="#193248" text-anchor="start">Progressive review saved bytes. Switching rarely helped.</text>
+<text x="32" y="115" font-size="18" font-weight="400" fill="#4b6075" text-anchor="start">Each comparison required 13 families above its margin. Decisions matched full review in all 15,870 cases.</text>
+<line x1="31" y1="138" x2="1196" y2="138" stroke="#ccdae3" stroke-width="1" />
+<text x="31" y="179" font-size="18" font-weight="700" fill="#193248" text-anchor="start">Task family</text>
+<text x="321" y="170" font-size="18" font-weight="700" fill="#193248" text-anchor="start">Against serial review</text>
+<text x="321" y="194" font-size="16" font-weight="700" fill="#006f64" text-anchor="start">13 / 17 above 10%</text>
+<text x="861" y="170" font-size="18" font-weight="700" fill="#193248" text-anchor="start">Against best fixed per receiver</text>
+<text x="904" y="194" font-size="16" font-weight="700" fill="#a44724" text-anchor="middle">0 / 17 above 1%</text>
+<text x="1116" y="194" font-size="16" font-weight="700" fill="#4b6075" text-anchor="middle">4 / 17 above 1%</text>
+<text x="904" y="219" font-size="15" font-weight="400" fill="#4b6075" text-anchor="middle">Actual savings</text>
+<text x="1116" y="219" font-size="15" font-weight="400" fill="#4b6075" text-anchor="middle">Perfect switching</text>
+<text x="361.0" y="219" font-size="14" font-weight="400" fill="#4b6075" text-anchor="middle">0%</text>
+<line x1="361.0" y1="228" x2="361.0" y2="723" stroke="#4b6075" stroke-width="1" />
+<text x="404.3" y="219" font-size="14" font-weight="400" fill="#006f64" text-anchor="middle">10%</text>
+<line x1="404.3" y1="228" x2="404.3" y2="723" stroke="#006f64" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="490.9" y="219" font-size="14" font-weight="400" fill="#4b6075" text-anchor="middle">30%</text>
+<line x1="490.9" y1="228" x2="490.9" y2="723" stroke="#ccdae3" stroke-width="1" />
+<text x="577.5" y="219" font-size="14" font-weight="400" fill="#4b6075" text-anchor="middle">50%</text>
+<line x1="577.5" y1="228" x2="577.5" y2="723" stroke="#ccdae3" stroke-width="1" />
+<text x="664.1" y="219" font-size="14" font-weight="400" fill="#4b6075" text-anchor="middle">70%</text>
+<line x1="664.1" y1="228" x2="664.1" y2="723" stroke="#ccdae3" stroke-width="1" />
+<text x="31" y="250" font-size="16" font-weight="400" fill="#193248" text-anchor="start">ShapesAll</text>
+<line x1="361" y1="245" x2="686.108" y2="245" stroke="#006f64" stroke-width="9" />
+<text x="772" y="251" font-size="16" font-weight="700" fill="#006f64" text-anchor="end">75.08%</text>
+<text x="904" y="251" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.00%</text>
+<text x="1116" y="251" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.00%</text>
+<text x="31" y="279" font-size="16" font-weight="400" fill="#193248" text-anchor="start">NonInvasiveFetalECGThorax1</text>
+<line x1="361" y1="274" x2="674.284" y2="274" stroke="#006f64" stroke-width="9" />
+<text x="772" y="280" font-size="16" font-weight="700" fill="#006f64" text-anchor="end">72.35%</text>
+<text x="904" y="280" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.00%</text>
+<text x="1116" y="280" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.56%</text>
+<text x="31" y="308" font-size="16" font-weight="400" fill="#193248" text-anchor="start">Crop</text>
+<line x1="361" y1="303" x2="629.362" y2="303" stroke="#006f64" stroke-width="9" />
+<text x="772" y="309" font-size="16" font-weight="700" fill="#006f64" text-anchor="end">61.98%</text>
+<text x="904" y="309" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.00%</text>
+<text x="1116" y="309" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.00%</text>
+<text x="31" y="337" font-size="16" font-weight="400" fill="#193248" text-anchor="start">Adiac</text>
+<line x1="361" y1="332" x2="619.317" y2="332" stroke="#006f64" stroke-width="9" />
+<text x="772" y="338" font-size="16" font-weight="700" fill="#006f64" text-anchor="end">59.66%</text>
+<text x="904" y="338" font-size="16" font-weight="700" fill="#a44724" text-anchor="middle">-0.11%</text>
+<text x="1116" y="338" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.00%</text>
+<text x="31" y="366" font-size="16" font-weight="400" fill="#193248" text-anchor="start">GestureMidAirD1</text>
+<line x1="361" y1="361" x2="609.347" y2="361" stroke="#006f64" stroke-width="9" />
+<text x="772" y="367" font-size="16" font-weight="700" fill="#006f64" text-anchor="end">57.35%</text>
+<text x="904" y="367" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.00%</text>
+<text x="1116" y="367" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.00%</text>
+<text x="31" y="395" font-size="16" font-weight="400" fill="#193248" text-anchor="start">PLAID</text>
+<line x1="361" y1="390" x2="570.308" y2="390" stroke="#006f64" stroke-width="9" />
+<text x="772" y="396" font-size="16" font-weight="700" fill="#006f64" text-anchor="end">48.34%</text>
+<text x="904" y="396" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.00%</text>
+<text x="1116" y="396" font-size="16" font-weight="700" fill="#006f64" text-anchor="middle">3.01%</text>
+<text x="31" y="424" font-size="16" font-weight="400" fill="#193248" text-anchor="start">ECG5000</text>
+<line x1="361" y1="419" x2="542.26" y2="419" stroke="#006f64" stroke-width="9" />
+<text x="772" y="425" font-size="16" font-weight="700" fill="#006f64" text-anchor="end">41.86%</text>
+<text x="904" y="425" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.00%</text>
+<text x="1116" y="425" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.00%</text>
+<text x="31" y="453" font-size="16" font-weight="400" fill="#193248" text-anchor="start">Mallat</text>
+<line x1="361" y1="448" x2="523.146" y2="448" stroke="#006f64" stroke-width="9" />
+<text x="772" y="454" font-size="16" font-weight="700" fill="#006f64" text-anchor="end">37.45%</text>
+<text x="904" y="454" font-size="16" font-weight="700" fill="#a44724" text-anchor="middle">-0.56%</text>
+<text x="1116" y="454" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.00%</text>
+<text x="31" y="482" font-size="16" font-weight="400" fill="#193248" text-anchor="start">InlineSkate</text>
+<line x1="361" y1="477" x2="521.014" y2="477" stroke="#006f64" stroke-width="9" />
+<text x="772" y="483" font-size="16" font-weight="700" fill="#006f64" text-anchor="end">36.95%</text>
+<text x="904" y="483" font-size="16" font-weight="700" fill="#a44724" text-anchor="middle">-0.86%</text>
+<text x="1116" y="483" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.37%</text>
+<text x="31" y="511" font-size="16" font-weight="400" fill="#193248" text-anchor="start">Symbols</text>
+<line x1="361" y1="506" x2="476.389" y2="506" stroke="#006f64" stroke-width="9" />
+<text x="772" y="512" font-size="16" font-weight="700" fill="#006f64" text-anchor="end">26.65%</text>
+<text x="904" y="512" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.00%</text>
+<text x="1116" y="512" font-size="16" font-weight="700" fill="#006f64" text-anchor="middle">1.60%</text>
+<text x="31" y="540" font-size="16" font-weight="400" fill="#193248" text-anchor="start">CinCECGTorso</text>
+<line x1="361" y1="535" x2="473.774" y2="535" stroke="#006f64" stroke-width="9" />
+<text x="772" y="541" font-size="16" font-weight="700" fill="#006f64" text-anchor="end">26.04%</text>
+<text x="904" y="541" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.00%</text>
+<text x="1116" y="541" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.33%</text>
+<text x="31" y="569" font-size="16" font-weight="400" fill="#193248" text-anchor="start">ToeSegmentation1</text>
+<line x1="361" y1="564" x2="454.666" y2="564" stroke="#006f64" stroke-width="9" />
+<text x="772" y="570" font-size="16" font-weight="700" fill="#006f64" text-anchor="end">21.63%</text>
+<text x="904" y="570" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.00%</text>
+<text x="1116" y="570" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.00%</text>
+<text x="31" y="598" font-size="16" font-weight="400" fill="#193248" text-anchor="start">HandOutlines</text>
+<line x1="361" y1="593" x2="418.846" y2="593" stroke="#006f64" stroke-width="9" />
+<text x="772" y="599" font-size="16" font-weight="700" fill="#006f64" text-anchor="end">13.36%</text>
+<text x="904" y="599" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.00%</text>
+<text x="1116" y="599" font-size="16" font-weight="700" fill="#006f64" text-anchor="middle">2.01%</text>
+<text x="31" y="627" font-size="16" font-weight="400" fill="#193248" text-anchor="start">CBF</text>
+<line x1="361" y1="622" x2="400.475" y2="622" stroke="#4b6075" stroke-width="9" />
+<text x="772" y="628" font-size="16" font-weight="700" fill="#4b6075" text-anchor="end">9.12%</text>
+<text x="904" y="628" font-size="16" font-weight="700" fill="#a44724" text-anchor="middle">-1.29%</text>
+<text x="1116" y="628" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.34%</text>
+<text x="31" y="656" font-size="16" font-weight="400" fill="#193248" text-anchor="start">StarLightCurves</text>
+<line x1="361" y1="651" x2="390.938" y2="651" stroke="#4b6075" stroke-width="9" />
+<text x="772" y="657" font-size="16" font-weight="700" fill="#4b6075" text-anchor="end">6.91%</text>
+<text x="904" y="657" font-size="16" font-weight="700" fill="#a44724" text-anchor="middle">-1.51%</text>
+<text x="1116" y="657" font-size="16" font-weight="700" fill="#006f64" text-anchor="middle">1.31%</text>
+<text x="31" y="685" font-size="16" font-weight="400" fill="#193248" text-anchor="start">MoteStrain</text>
+<line x1="361" y1="680" x2="388.294" y2="680" stroke="#4b6075" stroke-width="9" />
+<text x="772" y="686" font-size="16" font-weight="700" fill="#4b6075" text-anchor="end">6.30%</text>
+<text x="904" y="686" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.00%</text>
+<text x="1116" y="686" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.69%</text>
+<text x="31" y="714" font-size="16" font-weight="400" fill="#193248" text-anchor="start">ArrowHead</text>
+<line x1="361" y1="709" x2="332.557" y2="709" stroke="#a44724" stroke-width="9" />
+<text x="772" y="715" font-size="16" font-weight="700" fill="#a44724" text-anchor="end">-6.57%</text>
+<text x="904" y="715" font-size="16" font-weight="700" fill="#a44724" text-anchor="middle">-11.11%</text>
+<text x="1116" y="715" font-size="16" font-weight="400" fill="#4b6075" text-anchor="middle">0.88%</text>
+<line x1="31" y1="732" x2="1196" y2="732" stroke="#ccdae3" stroke-width="1" />
+<text x="31" y="765" font-size="18" font-weight="700" fill="#193248" text-anchor="start">Family mean</text>
+<text x="772" y="765" font-size="19" font-weight="700" fill="#193248" text-anchor="end">34.97%</text>
+<text x="904" y="765" font-size="19" font-weight="700" fill="#193248" text-anchor="middle">-0.91%</text>
+<text x="1116" y="765" font-size="19" font-weight="700" fill="#193248" text-anchor="middle">0.65%</text>
+<text x="31" y="806" font-size="16" font-weight="400" fill="#4b6075" text-anchor="start">The fixed comparator picks one route per receiver in hindsight. Perfect switching picks the cheaper route per session.</text>
+<text x="31" y="835" font-size="16" font-weight="400" fill="#4b6075" text-anchor="start">Local serialized requests and replies only. No online traffic, latency or task accuracy was measured.</text>
+</g></svg>
