@@ -421,6 +421,8 @@ jobs:
           python3 -B scripts/studies/batched/budget.py --check
           python3 -B scripts/studies/batched/figure.py
           git diff --exit-code -- assets/batched-84.svg
+      - name: Check adaptive dispatch registration
+        run: node scripts/studies/dispatch/run.mjs --verify
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

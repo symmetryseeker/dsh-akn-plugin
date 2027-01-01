@@ -1,0 +1,448 @@
+{
+  "files": {
+    "build.py": "869ceac9f215ab887fdb04df75bf95c6f599d4b17436c4a9c12b84058ef47704",
+    "run.mjs": "3ab5634b1d62eaf1daedcb21ad42f659e32391c8f567d5c8393a8c02200b0801",
+    "audit.py": "f74629ce526c95185172256a7904b3e208aff442fc3b9f991d574096aa3c98b7",
+    "../multiview/prepare.py": "15ed321add6bc9ec1c066e9bc2496311ec631e37eeebe69fb8c8270e632de0c0",
+    "../channels/build.py": "472883996f0f557a9f5e98d513e0cc796b09ffe3b490447d3973524601b88ccf",
+    "../batched/make.py": "c12ad1f6d3cccc5ed511ac15386d7c3c7b657daa73e8d0cc5eb14d5835e51a71",
+    "../batched/audit.py": "f490bdb55230d914555c352bb4856f518f62ce1c9bc6a8e3ea41da3db0cd86d2",
+    "../progressive/replay.py": "b39ddb8a2797f8b8022222ae34a7438622148dd8686fd4e8b562ec2e34c7c376",
+    "../../../packages/client/src/batch-review.ts": "58cf01dd2e317ff1f8d85bf61a5387a96c07501b432d51078e91cf89196f85cd",
+    "../../../packages/client/src/transport-selection.ts": "83b37035bd77fcbe6be08fa43c9623cf31fdd7f113c37cbf70723347f6850046",
+    "../../../packages/client/src/progressive-review.ts": "58fb9ab5dd71d556d5eebbd075c74934cd8f82893d84f062c9896006e5515001",
+    "../../../docs/study-85-plan.md": "5079d9f67c7bc0d9d65629fad6b0a9739a1e535677a7bc0e1b20758e60ff9b4b"
+  },
+  "versions": [
+    "3.12.0",
+    "2.4.6",
+    "1.17.1"
+  ],
+  "tasks": [
+    {
+      "name": "Adiac",
+      "sources": [
+        "f2cbbe9c25448bd084488318000640466a5adcea239eded0b7ec6b4f0526bcaa",
+        "5e86ea7a1de93f8d0745e6b81760867c893c32b825295428630c18e15799a55f"
+      ],
+      "counts": [
+        [
+          390,
+          0
+        ],
+        [
+          391,
+          0
+        ]
+      ],
+      "classes": 37,
+      "sizes": [
+        305,
+        85,
+        341
+      ],
+      "dictionary": "d3b3bded055813e27c4a2157b53162e869b9ef587fef756f80d5cde717067017",
+      "split": "fb4aa8218045f01de37916b6de4cc1865a072eb34759929f3604367f086bfbd1"
+    },
+    {
+      "name": "ArrowHead",
+      "sources": [
+        "c8d05bad3e4428b63f809ccda018af93ae6e0bdb25d3496a1afb4633ad18195f",
+        "d646bb8766cad77cf4263b9ac37188414462f60898af942821a30204347fdccf"
+      ],
+      "counts": [
+        [
+          36,
+          0
+        ],
+        [
+          175,
+          1
+        ]
+      ],
+      "classes": 3,
+      "sizes": [
+        27,
+        9,
+        174
+      ],
+      "dictionary": "c4276dce1d5952cafea6aebd872c389f0945e4a2400859fa3998138d2e006f34",
+      "split": "421e83cbc2714e8f2b43396e9d60005c4ebf1f43ab82963a1a24bc6650a3aefa"
+    },
+    {
+      "name": "CBF",
+      "sources": [
+        "f42c88fbf949bf7dec0e8df7325724623301a22d4190c7c035fd5b025e5b71fd",
+        "88b1fdd0dcf9c5e6d8cad5557a164aab6bf239c3facb6dd902152e235f1db9dc"
+      ],
+      "counts": [
+        [
+          30,
+          0
+        ],
+        [
+          900,
+          0
+        ]
+      ],
+      "classes": 3,
+      "sizes": [
+        23,
+        7,
+        341
+      ],
+      "dictionary": "ad53e8806d17c82d38902738d1d47d96bddaade27513466322efa0f793149dd0",
+      "split": "a3388645469669735af77ff8eba93c9f29f9b59972b008bb6ee5def437685626"
+    },
+    {
+      "name": "CinCECGTorso",
+      "sources": [
+        "600f9b150baeddb21a4e2db2a51ba2166839377d94fde819ee46f82ab4ccbd2a",
+        "36cb8968a7a8f8be5d76118ac911e32ac6e40202a8388db0c151d4269ed4bd31"
+      ],
+      "counts": [
+        [
+          40,
+          0
+        ],
+        [
+          1380,
+          0
+        ]
+      ],
+      "classes": 4,
+      "sizes": [
+        31,
+        9,
+        341
+      ],
+      "dictionary": "67497b776854008d38c2340e14925a64b36686230bccaa777db68f644196015f",
+      "split": "e1004b112b12be3bd9611c7fcf27f037fc247b04bc4ea132095167d5dbc3e2fd"
+    },
+    {
+      "name": "Crop",
+      "sources": [
+        "6db34e8eaf041249d0ba701c970b67c27888bd61c11acea6518adbfaf57216d3",
+        "d7c54f86579cbae520c1707fd2444572432ef0e06c49ccb8ce9b6f5ab5f3856a"
+      ],
+      "counts": [
+        [
+          7200,
+          680
+        ],
+        [
+          16800,
+          3908
+        ]
+      ],
+      "classes": 24,
+      "sizes": [
+        768,
+        240,
+        341
+      ],
+      "dictionary": "e069f517db620d6649b3b74681e434a15988f24dfbb425c6c82d9ca1cc49e81f",
+      "split": "d5d83660a8785be9f2b7f9477cd8a4c1deb7fc49d1b101617b626e9ba3171897"
+    },
+    {
+      "name": "ECG5000",
+      "sources": [
+        "1935be5cc08203aa7c0de288fbceb48997d475f43ee610fa373fd6f4a0d66775",
+        "2343d4f750e3b2b4b0f470d985afadc590dbc69695597db6bb4888ef01c015ce"
+      ],
+      "counts": [
+        [
+          500,
+          0
+        ],
+        [
+          4500,
+          0
+        ]
+      ],
+      "classes": 5,
+      "sizes": [
+        310,
+        102,
+        341
+      ],
+      "dictionary": "b5584a1464119498204d2bffb86944984de652acb277cb0d2a6810944ee13350",
+      "split": "3759098367e62235b17326d0ab4295b84178bacc67f96304ea4bfd298a993f1f"
+    },
+    {
+      "name": "HandOutlines",
+      "sources": [
+        "c07e9dd5cdda0ae4171d85cc842cf1afd027c240aa2b09a3e70f29874f0126ff",
+        "8f0a790da434c732467c3fd7c63a91d80c59f9154e51882adfbd4dcebf77e809"
+      ],
+      "counts": [
+        [
+          1000,
+          0
+        ],
+        [
+          370,
+          0
+        ]
+      ],
+      "classes": 2,
+      "sizes": [
+        656,
+        218,
+        341
+      ],
+      "dictionary": "1e9987e996a1c529f61f4339797481b7b1138b15f18a44e06dde45eabbc67921",
+      "split": "4072c14e7b914fb07be3d714a9bbc67a3ae6330905a4b3570d94701c730a35cf"
+    },
+    {
+      "name": "InlineSkate",
+      "sources": [
+        "49835edcab4b60c7aae9c834158f84905e4e7d440b8ed7b991161dab6067c725",
+        "b4ecc9a4f5654dfd51e865f78a3ad74defcab9e94dcd3629f77b01a3698b827b"
+      ],
+      "counts": [
+        [
+          100,
+          1
+        ],
+        [
+          550,
+          35
+        ]
+      ],
+      "classes": 7,
+      "sizes": [
+        77,
+        22,
+        341
+      ],
+      "dictionary": "d3741e906060004ce8ba8d52001fed54e2fbf1487c05b8c192e3805d499df6d2",
+      "split": "7ab9e946def4ce930cafac7c97ea34e76782ae261782875dcfe08611142b77fa"
+    },
+    {
+      "name": "Mallat",
+      "sources": [
+        "d8e2a5a24c9665a7d0c9d45ce0888d25adba0d18044f09c90147652f5643072d",
+        "cde2109a3efd3e2a0422a1bca5c723b0615102001a02cf45e2422621125992ec"
+      ],
+      "counts": [
+        [
+          55,
+          0
+        ],
+        [
+          2345,
+          0
+        ]
+      ],
+      "classes": 8,
+      "sizes": [
+        44,
+        11,
+        341
+      ],
+      "dictionary": "e7acf2932d24aea777799296bebb566becf429ce4cf5105e7fd2ac813cd2d092",
+      "split": "b60be59f4ffa8d1e52a3185969c22c36fafed728cb9643fcba2a519335e40c3b"
+    },
+    {
+      "name": "MoteStrain",
+      "sources": [
+        "801dcf199c1d25a9e9e88bad12ad6a71b1ba6f9d0dfc485325b60fd757022bca",
+        "9313c3e56a4efa807e3c00064f7b124c75e9678fa84b8ccc7680a3e173df5d74"
+      ],
+      "counts": [
+        [
+          20,
+          0
+        ],
+        [
+          1252,
+          0
+        ]
+      ],
+      "classes": 2,
+      "sizes": [
+        16,
+        4,
+        341
+      ],
+      "dictionary": "b598b3a62a3f7cedb17e66d1cb31d53dffeebaf5c07e2c60d5e31971936fd35e",
+      "split": "d52f713a08242404eb17a5d9b7f8728b7a41348b9cec9a999f4486c309674683"
+    },
+    {
+      "name": "NonInvasiveFetalECGThorax1",
+      "sources": [
+        "ae6f9840a7961367b305e38466c411a0477b38050c5c8bde014ad483c3d827e9",
+        "7813f0e4c2a85e9e53018d445e61943f8ec0cb1c72b23c9bd00192b87e8a93cf"
+      ],
+      "counts": [
+        [
+          1800,
+          0
+        ],
+        [
+          1965,
+          0
+        ]
+      ],
+      "classes": 42,
+      "sizes": [
+        756,
+        252,
+        341
+      ],
+      "dictionary": "4839a06b4d872534ca10875674ae24b3bd8d66eee089cb4e6d818f7a189d1a96",
+      "split": "0790c94d0c0df7f71b5d72fdfcc27f14597330bf2c2a9b601c1785da0345ef6b"
+    },
+    {
+      "name": "ShapesAll",
+      "sources": [
+        "467d39c01fc4fd47393efac3facf9268f36405c73fd880880dc31d54304e369d",
+        "c5f5c7cd40f809201d4304254e601002fd474ae798713c49adc3d95b0b93095d"
+      ],
+      "counts": [
+        [
+          600,
+          0
+        ],
+        [
+          600,
+          2
+        ]
+      ],
+      "classes": 60,
+      "sizes": [
+        480,
+        120,
+        341
+      ],
+      "dictionary": "a377cae89eb5d3f32a173cbb98c618619c0aac8dfec16708592cb0ce9a80fc0e",
+      "split": "11655a0c345574cdb66084170090133bd5f2a3f6475600257529a5835dcc895b"
+    },
+    {
+      "name": "StarLightCurves",
+      "sources": [
+        "fa474c1d299c363104a0855319b7dfe779a73f4f2a2296292fa1a78591c38cae",
+        "c8d5c1ac5627110bfdd4e6ff5b000b5ca45885a22b4a8a25491035134169b01c"
+      ],
+      "counts": [
+        [
+          1000,
+          0
+        ],
+        [
+          8236,
+          0
+        ]
+      ],
+      "classes": 3,
+      "sizes": [
+        577,
+        191,
+        341
+      ],
+      "dictionary": "ad53e8806d17c82d38902738d1d47d96bddaade27513466322efa0f793149dd0",
+      "split": "a414c154007006144dea6b57264e455d927eedb4787d5a5c9dba319ca33990f9"
+    },
+    {
+      "name": "Symbols",
+      "sources": [
+        "87683839f7dabe3970a3fd2520951dec02533d27b0bd0a115c1b48bfbd0ccb61",
+        "512ef3d67d8a06f33191afc3969991bace5a4e5b6525159108b9d5f3bac007e3"
+      ],
+      "counts": [
+        [
+          25,
+          0
+        ],
+        [
+          995,
+          20
+        ]
+      ],
+      "classes": 6,
+      "sizes": [
+        18,
+        7,
+        341
+      ],
+      "dictionary": "e1b7800c06d228ecdf19d34158c4a35b871cff964848f336eda6175fa53c332c",
+      "split": "acdab1e1fca848ed062fcbb250961698bb4a4f5d65782919eada6c915c9b7353"
+    },
+    {
+      "name": "ToeSegmentation1",
+      "sources": [
+        "e9b7ea56528bb2395546b59a62e0623b80bf8acdf71c241ad83e094eeae82c3b",
+        "4b96a0d77b1d88083f8b5d160c15ba51eea3668b6258a27a33ba54d0d96189b2"
+      ],
+      "counts": [
+        [
+          40,
+          0
+        ],
+        [
+          228,
+          16
+        ]
+      ],
+      "classes": 2,
+      "sizes": [
+        30,
+        10,
+        212
+      ],
+      "dictionary": "1e9987e996a1c529f61f4339797481b7b1138b15f18a44e06dde45eabbc67921",
+      "split": "2a3eae67addd8109601e6a0f7748c3b28cdd97b8425e530cd7ccbe422d2d9dc7"
+    },
+    {
+      "name": "PLAID",
+      "sources": [
+        "c1a7c77ddedf52ea8785890ceaf585d2534c8c7e375fe5ab5e09e31ddce727b4",
+        "8b2bfe70515e8cc3c9d443d8c37684e8294ae54afa72cb8390dd1c7643160d24"
+      ],
+      "counts": [
+        [
+          537,
+          0
+        ],
+        [
+          537,
+          5
+        ]
+      ],
+      "classes": 11,
+      "sizes": [
+        407,
+        130,
+        341
+      ],
+      "dictionary": "d0801691b11c7370f62c4b7d940721618df99b1ffecc0bb30b7d8af638bcabb6",
+      "split": "cfe39e671520ef9ede2d4e668a175546372c2daefd794ad5ddb45bcfd08eb646"
+    },
+    {
+      "name": "GestureMidAirD1",
+      "sources": [
+        "ef49e27ec97f75bfac6a1014a5c7070854117e58249c53d13ba3c1a38bebc870",
+        "f4ce1f992d07754ae85d1fbadfc618808336f881d83d076ee41a1cdf78a394de"
+      ],
+      "counts": [
+        [
+          208,
+          0
+        ],
+        [
+          130,
+          0
+        ]
+      ],
+      "classes": 26,
+      "sizes": [
+        156,
+        52,
+        130
+      ],
+      "dictionary": "75abf7073cbfaa413e844c2f53fbe2f9211ca827d9ef7d2c807632001141eea3",
+      "split": "6faff7b1b53f7c3732df19df6924de1505f38e51be159b7113f339f39af05e70"
+    }
+  ]
+}
