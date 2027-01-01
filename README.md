@@ -298,6 +298,16 @@ Llama 3.1 和 Mistral 启用复核，另三个接收者保留全部原答。五�
 
 [预登记](./docs/study-81-plan.md) · [计分前的预测和机会界限](https://github.com/symmetryseeker/dsh-akn-plugin/tree/f7a8416a8f255416189aa4d38b56f0af74e08fd2/scripts/studies/multiview) · [结果与改答理论](./docs/multiview-study-81.md) · [复算](./scripts/studies/multiview/)
 
+### 同样读两份判断，跨通道共享和挑选同伴各贡献多少？
+
+第 82 轮在 13 个 UEA 多变量时间序列数据集上训练本地分类器，按 12 个任务家族计分。跨通道等权复核比等量私人复核平均增加 **75.00** 净效用，准确率增加 **8.03 个百分点**。10/12 个家族超过 +10，单项 p = 0.0193。相对同样读两份的随机选源，净增量为 **13.50**，只有 7/12 个家族超过 +10，p = 0.3872。**预登记双主检验未通过。**
+
+![第 82 轮各家族对私人复核与随机同伴的增量，两个面板使用不同刻度](./assets/channels-82.svg)
+
+组合选源相对直接选最强两位同伴，只改变了 40,284 次决定中的 153 次。固定同伴后拟合权重，准确率略高，净效用却减少 1.90。没有节点通过调权准入。这些结果限于离线分类判断共享，尚不能推广到在线 Agent。
+
+[预登记](./docs/study-82-plan.md) · [计分前的固定决策](https://github.com/symmetryseeker/dsh-akn-plugin/tree/8a617eb7d9f1b1111d80fac5a31c2b07706e68e1/scripts/studies/channels) · [报告与负迁移诊断](./docs/channel-study-82.md) · [复算](./scripts/studies/channels/)
+
 ### Codex 使用本地经验时，哪些变化来自卡片本身？
 
 **三组 Codex 实验复核。** 在同一批 32 道任务上，通用建议通过 25 题，加同格式通用卡通过 30 题，私人卡通过 31 题。私人卡直接替换通用卡后每千题净效用为 +14.69，两个模板的结果方向相反。复杂任务中，追加同伴比私人重试少通过 2/16 题。当前证据支持先验证本地需求，再决定是否读取同伴记录。[第 46 轮成本界限与完整复算](./docs/codex-margins-study-46.md)

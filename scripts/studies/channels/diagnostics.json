@@ -1,0 +1,374 @@
+{
+  "FT_ceiling": {
+    "ArticularyWordRecognition": 27.22222222222222,
+    "BasicMotions": 0.0,
+    "ERing": 0.0,
+    "FingerMovements": 7.5,
+    "HandMovementDirection": 0.0,
+    "Heartbeat": 0.0,
+    "JapaneseVowels": 0.0,
+    "LSST": 0.0,
+    "NATOPS": 40.27777777777778,
+    "RacketSports": 40.021929824561404,
+    "SCP": 17.49146757679181,
+    "SpokenArabicDigits": 0.0
+  },
+  "FT_floor": {
+    "ArticularyWordRecognition": -27.5,
+    "BasicMotions": 0.0,
+    "ERing": 0.0,
+    "FingerMovements": -5.0,
+    "HandMovementDirection": 0.0,
+    "Heartbeat": 0.0,
+    "JapaneseVowels": 0.0,
+    "LSST": 0.0,
+    "NATOPS": -33.7962962962963,
+    "RacketSports": -38.37719298245614,
+    "SCP": -16.638225255972696,
+    "SpokenArabicDigits": 0.0
+  },
+  "admission": {
+    "admitted": 0,
+    "empirical_over": 19,
+    "insufficient": 70,
+    "no_discordance": 22
+  },
+  "parts": {
+    "FP": [
+      103.743137,
+      -28.744726
+    ],
+    "FR": [
+      43.179529,
+      -29.675098
+    ],
+    "FT": [
+      4.202362,
+      -4.467446
+    ],
+    "WF": [
+      27.596473,
+      -29.492596
+    ]
+  },
+  "rows": {
+    "ArticularyWordRecognition": {
+      "FP": [
+        302.5,
+        -11.944444444444445
+      ],
+      "FR": [
+        111.11111111111111,
+        -24.22222222222222
+      ],
+      "FT": [
+        10.0,
+        -10.277777777777779
+      ],
+      "WF": [
+        61.388888888888886,
+        -33.333333333333336
+      ],
+      "above": 49000,
+      "alternate_pairs": 1,
+      "below": -49500,
+      "decisions": 1800,
+      "different_answers": 41,
+      "plans": 6
+    },
+    "BasicMotions": {
+      "FP": [
+        95.83333333333333,
+        -16.666666666666668
+      ],
+      "FR": [
+        38.333333333333336,
+        -20.416666666666668
+      ],
+      "FT": [
+        0.0,
+        0.0
+      ],
+      "WF": [
+        35.416666666666664,
+        -35.416666666666664
+      ],
+      "above": 0,
+      "alternate_pairs": 0,
+      "below": 0,
+      "decisions": 240,
+      "different_answers": 0,
+      "plans": 6
+    },
+    "ERing": {
+      "FP": [
+        125.92592592592592,
+        -25.0
+      ],
+      "FR": [
+        30.555555555555557,
+        -10.802469135802468
+      ],
+      "FT": [
+        0.0,
+        0.0
+      ],
+      "WF": [
+        8.333333333333334,
+        -38.888888888888886
+      ],
+      "above": 0,
+      "alternate_pairs": 0,
+      "below": 0,
+      "decisions": 1080,
+      "different_answers": 0,
+      "plans": 4
+    },
+    "FingerMovements": {
+      "FP": [
+        1.6666666666666667,
+        -5.0
+      ],
+      "FR": [
+        1.8333333333333333,
+        -5.5
+      ],
+      "FT": [
+        0.0,
+        -5.0
+      ],
+      "WF": [
+        12.5,
+        -10.0
+      ],
+      "above": 4500,
+      "alternate_pairs": 2,
+      "below": -3000,
+      "decisions": 600,
+      "different_answers": 3,
+      "plans": 6
+    },
+    "HandMovementDirection": {
+      "FP": [
+        67.56756756756756,
+        -135.13513513513513
+      ],
+      "FR": [
+        50.0,
+        -94.81981981981981
+      ],
+      "FT": [
+        0.0,
+        0.0
+      ],
+      "WF": [
+        29.27927927927928,
+        -50.67567567567568
+      ],
+      "above": 0,
+      "alternate_pairs": 0,
+      "below": 0,
+      "decisions": 444,
+      "different_answers": 0,
+      "plans": 6
+    },
+    "Heartbeat": {
+      "FP": [
+        47.15447154471545,
+        -23.983739837398375
+      ],
+      "FR": [
+        32.96747967479675,
+        -21.54471544715447
+      ],
+      "FT": [
+        0.0,
+        0.0
+      ],
+      "WF": [
+        22.357723577235774,
+        -21.54471544715447
+      ],
+      "above": 0,
+      "alternate_pairs": 0,
+      "below": 0,
+      "decisions": 1230,
+      "different_answers": 0,
+      "plans": 6
+    },
+    "JapaneseVowels": {
+      "FP": [
+        173.42342342342343,
+        -17.792792792792792
+      ],
+      "FR": [
+        56.328828828828826,
+        -47.567567567567565
+      ],
+      "FT": [
+        0.0,
+        0.0
+      ],
+      "WF": [
+        36.711711711711715,
+        -47.072072072072075
+      ],
+      "above": 0,
+      "alternate_pairs": 0,
+      "below": 0,
+      "decisions": 2220,
+      "different_answers": 0,
+      "plans": 6
+    },
+    "LSST": {
+      "FP": [
+        101.27737226277372,
+        -45.4514733711814
+      ],
+      "FR": [
+        54.031494998648284,
+        -36.45579886455799
+      ],
+      "FT": [
+        0.0,
+        0.0
+      ],
+      "WF": [
+        29.264666125979996,
+        -24.094349824276833
+      ],
+      "above": 0,
+      "alternate_pairs": 0,
+      "below": 0,
+      "decisions": 14796,
+      "different_answers": 0,
+      "plans": 6
+    },
+    "NATOPS": {
+      "FP": [
+        49.53703703703704,
+        -19.444444444444443
+      ],
+      "FR": [
+        36.80555555555556,
+        -31.203703703703702
+      ],
+      "FT": [
+        16.666666666666668,
+        -17.12962962962963
+      ],
+      "WF": [
+        26.85185185185185,
+        -23.14814814814815
+      ],
+      "above": 43500,
+      "alternate_pairs": 4,
+      "below": -36500,
+      "decisions": 1080,
+      "different_answers": 32,
+      "plans": 6
+    },
+    "RacketSports": {
+      "FP": [
+        123.35526315789474,
+        -31.79824561403509
+      ],
+      "FR": [
+        61.01973684210526,
+        -47.86184210526316
+      ],
+      "FT": [
+        14.802631578947368,
+        -14.802631578947368
+      ],
+      "WF": [
+        38.925438596491226,
+        -49.3421052631579
+      ],
+      "above": 36500,
+      "alternate_pairs": 2,
+      "below": -35000,
+      "decisions": 912,
+      "different_answers": 29,
+      "plans": 6
+    },
+    "SelfRegulationSCP1": {
+      "FP": [
+        31.00113765642776,
+        -9.101251422070535
+      ],
+      "FR": [
+        18.31626848691695,
+        -8.589306029579067
+      ],
+      "FT": [
+        17.918088737201366,
+        -12.79863481228669
+      ],
+      "WF": [
+        11.945392491467576,
+        -9.670079635949943
+      ],
+      "above": 61500,
+      "alternate_pairs": 6,
+      "below": -58500,
+      "decisions": 1758,
+      "different_answers": 48,
+      "plans": 6
+    },
+    "SelfRegulationSCP2": {
+      "FP": [
+        0.0,
+        -1.3888888888888888
+      ],
+      "FR": [
+        0.2777777777777778,
+        -1.2962962962962963
+      ],
+      "FT": [
+        0.0,
+        0.0
+      ],
+      "WF": [
+        13.88888888888889,
+        -11.11111111111111
+      ],
+      "above": 0,
+      "alternate_pairs": 0,
+      "below": 0,
+      "decisions": 1080,
+      "different_answers": 0,
+      "plans": 6
+    },
+    "SpokenArabicDigits": {
+      "FP": [
+        141.17601962588162,
+        -7.474701011959522
+      ],
+      "FR": [
+        35.87089849739344,
+        -10.763569457221712
+      ],
+      "FT": [
+        0.0,
+        0.0
+      ],
+      "WF": [
+        17.210978227537566,
+        -10.00459981600736
+      ],
+      "above": 0,
+      "alternate_pairs": 0,
+      "below": 0,
+      "decisions": 13044,
+      "different_answers": 0,
+      "plans": 6
+    }
+  },
+  "totals": {
+    "alternate_pairs": 15,
+    "decisions": 40284,
+    "different_answers": 153,
+    "plans": 76
+  }
+}

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="758" viewBox="0 0 1220 758" role="img" aria-labelledby="t d">
+<title id="t">UEA channel study. Information gain and peer selection</title>
+<desc id="d">Ten families cleared the private review margin. Only seven cleared the random peer margin. The joint criterion failed.</desc>
+<rect width="1220" height="758" rx="18" fill="#f5f9fb"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="32" y="35" fill="#006e64" font-size="15" font-weight="700" text-anchor="start">AEN    /    STUDY 82      •      UEA MULTIVARIATE TIME SERIES</text>
+<text x="32" y="76" fill="#163149" font-size="31" font-weight="700" text-anchor="start">Shared signals helped more than peer selection</text>
+<text x="32" y="109" fill="#486174" font-size="19" font-weight="400" text-anchor="start">Both comparisons needed 10 of 12 families above +10 net utility. The joint criterion failed.</text>
+<text x="32" y="163" fill="#163149" font-size="19" font-weight="700" text-anchor="start">Task family</text>
+<text x="32" y="192" fill="#486174" font-size="16" font-weight="400" text-anchor="start">6,804 test sequences</text>
+<rect x="19" y="227" width="1182" height="31" rx="4" fill="#e9f0f4"/>
+<text x="32" y="249" fill="#163149" font-size="16" font-weight="400" text-anchor="start">Articulary Word Recognition</text>
+<text x="32" y="280" fill="#163149" font-size="16" font-weight="400" text-anchor="start">JapaneseVowels</text>
+<rect x="19" y="289" width="1182" height="31" rx="4" fill="#e9f0f4"/>
+<text x="32" y="311" fill="#163149" font-size="16" font-weight="400" text-anchor="start">Spoken Arabic Digits</text>
+<text x="32" y="342" fill="#163149" font-size="16" font-weight="400" text-anchor="start">ERing</text>
+<rect x="19" y="351" width="1182" height="31" rx="4" fill="#e9f0f4"/>
+<text x="32" y="373" fill="#163149" font-size="16" font-weight="400" text-anchor="start">RacketSports</text>
+<text x="32" y="404" fill="#163149" font-size="16" font-weight="400" text-anchor="start">BasicMotions</text>
+<rect x="19" y="413" width="1182" height="31" rx="4" fill="#e9f0f4"/>
+<text x="32" y="435" fill="#163149" font-size="16" font-weight="400" text-anchor="start">LSST</text>
+<text x="32" y="466" fill="#163149" font-size="16" font-weight="400" text-anchor="start">NATOPS</text>
+<rect x="19" y="475" width="1182" height="31" rx="4" fill="#e9f0f4"/>
+<text x="32" y="497" fill="#163149" font-size="16" font-weight="400" text-anchor="start">Heartbeat</text>
+<text x="32" y="528" fill="#163149" font-size="16" font-weight="400" text-anchor="start">Self Regulation (2 sets)</text>
+<rect x="19" y="537" width="1182" height="31" rx="4" fill="#e9f0f4"/>
+<text x="32" y="559" fill="#163149" font-size="16" font-weight="400" text-anchor="start">FingerMovements</text>
+<text x="32" y="590" fill="#163149" font-size="16" font-weight="400" text-anchor="start">Hand Movement Direction</text>
+<text x="306" y="163" fill="#163149" font-size="21" font-weight="700" text-anchor="start">Against private review</text>
+<text x="306" y="191" fill="#006e64" font-size="16" font-weight="700" text-anchor="start">10/12 above +10    |    mean +75.00    |    p = 0.0193</text>
+<text x="310.31" y="216" fill="#486174" font-size="14" font-weight="400" text-anchor="middle">-75</text>
+<line x1="310.31" y1="224" x2="310.31" y2="606" stroke="#cedde4" stroke-width="1" />
+<text x="374.99" y="216" fill="#486174" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<line x1="374.99" y1="224" x2="374.99" y2="606" stroke="#486174" stroke-width="1" />
+<text x="461.22" y="216" fill="#486174" font-size="14" font-weight="400" text-anchor="middle">100</text>
+<line x1="461.22" y1="224" x2="461.22" y2="606" stroke="#cedde4" stroke-width="1" />
+<text x="547.45" y="216" fill="#486174" font-size="14" font-weight="400" text-anchor="middle">200</text>
+<line x1="547.45" y1="224" x2="547.45" y2="606" stroke="#cedde4" stroke-width="1" />
+<text x="633.69" y="216" fill="#486174" font-size="14" font-weight="400" text-anchor="middle">300</text>
+<line x1="633.69" y1="224" x2="633.69" y2="606" stroke="#cedde4" stroke-width="1" />
+<line x1="383.61" y1="224" x2="383.61" y2="606" stroke="#006e64" stroke-width="1.6" stroke-dasharray="4,4"/>
+<line x1="374.99" y1="244" x2="625.54" y2="244" stroke="#006e64" stroke-width="3" />
+<circle cx="625.54" cy="244" r="5" fill="#006e64"/>
+<text x="719" y="250" fill="#006e64" font-size="16" font-weight="700" text-anchor="end">+290.6</text>
+<line x1="374.99" y1="275" x2="509.19" y2="275" stroke="#006e64" stroke-width="3" />
+<circle cx="509.19" cy="275" r="5" fill="#006e64"/>
+<text x="719" y="281" fill="#006e64" font-size="16" font-weight="700" text-anchor="end">+155.6</text>
+<line x1="374.99" y1="306" x2="490.28" y2="306" stroke="#006e64" stroke-width="3" />
+<circle cx="490.28" cy="306" r="5" fill="#006e64"/>
+<text x="719" y="312" fill="#006e64" font-size="16" font-weight="700" text-anchor="end">+133.7</text>
+<line x1="374.99" y1="337" x2="462.02" y2="337" stroke="#006e64" stroke-width="3" />
+<circle cx="462.02" cy="337" r="5" fill="#006e64"/>
+<text x="719" y="343" fill="#006e64" font-size="16" font-weight="700" text-anchor="end">+100.9</text>
+<line x1="374.99" y1="368" x2="453.94" y2="368" stroke="#006e64" stroke-width="3" />
+<circle cx="453.94" cy="368" r="5" fill="#006e64"/>
+<text x="719" y="374" fill="#006e64" font-size="16" font-weight="700" text-anchor="end">+91.6</text>
+<line x1="374.99" y1="399" x2="443.26" y2="399" stroke="#006e64" stroke-width="3" />
+<circle cx="443.26" cy="399" r="5" fill="#006e64"/>
+<text x="719" y="405" fill="#006e64" font-size="16" font-weight="700" text-anchor="end">+79.2</text>
+<line x1="374.99" y1="430" x2="423.13" y2="430" stroke="#006e64" stroke-width="3" />
+<circle cx="423.13" cy="430" r="5" fill="#006e64"/>
+<text x="719" y="436" fill="#006e64" font-size="16" font-weight="700" text-anchor="end">+55.8</text>
+<line x1="374.99" y1="461" x2="400.94" y2="461" stroke="#006e64" stroke-width="3" />
+<circle cx="400.94" cy="461" r="5" fill="#006e64"/>
+<text x="719" y="467" fill="#006e64" font-size="16" font-weight="700" text-anchor="end">+30.1</text>
+<line x1="374.99" y1="492" x2="394.97" y2="492" stroke="#006e64" stroke-width="3" />
+<circle cx="394.97" cy="492" r="5" fill="#006e64"/>
+<text x="719" y="498" fill="#006e64" font-size="16" font-weight="700" text-anchor="end">+23.2</text>
+<line x1="374.99" y1="523" x2="383.83" y2="523" stroke="#006e64" stroke-width="3" />
+<circle cx="383.83" cy="523" r="5" fill="#006e64"/>
+<text x="719" y="529" fill="#006e64" font-size="16" font-weight="700" text-anchor="end">+10.3</text>
+<line x1="374.99" y1="554" x2="372.11" y2="554" stroke="#b34025" stroke-width="3" />
+<circle cx="372.11" cy="554" r="5" fill="#b34025"/>
+<text x="719" y="560" fill="#b34025" font-size="16" font-weight="700" text-anchor="end">-3.3</text>
+<line x1="374.99" y1="585" x2="316.72" y2="585" stroke="#b34025" stroke-width="3" />
+<circle cx="316.72" cy="585" r="5" fill="#b34025"/>
+<text x="719" y="591" fill="#b34025" font-size="16" font-weight="700" text-anchor="end">-67.6</text>
+<text x="770" y="163" fill="#163149" font-size="21" font-weight="700" text-anchor="start">Against random peers</text>
+<text x="770" y="191" fill="#b34025" font-size="16" font-weight="700" text-anchor="start">7/12 above +10    |    mean +13.50    |    p = 0.3872</text>
+<text x="770.0" y="216" fill="#486174" font-size="14" font-weight="400" text-anchor="middle">-50</text>
+<line x1="770.0" y1="224" x2="770.0" y2="606" stroke="#cedde4" stroke-width="1" />
+<text x="884.48" y="216" fill="#486174" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<line x1="884.48" y1="224" x2="884.48" y2="606" stroke="#486174" stroke-width="1" />
+<text x="998.97" y="216" fill="#486174" font-size="14" font-weight="400" text-anchor="middle">50</text>
+<line x1="998.97" y1="224" x2="998.97" y2="606" stroke="#cedde4" stroke-width="1" />
+<text x="1090.55" y="216" fill="#486174" font-size="14" font-weight="400" text-anchor="middle">90</text>
+<line x1="1090.55" y1="224" x2="1090.55" y2="606" stroke="#cedde4" stroke-width="1" />
+<line x1="907.38" y1="224" x2="907.38" y2="606" stroke="#006e64" stroke-width="1.6" stroke-dasharray="4,4"/>
+<line x1="884.48" y1="244" x2="1083.43" y2="244" stroke="#006e64" stroke-width="3" />
+<circle cx="1083.43" cy="244" r="5" fill="#006e64"/>
+<text x="1183" y="250" fill="#006e64" font-size="16" font-weight="700" text-anchor="end">+86.9</text>
+<line x1="884.48" y1="275" x2="904.54" y2="275" stroke="#486174" stroke-width="3" />
+<circle cx="904.54" cy="275" r="5" fill="#486174"/>
+<text x="1183" y="281" fill="#486174" font-size="16" font-weight="700" text-anchor="end">+8.8</text>
+<line x1="884.48" y1="306" x2="941.97" y2="306" stroke="#006e64" stroke-width="3" />
+<circle cx="941.97" cy="306" r="5" fill="#006e64"/>
+<text x="1183" y="312" fill="#006e64" font-size="16" font-weight="700" text-anchor="end">+25.1</text>
+<line x1="884.48" y1="337" x2="929.71" y2="337" stroke="#006e64" stroke-width="3" />
+<circle cx="929.71" cy="337" r="5" fill="#006e64"/>
+<text x="1183" y="343" fill="#006e64" font-size="16" font-weight="700" text-anchor="end">+19.8</text>
+<line x1="884.48" y1="368" x2="914.61" y2="368" stroke="#006e64" stroke-width="3" />
+<circle cx="914.61" cy="368" r="5" fill="#006e64"/>
+<text x="1183" y="374" fill="#006e64" font-size="16" font-weight="700" text-anchor="end">+13.2</text>
+<line x1="884.48" y1="399" x2="925.51" y2="399" stroke="#006e64" stroke-width="3" />
+<circle cx="925.51" cy="399" r="5" fill="#006e64"/>
+<text x="1183" y="405" fill="#006e64" font-size="16" font-weight="700" text-anchor="end">+17.9</text>
+<line x1="884.48" y1="430" x2="924.73" y2="430" stroke="#006e64" stroke-width="3" />
+<circle cx="924.73" cy="430" r="5" fill="#006e64"/>
+<text x="1183" y="436" fill="#006e64" font-size="16" font-weight="700" text-anchor="end">+17.6</text>
+<line x1="884.48" y1="461" x2="897.31" y2="461" stroke="#486174" stroke-width="3" />
+<circle cx="897.31" cy="461" r="5" fill="#486174"/>
+<text x="1183" y="467" fill="#486174" font-size="16" font-weight="700" text-anchor="end">+5.6</text>
+<line x1="884.48" y1="492" x2="910.64" y2="492" stroke="#006e64" stroke-width="3" />
+<circle cx="910.64" cy="492" r="5" fill="#006e64"/>
+<text x="1183" y="498" fill="#006e64" font-size="16" font-weight="700" text-anchor="end">+11.4</text>
+<line x1="884.48" y1="523" x2="894.45" y2="523" stroke="#486174" stroke-width="3" />
+<circle cx="894.45" cy="523" r="5" fill="#486174"/>
+<text x="1183" y="529" fill="#486174" font-size="16" font-weight="700" text-anchor="end">+4.4</text>
+<line x1="884.48" y1="554" x2="876.09" y2="554" stroke="#b34025" stroke-width="3" />
+<circle cx="876.09" cy="554" r="5" fill="#b34025"/>
+<text x="1183" y="560" fill="#b34025" font-size="16" font-weight="700" text-anchor="end">-3.7</text>
+<line x1="884.48" y1="585" x2="781.86" y2="585" stroke="#b34025" stroke-width="3" />
+<circle cx="781.86" cy="585" r="5" fill="#b34025"/>
+<text x="1183" y="591" fill="#b34025" font-size="16" font-weight="700" text-anchor="end">-44.8</text>
+<line x1="32" y1="621" x2="1188" y2="621" stroke="#cedde4" stroke-width="1" />
+<line x1="32" y1="645" x2="68" y2="645" stroke="#006e64" stroke-width="2" stroke-dasharray="4,4"/>
+<text x="81" y="651" fill="#486174" font-size="17" font-weight="400" text-anchor="start">+10 margin       Panels use different scales. Each family counts once. Higher is better.</text>
+<text x="32" y="691" fill="#163149" font-size="20" font-weight="700" text-anchor="start">Selecting pairs vs. picking the top two changed only 153 of 40,284 answers.</text>
+<text x="32" y="725" fill="#486174" font-size="17" font-weight="400" text-anchor="start">Local classifiers exchanged two probability reports. The study does not establish gains for online agents.</text>
+</g></svg>
