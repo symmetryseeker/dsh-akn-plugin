@@ -1,0 +1,92 @@
+import { z } from 'zod'
+import { canonicalJson, sha256, type Digest } from '@aen/protocol'
+
+const index = z.int().nonnegative()
+const matrix = z.array(z.array(index).min(1).max(128)).min(1).max(128)
+const instance = z.strictObject({ routes:matrix, times:matrix })
+const offer = z.strictObject({
+  scope:z.string(), source:index, attempt:index, order:matrix,
+})
+
+export type DispatchOffer = z.input<typeof offer>
+export type DispatchReceipt = Readonly<{ source:number; attempt:number; makespan:number }>
+
+function permutation(row:number[], size:number) {
+  return row.length===size && row.every(x=>x<size) && new Set(row).size===size
+}
+
+/** Read-only planning sandbox. The host supplies permitted plans for this one
+ * problem. Rebuild both precedence graphs, never take a reported end time.
+ * A receipt refers to the supplied time estimates, not an observed outcome. */
+export function prepareScheduleAudit(raw:z.input<typeof instance>) {
+  const {routes,times}=instance.parse(raw)
+  const n=routes.length, m=routes[0]!.length, size=n*m
+  if (times.length!==n || routes.some(row=>!permutation(row,m)) ||
+      times.some(row=>row.length!==m || row.some(t=>t>1_000_000))) throw new Error('Invalid shop')
+  const scope:Digest=sha256(canonicalJson(['aen.schedule.v1',routes,times]))
+  const byMachine=Array.from({length:m},()=>new Int32Array(n))
+  routes.forEach((row,j)=>row.forEach((machine,k)=>{byMachine[machine]![j]=j*m+k}))
+  const durations=times.flat()
+  const checked=new WeakMap<DispatchReceipt,Set<number>>()
+
+  function verify(input:DispatchOffer):DispatchReceipt {
+    const {scope:bound,source,attempt,order}=offer.parse(input)
+    if (bound!==scope || order.length!==m || order.some(row=>!permutation(row,n)))
+      throw new Error('Invalid schedule offer')
+    const incoming=new Int32Array(size), peer=new Int32Array(size).fill(-1)
+    const links=new Set<number>()
+    for(let i=0;i<size;i++) incoming[i]=i%m===0 ? 0 : 1
+    order.forEach((jobs,machine)=>{
+      let prior=-1
+      for(const job of jobs){
+        const v=byMachine[machine]![job]!
+        // Encode the machine and both endpoints, with n for the start marker.
+        links.add((machine*(n+1)+(prior<0?n:Math.floor(prior/m)))*n+job)
+        if(prior>=0){
+          peer[prior]=v
+          incoming[v]=incoming[v]!+1
+        }
+        prior=v
+      }
+    })
+    const ready:number[]=[]
+    for(let i=0;i<size;i++) if(!incoming[i]) ready.push(i)
+    const start=new Float64Array(size)
+    let longest=0
+    for(let pos=0;pos<ready.length;pos++){
+      const v=ready[pos]!, finish=start[v]!+durations[v]!
+      longest=Math.max(longest,finish)
+      for(const next of [(v+1)%m ? v+1 : -1,peer[v]!]){
+        if(next<0) continue
+        start[next]=Math.max(start[next]!,finish)
+        incoming[next]=incoming[next]!-1
+        if(!incoming[next]) ready.push(next)
+      }
+    }
+    if(ready.length!==size) throw new Error('Cyclic schedule')
+    const receipt=Object.freeze({source,attempt,makespan:longest})
+    checked.set(receipt,links)
+    return receipt
+  }
+
+  function review(receiver:number, candidates:readonly DispatchReceipt[]) {
+    index.parse(receiver)
+    const rows=Array.from(candidates)
+    if(rows.length!==4 || rows.some(c=>!checked.has(c)) ||
+       new Set(rows.map(c=>c.source+'/'+c.attempt)).size!==4)
+      throw new Error('Expected four distinct verified proposals')
+    const local=rows.filter(c=>c.source===receiver)
+    if(!local.length) throw new Error('Local proposal required')
+    const links=new Set<number>()
+    for(const c of local) for(const key of checked.get(c)!) links.add(key)
+    const novel=(c:DispatchReceipt)=>{
+      for(const key of checked.get(c)!) if(!links.has(key)) return true
+      return false
+    }
+    rows.sort((a,b)=>a.makespan-b.makespan || Number(b.source===receiver)-Number(a.source===receiver) ||
+      a.source-b.source || a.attempt-b.attempt)
+    const selected=rows[0]!
+    return Object.freeze({selected,restricted:rows.find(c=>!novel(c))!,novel:novel(selected)})
+  }
+  return Object.freeze({scope,verify,review})
+}
