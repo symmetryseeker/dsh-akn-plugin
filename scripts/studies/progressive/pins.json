@@ -1,0 +1,21 @@
+{
+  "run.mjs": "a59f353990d1dc97842e8ede16bda742394756f2cba9e7f7f6409294fa890574",
+  "score.py": "3ee0fa67b706a8d574bfaf649da4787993ff0a1721ea2a8fd1e712da3f55a9c2",
+  "replay.py": "b39ddb8a2797f8b8022222ae34a7438622148dd8686fd4e8b562ec2e34c7c376",
+  "../../../packages/client/src/progressive-review.ts": "58fb9ab5dd71d556d5eebbd075c74934cd8f82893d84f062c9896006e5515001",
+  "../../../docs/study-83-plan.md": "b0eab43de8ef92943e344ac12421d50b1fcb6079c073285a45ba6bacee076d84",
+  "../channels/inputs.json": "10283d57f5c216c36ea2df6443ea342d248f393b3b592f2ef3bb9b803758a243",
+  "../channels/panels/ArticularyWordRecognition.json": "856b6fd7546bb531ac4246764975a728455952082ca445228eedbca8e7d9ed34",
+  "../channels/panels/BasicMotions.json": "7cae182b10851d936196ad46ce3b3b0e99ce3ad0b16ae091b300f752004ccf95",
+  "../channels/panels/ERing.json": "3fea9f7a5b05f7d98eb28625a659bdc9f19ded140e367a55c74692fc36a35d6c",
+  "../channels/panels/FingerMovements.json": "abf1b5dc8e487666b883e5a043fc3000688faf9cf4fc2f9ea948b62695606f29",
+  "../channels/panels/HandMovementDirection.json": "2016857aca2aa5e38f4598f877b3515851f9c2d9e8d2f96c8f01e8be87014400",
+  "../channels/panels/Heartbeat.json": "124ac80026369f3abaacbd8426e618bc759ae138835abebd065e644f9522b0f2",
+  "../channels/panels/JapaneseVowels.json": "bf6f39a4e6dbfabec84a4ef8326c2ef415056d7ecc0bd89a9240f3f2ea1e5c81",
+  "../channels/panels/LSST.json": "fec97bdc263c77b09affa16bc1de92ef8002489f3d3859807faac8dfa391a66a",
+  "../channels/panels/NATOPS.json": "aa5f6df602f640bcedf33c4a5623362c5379c0102bccc155718e3f081b206d1c",
+  "../channels/panels/RacketSports.json": "2d93c12f3c7b63ffdeb5e0cf5deae6f52cba7f50acdc6bf0f4f04d5aeee14ae7",
+  "../channels/panels/SelfRegulationSCP1.json": "dccfe345db67807c60ea3f6cbfbfce67359b94b505695e871d8eca7d592ac59e",
+  "../channels/panels/SelfRegulationSCP2.json": "09aedef9d92219a6b76527958828b042fc6abd5f2098e0892c351bd930581372",
+  "../channels/panels/SpokenArabicDigits.json": "4bcc767b53f319b892b52a0b7a6595d80275691173950ae06663015f46a5f8fc"
+}
