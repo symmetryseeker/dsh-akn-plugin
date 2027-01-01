@@ -542,6 +542,13 @@ jobs:
           python3 -B scripts/studies/bounded/analyse.py --check
           python3 -B scripts/studies/bounded/figure.py
           git diff --exit-code -- assets/bounded-104.svg
+      - name: Rebuild M4 policy tree and M3 route transfer
+        run: |
+          python3 -B scripts/studies/deferral/learn.py
+          node scripts/studies/deferral/route.mjs
+          python3 -B scripts/studies/deferral/analyse.py --check
+          python3 -B scripts/studies/deferral/figure.py
+          git diff --exit-code -- assets/deferral-105.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
