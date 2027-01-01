@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="665" viewBox="0 0 1200 665" role="img" aria-labelledby="title desc">
+<title id="title">AEN study 81. Complementary observations and governance</title>
+<desc id="desc">Seven of eight tasks cleared both main thresholds. Weighting reduced net utility relative to equal weights on six tasks.</desc>
+<rect width="1200" height="665" rx="18" fill="#f7fafb"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="34" y="37" font-size="15" font-weight="700" text-anchor="start" fill="#00746b">AEN   /   81       •       8 DATASETS     /     35 RECEIVING VIEWS     /     2,814 HELD-OUT ITEMS</text>
+<text x="34" y="82" font-size="33" font-weight="700" text-anchor="start" fill="#142e46">New observations helped more than learned weights</text>
+<text x="34" y="116" font-size="18" font-weight="400" text-anchor="start" fill="#526779">Net utility differences. Both primary contrasts cleared +10 on seven datasets. The protocol required eight.</text>
+<line x1="34" y1="141" x2="1166" y2="141" stroke="#d4dfe7" stroke-width="1"/>
+<text x="34" y="181" font-size="18" font-weight="700" text-anchor="start" fill="#142e46">Dataset</text>
+<text x="234" y="178" font-size="19" font-weight="700" text-anchor="start" fill="#142e46">vs. private review</text>
+<text x="234" y="201" font-size="13" font-weight="400" text-anchor="start" fill="#526779">Two other views vs. same view</text>
+<line x1="284" y1="218" x2="284" y2="537" stroke="#9aafbf" stroke-width="1"/>
+<text x="650" y="178" font-size="19" font-weight="700" text-anchor="start" fill="#142e46">Peer selection</text>
+<text x="650" y="201" font-size="13" font-weight="400" text-anchor="start" fill="#526779">Selected vs. cyclic, equal weights</text>
+<line x1="666" y1="218" x2="666" y2="537" stroke="#9aafbf" stroke-width="1"/>
+<text x="909" y="178" font-size="19" font-weight="700" text-anchor="start" fill="#142e46">Reweighting</text>
+<text x="909" y="201" font-size="13" font-weight="400" text-anchor="start" fill="#526779">Same peers, learned vs. equal</text>
+<line x1="1038" y1="218" x2="1038" y2="537" stroke="#9aafbf" stroke-width="1"/>
+<line x1="630" y1="158" x2="630" y2="588" stroke="#d4dfe7" stroke-width="1"/>
+<line x1="893" y1="158" x2="893" y2="588" stroke="#d4dfe7" stroke-width="1"/>
+<text x="34" y="244" font-size="18" font-weight="400" text-anchor="start" fill="#142e46">100Leaves</text>
+<rect x="284.00" y="230" width="226.61" height="16" rx="3" fill="#00746b"/>
+<text x="616" y="244" font-size="16" font-weight="600" text-anchor="end" fill="#00746b">+202.33</text>
+<line x1="664" y1="238" x2="668" y2="238" stroke="#526779" stroke-width="4"/>
+<text x="877" y="244" font-size="16" font-weight="600" text-anchor="end" fill="#526779">0.00</text>
+<rect x="950.60" y="230" width="87.40" height="16" rx="3" fill="#b84423"/>
+<text x="1166" y="244" font-size="16" font-weight="600" text-anchor="end" fill="#b84423">-19.00</text>
+<text x="34" y="284" font-size="18" font-weight="400" text-anchor="start" fill="#142e46">3Sources</text>
+<rect x="253.52" y="270" width="30.48" height="16" rx="3" fill="#b84423"/>
+<text x="616" y="284" font-size="16" font-weight="600" text-anchor="end" fill="#b84423">-27.21</text>
+<line x1="664" y1="278" x2="668" y2="278" stroke="#526779" stroke-width="4"/>
+<text x="877" y="284" font-size="16" font-weight="600" text-anchor="end" fill="#526779">0.00</text>
+<rect x="928.48" y="270" width="109.52" height="16" rx="3" fill="#b84423"/>
+<text x="1166" y="284" font-size="16" font-weight="600" text-anchor="end" fill="#b84423">-23.81</text>
+<text x="34" y="324" font-size="18" font-weight="400" text-anchor="start" fill="#142e46">BBC4view</text>
+<rect x="284.00" y="310" width="33.57" height="16" rx="3" fill="#00746b"/>
+<text x="616" y="324" font-size="16" font-weight="600" text-anchor="end" fill="#00746b">+29.97</text>
+<rect x="666.00" y="310" width="47.08" height="16" rx="3" fill="#00746b"/>
+<text x="877" y="324" font-size="16" font-weight="600" text-anchor="end" fill="#00746b">+10.23</text>
+<rect x="997.65" y="310" width="40.35" height="16" rx="3" fill="#b84423"/>
+<text x="1166" y="324" font-size="16" font-weight="600" text-anchor="end" fill="#b84423">-8.77</text>
+<text x="34" y="364" font-size="18" font-weight="400" text-anchor="start" fill="#142e46">Caltech101-7</text>
+<rect x="284.00" y="350" width="45.68" height="16" rx="3" fill="#00746b"/>
+<text x="616" y="364" font-size="16" font-weight="600" text-anchor="end" fill="#00746b">+40.78</text>
+<rect x="666.00" y="350" width="46.65" height="16" rx="3" fill="#00746b"/>
+<text x="877" y="364" font-size="16" font-weight="600" text-anchor="end" fill="#00746b">+10.14</text>
+<rect x="1038.00" y="350" width="25.35" height="16" rx="3" fill="#00746b"/>
+<text x="1166" y="364" font-size="16" font-weight="600" text-anchor="end" fill="#00746b">+5.51</text>
+<text x="34" y="404" font-size="18" font-weight="400" text-anchor="start" fill="#142e46">MSRC-v5</text>
+<rect x="284.00" y="390" width="80.00" height="16" rx="3" fill="#00746b"/>
+<text x="616" y="404" font-size="16" font-weight="600" text-anchor="end" fill="#00746b">+71.43</text>
+<rect x="666.00" y="390" width="131.43" height="16" rx="3" fill="#00746b"/>
+<text x="877" y="404" font-size="16" font-weight="600" text-anchor="end" fill="#00746b">+28.57</text>
+<rect x="947.64" y="390" width="90.36" height="16" rx="3" fill="#b84423"/>
+<text x="1166" y="404" font-size="16" font-weight="600" text-anchor="end" fill="#b84423">-19.64</text>
+<text x="34" y="444" font-size="18" font-weight="400" text-anchor="start" fill="#142e46">NUS-WIDE</text>
+<rect x="284.00" y="430" width="99.12" height="16" rx="3" fill="#00746b"/>
+<text x="616" y="444" font-size="16" font-weight="600" text-anchor="end" fill="#00746b">+88.50</text>
+<rect x="666.00" y="430" width="88.17" height="16" rx="3" fill="#00746b"/>
+<text x="877" y="444" font-size="16" font-weight="600" text-anchor="end" fill="#00746b">+19.17</text>
+<rect x="1001.20" y="430" width="36.80" height="16" rx="3" fill="#b84423"/>
+<text x="1166" y="444" font-size="16" font-weight="600" text-anchor="end" fill="#b84423">-8.00</text>
+<text x="34" y="484" font-size="18" font-weight="400" text-anchor="start" fill="#142e46">OutdoorScene</text>
+<rect x="284.00" y="470" width="96.70" height="16" rx="3" fill="#00746b"/>
+<text x="616" y="484" font-size="16" font-weight="600" text-anchor="end" fill="#00746b">+86.34</text>
+<rect x="666.00" y="470" width="27.10" height="16" rx="3" fill="#00746b"/>
+<text x="877" y="484" font-size="16" font-weight="600" text-anchor="end" fill="#00746b">+5.89</text>
+<rect x="1038.00" y="470" width="54.20" height="16" rx="3" fill="#00746b"/>
+<text x="1166" y="484" font-size="16" font-weight="600" text-anchor="end" fill="#00746b">+11.78</text>
+<text x="34" y="524" font-size="18" font-weight="400" text-anchor="start" fill="#142e46">Reuters-1500</text>
+<rect x="284.00" y="510" width="19.70" height="16" rx="3" fill="#00746b"/>
+<text x="616" y="524" font-size="16" font-weight="600" text-anchor="end" fill="#00746b">+17.59</text>
+<rect x="666.00" y="510" width="41.05" height="16" rx="3" fill="#00746b"/>
+<text x="877" y="524" font-size="16" font-weight="600" text-anchor="end" fill="#00746b">+8.92</text>
+<rect x="1035.59" y="510" width="2.41" height="16" rx="3" fill="#b84423"/>
+<text x="1166" y="524" font-size="16" font-weight="600" text-anchor="end" fill="#b84423">-0.52</text>
+<line x1="34" y1="545" x2="1166" y2="545" stroke="#d4dfe7" stroke-width="1"/>
+<text x="34" y="578" font-size="19" font-weight="700" text-anchor="start" fill="#142e46">Mean</text>
+<text x="616" y="578" font-size="21" font-weight="700" text-anchor="end" fill="#00746b">+63.72</text>
+<text x="877" y="578" font-size="21" font-weight="700" text-anchor="end" fill="#00746b">+10.37</text>
+<text x="1166" y="578" font-size="21" font-weight="700" text-anchor="end" fill="#b84423">-7.81</text>
+<text x="34" y="615" font-size="16" font-weight="400" text-anchor="start" fill="#526779">Bar scales differ by column. The two right columns are descriptive and do not sum to the private contrast.</text>
+<text x="34" y="640" font-size="16" font-weight="400" text-anchor="start" fill="#526779">The primary test failed. Equal-weight review used exactly the same reports as the learned weighting rule.</text>
+</g>
+</svg>

@@ -1,0 +1,363 @@
+{
+  "means": {
+    "more_corrections": 3.1496690572817654,
+    "more_damage": 10.956637671626538,
+    "sources": 10.366000945,
+    "static_vs_private": 61.157482807499996,
+    "total": 63.71651513875,
+    "weight": -7.80696861375
+  },
+  "tasks": {
+    "100Leaves": {
+      "counts": {
+        "changed": 73,
+        "corrected": 329,
+        "damaged": 12,
+        "displaced_first": 9,
+        "extra_fix": 18,
+        "lost_fix": 36,
+        "rescued_first": 2
+      },
+      "decisions": 1500,
+      "terms": {
+        "more_corrections": -12.0,
+        "more_damage": 7.0,
+        "sources": 0.0,
+        "static_vs_private": 221.33333333,
+        "total": 202.33333333,
+        "weight": -19.0
+      },
+      "weights": [
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          4,
+          3,
+          1
+        ]
+      ]
+    },
+    "3Sources": {
+      "counts": {
+        "changed": 6,
+        "corrected": 5,
+        "damaged": 6,
+        "displaced_first": 3,
+        "extra_fix": 2,
+        "lost_fix": 1,
+        "rescued_first": 0
+      },
+      "decisions": 147,
+      "terms": {
+        "more_corrections": 6.802721088435374,
+        "more_damage": 30.612244897959183,
+        "sources": 0.0,
+        "static_vs_private": -3.4013605399999998,
+        "total": -27.21088435,
+        "weight": -23.80952381
+      },
+      "weights": [
+        [
+          6,
+          1,
+          1
+        ],
+        [
+          1,
+          6,
+          1
+        ],
+        [
+          1,
+          6,
+          1
+        ]
+      ]
+    },
+    "BBC4view": {
+      "counts": {
+        "changed": 17,
+        "corrected": 30,
+        "damaged": 8,
+        "displaced_first": 5,
+        "extra_fix": 5,
+        "lost_fix": 5,
+        "rescued_first": 1
+      },
+      "decisions": 684,
+      "terms": {
+        "more_corrections": 0.0,
+        "more_damage": 8.771929824561404,
+        "sources": 10.233918130000003,
+        "static_vs_private": 28.50877193,
+        "total": 29.97076023,
+        "weight": -8.771929830000005
+      },
+      "weights": [
+        [
+          4,
+          2,
+          2
+        ],
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          2,
+          4,
+          2
+        ],
+        [
+          2,
+          4,
+          2
+        ]
+      ]
+    },
+    "Caltech101-7": {
+      "counts": {
+        "changed": 50,
+        "corrected": 106,
+        "damaged": 12,
+        "displaced_first": 8,
+        "extra_fix": 25,
+        "lost_fix": 2,
+        "rescued_first": 1
+      },
+      "decisions": 2268,
+      "terms": {
+        "more_corrections": 10.141093474426809,
+        "more_damage": 4.62962962962963,
+        "sources": 10.141093469999998,
+        "static_vs_private": 25.13227513,
+        "total": 40.784832449999996,
+        "weight": 5.511463849999998
+      },
+      "weights": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          4,
+          3,
+          1
+        ]
+      ]
+    },
+    "MSRC-v5": {
+      "counts": {
+        "changed": 6,
+        "corrected": 29,
+        "damaged": 6,
+        "displaced_first": 3,
+        "extra_fix": 0,
+        "lost_fix": 1,
+        "rescued_first": 0
+      },
+      "decisions": 280,
+      "terms": {
+        "more_corrections": -3.5714285714285716,
+        "more_damage": 16.071428571428573,
+        "sources": 28.571428569999995,
+        "static_vs_private": 62.5,
+        "total": 71.42857143,
+        "weight": -19.64285713999999
+      },
+      "weights": [
+        [
+          1,
+          1,
+          6
+        ],
+        [
+          1,
+          6,
+          1
+        ],
+        [
+          6,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          6
+        ],
+        [
+          1,
+          1,
+          6
+        ]
+      ]
+    },
+    "NUS-WIDE": {
+      "counts": {
+        "changed": 264,
+        "corrected": 441,
+        "damaged": 117,
+        "displaced_first": 35,
+        "extra_fix": 38,
+        "lost_fix": 23,
+        "rescued_first": 9
+      },
+      "decisions": 3000,
+      "terms": {
+        "more_corrections": 5.0,
+        "more_damage": 13.0,
+        "sources": 19.166666669999998,
+        "static_vs_private": 77.33333333,
+        "total": 88.5,
+        "weight": -8.0
+      },
+      "weights": [
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          3,
+          3,
+          2
+        ],
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          3,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          3
+        ]
+      ]
+    },
+    "OutdoorScene": {
+      "counts": {
+        "changed": 131,
+        "corrected": 308,
+        "damaged": 49,
+        "displaced_first": 19,
+        "extra_fix": 64,
+        "lost_fix": 20,
+        "rescued_first": 11
+      },
+      "decisions": 2716,
+      "terms": {
+        "more_corrections": 16.200294550810014,
+        "more_damage": 4.418262150220913,
+        "sources": 5.89101620000001,
+        "static_vs_private": 68.66715758,
+        "total": 86.34020619,
+        "weight": 11.78203241
+      },
+      "weights": [
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          1,
+          4,
+          3
+        ]
+      ]
+    },
+    "Reuters-1500": {
+      "counts": {
+        "changed": 31,
+        "corrected": 56,
+        "damaged": 18,
+        "displaced_first": 9,
+        "extra_fix": 8,
+        "lost_fix": 3,
+        "rescued_first": 5
+      },
+      "decisions": 1905,
+      "terms": {
+        "more_corrections": 2.6246719160104988,
+        "more_damage": 3.1496062992125986,
+        "sources": 8.92388452,
+        "static_vs_private": 9.1863517,
+        "total": 17.58530183,
+        "weight": -0.5249343900000003
+      },
+      "weights": [
+        [
+          4,
+          2,
+          2
+        ],
+        [
+          2,
+          4,
+          2
+        ],
+        [
+          2,
+          4,
+          2
+        ],
+        [
+          2,
+          4,
+          2
+        ],
+        [
+          1,
+          5,
+          2
+        ]
+      ]
+    }
+  }
+}
