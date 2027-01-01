@@ -1,0 +1,2825 @@
+{
+  "passed": 1,
+  "tests": {
+    "M": {
+      "mean": 0.65840701,
+      "ci95": [
+        0.55767576,
+        0.75913826
+      ],
+      "p": 0.9999999731,
+      "adjustedP": 1.0,
+      "passed": false,
+      "fasterCells": 35,
+      "slowerCells": 1
+    },
+    "F": {
+      "mean": 0.57135594,
+      "ci95": [
+        0.4628807,
+        0.67983118
+      ],
+      "p": 0.999999999,
+      "adjustedP": 1.0,
+      "passed": false,
+      "fasterCells": 35,
+      "slowerCells": 1
+    },
+    "S": {
+      "mean": 0.18242783,
+      "ci95": [
+        0.01423731,
+        0.35061834
+      ],
+      "p": 1.0,
+      "adjustedP": 1.0,
+      "passed": false,
+      "fasterCells": 22,
+      "slowerCells": 14
+    },
+    "B": {
+      "mean": -0.28970497,
+      "ci95": [
+        -0.47729545,
+        -0.1021145
+      ],
+      "p": 1.0,
+      "adjustedP": 1.0,
+      "passed": false,
+      "fasterCells": 11,
+      "slowerCells": 25
+    },
+    "P": {
+      "mean": 5.36168075,
+      "ci95": [
+        4.69122749,
+        6.03213402
+      ],
+      "p": 1.846486466e-15,
+      "adjustedP": 9.232432328e-15,
+      "passed": true,
+      "fasterCells": 36,
+      "slowerCells": 0
+    }
+  },
+  "overall": {
+    "windows": 14400,
+    "pairs": {
+      "M": {
+        "mean": 0.65840701,
+        "faster": 4601,
+        "slower": 1530,
+        "equal": 8269,
+        "changed": 7408,
+        "differentAllocation": 3473
+      },
+      "F": {
+        "mean": 0.57135594,
+        "faster": 4506,
+        "slower": 1713,
+        "equal": 8181,
+        "changed": 7530,
+        "differentAllocation": 3457
+      },
+      "S": {
+        "mean": 0.18242783,
+        "faster": 2952,
+        "slower": 1983,
+        "equal": 9465,
+        "changed": 6450,
+        "differentAllocation": 3006
+      },
+      "B": {
+        "mean": -0.28970497,
+        "faster": 3037,
+        "slower": 4116,
+        "equal": 7247,
+        "changed": 9587,
+        "differentAllocation": 3555
+      },
+      "P": {
+        "mean": 5.36168075,
+        "faster": 8380,
+        "slower": 1994,
+        "equal": 4026,
+        "changed": 11569,
+        "differentAllocation": 3555
+      }
+    },
+    "makespan": {
+      "D": 1603.09027778,
+      "M": 1615.63576389,
+      "F": 1614.19159722,
+      "S": 1605.84694444,
+      "B": 1599.30222222,
+      "P": 1707.70694444
+    },
+    "privateOnly": 45,
+    "menus": 22,
+    "peerSelected": 9971,
+    "peerOffers": {
+      "D": 37048,
+      "M": 43200,
+      "F": 39600,
+      "S": 37400,
+      "B": 43200,
+      "P": 0
+    },
+    "ceiling": 1.59194087,
+    "perRotationCeiling": 1.6779108,
+    "gap": 0.93353386
+  },
+  "counts": {
+    "historyOps": 123686,
+    "testOps": 360000,
+    "candidates": 18272,
+    "historyPortfolioWindows": 77440,
+    "logicalTestOffersPerArm": 57600,
+    "logicalTestOpPositionsPerArm": 23040000,
+    "unitWidths": 360
+  },
+  "receivers": {
+    "MWKR": {
+      "windows": 3600,
+      "pairs": {
+        "M": {
+          "mean": 0.82234083,
+          "faster": 1283,
+          "slower": 355,
+          "equal": 1962,
+          "changed": 1903,
+          "differentAllocation": 900
+        },
+        "F": {
+          "mean": 0.70639282,
+          "faster": 1248,
+          "slower": 411,
+          "equal": 1941,
+          "changed": 1927,
+          "differentAllocation": 895
+        },
+        "S": {
+          "mean": 0.18936979,
+          "faster": 744,
+          "slower": 492,
+          "equal": 2364,
+          "changed": 1541,
+          "differentAllocation": 798
+        },
+        "B": {
+          "mean": -0.11723926,
+          "faster": 781,
+          "slower": 879,
+          "equal": 1940,
+          "changed": 2192,
+          "differentAllocation": 855
+        },
+        "P": {
+          "mean": -0.11723926,
+          "faster": 781,
+          "slower": 879,
+          "equal": 1940,
+          "changed": 2192,
+          "differentAllocation": 855
+        }
+      },
+      "makespan": {
+        "D": 1600.20972222,
+        "M": 1615.62027778,
+        "F": 1613.69138889,
+        "S": 1603.44083333,
+        "B": 1599.30222222,
+        "P": 1599.30222222
+      },
+      "privateOnly": 45,
+      "menus": 10,
+      "peerSelected": 1407,
+      "peerOffers": {
+        "D": 7688,
+        "M": 10800,
+        "F": 10800,
+        "S": 7400,
+        "B": 0,
+        "P": 0
+      },
+      "ceiling": 1.76726771,
+      "perRotationCeiling": 1.80872405,
+      "gap": 0.94492688
+    },
+    "MOPNR": {
+      "windows": 3600,
+      "pairs": {
+        "M": {
+          "mean": 0.82368809,
+          "faster": 1325,
+          "slower": 379,
+          "equal": 1896,
+          "changed": 2248,
+          "differentAllocation": 900
+        },
+        "F": {
+          "mean": 0.70684927,
+          "faster": 1290,
+          "slower": 440,
+          "equal": 1870,
+          "changed": 2275,
+          "differentAllocation": 892
+        },
+        "S": {
+          "mean": 0.21502145,
+          "faster": 784,
+          "slower": 513,
+          "equal": 2303,
+          "changed": 1805,
+          "differentAllocation": 771
+        },
+        "B": {
+          "mean": -0.11918788,
+          "faster": 836,
+          "slower": 934,
+          "equal": 1830,
+          "changed": 2527,
+          "differentAllocation": 900
+        },
+        "P": {
+          "mean": 0.36592211,
+          "faster": 1060,
+          "slower": 781,
+          "equal": 1759,
+          "changed": 2369,
+          "differentAllocation": 900
+        }
+      },
+      "makespan": {
+        "D": 1600.31416667,
+        "M": 1615.65194444,
+        "F": 1613.7175,
+        "S": 1603.31277778,
+        "B": 1599.30222222,
+        "P": 1607.21222222
+      },
+      "privateOnly": 0,
+      "menus": 9,
+      "peerSelected": 1654,
+      "peerOffers": {
+        "D": 7896,
+        "M": 10800,
+        "F": 10800,
+        "S": 9800,
+        "B": 14400,
+        "P": 0
+      },
+      "ceiling": 1.66788778,
+      "perRotationCeiling": 1.73532388,
+      "gap": 0.84419969
+    },
+    "SPT": {
+      "windows": 3600,
+      "pairs": {
+        "M": {
+          "mean": 0.42799605,
+          "faster": 966,
+          "slower": 421,
+          "equal": 2213,
+          "changed": 1596,
+          "differentAllocation": 773
+        },
+        "F": {
+          "mean": 0.42799605,
+          "faster": 966,
+          "slower": 421,
+          "equal": 2213,
+          "changed": 1596,
+          "differentAllocation": 773
+        },
+        "S": {
+          "mean": 0.25417105,
+          "faster": 817,
+          "slower": 497,
+          "equal": 2286,
+          "changed": 1679,
+          "differentAllocation": 731
+        },
+        "B": {
+          "mean": -0.52669537,
+          "faster": 671,
+          "slower": 1166,
+          "equal": 1763,
+          "changed": 2391,
+          "differentAllocation": 900
+        },
+        "P": {
+          "mean": 13.86800616,
+          "faster": 3456,
+          "slower": 48,
+          "equal": 96,
+          "changed": 3563,
+          "differentAllocation": 900
+        }
+      },
+      "makespan": {
+        "D": 1606.03694444,
+        "M": 1615.62611111,
+        "F": 1615.62611111,
+        "S": 1610.47055556,
+        "B": 1599.30222222,
+        "P": 1911.78333333
+      },
+      "privateOnly": 0,
+      "menus": 9,
+      "peerSelected": 3544,
+      "peerOffers": {
+        "D": 10800,
+        "M": 10800,
+        "F": 10800,
+        "S": 10800,
+        "B": 14400,
+        "P": 0
+      },
+      "ceiling": 1.43483517,
+      "perRotationCeiling": 1.57231219,
+      "gap": 1.00683912
+    },
+    "ECT": {
+      "windows": 3600,
+      "pairs": {
+        "M": {
+          "mean": 0.55960308,
+          "faster": 1027,
+          "slower": 375,
+          "equal": 2198,
+          "changed": 1661,
+          "differentAllocation": 900
+        },
+        "F": {
+          "mean": 0.44418562,
+          "faster": 1002,
+          "slower": 441,
+          "equal": 2157,
+          "changed": 1732,
+          "differentAllocation": 897
+        },
+        "S": {
+          "mean": 0.07114902,
+          "faster": 607,
+          "slower": 481,
+          "equal": 2512,
+          "changed": 1425,
+          "differentAllocation": 706
+        },
+        "B": {
+          "mean": -0.39569739,
+          "faster": 749,
+          "slower": 1137,
+          "equal": 1714,
+          "changed": 2477,
+          "differentAllocation": 900
+        },
+        "P": {
+          "mean": 7.33003401,
+          "faster": 3083,
+          "slower": 286,
+          "equal": 231,
+          "changed": 3445,
+          "differentAllocation": 900
+        }
+      },
+      "makespan": {
+        "D": 1605.80027778,
+        "M": 1615.64472222,
+        "F": 1613.73138889,
+        "S": 1606.16361111,
+        "B": 1599.30222222,
+        "P": 1712.53
+      },
+      "privateOnly": 0,
+      "menus": 9,
+      "peerSelected": 3366,
+      "peerOffers": {
+        "D": 10664,
+        "M": 10800,
+        "F": 7200,
+        "S": 9400,
+        "B": 14400,
+        "P": 0
+      },
+      "ceiling": 1.49777284,
+      "perRotationCeiling": 1.59528307,
+      "gap": 0.93816976
+    }
+  },
+  "cells": {
+    "5x5": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": -0.16553504,
+          "faster": 87,
+          "slower": 73,
+          "equal": 240,
+          "changed": 224,
+          "differentAllocation": 96
+        },
+        "F": {
+          "mean": -0.61621688,
+          "faster": 76,
+          "slower": 85,
+          "equal": 239,
+          "changed": 235,
+          "differentAllocation": 95
+        },
+        "S": {
+          "mean": -0.81288856,
+          "faster": 90,
+          "slower": 105,
+          "equal": 205,
+          "changed": 265,
+          "differentAllocation": 93
+        },
+        "B": {
+          "mean": 0.15504042,
+          "faster": 108,
+          "slower": 86,
+          "equal": 206,
+          "changed": 311,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 3.16666244,
+          "faster": 170,
+          "slower": 81,
+          "equal": 149,
+          "changed": 315,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 339.7675,
+        "M": 341.715,
+        "F": 340.615,
+        "S": 340.2775,
+        "B": 337.68,
+        "P": 354.26
+      },
+      "privateOnly": 0,
+      "menus": 13,
+      "peerSelected": 249,
+      "peerOffers": {
+        "D": 1060,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 3.65726541,
+      "perRotationCeiling": 3.80376868,
+      "gap": 3.82280045
+    },
+    "5x10": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.95302169,
+          "faster": 123,
+          "slower": 54,
+          "equal": 223,
+          "changed": 222,
+          "differentAllocation": 95
+        },
+        "F": {
+          "mean": 0.72764714,
+          "faster": 113,
+          "slower": 67,
+          "equal": 220,
+          "changed": 232,
+          "differentAllocation": 95
+        },
+        "S": {
+          "mean": 1.35672685,
+          "faster": 152,
+          "slower": 89,
+          "equal": 159,
+          "changed": 314,
+          "differentAllocation": 100
+        },
+        "B": {
+          "mean": -0.18907589,
+          "faster": 83,
+          "slower": 71,
+          "equal": 246,
+          "changed": 252,
+          "differentAllocation": 96
+        },
+        "P": {
+          "mean": 3.26182555,
+          "faster": 184,
+          "slower": 67,
+          "equal": 149,
+          "changed": 308,
+          "differentAllocation": 96
+        }
+      },
+      "makespan": {
+        "D": 572.0275,
+        "M": 578.495,
+        "F": 576.6725,
+        "S": 580.475,
+        "B": 571.88,
+        "P": 597.49
+      },
+      "privateOnly": 4,
+      "menus": 11,
+      "peerSelected": 254,
+      "peerOffers": {
+        "D": 1040,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 2.32887801,
+      "perRotationCeiling": 2.51618011,
+      "gap": 1.37585632
+    },
+    "5x15": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.92185972,
+          "faster": 132,
+          "slower": 50,
+          "equal": 218,
+          "changed": 225,
+          "differentAllocation": 96
+        },
+        "F": {
+          "mean": 0.55754463,
+          "faster": 126,
+          "slower": 67,
+          "equal": 207,
+          "changed": 241,
+          "differentAllocation": 96
+        },
+        "S": {
+          "mean": 0.34086398,
+          "faster": 98,
+          "slower": 61,
+          "equal": 241,
+          "changed": 197,
+          "differentAllocation": 80
+        },
+        "B": {
+          "mean": -0.79457138,
+          "faster": 53,
+          "slower": 76,
+          "equal": 271,
+          "changed": 210,
+          "differentAllocation": 96
+        },
+        "P": {
+          "mean": 3.01214684,
+          "faster": 201,
+          "slower": 68,
+          "equal": 131,
+          "changed": 307,
+          "differentAllocation": 96
+        }
+      },
+      "makespan": {
+        "D": 784.4075,
+        "M": 793.995,
+        "F": 789.2525,
+        "S": 788.7675,
+        "B": 778.48,
+        "P": 810.43
+      },
+      "privateOnly": 4,
+      "menus": 11,
+      "peerSelected": 257,
+      "peerOffers": {
+        "D": 1012,
+        "M": 1200,
+        "F": 1100,
+        "S": 1100,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 2.06038984,
+      "perRotationCeiling": 2.25103927,
+      "gap": 1.13853012
+    },
+    "5x20": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.4989185,
+          "faster": 110,
+          "slower": 41,
+          "equal": 249,
+          "changed": 210,
+          "differentAllocation": 96
+        },
+        "F": {
+          "mean": 0.29311805,
+          "faster": 102,
+          "slower": 50,
+          "equal": 248,
+          "changed": 216,
+          "differentAllocation": 96
+        },
+        "S": {
+          "mean": -0.04780233,
+          "faster": 50,
+          "slower": 51,
+          "equal": 299,
+          "changed": 146,
+          "differentAllocation": 79
+        },
+        "B": {
+          "mean": -0.09248375,
+          "faster": 118,
+          "slower": 93,
+          "equal": 189,
+          "changed": 308,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 2.16137185,
+          "faster": 207,
+          "slower": 48,
+          "equal": 145,
+          "changed": 311,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 1004.42,
+        "M": 1010.59,
+        "F": 1006.3225,
+        "S": 1002.6675,
+        "B": 999.92,
+        "P": 1027.15
+      },
+      "privateOnly": 0,
+      "menus": 13,
+      "peerSelected": 263,
+      "peerOffers": {
+        "D": 1012,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.35358725,
+      "perRotationCeiling": 1.45028599,
+      "gap": 0.85466875
+    },
+    "5x30": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.53435762,
+          "faster": 86,
+          "slower": 48,
+          "equal": 266,
+          "changed": 198,
+          "differentAllocation": 97
+        },
+        "F": {
+          "mean": 0.45927955,
+          "faster": 93,
+          "slower": 53,
+          "equal": 254,
+          "changed": 209,
+          "differentAllocation": 97
+        },
+        "S": {
+          "mean": -0.37341917,
+          "faster": 43,
+          "slower": 56,
+          "equal": 301,
+          "changed": 135,
+          "differentAllocation": 77
+        },
+        "B": {
+          "mean": -1.1664695,
+          "faster": 46,
+          "slower": 152,
+          "equal": 202,
+          "changed": 273,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 1.62875814,
+          "faster": 196,
+          "slower": 70,
+          "equal": 134,
+          "changed": 319,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 1430.7725,
+        "M": 1445.495,
+        "F": 1442.825,
+        "S": 1425.2425,
+        "B": 1405.16,
+        "P": 1455.28
+      },
+      "privateOnly": 0,
+      "menus": 11,
+      "peerSelected": 268,
+      "peerOffers": {
+        "D": 1024,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.75008356,
+      "perRotationCeiling": 1.83649557,
+      "gap": 1.21572594
+    },
+    "5x40": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.40618465,
+          "faster": 107,
+          "slower": 35,
+          "equal": 258,
+          "changed": 208,
+          "differentAllocation": 100
+        },
+        "F": {
+          "mean": 0.33031389,
+          "faster": 104,
+          "slower": 37,
+          "equal": 259,
+          "changed": 201,
+          "differentAllocation": 100
+        },
+        "S": {
+          "mean": 0.00342963,
+          "faster": 51,
+          "slower": 55,
+          "equal": 294,
+          "changed": 128,
+          "differentAllocation": 73
+        },
+        "B": {
+          "mean": -0.29762155,
+          "faster": 63,
+          "slower": 118,
+          "equal": 219,
+          "changed": 261,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 1.33087267,
+          "faster": 213,
+          "slower": 63,
+          "equal": 124,
+          "changed": 323,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 1899.96,
+        "M": 1911.58,
+        "F": 1908.19,
+        "S": 1898.2325,
+        "B": 1893.88,
+        "P": 1925.01
+      },
+      "privateOnly": 0,
+      "menus": 9,
+      "peerSelected": 269,
+      "peerOffers": {
+        "D": 1016,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 0.98559583,
+      "perRotationCeiling": 1.06394864,
+      "gap": 0.57941118
+    },
+    "10x5": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.66039496,
+          "faster": 104,
+          "slower": 42,
+          "equal": 254,
+          "changed": 188,
+          "differentAllocation": 86
+        },
+        "F": {
+          "mean": 0.51016672,
+          "faster": 98,
+          "slower": 54,
+          "equal": 248,
+          "changed": 195,
+          "differentAllocation": 83
+        },
+        "S": {
+          "mean": -0.01129962,
+          "faster": 37,
+          "slower": 32,
+          "equal": 331,
+          "changed": 95,
+          "differentAllocation": 49
+        },
+        "B": {
+          "mean": -0.43694972,
+          "faster": 109,
+          "slower": 110,
+          "equal": 181,
+          "changed": 303,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 4.37797375,
+          "faster": 221,
+          "slower": 65,
+          "equal": 114,
+          "changed": 333,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 569.955,
+        "M": 573.985,
+        "F": 572.43,
+        "S": 570.5025,
+        "B": 569.68,
+        "P": 599.85
+      },
+      "privateOnly": 0,
+      "menus": 10,
+      "peerSelected": 274,
+      "peerOffers": {
+        "D": 1084,
+        "M": 1200,
+        "F": 1100,
+        "S": 1100,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 2.17158187,
+      "perRotationCeiling": 2.32985695,
+      "gap": 1.51118691
+    },
+    "10x10": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.90281045,
+          "faster": 116,
+          "slower": 56,
+          "equal": 228,
+          "changed": 186,
+          "differentAllocation": 96
+        },
+        "F": {
+          "mean": 0.64845365,
+          "faster": 112,
+          "slower": 64,
+          "equal": 224,
+          "changed": 192,
+          "differentAllocation": 95
+        },
+        "S": {
+          "mean": 0.89715229,
+          "faster": 126,
+          "slower": 60,
+          "equal": 214,
+          "changed": 205,
+          "differentAllocation": 98
+        },
+        "B": {
+          "mean": -1.03091219,
+          "faster": 40,
+          "slower": 120,
+          "equal": 240,
+          "changed": 236,
+          "differentAllocation": 96
+        },
+        "P": {
+          "mean": 4.41397934,
+          "faster": 211,
+          "slower": 63,
+          "equal": 126,
+          "changed": 317,
+          "differentAllocation": 96
+        }
+      },
+      "makespan": {
+        "D": 779.325,
+        "M": 788.7075,
+        "F": 786.2825,
+        "S": 787.9125,
+        "B": 771.72,
+        "P": 829.66
+      },
+      "privateOnly": 4,
+      "menus": 14,
+      "peerSelected": 266,
+      "peerOffers": {
+        "D": 1040,
+        "M": 1200,
+        "F": 1100,
+        "S": 1100,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 2.40547892,
+      "perRotationCeiling": 2.58570224,
+      "gap": 1.50266847
+    },
+    "10x15": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 1.02018061,
+          "faster": 157,
+          "slower": 53,
+          "equal": 190,
+          "changed": 249,
+          "differentAllocation": 94
+        },
+        "F": {
+          "mean": 0.84531041,
+          "faster": 147,
+          "slower": 59,
+          "equal": 194,
+          "changed": 245,
+          "differentAllocation": 93
+        },
+        "S": {
+          "mean": 0.80449104,
+          "faster": 134,
+          "slower": 50,
+          "equal": 216,
+          "changed": 212,
+          "differentAllocation": 93
+        },
+        "B": {
+          "mean": -0.89315864,
+          "faster": 46,
+          "slower": 112,
+          "equal": 242,
+          "changed": 214,
+          "differentAllocation": 96
+        },
+        "P": {
+          "mean": 4.69438554,
+          "faster": 218,
+          "slower": 57,
+          "equal": 125,
+          "changed": 307,
+          "differentAllocation": 96
+        }
+      },
+      "makespan": {
+        "D": 1012.4325,
+        "M": 1020.9475,
+        "F": 1016.605,
+        "S": 1015.975,
+        "B": 1004.88,
+        "P": 1057.09
+      },
+      "privateOnly": 4,
+      "menus": 14,
+      "peerSelected": 272,
+      "peerOffers": {
+        "D": 1020,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 2.08407495,
+      "perRotationCeiling": 2.35587791,
+      "gap": 1.06389434
+    },
+    "10x20": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.88591058,
+          "faster": 122,
+          "slower": 48,
+          "equal": 230,
+          "changed": 192,
+          "differentAllocation": 91
+        },
+        "F": {
+          "mean": 0.74386705,
+          "faster": 119,
+          "slower": 54,
+          "equal": 227,
+          "changed": 197,
+          "differentAllocation": 91
+        },
+        "S": {
+          "mean": -0.53194743,
+          "faster": 30,
+          "slower": 82,
+          "equal": 288,
+          "changed": 164,
+          "differentAllocation": 70
+        },
+        "B": {
+          "mean": -1.02034796,
+          "faster": 50,
+          "slower": 142,
+          "equal": 208,
+          "changed": 255,
+          "differentAllocation": 99
+        },
+        "P": {
+          "mean": 3.33326204,
+          "faster": 217,
+          "slower": 60,
+          "equal": 123,
+          "changed": 312,
+          "differentAllocation": 99
+        }
+      },
+      "makespan": {
+        "D": 1184.235,
+        "M": 1195.99,
+        "F": 1194.205,
+        "S": 1173.8375,
+        "B": 1166.88,
+        "P": 1231.9
+      },
+      "privateOnly": 1,
+      "menus": 14,
+      "peerSelected": 282,
+      "peerOffers": {
+        "D": 1036,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 2.04831091,
+      "perRotationCeiling": 2.13476312,
+      "gap": 1.16240033
+    },
+    "10x30": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 1.19423303,
+          "faster": 146,
+          "slower": 26,
+          "equal": 228,
+          "changed": 192,
+          "differentAllocation": 92
+        },
+        "F": {
+          "mean": 1.15318928,
+          "faster": 146,
+          "slower": 30,
+          "equal": 224,
+          "changed": 196,
+          "differentAllocation": 92
+        },
+        "S": {
+          "mean": -0.25595761,
+          "faster": 36,
+          "slower": 68,
+          "equal": 296,
+          "changed": 146,
+          "differentAllocation": 65
+        },
+        "B": {
+          "mean": -1.05684604,
+          "faster": 33,
+          "slower": 152,
+          "equal": 215,
+          "changed": 235,
+          "differentAllocation": 99
+        },
+        "P": {
+          "mean": 4.31135389,
+          "faster": 244,
+          "slower": 56,
+          "equal": 100,
+          "changed": 324,
+          "differentAllocation": 99
+        }
+      },
+      "makespan": {
+        "D": 1643.17,
+        "M": 1665.3925,
+        "F": 1664.7825,
+        "S": 1638.6175,
+        "B": 1623.68,
+        "P": 1714.31
+      },
+      "privateOnly": 1,
+      "menus": 11,
+      "peerSelected": 288,
+      "peerOffers": {
+        "D": 1032,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 2.05468279,
+      "perRotationCeiling": 2.13468047,
+      "gap": 0.86044976
+    },
+    "10x40": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.46809486,
+          "faster": 95,
+          "slower": 30,
+          "equal": 275,
+          "changed": 132,
+          "differentAllocation": 91
+        },
+        "F": {
+          "mean": 0.3837863,
+          "faster": 88,
+          "slower": 45,
+          "equal": 267,
+          "changed": 142,
+          "differentAllocation": 91
+        },
+        "S": {
+          "mean": -0.57342674,
+          "faster": 42,
+          "slower": 119,
+          "equal": 239,
+          "changed": 205,
+          "differentAllocation": 87
+        },
+        "B": {
+          "mean": -1.13749559,
+          "faster": 42,
+          "slower": 195,
+          "equal": 163,
+          "changed": 288,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 2.35726094,
+          "faster": 219,
+          "slower": 86,
+          "equal": 95,
+          "changed": 328,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 2057.1925,
+        "M": 2061.0625,
+        "F": 2059.585,
+        "S": 2040.915,
+        "B": 2031.68,
+        "P": 2103.23
+      },
+      "privateOnly": 0,
+      "menus": 10,
+      "peerSelected": 289,
+      "peerOffers": {
+        "D": 1036,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.50168333,
+      "perRotationCeiling": 1.57354995,
+      "gap": 1.03358847
+    },
+    "15x5": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.7133569,
+          "faster": 103,
+          "slower": 26,
+          "equal": 271,
+          "changed": 222,
+          "differentAllocation": 93
+        },
+        "F": {
+          "mean": 0.62285176,
+          "faster": 99,
+          "slower": 34,
+          "equal": 267,
+          "changed": 225,
+          "differentAllocation": 90
+        },
+        "S": {
+          "mean": 0.20018077,
+          "faster": 44,
+          "slower": 25,
+          "equal": 331,
+          "changed": 165,
+          "differentAllocation": 70
+        },
+        "B": {
+          "mean": 0.24168474,
+          "faster": 127,
+          "slower": 81,
+          "equal": 192,
+          "changed": 281,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 6.78995174,
+          "faster": 243,
+          "slower": 40,
+          "equal": 117,
+          "changed": 329,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 752.7025,
+        "M": 756,
+        "F": 754.905,
+        "S": 753.4725,
+        "B": 754.36,
+        "P": 809.53
+      },
+      "privateOnly": 0,
+      "menus": 8,
+      "peerSelected": 282,
+      "peerOffers": {
+        "D": 1036,
+        "M": 1200,
+        "F": 1100,
+        "S": 1100,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.50993751,
+      "perRotationCeiling": 1.60316591,
+      "gap": 0.79658061
+    },
+    "15x10": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.43520566,
+          "faster": 140,
+          "slower": 78,
+          "equal": 182,
+          "changed": 236,
+          "differentAllocation": 95
+        },
+        "F": {
+          "mean": 0.27644564,
+          "faster": 130,
+          "slower": 96,
+          "equal": 174,
+          "changed": 245,
+          "differentAllocation": 94
+        },
+        "S": {
+          "mean": 0.40368145,
+          "faster": 73,
+          "slower": 53,
+          "equal": 274,
+          "changed": 165,
+          "differentAllocation": 84
+        },
+        "B": {
+          "mean": 0.24421533,
+          "faster": 69,
+          "slower": 83,
+          "equal": 248,
+          "changed": 218,
+          "differentAllocation": 95
+        },
+        "P": {
+          "mean": 5.23622949,
+          "faster": 217,
+          "slower": 64,
+          "equal": 119,
+          "changed": 308,
+          "differentAllocation": 95
+        }
+      },
+      "makespan": {
+        "D": 1027.615,
+        "M": 1026.3,
+        "F": 1023.9475,
+        "S": 1027.48,
+        "B": 1028.08,
+        "P": 1076.27
+      },
+      "privateOnly": 5,
+      "menus": 13,
+      "peerSelected": 272,
+      "peerOffers": {
+        "D": 996,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.83450396,
+      "perRotationCeiling": 1.9482816,
+      "gap": 1.3992983
+    },
+    "15x15": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.93228637,
+          "faster": 157,
+          "slower": 57,
+          "equal": 186,
+          "changed": 260,
+          "differentAllocation": 98
+        },
+        "F": {
+          "mean": 0.8323553,
+          "faster": 157,
+          "slower": 63,
+          "equal": 180,
+          "changed": 268,
+          "differentAllocation": 98
+        },
+        "S": {
+          "mean": 0.10181926,
+          "faster": 51,
+          "slower": 29,
+          "equal": 320,
+          "changed": 103,
+          "differentAllocation": 65
+        },
+        "B": {
+          "mean": -0.66672643,
+          "faster": 43,
+          "slower": 103,
+          "equal": 254,
+          "changed": 202,
+          "differentAllocation": 93
+        },
+        "P": {
+          "mean": 6.14666436,
+          "faster": 229,
+          "slower": 54,
+          "equal": 117,
+          "changed": 310,
+          "differentAllocation": 93
+        }
+      },
+      "makespan": {
+        "D": 1198.11,
+        "M": 1216.425,
+        "F": 1214.26,
+        "S": 1202.4175,
+        "B": 1186.84,
+        "P": 1272.9
+      },
+      "privateOnly": 7,
+      "menus": 11,
+      "peerSelected": 268,
+      "peerOffers": {
+        "D": 996,
+        "M": 1200,
+        "F": 1100,
+        "S": 1100,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 2.02995633,
+      "perRotationCeiling": 2.12591066,
+      "gap": 1.09766996
+    },
+    "15x20": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.88586796,
+          "faster": 155,
+          "slower": 67,
+          "equal": 178,
+          "changed": 240,
+          "differentAllocation": 97
+        },
+        "F": {
+          "mean": 0.82594737,
+          "faster": 152,
+          "slower": 70,
+          "equal": 178,
+          "changed": 240,
+          "differentAllocation": 97
+        },
+        "S": {
+          "mean": 0.01812126,
+          "faster": 70,
+          "slower": 71,
+          "equal": 259,
+          "changed": 195,
+          "differentAllocation": 90
+        },
+        "B": {
+          "mean": -0.5214469,
+          "faster": 59,
+          "slower": 135,
+          "equal": 206,
+          "changed": 258,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 5.27656228,
+          "faster": 230,
+          "slower": 60,
+          "equal": 110,
+          "changed": 317,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 1387.4975,
+        "M": 1403.1825,
+        "F": 1401,
+        "S": 1390.6525,
+        "B": 1382.92,
+        "P": 1476.32
+      },
+      "privateOnly": 0,
+      "menus": 11,
+      "peerSelected": 281,
+      "peerOffers": {
+        "D": 1024,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 2.01890227,
+      "perRotationCeiling": 2.11264238,
+      "gap": 1.13303431
+    },
+    "15x30": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.91810928,
+          "faster": 128,
+          "slower": 41,
+          "equal": 231,
+          "changed": 187,
+          "differentAllocation": 90
+        },
+        "F": {
+          "mean": 0.86483434,
+          "faster": 127,
+          "slower": 47,
+          "equal": 226,
+          "changed": 192,
+          "differentAllocation": 90
+        },
+        "S": {
+          "mean": -0.20621,
+          "faster": 62,
+          "slower": 82,
+          "equal": 256,
+          "changed": 200,
+          "differentAllocation": 97
+        },
+        "B": {
+          "mean": -0.77966757,
+          "faster": 58,
+          "slower": 138,
+          "equal": 204,
+          "changed": 262,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 4.84733102,
+          "faster": 233,
+          "slower": 60,
+          "equal": 107,
+          "changed": 317,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 1840.91,
+        "M": 1859.3875,
+        "F": 1858.385,
+        "S": 1838.8825,
+        "B": 1828.28,
+        "P": 1937.71
+      },
+      "privateOnly": 0,
+      "menus": 8,
+      "peerSelected": 288,
+      "peerOffers": {
+        "D": 1048,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.8685872,
+      "perRotationCeiling": 1.90915719,
+      "gap": 0.95047792
+    },
+    "15x40": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.88551731,
+          "faster": 127,
+          "slower": 37,
+          "equal": 236,
+          "changed": 174,
+          "differentAllocation": 91
+        },
+        "F": {
+          "mean": 0.73471846,
+          "faster": 121,
+          "slower": 43,
+          "equal": 236,
+          "changed": 179,
+          "differentAllocation": 91
+        },
+        "S": {
+          "mean": -0.46481037,
+          "faster": 47,
+          "slower": 121,
+          "equal": 232,
+          "changed": 214,
+          "differentAllocation": 100
+        },
+        "B": {
+          "mean": -1.00166068,
+          "faster": 38,
+          "slower": 177,
+          "equal": 185,
+          "changed": 259,
+          "differentAllocation": 99
+        },
+        "P": {
+          "mean": 3.53811141,
+          "faster": 228,
+          "slower": 62,
+          "equal": 110,
+          "changed": 315,
+          "differentAllocation": 99
+        }
+      },
+      "makespan": {
+        "D": 2226.4125,
+        "M": 2250.85,
+        "F": 2247.625,
+        "S": 2214.1825,
+        "B": 2199.16,
+        "P": 2314.11
+      },
+      "privateOnly": 1,
+      "menus": 11,
+      "peerSelected": 289,
+      "peerOffers": {
+        "D": 1032,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.79049457,
+      "perRotationCeiling": 1.85169871,
+      "gap": 0.90497726
+    },
+    "20x5": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.38734253,
+          "faster": 88,
+          "slower": 41,
+          "equal": 271,
+          "changed": 191,
+          "differentAllocation": 96
+        },
+        "F": {
+          "mean": 0.38041525,
+          "faster": 88,
+          "slower": 41,
+          "equal": 271,
+          "changed": 191,
+          "differentAllocation": 96
+        },
+        "S": {
+          "mean": 0.11887699,
+          "faster": 50,
+          "slower": 40,
+          "equal": 310,
+          "changed": 150,
+          "differentAllocation": 65
+        },
+        "B": {
+          "mean": 0.2712615,
+          "faster": 115,
+          "slower": 81,
+          "equal": 204,
+          "changed": 279,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 6.18775897,
+          "faster": 253,
+          "slower": 35,
+          "equal": 112,
+          "changed": 330,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 952.8675,
+        "M": 957.1875,
+        "F": 957.0075,
+        "S": 953.7025,
+        "B": 964.04,
+        "P": 1029.51
+      },
+      "privateOnly": 0,
+      "menus": 7,
+      "peerSelected": 271,
+      "peerOffers": {
+        "D": 1040,
+        "M": 1200,
+        "F": 1100,
+        "S": 1100,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.05638228,
+      "perRotationCeiling": 1.08219415,
+      "gap": 0.66903975
+    },
+    "20x10": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.92664091,
+          "faster": 161,
+          "slower": 61,
+          "equal": 178,
+          "changed": 261,
+          "differentAllocation": 99
+        },
+        "F": {
+          "mean": 0.87038384,
+          "faster": 158,
+          "slower": 67,
+          "equal": 175,
+          "changed": 264,
+          "differentAllocation": 99
+        },
+        "S": {
+          "mean": 0.78073746,
+          "faster": 133,
+          "slower": 42,
+          "equal": 225,
+          "changed": 204,
+          "differentAllocation": 98
+        },
+        "B": {
+          "mean": 0.36096214,
+          "faster": 138,
+          "slower": 102,
+          "equal": 160,
+          "changed": 299,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 6.95194016,
+          "faster": 243,
+          "slower": 63,
+          "equal": 94,
+          "changed": 332,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 1170.1925,
+        "M": 1182.945,
+        "F": 1181.8125,
+        "S": 1189.05,
+        "B": 1185.88,
+        "P": 1275.35
+      },
+      "privateOnly": 0,
+      "menus": 7,
+      "peerSelected": 280,
+      "peerOffers": {
+        "D": 1028,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.77161504,
+      "perRotationCeiling": 1.89069717,
+      "gap": 0.84497413
+    },
+    "20x15": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 1.01480832,
+          "faster": 172,
+          "slower": 46,
+          "equal": 182,
+          "changed": 242,
+          "differentAllocation": 94
+        },
+        "F": {
+          "mean": 1.01480832,
+          "faster": 172,
+          "slower": 46,
+          "equal": 182,
+          "changed": 242,
+          "differentAllocation": 94
+        },
+        "S": {
+          "mean": 1.06201667,
+          "faster": 156,
+          "slower": 30,
+          "equal": 214,
+          "changed": 205,
+          "differentAllocation": 98
+        },
+        "B": {
+          "mean": -0.501478,
+          "faster": 40,
+          "slower": 112,
+          "equal": 248,
+          "changed": 213,
+          "differentAllocation": 98
+        },
+        "P": {
+          "mean": 6.84941016,
+          "faster": 239,
+          "slower": 57,
+          "equal": 104,
+          "changed": 320,
+          "differentAllocation": 98
+        }
+      },
+      "makespan": {
+        "D": 1367.5225,
+        "M": 1382.2625,
+        "F": 1382.2625,
+        "S": 1381.9675,
+        "B": 1359.48,
+        "P": 1472.98
+      },
+      "privateOnly": 2,
+      "menus": 11,
+      "peerSelected": 279,
+      "peerOffers": {
+        "D": 1016,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.85676579,
+      "perRotationCeiling": 1.94437895,
+      "gap": 0.84195747
+    },
+    "20x20": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.59235379,
+          "faster": 154,
+          "slower": 66,
+          "equal": 180,
+          "changed": 254,
+          "differentAllocation": 97
+        },
+        "F": {
+          "mean": 0.59420855,
+          "faster": 158,
+          "slower": 65,
+          "equal": 177,
+          "changed": 257,
+          "differentAllocation": 97
+        },
+        "S": {
+          "mean": -0.16681091,
+          "faster": 26,
+          "slower": 43,
+          "equal": 331,
+          "changed": 98,
+          "differentAllocation": 58
+        },
+        "B": {
+          "mean": -0.28175465,
+          "faster": 54,
+          "slower": 103,
+          "equal": 243,
+          "changed": 204,
+          "differentAllocation": 96
+        },
+        "P": {
+          "mean": 5.6965609,
+          "faster": 245,
+          "slower": 50,
+          "equal": 105,
+          "changed": 313,
+          "differentAllocation": 96
+        }
+      },
+      "makespan": {
+        "D": 1583.4375,
+        "M": 1595.9225,
+        "F": 1595.67,
+        "S": 1581.6725,
+        "B": 1575.84,
+        "P": 1680.79
+      },
+      "privateOnly": 4,
+      "menus": 12,
+      "peerSelected": 277,
+      "peerOffers": {
+        "D": 980,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.63637883,
+      "perRotationCeiling": 1.7021034,
+      "gap": 1.04402504
+    },
+    "20x30": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.88842728,
+          "faster": 178,
+          "slower": 47,
+          "equal": 175,
+          "changed": 257,
+          "differentAllocation": 99
+        },
+        "F": {
+          "mean": 0.82927537,
+          "faster": 172,
+          "slower": 54,
+          "equal": 174,
+          "changed": 258,
+          "differentAllocation": 99
+        },
+        "S": {
+          "mean": -0.07583229,
+          "faster": 21,
+          "slower": 52,
+          "equal": 327,
+          "changed": 112,
+          "differentAllocation": 62
+        },
+        "B": {
+          "mean": -0.35964961,
+          "faster": 63,
+          "slower": 106,
+          "equal": 231,
+          "changed": 229,
+          "differentAllocation": 99
+        },
+        "P": {
+          "mean": 5.34107254,
+          "faster": 241,
+          "slower": 51,
+          "equal": 108,
+          "changed": 312,
+          "differentAllocation": 99
+        }
+      },
+      "makespan": {
+        "D": 2044.5625,
+        "M": 2065.4925,
+        "F": 2064.03,
+        "S": 2044.195,
+        "B": 2043.12,
+        "P": 2163.12
+      },
+      "privateOnly": 1,
+      "menus": 12,
+      "peerSelected": 278,
+      "peerOffers": {
+        "D": 992,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.65432821,
+      "perRotationCeiling": 1.71286146,
+      "gap": 0.76590093
+    },
+    "20x40": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.98498809,
+          "faster": 168,
+          "slower": 40,
+          "equal": 192,
+          "changed": 239,
+          "differentAllocation": 99
+        },
+        "F": {
+          "mean": 0.94864168,
+          "faster": 171,
+          "slower": 40,
+          "equal": 189,
+          "changed": 242,
+          "differentAllocation": 99
+        },
+        "S": {
+          "mean": -0.01410006,
+          "faster": 31,
+          "slower": 22,
+          "equal": 347,
+          "changed": 89,
+          "differentAllocation": 59
+        },
+        "B": {
+          "mean": -0.43429778,
+          "faster": 44,
+          "slower": 109,
+          "equal": 247,
+          "changed": 217,
+          "differentAllocation": 97
+        },
+        "P": {
+          "mean": 4.88348622,
+          "faster": 245,
+          "slower": 43,
+          "equal": 112,
+          "changed": 312,
+          "differentAllocation": 97
+        }
+      },
+      "makespan": {
+        "D": 2447.5025,
+        "M": 2478.1325,
+        "F": 2476.4875,
+        "S": 2445.505,
+        "B": 2428.2,
+        "P": 2559.52
+      },
+      "privateOnly": 3,
+      "menus": 12,
+      "peerSelected": 280,
+      "peerOffers": {
+        "D": 988,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.43971409,
+      "perRotationCeiling": 1.52205043,
+      "gap": 0.454726
+    },
+    "30x5": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.30824833,
+          "faster": 86,
+          "slower": 20,
+          "equal": 294,
+          "changed": 161,
+          "differentAllocation": 100
+        },
+        "F": {
+          "mean": 0.29556832,
+          "faster": 86,
+          "slower": 24,
+          "equal": 290,
+          "changed": 165,
+          "differentAllocation": 100
+        },
+        "S": {
+          "mean": 0.12493453,
+          "faster": 36,
+          "slower": 17,
+          "equal": 347,
+          "changed": 87,
+          "differentAllocation": 55
+        },
+        "B": {
+          "mean": 0.67640039,
+          "faster": 168,
+          "slower": 65,
+          "equal": 167,
+          "changed": 315,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 6.14145788,
+          "faster": 257,
+          "slower": 35,
+          "equal": 108,
+          "changed": 341,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 1356.1675,
+        "M": 1362.11,
+        "F": 1361.885,
+        "S": 1358.455,
+        "B": 1371.28,
+        "P": 1464.23
+      },
+      "privateOnly": 0,
+      "menus": 4,
+      "peerSelected": 277,
+      "peerOffers": {
+        "D": 1100,
+        "M": 1200,
+        "F": 1100,
+        "S": 1100,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 0.62441506,
+      "perRotationCeiling": 0.63179194,
+      "gap": 0.31616673
+    },
+    "30x10": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.68155219,
+          "faster": 145,
+          "slower": 30,
+          "equal": 225,
+          "changed": 216,
+          "differentAllocation": 100
+        },
+        "F": {
+          "mean": 0.68420234,
+          "faster": 145,
+          "slower": 30,
+          "equal": 225,
+          "changed": 216,
+          "differentAllocation": 100
+        },
+        "S": {
+          "mean": 0.68420234,
+          "faster": 145,
+          "slower": 30,
+          "equal": 225,
+          "changed": 216,
+          "differentAllocation": 100
+        },
+        "B": {
+          "mean": 0.37508908,
+          "faster": 132,
+          "slower": 114,
+          "equal": 154,
+          "changed": 284,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 8.69761155,
+          "faster": 260,
+          "slower": 46,
+          "equal": 94,
+          "changed": 330,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 1545.98,
+        "M": 1555.41,
+        "F": 1555.4625,
+        "S": 1555.4625,
+        "B": 1553.32,
+        "P": 1709.63
+      },
+      "privateOnly": 0,
+      "menus": 7,
+      "peerSelected": 290,
+      "peerOffers": {
+        "D": 1012,
+        "M": 1200,
+        "F": 1100,
+        "S": 1100,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.27105752,
+      "perRotationCeiling": 1.30667726,
+      "gap": 0.58950533
+    },
+    "30x15": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.78086427,
+          "faster": 165,
+          "slower": 38,
+          "equal": 197,
+          "changed": 235,
+          "differentAllocation": 100
+        },
+        "F": {
+          "mean": 0.78086427,
+          "faster": 165,
+          "slower": 38,
+          "equal": 197,
+          "changed": 235,
+          "differentAllocation": 100
+        },
+        "S": {
+          "mean": 0.65140496,
+          "faster": 174,
+          "slower": 69,
+          "equal": 157,
+          "changed": 290,
+          "differentAllocation": 100
+        },
+        "B": {
+          "mean": 1.04910908,
+          "faster": 180,
+          "slower": 98,
+          "equal": 122,
+          "changed": 324,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 8.44494751,
+          "faster": 261,
+          "slower": 42,
+          "equal": 97,
+          "changed": 325,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 1823.0375,
+        "M": 1841.47,
+        "F": 1841.47,
+        "S": 1835.08,
+        "B": 1867.24,
+        "P": 2001.87
+      },
+      "privateOnly": 0,
+      "menus": 6,
+      "peerSelected": 289,
+      "peerOffers": {
+        "D": 1000,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.18306514,
+      "perRotationCeiling": 1.26171595,
+      "gap": 0.40220087
+    },
+    "30x20": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.44664537,
+          "faster": 147,
+          "slower": 62,
+          "equal": 191,
+          "changed": 235,
+          "differentAllocation": 100
+        },
+        "F": {
+          "mean": 0.4150032,
+          "faster": 145,
+          "slower": 64,
+          "equal": 191,
+          "changed": 235,
+          "differentAllocation": 99
+        },
+        "S": {
+          "mean": 0.4150032,
+          "faster": 145,
+          "slower": 64,
+          "equal": 191,
+          "changed": 235,
+          "differentAllocation": 99
+        },
+        "B": {
+          "mean": -0.22172009,
+          "faster": 88,
+          "slower": 125,
+          "equal": 187,
+          "changed": 266,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 6.90220125,
+          "faster": 241,
+          "slower": 61,
+          "equal": 98,
+          "changed": 325,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 1982.615,
+        "M": 1998.33,
+        "F": 1997.5425,
+        "S": 1997.5425,
+        "B": 1980.64,
+        "P": 2150.55
+      },
+      "privateOnly": 0,
+      "menus": 11,
+      "peerSelected": 283,
+      "peerOffers": {
+        "D": 1008,
+        "M": 1200,
+        "F": 1100,
+        "S": 1100,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.36859843,
+      "perRotationCeiling": 1.43086442,
+      "gap": 0.92195306
+    },
+    "30x30": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.58015959,
+          "faster": 140,
+          "slower": 46,
+          "equal": 214,
+          "changed": 217,
+          "differentAllocation": 100
+        },
+        "F": {
+          "mean": 0.58015959,
+          "faster": 140,
+          "slower": 46,
+          "equal": 214,
+          "changed": 217,
+          "differentAllocation": 99
+        },
+        "S": {
+          "mean": -0.31143481,
+          "faster": 33,
+          "slower": 81,
+          "equal": 286,
+          "changed": 146,
+          "differentAllocation": 83
+        },
+        "B": {
+          "mean": -0.55199914,
+          "faster": 61,
+          "slower": 125,
+          "equal": 214,
+          "changed": 247,
+          "differentAllocation": 98
+        },
+        "P": {
+          "mean": 7.31904603,
+          "faster": 249,
+          "slower": 48,
+          "equal": 103,
+          "changed": 319,
+          "differentAllocation": 98
+        }
+      },
+      "makespan": {
+        "D": 2394.725,
+        "M": 2415.98,
+        "F": 2415.98,
+        "S": 2387.225,
+        "B": 2372,
+        "P": 2592.29
+      },
+      "privateOnly": 2,
+      "menus": 14,
+      "peerSelected": 286,
+      "peerOffers": {
+        "D": 1000,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.34448238,
+      "perRotationCeiling": 1.41396695,
+      "gap": 0.76432279
+    },
+    "30x40": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.77280987,
+          "faster": 154,
+          "slower": 39,
+          "equal": 207,
+          "changed": 219,
+          "differentAllocation": 97
+        },
+        "F": {
+          "mean": 0.76410273,
+          "faster": 154,
+          "slower": 39,
+          "equal": 207,
+          "changed": 219,
+          "differentAllocation": 97
+        },
+        "S": {
+          "mean": -0.1268678,
+          "faster": 42,
+          "slower": 68,
+          "equal": 290,
+          "changed": 141,
+          "differentAllocation": 79
+        },
+        "B": {
+          "mean": -0.32579438,
+          "faster": 65,
+          "slower": 128,
+          "equal": 207,
+          "changed": 242,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 5.9871482,
+          "faster": 238,
+          "slower": 52,
+          "equal": 110,
+          "changed": 312,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 2851.9425,
+        "M": 2875.91,
+        "F": 2875.6175,
+        "S": 2846.6525,
+        "B": 2836.76,
+        "P": 3021.9
+      },
+      "privateOnly": 0,
+      "menus": 10,
+      "peerSelected": 284,
+      "peerOffers": {
+        "D": 1016,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.35774496,
+      "perRotationCeiling": 1.41001759,
+      "gap": 0.58493509
+    },
+    "40x5": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.09310798,
+          "faster": 37,
+          "slower": 6,
+          "equal": 357,
+          "changed": 77,
+          "differentAllocation": 100
+        },
+        "F": {
+          "mean": 0.06744334,
+          "faster": 34,
+          "slower": 9,
+          "equal": 357,
+          "changed": 77,
+          "differentAllocation": 100
+        },
+        "S": {
+          "mean": 0.1084671,
+          "faster": 47,
+          "slower": 15,
+          "equal": 338,
+          "changed": 160,
+          "differentAllocation": 100
+        },
+        "B": {
+          "mean": 0.32643113,
+          "faster": 163,
+          "slower": 54,
+          "equal": 183,
+          "changed": 350,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 5.81509117,
+          "faster": 245,
+          "slower": 24,
+          "equal": 131,
+          "changed": 337,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 1803.395,
+        "M": 1806.7,
+        "F": 1805.3725,
+        "S": 1806.455,
+        "B": 1806.76,
+        "P": 1939.22
+      },
+      "privateOnly": 0,
+      "menus": 2,
+      "peerSelected": 260,
+      "peerOffers": {
+        "D": 1100,
+        "M": 1200,
+        "F": 1100,
+        "S": 1100,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 0.23818645,
+      "perRotationCeiling": 0.28363693,
+      "gap": 0.14507847
+    },
+    "40x10": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.32214172,
+          "faster": 99,
+          "slower": 10,
+          "equal": 291,
+          "changed": 126,
+          "differentAllocation": 100
+        },
+        "F": {
+          "mean": 0.27833732,
+          "faster": 96,
+          "slower": 16,
+          "equal": 288,
+          "changed": 129,
+          "differentAllocation": 100
+        },
+        "S": {
+          "mean": 0.7958459,
+          "faster": 191,
+          "slower": 66,
+          "equal": 143,
+          "changed": 316,
+          "differentAllocation": 100
+        },
+        "B": {
+          "mean": 0.37973119,
+          "faster": 174,
+          "slower": 99,
+          "equal": 127,
+          "changed": 350,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 6.93273393,
+          "faster": 259,
+          "slower": 58,
+          "equal": 83,
+          "changed": 346,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 2017.0725,
+        "M": 2025.1725,
+        "F": 2022.645,
+        "S": 2028.525,
+        "B": 2028.8,
+        "P": 2201.72
+      },
+      "privateOnly": 0,
+      "menus": 4,
+      "peerSelected": 281,
+      "peerOffers": {
+        "D": 1096,
+        "M": 1200,
+        "F": 1100,
+        "S": 1000,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 0.98237912,
+      "perRotationCeiling": 1.01465167,
+      "gap": 0.6602374
+    },
+    "40x15": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.47763346,
+          "faster": 126,
+          "slower": 13,
+          "equal": 261,
+          "changed": 155,
+          "differentAllocation": 100
+        },
+        "F": {
+          "mean": 0.47763346,
+          "faster": 126,
+          "slower": 13,
+          "equal": 261,
+          "changed": 155,
+          "differentAllocation": 100
+        },
+        "S": {
+          "mean": 0.67930194,
+          "faster": 168,
+          "slower": 27,
+          "equal": 205,
+          "changed": 225,
+          "differentAllocation": 100
+        },
+        "B": {
+          "mean": 0.24611234,
+          "faster": 163,
+          "slower": 114,
+          "equal": 123,
+          "changed": 330,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 7.82103276,
+          "faster": 261,
+          "slower": 51,
+          "equal": 88,
+          "changed": 334,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 2185.02,
+        "M": 2197.615,
+        "F": 2197.615,
+        "S": 2200.1875,
+        "B": 2202.92,
+        "P": 2413.24
+      },
+      "privateOnly": 0,
+      "menus": 4,
+      "peerSelected": 288,
+      "peerOffers": {
+        "D": 1064,
+        "M": 1200,
+        "F": 1100,
+        "S": 1100,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.01722042,
+      "perRotationCeiling": 1.05638286,
+      "gap": 0.53958696
+    },
+    "40x20": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.23396718,
+          "faster": 106,
+          "slower": 33,
+          "equal": 261,
+          "changed": 178,
+          "differentAllocation": 100
+        },
+        "F": {
+          "mean": 0.23396718,
+          "faster": 106,
+          "slower": 33,
+          "equal": 261,
+          "changed": 178,
+          "differentAllocation": 100
+        },
+        "S": {
+          "mean": 0.23396718,
+          "faster": 106,
+          "slower": 33,
+          "equal": 261,
+          "changed": 178,
+          "differentAllocation": 100
+        },
+        "B": {
+          "mean": -0.35688754,
+          "faster": 87,
+          "slower": 160,
+          "equal": 153,
+          "changed": 303,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 8.21881639,
+          "faster": 249,
+          "slower": 56,
+          "equal": 95,
+          "changed": 327,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 2431.155,
+        "M": 2439.21,
+        "F": 2439.21,
+        "S": 2439.21,
+        "B": 2427.08,
+        "P": 2666.81
+      },
+      "privateOnly": 0,
+      "menus": 7,
+      "peerSelected": 276,
+      "peerOffers": {
+        "D": 1016,
+        "M": 1200,
+        "F": 1100,
+        "S": 1100,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 0.8545981,
+      "perRotationCeiling": 0.86801782,
+      "gap": 0.62063092
+    },
+    "40x30": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.54853732,
+          "faster": 124,
+          "slower": 36,
+          "equal": 240,
+          "changed": 191,
+          "differentAllocation": 99
+        },
+        "F": {
+          "mean": 0.54853732,
+          "faster": 124,
+          "slower": 36,
+          "equal": 240,
+          "changed": 191,
+          "differentAllocation": 95
+        },
+        "S": {
+          "mean": 0.54853732,
+          "faster": 124,
+          "slower": 36,
+          "equal": 240,
+          "changed": 191,
+          "differentAllocation": 95
+        },
+        "B": {
+          "mean": -0.43919652,
+          "faster": 61,
+          "slower": 153,
+          "equal": 186,
+          "changed": 273,
+          "differentAllocation": 100
+        },
+        "P": {
+          "mean": 7.58803993,
+          "faster": 260,
+          "slower": 51,
+          "equal": 89,
+          "changed": 334,
+          "differentAllocation": 100
+        }
+      },
+      "makespan": {
+        "D": 2810.1825,
+        "M": 2829.3175,
+        "F": 2829.3175,
+        "S": 2829.3175,
+        "B": 2800.44,
+        "P": 3052
+      },
+      "privateOnly": 0,
+      "menus": 11,
+      "peerSelected": 290,
+      "peerOffers": {
+        "D": 1032,
+        "M": 1200,
+        "F": 1100,
+        "S": 1100,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.13989498,
+      "perRotationCeiling": 1.18620734,
+      "gap": 0.59135766
+    },
+    "40x40": {
+      "windows": 400,
+      "pairs": {
+        "M": {
+          "mean": 0.61164918,
+          "faster": 156,
+          "slower": 34,
+          "equal": 210,
+          "changed": 209,
+          "differentAllocation": 99
+        },
+        "F": {
+          "mean": 0.61164918,
+          "faster": 156,
+          "slower": 34,
+          "equal": 210,
+          "changed": 209,
+          "differentAllocation": 99
+        },
+        "S": {
+          "mean": 0.21044731,
+          "faster": 88,
+          "slower": 39,
+          "equal": 273,
+          "changed": 153,
+          "differentAllocation": 85
+        },
+        "B": {
+          "mean": -0.19720491,
+          "faster": 56,
+          "slower": 124,
+          "equal": 220,
+          "changed": 236,
+          "differentAllocation": 98
+        },
+        "P": {
+          "mean": 7.35744832,
+          "faster": 253,
+          "slower": 47,
+          "equal": 100,
+          "changed": 320,
+          "differentAllocation": 98
+        }
+      },
+      "makespan": {
+        "D": 3232.96,
+        "M": 3253.62,
+        "F": 3253.62,
+        "S": 3239.775,
+        "B": 3235.92,
+        "P": 3490.22
+      },
+      "privateOnly": 2,
+      "menus": 13,
+      "peerSelected": 291,
+      "peerOffers": {
+        "D": 1016,
+        "M": 1200,
+        "F": 1100,
+        "S": 1100,
+        "B": 1200,
+        "P": 0
+      },
+      "ceiling": 1.05905009,
+      "perRotationCeiling": 1.09956704,
+      "gap": 0.44740091
+    }
+  }
+}

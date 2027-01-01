@@ -6,7 +6,7 @@ from collections import Counter
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent/'dispatching'))
+sys.path.insert(1, str(HERE.parent/'dispatching'))
 from project import digest, load, save, COMMIT, MODELS
 
 SIZES = (5, 10, 15, 20, 30, 40)
