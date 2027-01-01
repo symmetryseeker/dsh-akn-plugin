@@ -1,0 +1,132 @@
+{
+  "params": {
+    "baseline": {
+      "pooled": {
+        "model": 0.5,
+        "vote": 1
+      },
+      "contexts": [
+        {
+          "context": 80,
+          "weights": {
+            "model": 1,
+            "vote": 1
+          }
+        },
+        {
+          "context": 95,
+          "weights": {
+            "model": 0.5,
+            "vote": 1
+          }
+        },
+        {
+          "context": 110,
+          "weights": {
+            "model": 0.5,
+            "vote": 1
+          }
+        },
+        {
+          "context": 125,
+          "weights": {
+            "model": 0.25,
+            "vote": 1
+          }
+        }
+      ]
+    },
+    "epoch01": {
+      "pooled": {
+        "model": 1,
+        "vote": 1
+      },
+      "contexts": [
+        {
+          "context": 80,
+          "weights": {
+            "model": 1,
+            "vote": 1
+          }
+        },
+        {
+          "context": 95,
+          "weights": {
+            "model": 1,
+            "vote": 1
+          }
+        },
+        {
+          "context": 110,
+          "weights": {
+            "model": 1,
+            "vote": 1
+          }
+        },
+        {
+          "context": 125,
+          "weights": {
+            "model": 1,
+            "vote": 0.5
+          }
+        }
+      ]
+    }
+  },
+  "requests": "c6d9628e7c9b4db7ce296a6e778e60192dbe77dded9a18f735560870c4a74985",
+  "decisions": "631862116923f84b91d6b7367e0a6cee436ce5342802790a61ceb395de7efd23",
+  "diagnostics": {
+    "baseline": {
+      "limited": {
+        "status": "open",
+        "gainCap": 651,
+        "activeBatches": 100,
+        "firstAboveUpper": 21
+      },
+      "majority": {
+        "status": "open",
+        "gainCap": 230,
+        "activeBatches": 88,
+        "firstAboveUpper": 21
+      },
+      "fixed": {
+        "status": "open",
+        "gainCap": 65,
+        "activeBatches": 49,
+        "firstAboveUpper": 21
+      },
+      "pooled": {
+        "status": "test-blocked",
+        "gainCap": 14,
+        "activeBatches": 13,
+        "firstAboveUpper": null
+      }
+    },
+    "epoch01": {
+      "limited": {
+        "status": "open",
+        "gainCap": 185,
+        "activeBatches": 74,
+        "firstAboveUpper": 21
+      },
+      "majority": {
+        "status": "open",
+        "gainCap": 189,
+        "activeBatches": 81,
+        "firstAboveUpper": 21
+      },
+      "fixed": {
+        "status": "open",
+        "gainCap": 48,
+        "activeBatches": 38,
+        "firstAboveUpper": 21
+      },
+      "pooled": {
+        "status": "open",
+        "gainCap": 48,
+        "activeBatches": 38,
+        "firstAboveUpper": 21
+      }
+    }
+  }
+}
