@@ -496,6 +496,16 @@ jobs:
           python3 -B scripts/studies/dispatching/score.py --check
           python3 -B scripts/studies/dispatching/figure.py
           git diff --exit-code -- assets/dispatching-97.svg
+      - name: Verify portfolio allocation, five contrasts and the feasibility certificate
+        run: |
+          node scripts/studies/portfolio/repeat.mjs
+          python3 -B scripts/studies/portfolio/audit.py
+          python3 -B scripts/studies/portfolio/score.py --check
+          python3 -B scripts/studies/portfolio/limits.py --check
+          node scripts/studies/portfolio/limits.mjs
+          python3 -B scripts/studies/portfolio/certificate.py --check
+          python3 -B scripts/studies/portfolio/figure.py
+          git diff --exit-code -- assets/portfolio-98.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

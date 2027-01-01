@@ -442,6 +442,14 @@ Llama 3.1 和 Mistral 启用复核，另三个接收者保留全部原答。五�
 
 [计分前方案及勘误](https://github.com/symmetryseeker/dsh-akn-plugin/blob/da209ac32cfa2d5597f39936f0641f9383d2a50a/docs/study-97-plan.md) · [选择摘要](https://github.com/symmetryseeker/dsh-akn-plugin/blob/0a18c22f41ee4481615f5e6f06cff0198389f08a/scripts/studies/dispatching/lock.json) · [不同接收者的改善和退步](./docs/dispatching-study-97.md) · [复算](./scripts/studies/dispatching/)
 
+### 分配同伴名额，能超过最强单一来源吗？
+
+[第 98 轮](./docs/portfolio-study-98.md)在 900 个新调度实例上比较四个规则型节点。按瓶颈负荷、冲突和历史验收分配四个名额，平均完工时间比接收者自己重试缩短 **5.36%**，比每种规则各取一份缩短 **0.66%**，比历史最强来源慢 **0.29%**。五项预登记检验仅第一项通过 1% 门槛。
+
+![四个名额的五项比较及相对最强来源的改进上界](./assets/portfolio-98.svg)
+
+[补充证明](./docs/portfolio-certificate.md)表明，在这批题上，即使直接挑出 16 份计划中实际最快的一份，仍无法通过对最强来源的原检验。下一步应检验同伴的修订经验能否产生新的候选计划。[预登记](./docs/study-98-plan.md) · [复算与分格结果](./scripts/studies/portfolio/)
+
 ### Codex 使用本地经验时，哪些变化来自卡片本身？
 
 **三组 Codex 实验复核。** 在同一批 32 道任务上，通用建议通过 25 题，加同格式通用卡通过 30 题，私人卡通过 31 题。私人卡直接替换通用卡后每千题净效用为 +14.69，两个模板的结果方向相反。复杂任务中，追加同伴比私人重试少通过 2/16 题。当前证据支持先验证本地需求，再决定是否读取同伴记录。[第 46 轮成本界限与完整复算](./docs/codex-margins-study-46.md)

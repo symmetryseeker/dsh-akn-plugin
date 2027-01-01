@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="662" viewBox="0 0 1100 662" role="img" aria-labelledby="title desc">
+<title id="title">Does routing outperform strong fixed sources?</title>
+<desc id="desc">Only the comparison to private retries passes. Against the best historical rule, even perfect selection from all sixteen proposals cannot pass the registered test.</desc>
+<rect width="1100" height="662" rx="16" fill="#f8fbfe"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="32" y="35" font-size="14" fill="#007266" font-weight="700" text-anchor="start">AEN   /   STUDY 98      •      JOB SHOP SCHEDULING</text>
+<text x="32" y="76" font-size="29" fill="#142e40" font-weight="700" text-anchor="start">Adaptive allocation beats private retries by 5.36%</text>
+<text x="32" y="107" font-size="16" fill="#476278" font-weight="400" text-anchor="start">900 new instances across 36 sizes   •   Four plans per decision   •   Positive values mean shorter completion time</text>
+<text x="32" y="150" font-size="15" fill="#476278" font-weight="700" text-anchor="start">Comparison</text>
+<text x="268" y="150" font-size="15" fill="#476278" font-weight="700" text-anchor="start">Mean reduction (%)</text>
+<text x="866" y="150" font-size="15" fill="#476278" font-weight="700" text-anchor="middle">Mean  [95% CI]</text>
+<text x="1032" y="150" font-size="15" fill="#476278" font-weight="700" text-anchor="middle">Test</text>
+<line x1="269" y1="174" x2="269" y2="398" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="269" y="421" font-size="14" fill="#476278" font-weight="400" text-anchor="middle">-1</text>
+<line x1="328" y1="174" x2="328" y2="398" stroke="#476278" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="328" y="421" font-size="14" fill="#476278" font-weight="400" text-anchor="middle">0</text>
+<line x1="387" y1="174" x2="387" y2="398" stroke="#a74219" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="387" y="421" font-size="14" fill="#a74219" font-weight="700" text-anchor="middle">1</text>
+<line x1="446" y1="174" x2="446" y2="398" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="446" y="421" font-size="14" fill="#476278" font-weight="400" text-anchor="middle">2</text>
+<line x1="505" y1="174" x2="505" y2="398" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="505" y="421" font-size="14" fill="#476278" font-weight="400" text-anchor="middle">3</text>
+<line x1="564" y1="174" x2="564" y2="398" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="564" y="421" font-size="14" fill="#476278" font-weight="400" text-anchor="middle">4</text>
+<line x1="623" y1="174" x2="623" y2="398" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="623" y="421" font-size="14" fill="#476278" font-weight="400" text-anchor="middle">5</text>
+<line x1="682" y1="174" x2="682" y2="398" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="682" y="421" font-size="14" fill="#476278" font-weight="400" text-anchor="middle">6</text>
+<line x1="741" y1="174" x2="741" y2="398" stroke="#d7e1eb" stroke-width="1" stroke-dasharray="none"/>
+<text x="741" y="421" font-size="14" fill="#476278" font-weight="400" text-anchor="middle">7</text>
+<text x="32" y="197" font-size="17" fill="#142e40" font-weight="700" text-anchor="start">Private retries</text>
+<line x1="604.78" y1="191" x2="683.9" y2="191" stroke="#007266" stroke-width="3" stroke-dasharray="none"/>
+<line x1="604.78" y1="184" x2="604.78" y2="198" stroke="#007266" stroke-width="2" stroke-dasharray="none"/>
+<line x1="683.9" y1="184" x2="683.9" y2="198" stroke="#007266" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="644.34" cy="191" r="5" fill="#007266"/>
+<text x="866" y="197" font-size="16" fill="#007266" font-weight="700" text-anchor="middle">+5.36  [4.69, 6.03]</text>
+<text x="1032" y="197" font-size="15" fill="#007266" font-weight="700" text-anchor="middle">Pass</text>
+<text x="32" y="244" font-size="17" fill="#142e40" font-weight="700" text-anchor="start">One plan per rule</text>
+<line x1="360.9" y1="238" x2="372.79" y2="238" stroke="#255a89" stroke-width="3" stroke-dasharray="none"/>
+<line x1="360.9" y1="231" x2="360.9" y2="245" stroke="#255a89" stroke-width="2" stroke-dasharray="none"/>
+<line x1="372.79" y1="231" x2="372.79" y2="245" stroke="#255a89" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="366.85" cy="238" r="5" fill="#255a89"/>
+<text x="866" y="244" font-size="16" fill="#255a89" font-weight="700" text-anchor="middle">+0.66  [0.56, 0.76]</text>
+<text x="1032" y="244" font-size="15" fill="#476278" font-weight="700" text-anchor="middle">Fail</text>
+<text x="32" y="291" font-size="17" fill="#142e40" font-weight="700" text-anchor="start">Fixed allocation</text>
+<line x1="355.31" y1="285" x2="368.11" y2="285" stroke="#255a89" stroke-width="3" stroke-dasharray="none"/>
+<line x1="355.31" y1="278" x2="355.31" y2="292" stroke="#255a89" stroke-width="2" stroke-dasharray="none"/>
+<line x1="368.11" y1="278" x2="368.11" y2="292" stroke="#255a89" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="361.71" cy="285" r="5" fill="#255a89"/>
+<text x="866" y="291" font-size="16" fill="#255a89" font-weight="700" text-anchor="middle">+0.57  [0.46, 0.68]</text>
+<text x="1032" y="291" font-size="15" fill="#476278" font-weight="700" text-anchor="middle">Fail</text>
+<text x="32" y="338" font-size="17" fill="#142e40" font-weight="700" text-anchor="start">Size only</text>
+<line x1="328.84" y1="332" x2="348.69" y2="332" stroke="#255a89" stroke-width="3" stroke-dasharray="none"/>
+<line x1="328.84" y1="325" x2="328.84" y2="339" stroke="#255a89" stroke-width="2" stroke-dasharray="none"/>
+<line x1="348.69" y1="325" x2="348.69" y2="339" stroke="#255a89" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="338.76" cy="332" r="5" fill="#255a89"/>
+<text x="866" y="338" font-size="16" fill="#255a89" font-weight="700" text-anchor="middle">+0.18  [0.01, 0.35]</text>
+<text x="1032" y="338" font-size="15" fill="#476278" font-weight="700" text-anchor="middle">Fail</text>
+<text x="32" y="385" font-size="17" fill="#142e40" font-weight="700" text-anchor="start">Best historical rule</text>
+<line x1="299.84" y1="379" x2="321.98" y2="379" stroke="#a74219" stroke-width="3" stroke-dasharray="none"/>
+<line x1="299.84" y1="372" x2="299.84" y2="386" stroke="#a74219" stroke-width="2" stroke-dasharray="none"/>
+<line x1="321.98" y1="372" x2="321.98" y2="386" stroke="#a74219" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="310.91" cy="379" r="5" fill="#a74219"/>
+<text x="866" y="385" font-size="16" fill="#a74219" font-weight="700" text-anchor="middle">-0.29  [-0.48, -0.10]</text>
+<text x="1032" y="385" font-size="15" fill="#476278" font-weight="700" text-anchor="middle">Fail</text>
+<text x="32" y="455" font-size="15" fill="#476278" font-weight="400" text-anchor="start">Dashed line = 1% margin. Five one-sided tests at 0.01 each. Two-sided 95% intervals are unadjusted.</text>
+<rect x="25" y="479" width="1050" height="158" rx="10" fill="#e6eff6"/>
+<text x="47" y="511" font-size="14" fill="#255a89" font-weight="700" text-anchor="start">EXPLORATORY LIMITS   /   AGAINST THE BEST HISTORICAL RULE</text>
+<text x="48" y="556" font-size="28" fill="#142e40" font-weight="700" text-anchor="start">0.659%</text>
+<text x="48" y="586" font-size="17" fill="#142e40" font-weight="700" text-anchor="start">Four-slot allocation</text>
+<text x="48" y="613" font-size="15" fill="#476278" font-weight="400" text-anchor="start">Best mean with one local slot</text>
+<text x="385" y="556" font-size="28" fill="#142e40" font-weight="700" text-anchor="start">1.029%</text>
+<text x="385" y="586" font-size="17" fill="#142e40" font-weight="700" text-anchor="start">All 16 plans</text>
+<text x="385" y="613" font-size="15" fill="#476278" font-weight="400" text-anchor="start">Best mean with full hindsight</text>
+<text x="713" y="556" font-size="28" fill="#142e40" font-weight="700" text-anchor="start">0.810%</text>
+<text x="713" y="586" font-size="17" fill="#142e40" font-weight="700" text-anchor="start">Test cannot pass</text>
+<text x="713" y="613" font-size="15" fill="#476278" font-weight="400" text-anchor="start">Upper bound on the 99% lower limit</text>
+</g></svg>

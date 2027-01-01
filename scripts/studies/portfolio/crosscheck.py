@@ -51,3 +51,13 @@ for r in range(4):
 for name,rows in [('ceiling',strict),('perRotationCeiling',loose)]:
     assert abs(np.mean(rows)-summary['overall'][name])<1e-7
 print('Checked five paired contrasts, 36 cells and both allocation ceilings')
+
+# Check the deterministic 31-cell certificate directly with floating-point arrays.
+certificate = read(HERE/'certificate.json')
+assert (175/31)**.5 < 2.4 < t.isf(.01,35)
+gains = 100*(1-actual.min(axis=1)/score[:,0,4])
+caps = sorted(gains[(shape==[n,m]).all(axis=1)].mean() for n,m in product(SIZES,repeat=2))
+assert np.allclose(caps,[row['upper'] for row in certificate['cells']],rtol=0,atol=1.01e-9)
+assert abs(np.mean(caps[:31])-certificate['upperOnLowerEndpoint'])<1.01e-9
+assert (np.mean(caps[:31])<=1)==certificate['excluded']
+print('Checked the certificate using SciPy and NumPy')
