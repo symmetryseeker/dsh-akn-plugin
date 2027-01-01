@@ -9,6 +9,7 @@ import { after, test } from 'node:test'
 import { build } from 'esbuild'
 import {
   evidenceChallengeDigest, prepareEvidenceChallenge,
+  actionReviewDigest, prepareActionReview, compareActionEffects,
   LocalKnowledgeDirectory, createContextPlan, createTaskCapsule, prepareDirectoryEvidence, decideTaskSubscription,
   recommendationDecisionDigest, auditRecommendationLifecycle, auditStoredRecommendation, reserveTaskSubscription,
   reviewTaskSubscriptions, assessPairedRoute, pairedRouteDigest, reviewPairedRetest, createFeedbackEvent, withMeasurement,
@@ -1280,5 +1281,106 @@ test('a distinct trace in a reused session or with an evidence gap is ineligible
     const f = challengeFixture(s, witness)
     f.grant.origins.set(trace.digest, new Set([sha256('different identity')]))
     assert.equal(f.prepare()(f.read, () => assert.fail('ineligible witness')).action, 'retain')
+  }
+})
+
+const change = name => ({ invocation: sha256(name), kind: 'change' })
+
+function adviceFixture(s) {
+  const { c, grant, proof } = challengeFixture(s)
+  const p = { ...c, catalog:sha256('catalog'), state:sha256('state'),
+    prior:[change('book')], contextual:[change('cancel')] }
+  grant.origins.set(p.verifier,new Set([sha256('independent')]))
+  const bind = () => {
+    grant.challengeDigest = actionReviewDigest(p)
+    return prepareActionReview(s.store,p,()=>grant)
+  }
+  const valid = key => ({...proof(key), prior:'refuted', contextual:'supported'})
+  return { p,grant,bind,valid }
+}
+
+test('effect comparison preserves order, multiplicity, omissions and unknowns',()=>{
+  const a=change('a'), b=change('b'), read={invocation:sha256('read'),kind:'read'}
+  assert.equal(compareActionEffects([read,a],[a,read]),'same')
+  assert.equal(compareActionEffects([a,b],[b,a]),'changed')
+  assert.equal(compareActionEffects([a],[a,a]),'changed')
+  assert.equal(compareActionEffects([a],[]),'changed')
+  assert.equal(compareActionEffects([a],[{...a,kind:'read'}]),'unknown')
+  assert.equal(compareActionEffects([],[{...a,kind:'unknown'}]),'unknown')
+  assert.throws(()=>compareActionEffects([],[{...a,outcome:1}]))
+  assert.throws(()=>compareActionEffects([],[{...a,invocation:'call body'}]))
+})
+
+test('changing effects needs paired independent evidence and a single-use review', t=>{
+  const {p,bind,valid} = adviceFixture(setup(t,'action-review'))
+  const no=()=>assert.fail('unexpected request')
+  const run=bind()
+  const result=run((...args)=>{
+    assert.equal(args.length,1)
+    assert.match(args[0],/^sha256:[a-f0-9]{64}$/)
+    return valid(args[0])
+  })
+  assert.deepEqual(result,{status:'corroborated',comparison:'changed',checks:1})
+  assert.throws(()=>run(no),/Closed/)
+  for(const prior of ['supported','unknown','refuted']) {
+    for(const contextual of ['supported','unknown','refuted']) {
+      const checked=bind()(k=>({...valid(k),prior,contextual}))
+      assert.equal(checked.status,prior==='refuted' && contextual==='supported' ? 'corroborated' : 'hold')
+    }
+  }
+  assert.equal(bind()(()=>null).status,'hold')
+  p.contextual=[{...change('read'),kind:'read'},...p.prior]
+  assert.deepEqual(bind()(no),{status:'unchanged',comparison:'same',checks:0})
+  p.contextual=[{...change('read'),kind:'unknown'}]
+  assert.deepEqual(bind()(no),{status:'hold',comparison:'unknown',checks:0})
+})
+
+test('wrong grants, expired evidence, stale context and copied verifiers cannot corroborate', t=>{
+  const {p,grant,bind,valid}=adviceFixture(setup(t,'action-binding'))
+  const no=()=>assert.fail('unexpected request')
+  const independent=grant.origins.get(p.verifier)
+  grant.origins.delete(p.verifier)
+  assert.equal(bind()(no).status,'hold')
+  grant.origins.set(p.verifier,grant.origins.get(p.reviewers[0]))
+  assert.equal(bind()(no).status,'hold')
+  grant.origins.set(p.verifier,independent)
+  for(const invalid of [{expiresAtMs:1},{validFromMs:Date.now()+300000},
+    {verifier:sha256('wrong')},{checkDigest:sha256('wrong')}]){
+    assert.equal(bind()(k=>({...valid(k),...invalid})).status,'hold')
+  }
+  let old
+  bind()(k=>{old=valid(k);return old})
+  for(const mutate of [
+    ()=>p.state=sha256('new-state'), ()=>p.catalog=sha256('new-catalog'),
+    ()=>p.contextual.push({...change('later'),kind:'read'}),
+    ()=>p.contextual.push(change('replace')), ()=>p.contextual.reverse(),
+    ()=>p.nonce=sha256('fresh-nonce'),
+  ]){
+    const before=actionReviewDigest(p)
+    mutate()
+    assert.notEqual(actionReviewDigest(p),before)
+    assert.equal(bind()(()=>old).status,'hold')
+  }
+  const run=bind()
+  grant.challengeDigest=sha256('wrong grant')
+  assert.throws(()=>run(no),/unavailable/)
+  assert.equal(bind()(k=>{
+    grant.origins.set(p.verifier,new Set([sha256('switched')]))
+    return valid(k)
+  }).status,'hold')
+})
+
+test('revoking evidence from another SQLite connection during an action check invalidates it', t=>{
+  for(const side of ['material','witness']){
+    const s=setup(t,'action-revoke-'+side)
+    const writer=new LocalEvidenceStore(s.path)
+    t.after(()=>writer.close())
+    const {bind,valid}=adviceFixture(s)
+    const attempt=()=>bind()(key=>{
+      revoke(writer,side==='material'?s.a.trace:s.b.trace)
+      return valid(key)
+    })
+    if(side==='material') assert.throws(attempt,/unavailable/)
+    else assert.equal(attempt().status,'hold')
   }
 })

@@ -1,0 +1,67 @@
+{
+  "assistant": {
+    "airline": {
+      "book_reservation": "change",
+      "calculate": "read",
+      "cancel_reservation": "change",
+      "get_flight_status": "read",
+      "get_reservation_details": "read",
+      "get_user_details": "read",
+      "list_all_airports": "read",
+      "search_direct_flight": "read",
+      "search_onestop_flight": "read",
+      "send_certificate": "change",
+      "transfer_to_human_agents": "change",
+      "update_reservation_baggages": "change",
+      "update_reservation_flights": "change",
+      "update_reservation_passengers": "change"
+    },
+    "retail": {
+      "calculate": "read",
+      "cancel_pending_order": "change",
+      "exchange_delivered_order_items": "change",
+      "find_user_id_by_email": "read",
+      "find_user_id_by_name_zip": "read",
+      "get_order_details": "read",
+      "get_product_details": "read",
+      "get_user_details": "read",
+      "list_all_product_types": "read",
+      "modify_pending_order_address": "change",
+      "modify_pending_order_items": "change",
+      "modify_pending_order_payment": "change",
+      "modify_user_address": "change",
+      "return_delivered_order_items": "change",
+      "transfer_to_human_agents": "change"
+    },
+    "telecom": {
+      "disable_roaming": "change",
+      "enable_roaming": "change",
+      "get_bills_for_customer": "read",
+      "get_customer_by_id": "read",
+      "get_customer_by_name": "read",
+      "get_customer_by_phone": "read",
+      "get_data_usage": "read",
+      "get_details_by_id": "read",
+      "refuel_data": "change",
+      "resume_line": "change",
+      "send_payment_request": "change",
+      "suspend_line": "change",
+      "transfer_to_human_agents": "change"
+    }
+  },
+  "commit": "37199f36924c8896f5e048360691f8476cd89ba1",
+  "observedUserOnly": [
+    "can_send_mms",
+    "check_apn_settings",
+    "check_network_mode_preference",
+    "check_network_status",
+    "check_status_bar",
+    "reboot_device",
+    "reseat_sim_card",
+    "reset_apn_settings",
+    "run_speed_test",
+    "set_network_mode_preference",
+    "toggle_data",
+    "toggle_data_saver_mode"
+  ]
+}

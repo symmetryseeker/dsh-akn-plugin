@@ -3,6 +3,7 @@ import type { LocalEvidenceStore } from '@aen/local-store'
 import {
   canonicalJson, sha256, type Digest, type EvidenceGapReport, type TaskEpisode, type TraceEvidenceBundle,
 } from '@aen/protocol'
+import { advicePlanDigest, compareActionEffects, type AdviceCalls } from './action-effects.js'
 import { resolveRoots } from './directory.js'
 import { prepareDirectoryEvidence, type EvidenceAccess, type EvidenceRequest } from './directory-evidence.js'
 import { prepareExposureReview, type ExposureReceipt } from './exposure-review.js'
@@ -91,7 +92,7 @@ function lineage(snapshot: Snapshot, request: EvidenceRequest, access: EvidenceA
   return { support, keys, bindings }
 }
 
-function witnessCheck(store: LocalEvidenceStore, c: EvidenceChallenge, grant: ChallengeAccess) {
+function witnessCheck(store: LocalEvidenceStore, c: EvidenceChallenge, grant: ChallengeAccess, action = false) {
   const w = grant.witness
   if (!w || !c.witness.plan.selections[0]?.sections.includes('evidence')) return null
   const projection = prepareDirectoryEvidence(store, c.witness, () => w)
@@ -109,18 +110,24 @@ function witnessCheck(store: LocalEvidenceStore, c: EvidenceChallenge, grant: Ch
     left.bindings.push([participant, [...groups].sort()])
     for (const group of groups) left.keys.add('origin/' + id.parse(group))
   }
+  if (action) {
+    // A different provider ID alone cannot establish separate provenance.
+    const groups = grant.origins.get(c.verifier)
+    if (!groups?.size) return null
+    right.bindings.push([c.verifier, [...groups].sort()])
+    for (const group of groups) right.keys.add('origin/' + id.parse(group))
+  }
   for (const key of right.keys) if (left.keys.has(key)) return null
   if (Date.now() >= Math.min(grant.material.expiresAtMs, w.expiresAtMs, Date.parse(c.material.capsule.expiresAt)))
     return null
   // The verifier looks up its own attestation by this commitment. It gets no vote
   // counts, candidate text, article, excerpt, or capability to read the directory.
-  return sha256(canonicalJson(['aen.local.check.v1', grant.challengeDigest, projection.contentDigest,
+  return sha256(canonicalJson([action ? 'aen.local.action-check.v1' : 'aen.local.check.v1',
+    grant.challengeDigest, projection.contentDigest,
     left.support, right.support, left.bindings, right.bindings]))
 }
 
-/** One local decision only. Errors and 'hold' both prohibit use. No mutation,
- * delivery, promotion, or cross-call replay protection is implied. */
-export function prepareEvidenceChallenge(
+function bindChallenge(
   store: LocalEvidenceStore, input: EvidenceChallenge, current: () => ChallengeAccess | null,
 ) {
   const c = structuredClone(input)
@@ -129,8 +136,6 @@ export function prepareEvidenceChallenge(
   if (m.capsule.digest !== w.capsule.digest || m.scopeDigest !== w.scopeDigest ||
       m.receiverDigest !== w.receiverDigest || m.plan.policyDigest !== w.plan.policyDigest ||
       [receiverGroup, ...reviewers].includes(verifier)) throw new Error('Mismatched challenge')
-  const tag = { scope: m.scopeDigest, item: m.capsule.digest, revision: m.claim.revisionDigest }
-  const review = prepareExposureReview({ ...tag, receiver: receiverGroup, reviewers, exposure: 'before' })
   const challengeDigest = evidenceChallengeDigest(c)
 
   function live() {
@@ -140,6 +145,19 @@ export function prepareEvidenceChallenge(
       throw new Error('Challenge unavailable')
     return grant
   }
+
+  return { c, live }
+}
+
+/** One local decision only. Errors and 'hold' both prohibit use. No mutation,
+ * delivery, promotion, or cross-call replay protection is implied. */
+export function prepareEvidenceChallenge(
+  store: LocalEvidenceStore, input: EvidenceChallenge, current: () => ChallengeAccess | null,
+) {
+  const { c, live } = bindChallenge(store,input,current)
+  const { material: m, receiverGroup, reviewers, verifier, prior, contextual } = c
+  const tag = { scope: m.scopeDigest, item: m.capsule.digest, revision: m.claim.revisionDigest }
+  const review = prepareExposureReview({ ...tag, receiver: receiverGroup, reviewers, exposure: 'before' })
 
   return (read: (provider: string) => ExposureReceipt, verify: (check: Digest) => ChallengeReceipt | null) => {
     const result = review({ ...tag, receiver: receiverGroup, prior, contextual }, () => {
@@ -173,4 +191,56 @@ export function resolveEvidenceAction(a: ChallengeReceipt['prior'], b: Challenge
   if (contextual === 'refuted') return prior === 'supported' ? 'revert' : 'hold'
   if (contextual === 'supported' && prior === 'supported') return 'hold'
   return 'retain'
+}
+
+export interface ActionReview extends Omit<EvidenceChallenge, 'prior' | 'contextual'> {
+  catalog: Digest
+  state: Digest
+  prior: AdviceCalls
+  contextual: AdviceCalls
+}
+
+function actionChallenge(raw: ActionReview): EvidenceChallenge {
+  const { catalog, state, prior, contextual, ...input } = raw
+  const participants = [input.receiverGroup, ...input.reviewers]
+  if (!input.reviewers.length || new Set(participants).size !== participants.length)
+    throw new Error('Missing or duplicate participant')
+  for (const participant of participants) id.parse(participant)
+  return { ...input, prior: advicePlanDigest(catalog,state,prior),
+    contextual: advicePlanDigest(catalog,state,contextual) }
+}
+
+export function actionReviewDigest(input: ActionReview): Digest {
+  return evidenceChallengeDigest(actionChallenge(input))
+}
+
+/** Read-only audit of proposed advice. No execution, authorization or automatic
+ * fallback. The host binds every proposer and upstream participant in reviewers,
+ * supplies current state/catalog bindings and authenticates the receipt. */
+export function prepareActionReview(
+  store: LocalEvidenceStore, input: ActionReview, current: () => ChallengeAccess | null,
+) {
+  const proposal = structuredClone(input)
+  const comparison = compareActionEffects(proposal.prior,proposal.contextual)
+  const { c, live } = bindChallenge(store,actionChallenge(proposal),current)
+  let closed = false
+  return (verify: (check: Digest) => ChallengeReceipt | null) => {
+    if (closed) throw new Error('Closed action review')
+    closed = true
+    const finish = (status: 'hold' | 'unchanged' | 'corroborated', checks: 0 | 1) =>
+      Object.freeze({ status, comparison, checks })
+    const grant = live()
+    if (comparison === 'unknown') return finish('hold',0)
+    if (comparison === 'same') return finish('unchanged',0)
+    const check = witnessCheck(store,c,grant,true)
+    if (!check) return finish('hold',0)
+    const raw = verify(check)
+    const proof = raw === null ? null : receipt.parse(raw)
+    if (witnessCheck(store,c,live(),true) !== check) return finish('hold',1)
+    const now = Date.now()
+    if (!proof || proof.checkDigest !== check || proof.verifier !== c.verifier ||
+        now < proof.validFromMs || now >= proof.expiresAtMs ||
+        proof.prior !== 'refuted' || proof.contextual !== 'supported') return finish('hold',1)
+    return finish('corroborated',1)
+  }
 }
