@@ -1,0 +1,71 @@
+{
+  "airline": [
+    {
+      "assistantMessages": 2247,
+      "toolCalls": 1314,
+      "promptTokens": 16740010,
+      "completionTokens": 282322,
+      "noUsage": 152
+    },
+    {
+      "assistantMessages": 1675,
+      "toolCalls": 1210,
+      "promptTokens": 7614581,
+      "completionTokens": 125668,
+      "noUsage": 152
+    },
+    {
+      "assistantMessages": 1637,
+      "toolCalls": 779,
+      "promptTokens": 7120422,
+      "completionTokens": 807990,
+      "noUsage": 152
+    }
+  ],
+  "retail": [
+    {
+      "assistantMessages": 5090,
+      "toolCalls": 2697,
+      "promptTokens": 35552215,
+      "completionTokens": 583103,
+      "noUsage": 344
+    },
+    {
+      "assistantMessages": 4264,
+      "toolCalls": 2607,
+      "promptTokens": 19975327,
+      "completionTokens": 275124,
+      "noUsage": 344
+    },
+    {
+      "assistantMessages": 4805,
+      "toolCalls": 2327,
+      "promptTokens": 22339991,
+      "completionTokens": 1702009,
+      "noUsage": 344
+    }
+  ],
+  "telecom": [
+    {
+      "assistantMessages": 6345,
+      "toolCalls": 2274,
+      "promptTokens": 60879457,
+      "completionTokens": 886075,
+      "noUsage": 344
+    },
+    {
+      "assistantMessages": 6145,
+      "toolCalls": 2251,
+      "promptTokens": 45299538,
+      "completionTokens": 433697,
+      "noUsage": 344
+    },
+    {
+      "assistantMessages": 6423,
+      "toolCalls": 3066,
+      "promptTokens": 47470177,
+      "completionTokens": 2574805,
+      "noUsage": 344
+    }
+  ]
+}

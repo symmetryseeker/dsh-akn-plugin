@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="565" viewBox="0 0 1080 565" role="img" aria-labelledby="title desc">
+<title id="title">Four-trial exchange on archived tau-squared conversations</title>
+<desc id="desc">One of seven tests passes. Allowing peer trajectories as finalists improves selected success by 4.16 points. The gain over four private attempts does not clear the adjusted threshold.</desc>
+<rect width="1080" height="565" rx="16" fill="#fbfcff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="27" y="32" font-size="14" font-weight="700" text-anchor="start" fill="#007366">AEN    /    STUDY 95     •     τ²-BENCH    /    PAPER ARCHIVE</text>
+<text x="27" y="69" font-size="27" font-weight="700" text-anchor="start" fill="#142b41">Which gains survive a four-trial comparison?</text>
+<text x="27" y="99" font-size="16" font-weight="400" text-anchor="start" fill="#49627a">Change in selected success (percentage points)   •   210 held-out tasks   •   3 agent models</text>
+<text x="730" y="133" font-size="14" font-weight="700" text-anchor="start" fill="#49627a">Change   [95% CI]</text>
+<text x="1050" y="133" font-size="14" font-weight="700" text-anchor="end" fill="#49627a">Adj. p</text>
+<path d="M280.0 145 L280.0 457" stroke="#d7e1e9" stroke-width="1"/>
+<text x="280.0" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">-4</text>
+<path d="M332.12 145 L332.12 457" stroke="#d7e1e9" stroke-width="1"/>
+<text x="332.12" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">-2</text>
+<path d="M384.25 145 L384.25 457" stroke="#d7e1e9" stroke-width="1"/>
+<text x="384.25" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">0</text>
+<path d="M436.38 145 L436.38 457" stroke="#d7e1e9" stroke-width="1"/>
+<text x="436.38" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">2</text>
+<path d="M488.5 145 L488.5 457" stroke="#d7e1e9" stroke-width="1"/>
+<text x="488.5" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">4</text>
+<path d="M540.62 145 L540.62 457" stroke="#d7e1e9" stroke-width="1"/>
+<text x="540.62" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">6</text>
+<path d="M592.75 145 L592.75 457" stroke="#d7e1e9" stroke-width="1"/>
+<text x="592.75" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">8</text>
+<path d="M644.88 145 L644.88 457" stroke="#d7e1e9" stroke-width="1"/>
+<text x="644.88" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">10</text>
+<path d="M697.0 145 L697.0 457" stroke="#d7e1e9" stroke-width="1"/>
+<text x="697.0" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#49627a">12</text>
+<path d="M384.25 145 L384.25 457" stroke="#49627a" stroke-width="1.5"/>
+<path d="M410.31 145 L410.31 457" stroke="#a04b14" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="27" y="163" font-size="14" font-weight="700" text-anchor="start" fill="#007366">NETWORK VS. CONTROL</text>
+<text x="27" y="344" font-size="14" font-weight="700" text-anchor="start" fill="#007366">AGENT VS. OWN RETRIES</text>
+<text x="37" y="196" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">Four private trials</text>
+<path d="M421.72 191 L536.39 191" stroke="#516497" stroke-width="3"/>
+<circle cx="479.05" cy="191" r="5.8" fill="#fbfcff" stroke="#516497" stroke-width="2.5"/>
+<text x="730" y="196" font-size="15" font-weight="400" text-anchor="start" fill="#142b41">+3.64   [+1.44, +5.84]</text>
+<text x="1050" y="196" font-size="15" font-weight="400" text-anchor="end" fill="#516497">0.0666</text>
+<text x="37" y="233" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">Local finalists only</text>
+<path d="M446.09 228 L539.0 228" stroke="#007366" stroke-width="3"/>
+<circle cx="492.54" cy="228" r="5.8" fill="#007366" stroke="#007366" stroke-width="2.5"/>
+<text x="730" y="233" font-size="15" font-weight="700" text-anchor="start" fill="#142b41">+4.16   [+2.37, +5.94]</text>
+<text x="1050" y="233" font-size="15" font-weight="700" text-anchor="end" fill="#007366">0.0021</text>
+<text x="37" y="270" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">No historical weight</text>
+<path d="M383.89 265 L478.46 265" stroke="#516497" stroke-width="3"/>
+<circle cx="431.18" cy="265" r="5.8" fill="#fbfcff" stroke="#516497" stroke-width="2.5"/>
+<text x="730" y="270" font-size="15" font-weight="400" text-anchor="start" fill="#142b41">+1.80   [-0.01, +3.61]</text>
+<text x="1050" y="270" font-size="15" font-weight="400" text-anchor="end" fill="#516497">1.0000</text>
+<text x="37" y="307" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">Fixed delegation</text>
+<path d="M301.4 302 L499.51 302" stroke="#516497" stroke-width="3"/>
+<circle cx="400.45" cy="302" r="5.8" fill="#fbfcff" stroke="#516497" stroke-width="2.5"/>
+<text x="730" y="307" font-size="15" font-weight="400" text-anchor="start" fill="#142b41">+0.62   [-3.18, +4.42]</text>
+<text x="1050" y="307" font-size="15" font-weight="400" text-anchor="end" fill="#516497">1.0000</text>
+<text x="37" y="377" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">Claude 3.7 Sonnet</text>
+<path d="M313.9 372 L515.62 372" stroke="#516497" stroke-width="3"/>
+<circle cx="414.76" cy="372" r="5.8" fill="#fbfcff" stroke="#516497" stroke-width="2.5"/>
+<text x="730" y="377" font-size="15" font-weight="400" text-anchor="start" fill="#142b41">+1.17   [-2.70, +5.04]</text>
+<text x="1050" y="377" font-size="15" font-weight="400" text-anchor="end" fill="#516497">1.0000</text>
+<text x="37" y="414" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">GPT-4.1</text>
+<path d="M428.38 409 L658.66 409" stroke="#516497" stroke-width="3"/>
+<circle cx="543.52" cy="409" r="5.8" fill="#fbfcff" stroke="#516497" stroke-width="2.5"/>
+<text x="730" y="414" font-size="15" font-weight="400" text-anchor="start" fill="#142b41">+6.11   [+1.69, +10.53]</text>
+<text x="1050" y="414" font-size="15" font-weight="400" text-anchor="end" fill="#516497">0.0825</text>
+<text x="37" y="451" font-size="16" font-weight="400" text-anchor="start" fill="#142b41">o4-mini</text>
+<path d="M361.35 446 L596.41 446" stroke="#516497" stroke-width="3"/>
+<circle cx="478.88" cy="446" r="5.8" fill="#fbfcff" stroke="#516497" stroke-width="2.5"/>
+<text x="730" y="451" font-size="15" font-weight="400" text-anchor="start" fill="#142b41">+3.63   [-0.88, +8.14]</text>
+<text x="1050" y="451" font-size="15" font-weight="400" text-anchor="end" fill="#516497">0.8799</text>
+<path d="M27 479 L1053 479" stroke="#d7e1e9" stroke-width="1"/>
+<text x="27" y="508" font-size="15" font-weight="400" text-anchor="start" fill="#142b41">Filled marks pass the one-sided test above +1 pp (dashed line), Bonferroni corrected across seven tests.</text>
+<text x="27" y="537" font-size="14" font-weight="400" text-anchor="start" fill="#49627a">Intervals are unadjusted. All sampling combinations are averaged within each task before inference.</text>
+</g></svg>

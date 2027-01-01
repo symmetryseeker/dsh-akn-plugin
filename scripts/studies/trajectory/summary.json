@@ -1,0 +1,820 @@
+{
+  "passed": 1,
+  "comparisons": 7,
+  "network": {
+    "tasks": 210,
+    "windows": 60480,
+    "singlePct": 57.8571429,
+    "allFourPct": 38.7301587,
+    "successPct": {
+      "D": 64.9074074,
+      "P": 61.2698413,
+      "R": 60.7523148,
+      "F": 63.1068122,
+      "B": 64.2857143
+    },
+    "pairs": {
+      "P": {
+        "gains": 6125,
+        "losses": 3925,
+        "deltaPP": 3.6375661,
+        "test": {
+          "delta": 3.637566138,
+          "positive": 67,
+          "negative": 41,
+          "equal": 102,
+          "margin": 1,
+          "standardError": 1.115957003,
+          "p": 0.009510155819,
+          "ci95": [
+            1.437591421,
+            5.837540854
+          ],
+          "passed": false,
+          "adjustedP": 0.06657109073300001
+        }
+      },
+      "R": {
+        "gains": 4878,
+        "losses": 2365,
+        "deltaPP": 4.1550926,
+        "test": {
+          "delta": 4.155092593,
+          "positive": 81,
+          "negative": 38,
+          "equal": 91,
+          "margin": 1,
+          "standardError": 0.904201228,
+          "p": 0.000295185152,
+          "ci95": [
+            2.372568863,
+            5.937616323
+          ],
+          "passed": true,
+          "adjustedP": 0.0020662960639999998
+        }
+      },
+      "F": {
+        "gains": 2835,
+        "losses": 1746,
+        "deltaPP": 1.8005952,
+        "test": {
+          "delta": 1.800595238,
+          "positive": 55,
+          "negative": 46,
+          "equal": 109,
+          "margin": 1,
+          "standardError": 0.92031237,
+          "p": 0.19267191869,
+          "ci95": [
+            -0.013689666,
+            3.614880142
+          ],
+          "passed": false,
+          "adjustedP": 1
+        }
+      },
+      "B": {
+        "gains": 4697,
+        "losses": 4321,
+        "deltaPP": 0.6216931,
+        "test": {
+          "delta": 0.621693122,
+          "positive": 43,
+          "negative": 53,
+          "equal": 114,
+          "margin": 1,
+          "standardError": 1.927977629,
+          "p": 0.577685502806,
+          "ci95": [
+            -3.179082379,
+            4.422468622
+          ],
+          "passed": false,
+          "adjustedP": 1
+        }
+      }
+    },
+    "peer": 34311,
+    "novel": 18659,
+    "novelGain": 2997,
+    "novelLoss": 1931
+  },
+  "receivers": {
+    "claude-3-7-sonnet-20250219": {
+      "tasks": 210,
+      "windows": 20160,
+      "singlePct": 61.6666667,
+      "allFourPct": 43.3333333,
+      "successPct": {
+        "D": 64.9801587,
+        "P": 63.8095238,
+        "R": 63.0952381,
+        "F": 63.6507937,
+        "B": 64.2857143
+      },
+      "pairs": {
+        "P": {
+          "gains": 1535,
+          "losses": 1299,
+          "deltaPP": 1.1706349,
+          "test": {
+            "delta": 1.170634921,
+            "positive": 36,
+            "negative": 42,
+            "equal": 132,
+            "margin": 1,
+            "standardError": 1.963099276,
+            "p": 0.465408688706,
+            "ci95": [
+              -2.699378674,
+              5.040648515
+            ],
+            "passed": false,
+            "adjustedP": 1
+          }
+        },
+        "R": {
+          "gains": 830,
+          "losses": 450,
+          "deltaPP": 1.8849206
+        },
+        "F": {
+          "gains": 774,
+          "losses": 506,
+          "deltaPP": 1.3293651
+        },
+        "B": {
+          "gains": 1276,
+          "losses": 1136,
+          "deltaPP": 0.6944444
+        }
+      },
+      "peer": 4583,
+      "novel": 2734,
+      "novelGain": 494,
+      "novelLoss": 387
+    },
+    "gpt-4.1-2025-04-14": {
+      "tasks": 210,
+      "windows": 20160,
+      "singlePct": 53.9285714,
+      "allFourPct": 35.7142857,
+      "successPct": {
+        "D": 64.6825397,
+        "P": 58.5714286,
+        "R": 57.4900794,
+        "F": 61.0863095,
+        "B": 64.2857143
+      },
+      "pairs": {
+        "P": {
+          "gains": 2417,
+          "losses": 1185,
+          "deltaPP": 6.1111111,
+          "test": {
+            "delta": 6.111111111,
+            "positive": 48,
+            "negative": 41,
+            "equal": 121,
+            "margin": 1,
+            "standardError": 2.240944794,
+            "p": 0.01178472428,
+            "ci95": [
+              1.693358569,
+              10.528863653
+            ],
+            "passed": false,
+            "adjustedP": 0.08249306996
+          }
+        },
+        "R": {
+          "gains": 2088,
+          "losses": 638,
+          "deltaPP": 7.1924603
+        },
+        "F": {
+          "gains": 1190,
+          "losses": 465,
+          "deltaPP": 3.5962302
+        },
+        "B": {
+          "gains": 1692,
+          "losses": 1612,
+          "deltaPP": 0.3968254
+        }
+      },
+      "peer": 12561,
+      "novel": 5932,
+      "novelGain": 1244,
+      "novelLoss": 485
+    },
+    "o4-mini-2025-04-16": {
+      "tasks": 210,
+      "windows": 20160,
+      "singlePct": 57.9761905,
+      "allFourPct": 37.1428571,
+      "successPct": {
+        "D": 65.0595238,
+        "P": 61.4285714,
+        "R": 61.671627,
+        "F": 64.5833333,
+        "B": 64.2857143
+      },
+      "pairs": {
+        "P": {
+          "gains": 2173,
+          "losses": 1441,
+          "deltaPP": 3.6309524,
+          "test": {
+            "delta": 3.630952381,
+            "positive": 47,
+            "negative": 46,
+            "equal": 117,
+            "margin": 1,
+            "standardError": 2.287470921,
+            "p": 0.125696615971,
+            "ci95": [
+              -0.878520812,
+              8.140425574
+            ],
+            "passed": false,
+            "adjustedP": 0.8798763117969999
+          }
+        },
+        "R": {
+          "gains": 1960,
+          "losses": 1277,
+          "deltaPP": 3.3878968
+        },
+        "F": {
+          "gains": 871,
+          "losses": 775,
+          "deltaPP": 0.4761905
+        },
+        "B": {
+          "gains": 1729,
+          "losses": 1573,
+          "deltaPP": 0.7738095
+        }
+      },
+      "peer": 17167,
+      "novel": 9993,
+      "novelGain": 1259,
+      "novelLoss": 1059
+    }
+  },
+  "domains": {
+    "airline": {
+      "network": {
+        "tasks": 38,
+        "windows": 10944,
+        "singlePct": 54.8245614,
+        "allFourPct": 39.4736842,
+        "successPct": {
+          "D": 58.4703947,
+          "P": 56.1403509,
+          "R": 57.3556287,
+          "F": 59.438962,
+          "B": 52.6315789
+        },
+        "pairs": {
+          "P": {
+            "gains": 1169,
+            "losses": 914,
+            "deltaPP": 2.3300439
+          },
+          "R": {
+            "gains": 726,
+            "losses": 604,
+            "deltaPP": 1.1147661
+          },
+          "F": {
+            "gains": 553,
+            "losses": 659,
+            "deltaPP": -0.9685673
+          },
+          "B": {
+            "gains": 1182,
+            "losses": 543,
+            "deltaPP": 5.8388158
+          }
+        },
+        "peer": 6154,
+        "novel": 4161,
+        "novelGain": 502,
+        "novelLoss": 572
+      },
+      "receivers": {
+        "claude-3-7-sonnet-20250219": {
+          "tasks": 38,
+          "windows": 3648,
+          "singlePct": 50.6578947,
+          "allFourPct": 36.8421053,
+          "successPct": {
+            "D": 58.6348684,
+            "P": 50.0,
+            "R": 51.0690789,
+            "F": 54.8245614,
+            "B": 52.6315789
+          },
+          "pairs": {
+            "P": {
+              "gains": 679,
+              "losses": 364,
+              "deltaPP": 8.6348684
+            },
+            "R": {
+              "gains": 535,
+              "losses": 259,
+              "deltaPP": 7.5657895
+            },
+            "F": {
+              "gains": 395,
+              "losses": 256,
+              "deltaPP": 3.810307
+            },
+            "B": {
+              "gains": 420,
+              "losses": 201,
+              "deltaPP": 6.0032895
+            }
+          },
+          "peer": 3131,
+          "novel": 1815,
+          "novelGain": 351,
+          "novelLoss": 227
+        },
+        "gpt-4.1-2025-04-14": {
+          "tasks": 38,
+          "windows": 3648,
+          "singlePct": 52.6315789,
+          "allFourPct": 39.4736842,
+          "successPct": {
+            "D": 58.004386,
+            "P": 52.6315789,
+            "R": 57.2368421,
+            "F": 59.4024123,
+            "B": 52.6315789
+          },
+          "pairs": {
+            "P": {
+              "gains": 366,
+              "losses": 170,
+              "deltaPP": 5.372807
+            },
+            "R": {
+              "gains": 28,
+              "losses": 0,
+              "deltaPP": 0.7675439
+            },
+            "F": {
+              "gains": 52,
+              "losses": 103,
+              "deltaPP": -1.3980263
+            },
+            "B": {
+              "gains": 366,
+              "losses": 170,
+              "deltaPP": 5.372807
+            }
+          },
+          "peer": 115,
+          "novel": 106,
+          "novelGain": 28,
+          "novelLoss": 0
+        },
+        "o4-mini-2025-04-16": {
+          "tasks": 38,
+          "windows": 3648,
+          "singlePct": 61.1842105,
+          "allFourPct": 42.1052632,
+          "successPct": {
+            "D": 58.7719298,
+            "P": 65.7894737,
+            "R": 63.7609649,
+            "F": 64.0899123,
+            "B": 52.6315789
+          },
+          "pairs": {
+            "P": {
+              "gains": 124,
+              "losses": 380,
+              "deltaPP": -7.0175439
+            },
+            "R": {
+              "gains": 163,
+              "losses": 345,
+              "deltaPP": -4.9890351
+            },
+            "F": {
+              "gains": 106,
+              "losses": 300,
+              "deltaPP": -5.3179825
+            },
+            "B": {
+              "gains": 396,
+              "losses": 172,
+              "deltaPP": 6.1403509
+            }
+          },
+          "peer": 2908,
+          "novel": 2240,
+          "novelGain": 123,
+          "novelLoss": 345
+        }
+      }
+    },
+    "retail": {
+      "network": {
+        "tasks": 86,
+        "windows": 24768,
+        "singlePct": 74.7093023,
+        "allFourPct": 53.4883721,
+        "successPct": {
+          "D": 83.624031,
+          "P": 79.8449612,
+          "R": 79.0778424,
+          "F": 82.8246124,
+          "B": 81.3953488
+        },
+        "pairs": {
+          "P": {
+            "gains": 2171,
+            "losses": 1235,
+            "deltaPP": 3.7790698
+          },
+          "R": {
+            "gains": 1690,
+            "losses": 564,
+            "deltaPP": 4.5461886
+          },
+          "F": {
+            "gains": 555,
+            "losses": 357,
+            "deltaPP": 0.7994186
+          },
+          "B": {
+            "gains": 1844,
+            "losses": 1292,
+            "deltaPP": 2.2286822
+          }
+        },
+        "peer": 14232,
+        "novel": 3572,
+        "novelGain": 934,
+        "novelLoss": 336
+      },
+      "receivers": {
+        "claude-3-7-sonnet-20250219": {
+          "tasks": 86,
+          "windows": 8256,
+          "singlePct": 78.7790698,
+          "allFourPct": 62.7906977,
+          "successPct": {
+            "D": 83.1758721,
+            "P": 81.3953488,
+            "R": 80.8624031,
+            "F": 83.624031,
+            "B": 81.3953488
+          },
+          "pairs": {
+            "P": {
+              "gains": 459,
+              "losses": 312,
+              "deltaPP": 1.7805233
+            },
+            "R": {
+              "gains": 219,
+              "losses": 28,
+              "deltaPP": 2.313469
+            },
+            "F": {
+              "gains": 32,
+              "losses": 69,
+              "deltaPP": -0.4481589
+            },
+            "B": {
+              "gains": 459,
+              "losses": 312,
+              "deltaPP": 1.7805233
+            }
+          },
+          "peer": 554,
+          "novel": 200,
+          "novelGain": 111,
+          "novelLoss": 18
+        },
+        "gpt-4.1-2025-04-14": {
+          "tasks": 86,
+          "windows": 8256,
+          "singlePct": 74.127907,
+          "allFourPct": 52.3255814,
+          "successPct": {
+            "D": 83.8057171,
+            "P": 82.5581395,
+            "R": 79.0939922,
+            "F": 81.5770349,
+            "B": 81.3953488
+          },
+          "pairs": {
+            "P": {
+              "gains": 653,
+              "losses": 550,
+              "deltaPP": 1.2475775
+            },
+            "R": {
+              "gains": 662,
+              "losses": 273,
+              "deltaPP": 4.7117248
+            },
+            "F": {
+              "gains": 288,
+              "losses": 104,
+              "deltaPP": 2.2286822
+            },
+            "B": {
+              "gains": 706,
+              "losses": 507,
+              "deltaPP": 2.4103682
+            }
+          },
+          "peer": 6318,
+          "novel": 1270,
+          "novelGain": 276,
+          "novelLoss": 199
+        },
+        "o4-mini-2025-04-16": {
+          "tasks": 86,
+          "windows": 8256,
+          "singlePct": 71.2209302,
+          "allFourPct": 45.3488372,
+          "successPct": {
+            "D": 83.8905039,
+            "P": 75.5813953,
+            "R": 77.2771318,
+            "F": 83.2727713,
+            "B": 81.3953488
+          },
+          "pairs": {
+            "P": {
+              "gains": 1059,
+              "losses": 373,
+              "deltaPP": 8.3091085
+            },
+            "R": {
+              "gains": 809,
+              "losses": 263,
+              "deltaPP": 6.6133721
+            },
+            "F": {
+              "gains": 235,
+              "losses": 184,
+              "deltaPP": 0.6177326
+            },
+            "B": {
+              "gains": 679,
+              "losses": 473,
+              "deltaPP": 2.495155
+            }
+          },
+          "peer": 7360,
+          "novel": 2102,
+          "novelGain": 547,
+          "novelLoss": 119
+        }
+      }
+    },
+    "telecom": {
+      "network": {
+        "tasks": 86,
+        "windows": 24768,
+        "singlePct": 42.3449612,
+        "allFourPct": 23.6434109,
+        "successPct": {
+          "D": 49.0350452,
+          "P": 44.9612403,
+          "R": 43.9276486,
+          "F": 45.0096899,
+          "B": 52.3255814
+        },
+        "pairs": {
+          "P": {
+            "gains": 2785,
+            "losses": 1776,
+            "deltaPP": 4.0738049
+          },
+          "R": {
+            "gains": 2462,
+            "losses": 1197,
+            "deltaPP": 5.1073966
+          },
+          "F": {
+            "gains": 1727,
+            "losses": 730,
+            "deltaPP": 4.0253553
+          },
+          "B": {
+            "gains": 1671,
+            "losses": 2486,
+            "deltaPP": -3.2905362
+          }
+        },
+        "peer": 13925,
+        "novel": 10926,
+        "novelGain": 1561,
+        "novelLoss": 1023
+      },
+      "receivers": {
+        "claude-3-7-sonnet-20250219": {
+          "tasks": 86,
+          "windows": 8256,
+          "singlePct": 49.4186047,
+          "allFourPct": 26.744186,
+          "successPct": {
+            "D": 49.5881783,
+            "P": 52.3255814,
+            "R": 50.6419574,
+            "F": 47.5775194,
+            "B": 52.3255814
+          },
+          "pairs": {
+            "P": {
+              "gains": 397,
+              "losses": 623,
+              "deltaPP": -2.7374031
+            },
+            "R": {
+              "gains": 76,
+              "losses": 163,
+              "deltaPP": -1.0537791
+            },
+            "F": {
+              "gains": 347,
+              "losses": 181,
+              "deltaPP": 2.0106589
+            },
+            "B": {
+              "gains": 397,
+              "losses": 623,
+              "deltaPP": -2.7374031
+            }
+          },
+          "peer": 898,
+          "novel": 719,
+          "novelGain": 32,
+          "novelLoss": 142
+        },
+        "gpt-4.1-2025-04-14": {
+          "tasks": 86,
+          "windows": 8256,
+          "singlePct": 34.3023256,
+          "allFourPct": 17.4418605,
+          "successPct": {
+            "D": 48.5101744,
+            "P": 37.2093023,
+            "R": 35.998062,
+            "F": 41.3396318,
+            "B": 52.3255814
+          },
+          "pairs": {
+            "P": {
+              "gains": 1398,
+              "losses": 465,
+              "deltaPP": 11.3008721
+            },
+            "R": {
+              "gains": 1398,
+              "losses": 365,
+              "deltaPP": 12.5121124
+            },
+            "F": {
+              "gains": 850,
+              "losses": 258,
+              "deltaPP": 7.1705426
+            },
+            "B": {
+              "gains": 620,
+              "losses": 935,
+              "deltaPP": -3.815407
+            }
+          },
+          "peer": 6128,
+          "novel": 4556,
+          "novelGain": 940,
+          "novelLoss": 286
+        },
+        "o4-mini-2025-04-16": {
+          "tasks": 86,
+          "windows": 8256,
+          "singlePct": 43.3139535,
+          "allFourPct": 26.744186,
+          "successPct": {
+            "D": 49.0067829,
+            "P": 45.3488372,
+            "R": 45.1429264,
+            "F": 46.1119186,
+            "B": 52.3255814
+          },
+          "pairs": {
+            "P": {
+              "gains": 990,
+              "losses": 688,
+              "deltaPP": 3.6579457
+            },
+            "R": {
+              "gains": 988,
+              "losses": 669,
+              "deltaPP": 3.8638566
+            },
+            "F": {
+              "gains": 530,
+              "losses": 291,
+              "deltaPP": 2.8948643
+            },
+            "B": {
+              "gains": 654,
+              "losses": 928,
+              "deltaPP": -3.3187984
+            }
+          },
+          "peer": 6899,
+          "novel": 5651,
+          "novelGain": 589,
+          "novelLoss": 595
+        }
+      }
+    }
+  },
+  "perTask": {
+    "claude-3-7-sonnet-20250219": {
+      "D": {
+        "assistantMessages": 62.2774,
+        "toolCalls": 29.5357,
+        "promptTokens": 447813.5714,
+        "completionTokens": 11217.0155,
+        "noUsage": 4.0
+      },
+      "P": {
+        "assistantMessages": 65.1524,
+        "toolCalls": 29.9286,
+        "promptTokens": 538912.7714,
+        "completionTokens": 8340.4762,
+        "noUsage": 4.0
+      },
+      "B": {
+        "assistantMessages": 62.4286,
+        "toolCalls": 29.4333,
+        "promptTokens": 495458.3476,
+        "completionTokens": 7594.5048,
+        "noUsage": 4.0
+      }
+    },
+    "gpt-4.1-2025-04-14": {
+      "D": {
+        "assistantMessages": 60.375,
+        "toolCalls": 29.2774,
+        "promptTokens": 399858.5286,
+        "completionTokens": 10125.3357,
+        "noUsage": 4.0
+      },
+      "P": {
+        "assistantMessages": 57.5429,
+        "toolCalls": 28.8952,
+        "promptTokens": 347092.6,
+        "completionTokens": 3973.7571,
+        "noUsage": 4.0
+      },
+      "B": {
+        "assistantMessages": 62.4286,
+        "toolCalls": 29.4333,
+        "promptTokens": 495458.3476,
+        "completionTokens": 7594.5048,
+        "noUsage": 4.0
+      }
+    },
+    "o4-mini-2025-04-16": {
+      "D": {
+        "assistantMessages": 61.3048,
+        "toolCalls": 29.4012,
+        "promptTokens": 404669.4143,
+        "completionTokens": 15185.2345,
+        "noUsage": 4.0
+      },
+      "P": {
+        "assistantMessages": 61.2619,
+        "toolCalls": 29.3905,
+        "promptTokens": 366336.1429,
+        "completionTokens": 24213.3524,
+        "noUsage": 4.0
+      },
+      "B": {
+        "assistantMessages": 62.4286,
+        "toolCalls": 29.4333,
+        "promptTokens": 495458.3476,
+        "completionTokens": 7594.5048,
+        "noUsage": 4.0
+      }
+    }
+  }
+}

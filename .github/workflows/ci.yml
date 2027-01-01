@@ -478,6 +478,12 @@ jobs:
           python3 -B scripts/studies/reproposal/score.py --check
           python3 -B scripts/studies/reproposal/figure.py
           git diff --exit-code -- assets/reproposal-94.svg
+      - name: Verify tau2 trajectory exchange, paired inference and budget balance
+        run: |
+          python3 -B scripts/studies/trajectory/score.py --check
+          python3 -B scripts/studies/trajectory/budget.py
+          python3 -B scripts/studies/trajectory/figure.py
+          git diff --exit-code -- assets/trajectory-95.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

@@ -412,6 +412,16 @@ Llama 3.1 和 Mistral 启用复核，另三个接收者保留全部原答。五�
 
 [预登记](https://github.com/symmetryseeker/dsh-akn-plugin/blob/e026ba96ce598600c5a0e7e6c851d61ae3799409/docs/study-94-plan.md) · [计分前锁定的决策摘要](https://github.com/symmetryseeker/dsh-akn-plugin/blob/7185e85f65674e316f61902a2f3058fb1ec4e6b1/scripts/studies/reproposal/lock.json) · [分组结果和限制](./docs/reproposal-study-94.md) · [离线复算](./scripts/studies/reproposal/)
 
+### 在多轮工具任务中，同伴轨迹有没有额外价值？
+
+[第 95 轮](./docs/trajectory-study-95.md)重放 τ²-bench 原版的航空、零售与电信任务。Claude 3.7 Sonnet、GPT-4.1 和 o4-mini 各有四次归档尝试。68 题用于历史校准，210 题留出检验。每次比较四条完整记录，按任务汇总全部组合。
+
+允许选择同伴轨迹，相对同样参考四条记录但只准选择本地轨迹，成功率提高 **4.16 个百分点**，校正后 p = 0.0021。相对四次私人重试提高 **3.64 个百分点**，校正后 p = 0.0666。七项检验仅第一种对照通过。结果支持保留同伴候选资格，跨模型普遍改善仍未证实。实验限于历史选择，没有重放真实工具操作。
+
+![τ²-bench 七项检验，允许同伴轨迹入选相对只选本地有显著增量，私人重试与固定委托对照未通过](./assets/trajectory-95.svg)
+
+[预登记](https://github.com/symmetryseeker/dsh-akn-plugin/blob/af656bfc65da51d5730e0aa091a922db754a71c1/docs/study-95-plan.md) · [决策摘要](https://github.com/symmetryseeker/dsh-akn-plugin/blob/8922ae44cf1b57a0037d9826b72772292421c3f7/scripts/studies/trajectory/lock.json) · [纠错与致错分解](./docs/trajectory-study-95.md) · [复算程序](./scripts/studies/trajectory/)
+
 ### Codex 使用本地经验时，哪些变化来自卡片本身？
 
 **三组 Codex 实验复核。** 在同一批 32 道任务上，通用建议通过 25 题，加同格式通用卡通过 30 题，私人卡通过 31 题。私人卡直接替换通用卡后每千题净效用为 +14.69，两个模板的结果方向相反。复杂任务中，追加同伴比私人重试少通过 2/16 题。当前证据支持先验证本地需求，再决定是否读取同伴记录。[第 46 轮成本界限与完整复算](./docs/codex-margins-study-46.md)
