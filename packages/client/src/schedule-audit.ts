@@ -1,3 +1,5 @@
+import { boundaryOptions, type RepairDraft, type RepairOption } from './schedule-repair.js'
+export type { RepairDraft, RepairOption } from './schedule-repair.js'
 import { z } from 'zod'
 import { canonicalJson, sha256, type Digest } from '@aen/protocol'
 
@@ -29,7 +31,7 @@ export function prepareScheduleAudit(raw:z.input<typeof instance>) {
   const durations=times.flat()
   const checked=new WeakMap<DispatchReceipt,Set<number>>()
 
-  function verify(input:DispatchOffer):DispatchReceipt {
+  function analyze(input:DispatchOffer) {
     const {scope:bound,source,attempt,order}=offer.parse(input)
     if (bound!==scope || order.length!==m || order.some(row=>!permutation(row,n)))
       throw new Error('Invalid schedule offer')
@@ -66,7 +68,30 @@ export function prepareScheduleAudit(raw:z.input<typeof instance>) {
     if(ready.length!==size) throw new Error('Cyclic schedule')
     const receipt=Object.freeze({source,attempt,makespan:longest})
     checked.set(receipt,links)
-    return receipt
+    return {receipt,order,ready,peer,start}
+  }
+
+  function verify(input:DispatchOffer) {
+    return analyze(input).receipt
+  }
+
+  // Applying a recommendation always rebuilds the local precedence graph.
+  // No serialized patch is a capability and the parent stays available for rollback.
+  function draft(input:DispatchOffer,last?:RepairOption):RepairDraft {
+    const {receipt,order,ready,peer,start}=analyze(input)
+    const options=boundaryOptions({machines:m,duration:durations,order,byMachine,
+      topological:ready,next:peer,start,makespan:receipt.makespan},last)
+    function apply(option:RepairOption) {
+      if(!options.includes(option)) throw new Error('Unbound repair option')
+      const revised=order.slice()
+      const a=option.machine, p=option.position
+      revised[a]=order[a]!.slice()
+      revised[a]![p]=option.second
+      revised[a]![p+1]=option.first
+      return draft({scope,source:receipt.source,attempt:receipt.attempt,order:revised},option)
+    }
+    return Object.freeze({scope,makespan:receipt.makespan,options,apply,
+      order:()=>order.map(row=>row.slice())})
   }
 
   function review(receiver:number, candidates:readonly DispatchReceipt[]) {
@@ -88,5 +113,5 @@ export function prepareScheduleAudit(raw:z.input<typeof instance>) {
     const selected=rows[0]!
     return Object.freeze({selected,restricted:rows.find(c=>!novel(c))!,novel:novel(selected)})
   }
-  return Object.freeze({scope,verify,review})
+  return Object.freeze({scope,verify,review,beginRepair:(input:DispatchOffer)=>draft(input)})
 }
