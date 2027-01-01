@@ -1,0 +1,699 @@
+{
+  "details": {
+    "AppliancesEnergy_disc": {
+      "added_envelopes": 168,
+      "added_masks": 18,
+      "allowed": 6,
+      "ceiling": -0.05924170616113744,
+      "channels": [
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          1,
+          1,
+          true
+        ],
+        [
+          1,
+          1,
+          true
+        ]
+      ],
+      "decision_savings": 136,
+      "observed": 8,
+      "ordered_floor": 8,
+      "possible": false,
+      "request_floor": 8
+    },
+    "AsphaltObstaclesCoordinates": {
+      "added_envelopes": 756,
+      "added_masks": 364,
+      "allowed": 81,
+      "ceiling": 0.3453181783035645,
+      "channels": [
+        [
+          7,
+          7,
+          true
+        ],
+        [
+          7,
+          5,
+          false
+        ],
+        [
+          7,
+          6,
+          false
+        ],
+        [
+          7,
+          5,
+          false
+        ],
+        [
+          7,
+          7,
+          true
+        ],
+        [
+          7,
+          5,
+          true
+        ]
+      ],
+      "decision_savings": 4998,
+      "observed": 51,
+      "ordered_floor": 45,
+      "possible": true,
+      "request_floor": 44
+    },
+    "AtrialFibrillation": {
+      "added_envelopes": 0,
+      "added_masks": 0,
+      "allowed": 5,
+      "ceiling": 0.08611111111111114,
+      "channels": [
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          1,
+          0,
+          false
+        ]
+      ],
+      "decision_savings": 62,
+      "observed": 6,
+      "ordered_floor": 6,
+      "possible": false,
+      "request_floor": 6
+    },
+    "AustraliaRainfall_disc": {
+      "added_envelopes": 840,
+      "added_masks": 451,
+      "allowed": 95,
+      "ceiling": 0.35262278650183765,
+      "channels": [
+        [
+          8,
+          8,
+          true
+        ],
+        [
+          8,
+          6,
+          true
+        ],
+        [
+          8,
+          7,
+          false
+        ],
+        [
+          8,
+          5,
+          false
+        ],
+        [
+          8,
+          8,
+          true
+        ],
+        [
+          8,
+          7,
+          true
+        ]
+      ],
+      "decision_savings": 5896,
+      "observed": 58,
+      "ordered_floor": 52,
+      "possible": true,
+      "request_floor": 50
+    },
+    "AutomotiveRoadTrials": {
+      "added_envelopes": 84,
+      "added_masks": 11,
+      "allowed": 12,
+      "ceiling": 0.15123456790123457,
+      "channels": [
+        [
+          2,
+          0,
+          false
+        ],
+        [
+          2,
+          0,
+          false
+        ],
+        [
+          2,
+          1,
+          false
+        ],
+        [
+          2,
+          0,
+          false
+        ],
+        [
+          2,
+          0,
+          false
+        ],
+        [
+          2,
+          0,
+          false
+        ]
+      ],
+      "decision_savings": 256,
+      "observed": 13,
+      "ordered_floor": 12,
+      "possible": true,
+      "request_floor": 12
+    },
+    "BeijingPM10Quality_disc": {
+      "added_envelopes": 420,
+      "added_masks": 297,
+      "allowed": 54,
+      "ceiling": 0.17059118236472948,
+      "channels": [
+        [
+          8,
+          4,
+          false
+        ],
+        [
+          8,
+          3,
+          false
+        ],
+        [
+          8,
+          5,
+          true
+        ],
+        [
+          8,
+          4,
+          true
+        ],
+        [
+          8,
+          6,
+          true
+        ],
+        [
+          8,
+          5,
+          false
+        ]
+      ],
+      "decision_savings": 1659,
+      "observed": 53,
+      "ordered_floor": 51,
+      "possible": true,
+      "request_floor": 48
+    },
+    "Blink": {
+      "added_envelopes": 252,
+      "added_masks": 65,
+      "allowed": 40,
+      "ceiling": 0.21061978334221276,
+      "channels": [
+        [
+          7,
+          1,
+          false
+        ],
+        [
+          3,
+          1,
+          false
+        ],
+        [
+          7,
+          0,
+          false
+        ],
+        [
+          2,
+          0,
+          false
+        ],
+        [
+          7,
+          4,
+          true
+        ],
+        [
+          7,
+          1,
+          true
+        ]
+      ],
+      "decision_savings": 1251,
+      "observed": 36,
+      "ordered_floor": 35,
+      "possible": true,
+      "request_floor": 33
+    },
+    "BoneIntensitiesAgeGroup": {
+      "added_envelopes": 672,
+      "added_masks": 264,
+      "allowed": 46,
+      "ceiling": 0.13380519042804184,
+      "channels": [
+        [
+          7,
+          4,
+          true
+        ],
+        [
+          7,
+          2,
+          false
+        ],
+        [
+          7,
+          4,
+          true
+        ],
+        [
+          7,
+          2,
+          false
+        ],
+        [
+          7,
+          7,
+          true
+        ],
+        [
+          7,
+          5,
+          false
+        ]
+      ],
+      "decision_savings": 1539,
+      "observed": 50,
+      "ordered_floor": 45,
+      "possible": true,
+      "request_floor": 43
+    },
+    "CharacterTrajectories": {
+      "added_envelopes": 168,
+      "added_masks": 88,
+      "allowed": 304,
+      "ceiling": 0.6905076679005817,
+      "channels": [
+        [
+          8,
+          3,
+          false
+        ],
+        [
+          5,
+          1,
+          false
+        ],
+        [
+          8,
+          2,
+          false
+        ],
+        [
+          6,
+          1,
+          false
+        ],
+        [
+          8,
+          0,
+          false
+        ],
+        [
+          4,
+          0,
+          false
+        ]
+      ],
+      "decision_savings": 26287,
+      "observed": 40,
+      "ordered_floor": 39,
+      "possible": true,
+      "request_floor": 39
+    },
+    "Epilepsy": {
+      "added_envelopes": 84,
+      "added_masks": 11,
+      "allowed": 23,
+      "ceiling": 0.3747742323901264,
+      "channels": [
+        [
+          3,
+          1,
+          false
+        ],
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          3,
+          0,
+          false
+        ],
+        [
+          2,
+          0,
+          false
+        ],
+        [
+          3,
+          0,
+          false
+        ],
+        [
+          1,
+          0,
+          false
+        ]
+      ],
+      "decision_savings": 1256,
+      "observed": 14,
+      "ordered_floor": 13,
+      "possible": true,
+      "request_floor": 13
+    },
+    "EyesOpenShut": {
+      "added_envelopes": 252,
+      "added_masks": 27,
+      "allowed": 6,
+      "ceiling": -0.1271929824561404,
+      "channels": [
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          1,
+          1,
+          true
+        ],
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          1,
+          1,
+          true
+        ],
+        [
+          1,
+          1,
+          true
+        ]
+      ],
+      "decision_savings": 163,
+      "observed": 9,
+      "ordered_floor": 9,
+      "possible": false,
+      "request_floor": 9
+    },
+    "Handwriting": {
+      "added_envelopes": 1008,
+      "added_masks": 528,
+      "allowed": 529,
+      "ceiling": 0.5504284103720406,
+      "channels": [
+        [
+          8,
+          8,
+          true
+        ],
+        [
+          8,
+          8,
+          true
+        ],
+        [
+          8,
+          8,
+          true
+        ],
+        [
+          8,
+          8,
+          true
+        ],
+        [
+          8,
+          8,
+          true
+        ],
+        [
+          8,
+          8,
+          true
+        ]
+      ],
+      "decision_savings": 49855,
+      "observed": 60,
+      "ordered_floor": 54,
+      "possible": true,
+      "request_floor": 54
+    },
+    "HouseholdPowerConsumption1_disc": {
+      "added_envelopes": 588,
+      "added_masks": 198,
+      "allowed": 53,
+      "ceiling": 0.1475341465957669,
+      "channels": [
+        [
+          8,
+          4,
+          false
+        ],
+        [
+          8,
+          1,
+          false
+        ],
+        [
+          8,
+          4,
+          true
+        ],
+        [
+          8,
+          3,
+          true
+        ],
+        [
+          8,
+          4,
+          true
+        ],
+        [
+          8,
+          2,
+          false
+        ]
+      ],
+      "decision_savings": 1613,
+      "observed": 55,
+      "ordered_floor": 51,
+      "possible": true,
+      "request_floor": 48
+    },
+    "Libras": {
+      "added_envelopes": 336,
+      "added_masks": 95,
+      "allowed": 86,
+      "ceiling": 0.6128356850250342,
+      "channels": [
+        [
+          3,
+          1,
+          false
+        ],
+        [
+          3,
+          0,
+          false
+        ],
+        [
+          3,
+          2,
+          false
+        ],
+        [
+          3,
+          1,
+          false
+        ],
+        [
+          3,
+          3,
+          true
+        ],
+        [
+          3,
+          2,
+          false
+        ]
+      ],
+      "decision_savings": 6911,
+      "observed": 22,
+      "ordered_floor": 19,
+      "possible": true,
+      "request_floor": 19
+    },
+    "StandWalkJump": {
+      "added_envelopes": 0,
+      "added_masks": 0,
+      "allowed": 6,
+      "ceiling": 0.1006535947712418,
+      "channels": [
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          1,
+          0,
+          false
+        ]
+      ],
+      "decision_savings": 77,
+      "observed": 6,
+      "ordered_floor": 6,
+      "possible": true,
+      "request_floor": 6
+    },
+    "UIPRMD-DS-C": {
+      "added_envelopes": 0,
+      "added_masks": 0,
+      "allowed": 4,
+      "ceiling": 0.20032573289902278,
+      "channels": [
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          0,
+          0,
+          false
+        ],
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          0,
+          0,
+          false
+        ],
+        [
+          1,
+          0,
+          false
+        ],
+        [
+          1,
+          0,
+          false
+        ]
+      ],
+      "decision_savings": 123,
+      "observed": 4,
+      "ordered_floor": 4,
+      "possible": true,
+      "request_floor": 4
+    }
+  },
+  "ordered_possible": 13,
+  "possible": 13,
+  "totals": {
+    "added_envelopes": 5628,
+    "added_masks": 2417,
+    "decision_savings": 102082
+  }
+}

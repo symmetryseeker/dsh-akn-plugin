@@ -414,11 +414,13 @@ jobs:
           python3 -B scripts/studies/progressive/accounting.py --check
           python3 -B scripts/studies/progressive/figure.py
           git diff --exit-code -- assets/progressive-83.svg
-      - name: Verify fixed Multiverse probability reports before transport scoring
+      - name: Audit Multiverse frames, decision equality and request budgets
         run: |
-          node scripts/studies/batched/run.mjs --panels
-          test ! -e scripts/studies/batched/frames.json
-          test ! -e scripts/studies/batched/summary.json
+          node scripts/studies/batched/run.mjs --check
+          python3 -B scripts/studies/batched/audit.py --check
+          python3 -B scripts/studies/batched/budget.py --check
+          python3 -B scripts/studies/batched/figure.py
+          git diff --exit-code -- assets/batched-84.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases

@@ -318,6 +318,16 @@ Llama 3.1 和 Mistral 启用复核，另三个接收者保留全部原答。五�
 
 [预登记](https://github.com/symmetryseeker/dsh-akn-plugin/blob/1cd360501fd247059fe30e1157ae9fc3461120b6/docs/study-83-plan.md) · [计分前的请求路径与决策](https://github.com/symmetryseeker/dsh-akn-plugin/tree/fb749dc4905451221449e85e005adbb0790f7136/scripts/studies/progressive) · [报告与开销分析](./docs/progressive-study-83.md) · [复算](./scripts/studies/progressive/)
 
+### 把请求封套也算进去，分层读取还能节省多少？
+
+第 84 轮在 16 个新的 Multiverse 任务上，用三种分类器交换固定判断。**12,951 次决定全部与完整读取一致**。相对同样批处理并能提前停止的串行对照，单看判断内容平均节省 50.23%，计入上下文引用、请求位图等开销后平均节省 **21.99%**。其中 10/16 个家族超过 10%，未达到预登记要求的 13 个，单侧 p = 0.2272。
+
+![16 个任务家族的判断载荷节省、含封套节省及新增请求对数](./assets/batched-84.svg)
+
+合并不同窗的请求省下了 157 对封套。两项小批量任务仍增加了总开销。这里测量本地编码字节，不涉及线上延迟、费用或模型准确率。
+
+[预登记](https://github.com/symmetryseeker/dsh-akn-plugin/blob/e99c80180fa379e38b2372399c26e399dae28631/docs/study-84-plan.md) · [计分前固定的概率报告](https://github.com/symmetryseeker/dsh-akn-plugin/tree/c20985eae6d8a262d01760958fa64a16129dab8f/scripts/studies/batched/panels) · [报告与请求预算](./docs/batched-study-84.md) · [复算](./scripts/studies/batched/)
+
 ### Codex 使用本地经验时，哪些变化来自卡片本身？
 
 **三组 Codex 实验复核。** 在同一批 32 道任务上，通用建议通过 25 题，加同格式通用卡通过 30 题，私人卡通过 31 题。私人卡直接替换通用卡后每千题净效用为 +14.69，两个模板的结果方向相反。复杂任务中，追加同伴比私人重试少通过 2/16 题。当前证据支持先验证本地需求，再决定是否读取同伴记录。[第 46 轮成本界限与完整复算](./docs/codex-margins-study-46.md)

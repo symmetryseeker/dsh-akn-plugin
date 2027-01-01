@@ -1,0 +1,1033 @@
+{
+  "data": {
+    "AppliancesEnergy_disc": {
+      "cost": {
+        "full": {
+          "bytes": 1062,
+          "fragments": 252,
+          "isolated": 22680,
+          "mask_bytes": 54,
+          "masks": 6,
+          "payload": 504,
+          "requests": 6,
+          "waves": 6
+        },
+        "pipeline": {
+          "bytes": 894,
+          "fragments": 150,
+          "isolated": 13350,
+          "mask_bytes": 72,
+          "masks": 8,
+          "payload": 150,
+          "requests": 8,
+          "waves": 8
+        },
+        "separate": {
+          "bytes": 894,
+          "fragments": 150,
+          "isolated": 13350,
+          "mask_bytes": 72,
+          "masks": 8,
+          "payload": 150,
+          "requests": 8,
+          "waves": 8
+        },
+        "serial": {
+          "bytes": 844,
+          "fragments": 143,
+          "isolated": 12870,
+          "mask_bytes": 54,
+          "masks": 6,
+          "payload": 286,
+          "requests": 6,
+          "waves": 6
+        }
+      },
+      "n": 126
+    },
+    "AsphaltObstaclesCoordinates": {
+      "cost": {
+        "full": {
+          "bytes": 15678,
+          "fragments": 2346,
+          "isolated": 218178,
+          "mask_bytes": 420,
+          "masks": 42,
+          "payload": 11730,
+          "requests": 42,
+          "waves": 24
+        },
+        "pipeline": {
+          "bytes": 9055,
+          "fragments": 1948,
+          "isolated": 175411,
+          "mask_bytes": 784,
+          "masks": 77,
+          "payload": 3987,
+          "requests": 51,
+          "waves": 28
+        },
+        "separate": {
+          "bytes": 11239,
+          "fragments": 1948,
+          "isolated": 175411,
+          "mask_bytes": 784,
+          "masks": 77,
+          "payload": 3987,
+          "requests": 77,
+          "waves": 77
+        },
+        "serial": {
+          "bytes": 12933,
+          "fragments": 1797,
+          "isolated": 167121,
+          "mask_bytes": 420,
+          "masks": 42,
+          "payload": 8985,
+          "requests": 42,
+          "waves": 24
+        }
+      },
+      "n": 1173
+    },
+    "AtrialFibrillation": {
+      "cost": {
+        "full": {
+          "bytes": 804,
+          "fragments": 90,
+          "isolated": 8190,
+          "mask_bytes": 30,
+          "masks": 6,
+          "payload": 270,
+          "requests": 6,
+          "waves": 6
+        },
+        "pipeline": {
+          "bytes": 658,
+          "fragments": 62,
+          "isolated": 5580,
+          "mask_bytes": 30,
+          "masks": 6,
+          "payload": 124,
+          "requests": 6,
+          "waves": 6
+        },
+        "separate": {
+          "bytes": 658,
+          "fragments": 62,
+          "isolated": 5580,
+          "mask_bytes": 30,
+          "masks": 6,
+          "payload": 124,
+          "requests": 6,
+          "waves": 6
+        },
+        "serial": {
+          "bytes": 720,
+          "fragments": 62,
+          "isolated": 5642,
+          "mask_bytes": 30,
+          "masks": 6,
+          "payload": 186,
+          "requests": 6,
+          "waves": 6
+        }
+      },
+      "n": 45
+    },
+    "AustraliaRainfall_disc": {
+      "cost": {
+        "full": {
+          "bytes": 19920,
+          "fragments": 3072,
+          "isolated": 285696,
+          "mask_bytes": 528,
+          "masks": 48,
+          "payload": 15360,
+          "requests": 48,
+          "waves": 27
+        },
+        "pipeline": {
+          "bytes": 10360,
+          "fragments": 2214,
+          "isolated": 199341,
+          "mask_bytes": 979,
+          "masks": 89,
+          "payload": 4509,
+          "requests": 58,
+          "waves": 32
+        },
+        "separate": {
+          "bytes": 12964,
+          "fragments": 2214,
+          "isolated": 199341,
+          "mask_bytes": 979,
+          "masks": 89,
+          "payload": 4509,
+          "requests": 89,
+          "waves": 89
+        },
+        "serial": {
+          "bytes": 14965,
+          "fragments": 2081,
+          "isolated": 193533,
+          "mask_bytes": 528,
+          "masks": 48,
+          "payload": 10405,
+          "requests": 48,
+          "waves": 27
+        }
+      },
+      "n": 1536
+    },
+    "AutomotiveRoadTrials": {
+      "cost": {
+        "full": {
+          "bytes": 2028,
+          "fragments": 462,
+          "isolated": 41580,
+          "mask_bytes": 96,
+          "masks": 12,
+          "payload": 924,
+          "requests": 12,
+          "waves": 9
+        },
+        "pipeline": {
+          "bytes": 1459,
+          "fragments": 260,
+          "isolated": 23140,
+          "mask_bytes": 107,
+          "masks": 13,
+          "payload": 260,
+          "requests": 13,
+          "waves": 9
+        },
+        "separate": {
+          "bytes": 1459,
+          "fragments": 260,
+          "isolated": 23140,
+          "mask_bytes": 107,
+          "masks": 13,
+          "payload": 260,
+          "requests": 13,
+          "waves": 13
+        },
+        "serial": {
+          "bytes": 1620,
+          "fragments": 258,
+          "isolated": 23220,
+          "mask_bytes": 96,
+          "masks": 12,
+          "payload": 516,
+          "requests": 12,
+          "waves": 9
+        }
+      },
+      "n": 231
+    },
+    "BeijingPM10Quality_disc": {
+      "cost": {
+        "full": {
+          "bytes": 10704,
+          "fragments": 3072,
+          "isolated": 276480,
+          "mask_bytes": 528,
+          "masks": 48,
+          "payload": 6144,
+          "requests": 48,
+          "waves": 27
+        },
+        "pipeline": {
+          "bytes": 7042,
+          "fragments": 1765,
+          "isolated": 157085,
+          "mask_bytes": 825,
+          "masks": 75,
+          "payload": 1765,
+          "requests": 53,
+          "waves": 30
+        },
+        "separate": {
+          "bytes": 8890,
+          "fragments": 1765,
+          "isolated": 157085,
+          "mask_bytes": 825,
+          "masks": 75,
+          "payload": 1765,
+          "requests": 75,
+          "waves": 75
+        },
+        "serial": {
+          "bytes": 7984,
+          "fragments": 1712,
+          "isolated": 154080,
+          "mask_bytes": 528,
+          "masks": 48,
+          "payload": 3424,
+          "requests": 48,
+          "waves": 27
+        }
+      },
+      "n": 1536
+    },
+    "Blink": {
+      "cost": {
+        "full": {
+          "bytes": 8754,
+          "fragments": 2400,
+          "isolated": 216000,
+          "mask_bytes": 426,
+          "masks": 42,
+          "payload": 4800,
+          "requests": 42,
+          "waves": 24
+        },
+        "pipeline": {
+          "bytes": 4697,
+          "fragments": 1269,
+          "isolated": 112941,
+          "mask_bytes": 404,
+          "masks": 40,
+          "payload": 1269,
+          "requests": 36,
+          "waves": 24
+        },
+        "separate": {
+          "bytes": 5033,
+          "fragments": 1269,
+          "isolated": 112941,
+          "mask_bytes": 404,
+          "masks": 40,
+          "payload": 1269,
+          "requests": 40,
+          "waves": 40
+        },
+        "serial": {
+          "bytes": 5631,
+          "fragments": 1260,
+          "isolated": 113400,
+          "mask_bytes": 339,
+          "masks": 33,
+          "payload": 2520,
+          "requests": 33,
+          "waves": 22
+        }
+      },
+      "n": 1200
+    },
+    "BoneIntensitiesAgeGroup": {
+      "cost": {
+        "full": {
+          "bytes": 12000,
+          "fragments": 2670,
+          "isolated": 242970,
+          "mask_bytes": 462,
+          "masks": 42,
+          "payload": 8010,
+          "requests": 42,
+          "waves": 24
+        },
+        "pipeline": {
+          "bytes": 8298,
+          "fragments": 1686,
+          "isolated": 151740,
+          "mask_bytes": 726,
+          "masks": 66,
+          "payload": 3372,
+          "requests": 50,
+          "waves": 27
+        },
+        "separate": {
+          "bytes": 9642,
+          "fragments": 1686,
+          "isolated": 151740,
+          "mask_bytes": 726,
+          "masks": 66,
+          "payload": 3372,
+          "requests": 66,
+          "waves": 66
+        },
+        "serial": {
+          "bytes": 8901,
+          "fragments": 1637,
+          "isolated": 148967,
+          "mask_bytes": 462,
+          "masks": 42,
+          "payload": 4911,
+          "requests": 42,
+          "waves": 24
+        }
+      },
+      "n": 1335
+    },
+    "CharacterTrajectories": {
+      "cost": {
+        "full": {
+          "bytes": 72144,
+          "fragments": 3072,
+          "isolated": 337920,
+          "mask_bytes": 528,
+          "masks": 48,
+          "payload": 67584,
+          "requests": 48,
+          "waves": 27
+        },
+        "pipeline": {
+          "bytes": 11789,
+          "fragments": 1565,
+          "isolated": 145643,
+          "mask_bytes": 506,
+          "masks": 46,
+          "payload": 7923,
+          "requests": 40,
+          "waves": 27
+        },
+        "separate": {
+          "bytes": 12293,
+          "fragments": 1565,
+          "isolated": 145643,
+          "mask_bytes": 506,
+          "masks": 46,
+          "payload": 7923,
+          "requests": 46,
+          "waves": 46
+        },
+        "serial": {
+          "bytes": 37820,
+          "fragments": 1555,
+          "isolated": 171050,
+          "mask_bytes": 418,
+          "masks": 38,
+          "payload": 34210,
+          "requests": 38,
+          "waves": 27
+        }
+      },
+      "n": 1536
+    },
+    "Epilepsy": {
+      "cost": {
+        "full": {
+          "bytes": 5814,
+          "fragments": 828,
+          "isolated": 77004,
+          "mask_bytes": 162,
+          "masks": 18,
+          "payload": 4140,
+          "requests": 18,
+          "waves": 12
+        },
+        "pipeline": {
+          "bytes": 2161,
+          "fragments": 424,
+          "isolated": 38161,
+          "mask_bytes": 136,
+          "masks": 14,
+          "payload": 849,
+          "requests": 14,
+          "waves": 10
+        },
+        "separate": {
+          "bytes": 2161,
+          "fragments": 424,
+          "isolated": 38161,
+          "mask_bytes": 136,
+          "masks": 14,
+          "payload": 849,
+          "requests": 14,
+          "waves": 14
+        },
+        "serial": {
+          "bytes": 3322,
+          "fragments": 421,
+          "isolated": 39153,
+          "mask_bytes": 125,
+          "masks": 13,
+          "payload": 2105,
+          "requests": 13,
+          "waves": 9
+        }
+      },
+      "n": 414
+    },
+    "EyesOpenShut": {
+      "cost": {
+        "full": {
+          "bytes": 1062,
+          "fragments": 252,
+          "isolated": 22680,
+          "mask_bytes": 54,
+          "masks": 6,
+          "payload": 504,
+          "requests": 6,
+          "waves": 6
+        },
+        "pipeline": {
+          "bytes": 1028,
+          "fragments": 191,
+          "isolated": 16999,
+          "mask_bytes": 81,
+          "masks": 9,
+          "payload": 191,
+          "requests": 9,
+          "waves": 9
+        },
+        "separate": {
+          "bytes": 1028,
+          "fragments": 191,
+          "isolated": 16999,
+          "mask_bytes": 81,
+          "masks": 9,
+          "payload": 191,
+          "requests": 9,
+          "waves": 9
+        },
+        "serial": {
+          "bytes": 912,
+          "fragments": 177,
+          "isolated": 15930,
+          "mask_bytes": 54,
+          "masks": 6,
+          "payload": 354,
+          "requests": 6,
+          "waves": 6
+        }
+      },
+      "n": 126
+    },
+    "Handwriting": {
+      "cost": {
+        "full": {
+          "bytes": 90576,
+          "fragments": 3072,
+          "isolated": 356352,
+          "mask_bytes": 528,
+          "masks": 48,
+          "payload": 86016,
+          "requests": 48,
+          "waves": 27
+        },
+        "pipeline": {
+          "bytes": 40381,
+          "fragments": 3789,
+          "isolated": 367717,
+          "mask_bytes": 1056,
+          "masks": 96,
+          "payload": 34285,
+          "requests": 60,
+          "waves": 33
+        },
+        "separate": {
+          "bytes": 43405,
+          "fragments": 3789,
+          "isolated": 367717,
+          "mask_bytes": 1056,
+          "masks": 96,
+          "payload": 34285,
+          "requests": 96,
+          "waves": 96
+        },
+        "serial": {
+          "bytes": 88700,
+          "fragments": 3005,
+          "isolated": 348580,
+          "mask_bytes": 528,
+          "masks": 48,
+          "payload": 84140,
+          "requests": 48,
+          "waves": 27
+        }
+      },
+      "n": 1536
+    },
+    "HouseholdPowerConsumption1_disc": {
+      "cost": {
+        "full": {
+          "bytes": 13776,
+          "fragments": 3072,
+          "isolated": 279552,
+          "mask_bytes": 528,
+          "masks": 48,
+          "payload": 9216,
+          "requests": 48,
+          "waves": 27
+        },
+        "pipeline": {
+          "bytes": 8764,
+          "fragments": 1709,
+          "isolated": 153810,
+          "mask_bytes": 726,
+          "masks": 66,
+          "payload": 3418,
+          "requests": 55,
+          "waves": 30
+        },
+        "separate": {
+          "bytes": 9688,
+          "fragments": 1709,
+          "isolated": 153810,
+          "mask_bytes": 726,
+          "masks": 66,
+          "payload": 3418,
+          "requests": 66,
+          "waves": 66
+        },
+        "serial": {
+          "bytes": 9591,
+          "fragments": 1677,
+          "isolated": 152607,
+          "mask_bytes": 528,
+          "masks": 48,
+          "payload": 5031,
+          "requests": 48,
+          "waves": 27
+        }
+      },
+      "n": 1536
+    },
+    "Libras": {
+      "cost": {
+        "full": {
+          "bytes": 17598,
+          "fragments": 936,
+          "isolated": 98280,
+          "mask_bytes": 174,
+          "masks": 18,
+          "payload": 15912,
+          "requests": 18,
+          "waves": 12
+        },
+        "pipeline": {
+          "bytes": 4505,
+          "fragments": 567,
+          "isolated": 52284,
+          "mask_bytes": 269,
+          "masks": 27,
+          "payload": 2388,
+          "requests": 22,
+          "waves": 13
+        },
+        "separate": {
+          "bytes": 4925,
+          "fragments": 567,
+          "isolated": 52284,
+          "mask_bytes": 269,
+          "masks": 27,
+          "payload": 2388,
+          "requests": 27,
+          "waves": 27
+        },
+        "serial": {
+          "bytes": 10985,
+          "fragments": 547,
+          "isolated": 57435,
+          "mask_bytes": 174,
+          "masks": 18,
+          "payload": 9299,
+          "requests": 18,
+          "waves": 12
+        }
+      },
+      "n": 468
+    },
+    "StandWalkJump": {
+      "cost": {
+        "full": {
+          "bytes": 804,
+          "fragments": 90,
+          "isolated": 8190,
+          "mask_bytes": 30,
+          "masks": 6,
+          "payload": 270,
+          "requests": 6,
+          "waves": 6
+        },
+        "pipeline": {
+          "bytes": 688,
+          "fragments": 77,
+          "isolated": 6930,
+          "mask_bytes": 30,
+          "masks": 6,
+          "payload": 154,
+          "requests": 6,
+          "waves": 6
+        },
+        "separate": {
+          "bytes": 688,
+          "fragments": 77,
+          "isolated": 6930,
+          "mask_bytes": 30,
+          "masks": 6,
+          "payload": 154,
+          "requests": 6,
+          "waves": 6
+        },
+        "serial": {
+          "bytes": 765,
+          "fragments": 77,
+          "isolated": 7007,
+          "mask_bytes": 30,
+          "masks": 6,
+          "payload": 231,
+          "requests": 6,
+          "waves": 6
+        }
+      },
+      "n": 45
+    },
+    "UIPRMD-DS-C": {
+      "cost": {
+        "full": {
+          "bytes": 984,
+          "fragments": 216,
+          "isolated": 19440,
+          "mask_bytes": 48,
+          "masks": 6,
+          "payload": 432,
+          "requests": 6,
+          "waves": 6
+        },
+        "pipeline": {
+          "bytes": 491,
+          "fragments": 123,
+          "isolated": 10947,
+          "mask_bytes": 32,
+          "masks": 4,
+          "payload": 123,
+          "requests": 4,
+          "waves": 4
+        },
+        "separate": {
+          "bytes": 491,
+          "fragments": 123,
+          "isolated": 10947,
+          "mask_bytes": 32,
+          "masks": 4,
+          "payload": 123,
+          "requests": 4,
+          "waves": 4
+        },
+        "serial": {
+          "bytes": 614,
+          "fragments": 123,
+          "isolated": 11070,
+          "mask_bytes": 32,
+          "masks": 4,
+          "payload": 246,
+          "requests": 4,
+          "waves": 4
+        }
+      },
+      "n": 108
+    }
+  },
+  "effects": {
+    "coalesce": {
+      "interval": [
+        0.0,
+        0.13939016801493467
+      ],
+      "loss": 0,
+      "mean": 0.06878338042737667,
+      "median": 0.053879165263268775,
+      "over": 4,
+      "sign_tail": 0.9893646240234375,
+      "worst": 0.0
+    },
+    "full": {
+      "interval": [
+        0.18159203980099503,
+        0.5541754990284402
+      ],
+      "loss": 0,
+      "mean": 0.402561782424501,
+      "median": 0.3931301124147866,
+      "over": 15,
+      "sign_tail": 0.0002593994140625,
+      "worst": 0.032015065913371
+    },
+    "isolated": {
+      "interval": [
+        -0.037296037296037296,
+        0.011111111111111112
+      ],
+      "loss": 8,
+      "mean": 0.001201261590141828,
+      "median": -0.00221884390041814,
+      "over": 1,
+      "sign_tail": 0.9999847412109375,
+      "worst": -0.06710608913998745
+    },
+    "overhead": {
+      "interval": [
+        0.0670492587278814,
+        0.32142857142857145
+      ],
+      "loss": 2,
+      "mean": 0.19792332686154815,
+      "median": 0.11882920470307995,
+      "over": 8,
+      "sign_tail": 0.5981903076171875,
+      "worst": -0.16666666666666666
+    },
+    "payload": {
+      "interval": [
+        0.3333333333333333,
+        0.5925243641549798
+      ],
+      "loss": 0,
+      "mean": 0.5023385226290884,
+      "median": 0.4962763012181617,
+      "over": 16,
+      "sign_tail": 1.52587890625e-05,
+      "worst": 0.31337813072693954
+    },
+    "primary": {
+      "interval": [
+        0.08611111111111111,
+        0.3494882600842866
+      ],
+      "loss": 2,
+      "mean": 0.2198657157256776,
+      "median": 0.1419267455173177,
+      "over": 10,
+      "sign_tail": 0.2272491455078125,
+      "worst": -0.12719298245614036
+    },
+    "separate": {
+      "interval": [
+        -0.05924170616113744,
+        0.3494882600842866
+      ],
+      "loss": 5,
+      "mean": 0.15942845129748046,
+      "median": 0.10342571409668468,
+      "over": 9,
+      "sign_tail": 0.4018096923828125,
+      "worst": -0.12719298245614036
+    }
+  },
+  "families": {
+    "AppliancesEnergy_disc": {
+      "coalesce": 0.0,
+      "full": 0.15819209039548024,
+      "isolated": -0.037296037296037296,
+      "overhead": -0.09033613445378151,
+      "payload": 0.4755244755244755,
+      "primary": -0.05924170616113744,
+      "separate": -0.05924170616113744
+    },
+    "AsphaltObstaclesCoordinates": {
+      "coalesce": 0.1943233383753003,
+      "full": 0.4224390866181911,
+      "isolated": -0.04960477737687065,
+      "overhead": 0.27145883556139966,
+      "payload": 0.5562604340567613,
+      "primary": 0.2998530889971391,
+      "separate": 0.13098275728755895
+    },
+    "AtrialFibrillation": {
+      "coalesce": 0.0,
+      "full": 0.18159203980099503,
+      "isolated": 0.01098901098901099,
+      "overhead": 0.0748792270531401,
+      "payload": 0.3333333333333333,
+      "primary": 0.08611111111111111,
+      "separate": 0.08611111111111111
+    },
+    "AustraliaRainfall_disc": {
+      "coalesce": 0.20086393088552915,
+      "full": 0.4799196787148594,
+      "isolated": -0.03001038582567314,
+      "overhead": 0.2795501926843136,
+      "payload": 0.5666506487265738,
+      "primary": 0.30771800868693616,
+      "separate": 0.13371199465419312
+    },
+    "AutomotiveRoadTrials": {
+      "coalesce": 0.0,
+      "full": 0.28057199211045364,
+      "isolated": 0.0034453057708871662,
+      "overhead": 0.07788671023965142,
+      "payload": 0.49612403100775193,
+      "primary": 0.09938271604938272,
+      "separate": 0.09938271604938272
+    },
+    "BeijingPM10Quality_disc": {
+      "coalesce": 0.2078740157480315,
+      "full": 0.3421150971599402,
+      "isolated": -0.019502855659397716,
+      "overhead": 0.09629294755877034,
+      "payload": 0.4845210280373832,
+      "primary": 0.11798597194388778,
+      "separate": -0.11347695390781563
+    },
+    "Blink": {
+      "coalesce": 0.06675938803894298,
+      "full": 0.46344528215672837,
+      "isolated": 0.004047619047619047,
+      "overhead": 0.14136546184738955,
+      "payload": 0.49642857142857144,
+      "primary": 0.16586751909074765,
+      "separate": 0.1061978334221275
+    },
+    "BoneIntensitiesAgeGroup": {
+      "coalesce": 0.13939016801493467,
+      "full": 0.3085,
+      "isolated": -0.018614861009485322,
+      "overhead": 0.047530288909599254,
+      "payload": 0.31337813072693954,
+      "primary": 0.06774519716885744,
+      "separate": -0.08324907313784968
+    },
+    "CharacterTrajectories": {
+      "coalesce": 0.040998942487594565,
+      "full": 0.836590707473941,
+      "isolated": 0.14853551593101433,
+      "overhead": 0.6751246623727405,
+      "payload": 0.7684010523238819,
+      "primary": 0.6882866208355367,
+      "separate": 0.674960338445267
+    },
+    "Epilepsy": {
+      "coalesce": 0.0,
+      "full": 0.6283109735122119,
+      "isolated": 0.025336500395882817,
+      "overhead": 0.32142857142857145,
+      "payload": 0.5966745843230403,
+      "primary": 0.3494882600842866,
+      "separate": 0.3494882600842866
+    },
+    "EyesOpenShut": {
+      "coalesce": 0.0,
+      "full": 0.032015065913371,
+      "isolated": -0.06710608913998745,
+      "overhead": -0.16666666666666666,
+      "payload": 0.4604519774011299,
+      "primary": -0.12719298245614036,
+      "separate": -0.12719298245614036
+    },
+    "Handwriting": {
+      "coalesce": 0.06966939292708213,
+      "full": 0.5541754990284402,
+      "isolated": -0.054899879511159565,
+      "overhead": 0.537079630208566,
+      "payload": 0.5925243641549798,
+      "primary": 0.5447463359639233,
+      "separate": 0.5106538895152198
+    },
+    "HouseholdPowerConsumption1_disc": {
+      "coalesce": 0.0953757225433526,
+      "full": 0.3638211382113821,
+      "isolated": -0.007882993571723446,
+      "overhead": 0.0670492587278814,
+      "payload": 0.3206122043331346,
+      "primary": 0.08622667083724325,
+      "separate": -0.01011364821186529
+    },
+    "Libras": {
+      "coalesce": 0.08527918781725888,
+      "full": 0.7440050005682464,
+      "isolated": 0.08968399059806738,
+      "overhead": 0.5666283491024847,
+      "payload": 0.7431981933541241,
+      "primary": 0.589895311788803,
+      "separate": 0.5516613563950842
+    },
+    "StandWalkJump": {
+      "coalesce": 0.0,
+      "full": 0.14427860696517414,
+      "isolated": 0.01098901098901099,
+      "overhead": 0.0882016036655212,
+      "payload": 0.3333333333333333,
+      "primary": 0.10065359477124183,
+      "separate": 0.10065359477124183
+    },
+    "UIPRMD-DS-C": {
+      "coalesce": 0.0,
+      "full": 0.5010162601626016,
+      "isolated": 0.011111111111111112,
+      "overhead": 0.1793002915451895,
+      "payload": 0.5,
+      "primary": 0.2003257328990228,
+      "separate": 0.2003257328990228
+    }
+  },
+  "means": {
+    "full": {
+      "bytes": 17.91375583684008,
+      "fragments": 2.0,
+      "mask_bytes": 0.41196737199006256,
+      "masks": 0.05061652934345262,
+      "payload": 13.25,
+      "requests": 0.05061652934345262
+    },
+    "pipeline": {
+      "bytes": 8.732667982008566,
+      "fragments": 1.341580228403755,
+      "mask_bytes": 0.5264580397034079,
+      "masks": 0.06106330075367833,
+      "payload": 3.6920767448455414,
+      "requests": 0.05373968092213829
+    },
+    "separate": {
+      "bytes": 9.347852047857929,
+      "fragments": 1.341580228403755,
+      "mask_bytes": 0.5264580397034079,
+      "masks": 0.06106330075367833,
+      "payload": 3.6920767448455414,
+      "requests": 0.06106330075367833
+    },
+    "serial": {
+      "bytes": 13.56695222651136,
+      "fragments": 1.2755118450188276,
+      "mask_bytes": 0.38811520248019943,
+      "masks": 0.04782863997650415,
+      "payload": 9.161231266004812,
+      "requests": 0.04782863997650415
+    }
+  },
+  "passed": false,
+  "totals": {
+    "full": {
+      "bytes": 273708,
+      "fragments": 25902,
+      "isolated": 2511192,
+      "mask_bytes": 4596,
+      "masks": 444,
+      "payload": 231816,
+      "requests": 444,
+      "waves": 270
+    },
+    "pipeline": {
+      "bytes": 112270,
+      "fragments": 17799,
+      "isolated": 1631079,
+      "mask_bytes": 6763,
+      "masks": 642,
+      "payload": 64767,
+      "requests": 485,
+      "waves": 296
+    },
+    "separate": {
+      "bytes": 125458,
+      "fragments": 17799,
+      "isolated": 1631079,
+      "mask_bytes": 6763,
+      "masks": 642,
+      "payload": 64767,
+      "requests": 642,
+      "waves": 642
+    },
+    "serial": {
+      "bytes": 206307,
+      "fragments": 16532,
+      "isolated": 1621665,
+      "mask_bytes": 4346,
+      "masks": 418,
+      "payload": 166849,
+      "requests": 418,
+      "waves": 263
+    }
+  }
+}
