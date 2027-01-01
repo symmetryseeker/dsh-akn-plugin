@@ -1,0 +1,30 @@
+{
+  "sharedMenu": {
+    "lowerTicks": 592875066710,
+    "upperTicks": 592875067407,
+    "ticksPerPoint": 900000000000,
+    "percent": 0.6587501,
+    "rulesOutOnePercent": true
+  },
+  "perRotation": {
+    "lowerTicks": 672055081473,
+    "upperTicks": 672055082155,
+    "ticksPerPoint": 900000000000,
+    "percent": 0.7467279,
+    "rulesOutOnePercent": true
+  },
+  "noLocal": {
+    "lowerTicks": 919076402540,
+    "upperTicks": 919076402881,
+    "ticksPerPoint": 900000000000,
+    "percent": 1.021196,
+    "rulesOutOnePercent": false
+  },
+  "allCandidates": {
+    "lowerTicks": 926491326631,
+    "upperTicks": 926491326972,
+    "ticksPerPoint": 900000000000,
+    "percent": 1.0294348,
+    "rulesOutOnePercent": false
+  }
+}
