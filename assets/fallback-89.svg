@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="602" viewBox="0 0 1120 602">
+<title>固定交付数时跨模型误答较少，固定支持门槛时私人复核效用更高</title>
+<rect width="1120" height="602" rx="15" fill="#f7fafc"/>
+<g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="34" y="45" font-size="27" font-weight="700" fill="#152e44" text-anchor="start">MATH    跨模型确认能降低补答风险吗？</text>
+<text x="34" y="80" font-size="17" font-weight="400" fill="#425e76" text-anchor="start">Llama 3 8B Instruct 与 Gemma 7B    /    128 道原题    /    160,000 次模拟缺答机会</text>
+<line x1="34" y1="103" x2="1086" y2="103" stroke="#d0dce5" stroke-width="1"/>
+<text x="34" y="142" font-size="21" font-weight="700" fill="#152e44" text-anchor="start">同样交付 11,715 份</text>
+<text x="34" y="175" font-size="16" font-weight="400" fill="#425e76" text-anchor="start">已交付答案中的错误比例，越低越好</text>
+<text x="605" y="142" font-size="21" font-weight="700" fill="#152e44" text-anchor="start">同样要求两边各有至少两票支持</text>
+<text x="605" y="175" font-size="16" font-weight="400" fill="#425e76" text-anchor="start">正确加 1，误答扣 2，未决计 0</text>
+<line x1="563" y1="124" x2="563" y2="444" stroke="#d0dce5" stroke-width="1"/>
+<text x="34" y="217" font-size="17" font-weight="700" fill="#00695d" text-anchor="start">跨模型确认</text>
+<line x1="183" y1="211" x2="447" y2="211" stroke="#e2eaf0" stroke-width="13"/>
+<line x1="183" y1="211" x2="286.5680756" y2="211" stroke="#00695d" stroke-width="13"/>
+<text x="530" y="217" font-size="17" font-weight="700" fill="#00695d" text-anchor="end">9.42%</text>
+<text x="34" y="264" font-size="17" font-weight="400" fill="#425e76" text-anchor="start">两侧票数相加</text>
+<line x1="183" y1="258" x2="447" y2="258" stroke="#e2eaf0" stroke-width="13"/>
+<line x1="183" y1="258" x2="290.1675803" y2="258" stroke="#425e76" stroke-width="13"/>
+<text x="530" y="264" font-size="17" font-weight="700" fill="#425e76" text-anchor="end">9.74%</text>
+<text x="34" y="311" font-size="17" font-weight="400" fill="#425e76" text-anchor="start">私人复核</text>
+<line x1="183" y1="305" x2="447" y2="305" stroke="#e2eaf0" stroke-width="13"/>
+<line x1="183" y1="305" x2="315.9255521" y2="305" stroke="#425e76" stroke-width="13"/>
+<text x="530" y="311" font-size="17" font-weight="700" fill="#425e76" text-anchor="end">12.08%</text>
+<text x="34" y="358" font-size="17" font-weight="400" fill="#425e76" text-anchor="start">仅看首轮票数</text>
+<line x1="183" y1="352" x2="447" y2="352" stroke="#e2eaf0" stroke-width="13"/>
+<line x1="183" y1="352" x2="331.8296161" y2="352" stroke="#425e76" stroke-width="13"/>
+<text x="530" y="358" font-size="17" font-weight="700" fill="#425e76" text-anchor="end">13.53%</text>
+<text x="34" y="405" font-size="17" font-weight="400" fill="#425e76" text-anchor="start">随机取用</text>
+<line x1="183" y1="399" x2="447" y2="399" stroke="#e2eaf0" stroke-width="13"/>
+<line x1="183" y1="399" x2="423.05591830000003" y2="399" stroke="#425e76" stroke-width="13"/>
+<text x="530" y="405" font-size="17" font-weight="700" fill="#425e76" text-anchor="end">21.82%</text>
+<text x="605" y="223" font-size="16" font-weight="700" fill="#425e76" text-anchor="start">复核来源</text>
+<text x="855" y="223" font-size="16" font-weight="700" fill="#425e76" text-anchor="end">交付比例</text>
+<text x="1082" y="223" font-size="16" font-weight="700" fill="#425e76" text-anchor="end">每千次净效用</text>
+<line x1="605" y1="240" x2="1084" y2="240" stroke="#d0dce5" stroke-width="1"/>
+<text x="605" y="271" font-size="18" font-weight="700" fill="#00695d" text-anchor="start">另一模型</text>
+<text x="855" y="271" font-size="19" font-weight="700" fill="#00695d" text-anchor="end">7.32%</text>
+<text x="1082" y="271" font-size="20" font-weight="700" fill="#00695d" text-anchor="end">52.54</text>
+<line x1="605" y1="296" x2="1084" y2="296" stroke="#d0dce5" stroke-width="1"/>
+<text x="605" y="327" font-size="18" font-weight="700" fill="#9a4922" text-anchor="start">同一模型</text>
+<text x="855" y="327" font-size="19" font-weight="700" fill="#9a4922" text-anchor="end">16.77%</text>
+<text x="1082" y="327" font-size="20" font-weight="700" fill="#9a4922" text-anchor="end">74.85</text>
+<line x1="605" y1="351" x2="1084" y2="351" stroke="#d0dce5" stroke-width="1"/>
+<text x="605" y="389" font-size="17" font-weight="400" fill="#152e44" text-anchor="start">跨模型确认减少了误答，也少交付了</text>
+<text x="605" y="423" font-size="21" font-weight="700" fill="#9a4922" text-anchor="start">11,264 份正确答案。</text>
+<line x1="34" y1="464" x2="1086" y2="464" stroke="#d0dce5" stroke-width="1"/>
+<text x="34" y="501" font-size="19" font-weight="700" fill="#152e44" text-anchor="start">相同交付数下，跨模型确认每千次净增 5.86，95% 区间为 [−1.05, 12.78]。</text>
+<text x="34" y="539" font-size="16" font-weight="400" fill="#425e76" text-anchor="start">第 88 轮原缺答组另行复算。1,830 次机会只交付 1 份，无法据此判断补答安全。</text>
+<text x="34" y="574" font-size="15" font-weight="400" fill="#425e76" text-anchor="start">AEN   /   89      公开回答离线重放，主检验未全部通过。</text>
+</g></svg>

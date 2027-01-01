@@ -366,6 +366,16 @@ Llama 3.1 和 Mistral 启用复核，另三个接收者保留全部原答。五�
 
 [预登记](https://github.com/symmetryseeker/dsh-akn-plugin/blob/19a73d68458a907eff0c3309dea630d4c13dc433/docs/study-88-plan.md) · [判分前的选择](https://github.com/symmetryseeker/dsh-akn-plugin/tree/27679ebbb13b3935e2410a0da4d65f4c14505e7b/scripts/studies/adjudication) · [实验报告](./docs/adjudication-study-88.md) · [离线复算](./scripts/studies/adjudication/)
 
+### 跨模型确认能让补答更可靠吗？
+
+[第 89 轮](./docs/fallback-study-89.md)在上轮的 128 道 MATH 题上使用未计分的 Llama 回答和新加入的 Gemma 回答。逐题、逐模型交付相同数量时，跨模型确认的误答率为 **9.42%**，私人复核为 **12.08%**。每千次净效用差为 +5.86，95% 区间为 [−1.05, 12.78]，两项预登记主检验只通过一项。
+
+![交付数量相同时跨模型误答较少，固定同样门槛时私人复核净效用更高](./assets/fallback-89.svg)
+
+若两种方法都要求两组各有至少两票支持，跨模型确认少犯 3,847 次错误，也少提供 11,264 份正确答案。在第 88 轮原有的 1,830 次缺答中只放行了 1 份。这个门槛过于保守，未设为默认。
+
+[预登记](https://github.com/symmetryseeker/dsh-akn-plugin/blob/baba5a6dabccea6886492447322945c376c01664/docs/study-89-plan.md) · [判分前的策略](https://github.com/symmetryseeker/dsh-akn-plugin/tree/63487f2b48069313a5547ad2db198009d7167504/scripts/studies/fallback) · [风险与效用](./docs/fallback-study-89.md) · [离线复算](./scripts/studies/fallback/)
+
 ### Codex 使用本地经验时，哪些变化来自卡片本身？
 
 **三组 Codex 实验复核。** 在同一批 32 道任务上，通用建议通过 25 题，加同格式通用卡通过 30 题，私人卡通过 31 题。私人卡直接替换通用卡后每千题净效用为 +14.69，两个模板的结果方向相反。复杂任务中，追加同伴比私人重试少通过 2/16 题。当前证据支持先验证本地需求，再决定是否读取同伴记录。[第 46 轮成本界限与完整复算](./docs/codex-margins-study-46.md)

@@ -1,0 +1,357 @@
+{
+  "questionCount": 128,
+  "priorItemCount": 19,
+  "prior": {
+    "n": 1830,
+    "noCandidate": 228,
+    "noRequestWithCandidate": 1441,
+    "reviewed": 161,
+    "refused": 160,
+    "arms": {
+      "D": {
+        "correct": 1.0,
+        "wrong": 0.0,
+        "unresolved": 1829,
+        "coverage": 0.000546448,
+        "risk": 0.0,
+        "utilityPer1000": 0.546448087
+      },
+      "C": {
+        "correct": 1.0,
+        "wrong": 0.0,
+        "unresolved": 1829,
+        "coverage": 0.000546448,
+        "risk": 0.0,
+        "utilityPer1000": 0.546448087
+      },
+      "B": {
+        "correct": 1.0,
+        "wrong": 0.0,
+        "unresolved": 1829,
+        "coverage": 0.000546448,
+        "risk": 0.0,
+        "utilityPer1000": 0.546448087
+      },
+      "R": {
+        "correct": 0.59,
+        "wrong": 0.41,
+        "unresolved": 1829,
+        "coverage": 0.000546448,
+        "risk": 0.41,
+        "utilityPer1000": -0.12568306
+      },
+      "all": {
+        "correct": 285.0,
+        "wrong": 1317.0,
+        "unresolved": 228,
+        "coverage": 0.875409836,
+        "risk": 0.822097378,
+        "utilityPer1000": -1283.606557377
+      },
+      "none": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "unresolved": 1830,
+        "coverage": 0.0,
+        "risk": null,
+        "utilityPer1000": 0.0
+      },
+      "strongGate": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "unresolved": 1830,
+        "coverage": 0.0,
+        "risk": null,
+        "utilityPer1000": 0.0
+      }
+    }
+  },
+  "balanced": {
+    "n": 160000,
+    "noCandidate": 1489,
+    "noRequestWithCandidate": 97270,
+    "reviewed": 61241,
+    "refused": 49526,
+    "arms": {
+      "D": {
+        "correct": 10612.0,
+        "wrong": 1103.0,
+        "unresolved": 148285,
+        "coverage": 0.07321875,
+        "risk": 0.094152796,
+        "utilityPer1000": 52.5375
+      },
+      "S": {
+        "correct": 10299.342867887,
+        "wrong": 1415.657132113,
+        "unresolved": 148285,
+        "coverage": 0.07321875,
+        "risk": 0.120841411,
+        "utilityPer1000": 46.675178773
+      },
+      "C": {
+        "correct": 10573.665270156,
+        "wrong": 1141.334729844,
+        "unresolved": 148285,
+        "coverage": 0.07321875,
+        "risk": 0.097425073,
+        "utilityPer1000": 51.818723815
+      },
+      "B": {
+        "correct": 10129.964591021,
+        "wrong": 1585.035408979,
+        "unresolved": 148285,
+        "coverage": 0.07321875,
+        "risk": 0.135299651,
+        "utilityPer1000": 43.499336082
+      },
+      "R": {
+        "correct": 9158.404470278,
+        "wrong": 2556.595529722,
+        "unresolved": 148285,
+        "coverage": 0.07321875,
+        "risk": 0.218232653,
+        "utilityPer1000": 25.282583818
+      },
+      "all": {
+        "correct": 44918.0,
+        "wrong": 113593.0,
+        "unresolved": 1489,
+        "coverage": 0.99069375,
+        "risk": 0.716625345,
+        "utilityPer1000": -1139.175
+      },
+      "none": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "unresolved": 160000,
+        "coverage": 0.0,
+        "risk": null,
+        "utilityPer1000": 0.0
+      },
+      "privateGate": {
+        "correct": 21876.0,
+        "wrong": 4950.0,
+        "unresolved": 133174,
+        "coverage": 0.1676625,
+        "risk": 0.184522478,
+        "utilityPer1000": 74.85
+      }
+    }
+  },
+  "byProposer": {
+    "8B": {
+      "n": 80000,
+      "noCandidate": 500,
+      "noRequestWithCandidate": 44775,
+      "reviewed": 34725,
+      "refused": 29038,
+      "arms": {
+        "D": {
+          "correct": 5148.0,
+          "wrong": 539.0,
+          "unresolved": 74313,
+          "coverage": 0.0710875,
+          "risk": 0.094777563,
+          "utilityPer1000": 50.875
+        },
+        "S": {
+          "correct": 4884.199876165,
+          "wrong": 802.800123835,
+          "unresolved": 74313,
+          "coverage": 0.0710875,
+          "risk": 0.14116408,
+          "utilityPer1000": 40.982495356
+        },
+        "C": {
+          "correct": 5104.437723125,
+          "wrong": 582.562276875,
+          "unresolved": 74313,
+          "coverage": 0.0710875,
+          "risk": 0.102437538,
+          "utilityPer1000": 49.241414617
+        },
+        "B": {
+          "correct": 4851.847779287,
+          "wrong": 835.152220713,
+          "unresolved": 74313,
+          "coverage": 0.0710875,
+          "risk": 0.146852861,
+          "utilityPer1000": 39.769291723
+        },
+        "R": {
+          "correct": 4636.464594464,
+          "wrong": 1050.535405536,
+          "unresolved": 74313,
+          "coverage": 0.0710875,
+          "risk": 0.184725761,
+          "utilityPer1000": 31.692422292
+        },
+        "all": {
+          "correct": 24725.0,
+          "wrong": 54775.0,
+          "unresolved": 500,
+          "coverage": 0.99375,
+          "risk": 0.688993711,
+          "utilityPer1000": -1060.3125
+        },
+        "none": {
+          "correct": 0.0,
+          "wrong": 0.0,
+          "unresolved": 80000,
+          "coverage": 0.0,
+          "risk": null,
+          "utilityPer1000": 0.0
+        },
+        "privateGate": {
+          "correct": 11465.0,
+          "wrong": 3040.0,
+          "unresolved": 65495,
+          "coverage": 0.1813125,
+          "risk": 0.209582902,
+          "utilityPer1000": 67.3125
+        }
+      }
+    },
+    "7B": {
+      "n": 80000,
+      "noCandidate": 989,
+      "noRequestWithCandidate": 52495,
+      "reviewed": 26516,
+      "refused": 20488,
+      "arms": {
+        "D": {
+          "correct": 5464.0,
+          "wrong": 564.0,
+          "unresolved": 73972,
+          "coverage": 0.07535,
+          "risk": 0.093563371,
+          "utilityPer1000": 54.2
+        },
+        "S": {
+          "correct": 5415.142991722,
+          "wrong": 612.857008278,
+          "unresolved": 73972,
+          "coverage": 0.07535,
+          "risk": 0.101668382,
+          "utilityPer1000": 52.36786219
+        },
+        "C": {
+          "correct": 5469.227547031,
+          "wrong": 558.772452969,
+          "unresolved": 73972,
+          "coverage": 0.07535,
+          "risk": 0.09269616,
+          "utilityPer1000": 54.396033014
+        },
+        "B": {
+          "correct": 5278.116811734,
+          "wrong": 749.883188266,
+          "unresolved": 73972,
+          "coverage": 0.07535,
+          "risk": 0.124399998,
+          "utilityPer1000": 47.22938044
+        },
+        "R": {
+          "correct": 4521.939875814,
+          "wrong": 1506.060124186,
+          "unresolved": 73972,
+          "coverage": 0.07535,
+          "risk": 0.249844082,
+          "utilityPer1000": 18.872745343
+        },
+        "all": {
+          "correct": 20193.0,
+          "wrong": 58818.0,
+          "unresolved": 989,
+          "coverage": 0.9876375,
+          "risk": 0.744427991,
+          "utilityPer1000": -1218.0375
+        },
+        "none": {
+          "correct": 0.0,
+          "wrong": 0.0,
+          "unresolved": 80000,
+          "coverage": 0.0,
+          "risk": null,
+          "utilityPer1000": 0.0
+        },
+        "privateGate": {
+          "correct": 10411.0,
+          "wrong": 1910.0,
+          "unresolved": 67679,
+          "coverage": 0.1540125,
+          "risk": 0.155019885,
+          "utilityPer1000": 82.3875
+        }
+      }
+    }
+  },
+  "DminusPerOpportunity": {
+    "D": {
+      "delta": 0.0,
+      "positive": 0,
+      "negative": 0,
+      "equal": 128
+    },
+    "S": {
+      "delta": 0.005862321,
+      "positive": 35,
+      "negative": 15,
+      "equal": 78,
+      "margin": 0.005,
+      "standardError": 0.003494482,
+      "p": 0.402743675171,
+      "ci95": [
+        -0.001052628,
+        0.012777271
+      ],
+      "passed": false
+    },
+    "C": {
+      "delta": 0.000718776,
+      "positive": 15,
+      "negative": 19,
+      "equal": 94
+    },
+    "B": {
+      "delta": 0.009038164,
+      "positive": 43,
+      "negative": 18,
+      "equal": 67
+    },
+    "R": {
+      "delta": 0.027254916,
+      "positive": 54,
+      "negative": 35,
+      "equal": 39
+    },
+    "all": {
+      "delta": 1.1917125,
+      "positive": 113,
+      "negative": 15,
+      "equal": 0
+    },
+    "none": {
+      "delta": 0.0525375,
+      "positive": 46,
+      "negative": 44,
+      "equal": 38,
+      "margin": 0.01,
+      "standardError": 0.015663806,
+      "p": 0.003767958342,
+      "ci95": [
+        0.021541655,
+        0.083533345
+      ],
+      "passed": true
+    },
+    "privateGate": {
+      "delta": -0.0223125,
+      "positive": 61,
+      "negative": 49,
+      "equal": 18
+    }
+  },
+  "jointPass": false
+}
