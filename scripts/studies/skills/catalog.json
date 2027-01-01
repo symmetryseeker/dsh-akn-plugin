@@ -1,0 +1,283 @@
+{
+  "windows": [
+    {
+      "personal": [
+        {
+          "rule": 5,
+          "source": 0,
+          "origin": "sha256:05d315126d9688b974152e1118a1d01fc5d9b7ce75ced7781afe8747bdb78732"
+        },
+        {
+          "rule": 4,
+          "source": 0,
+          "origin": "sha256:f09fbd84d15ee12ad930af97eed4d3138f77bde12b79d5ba022a1dc323e98500"
+        },
+        {
+          "rule": 6,
+          "source": 0,
+          "origin": "sha256:f4576214b12307c580b5738029f3187c8ffd84f08f6618463b8d7f16488943f8"
+        },
+        {
+          "rule": 8,
+          "source": 0,
+          "origin": "sha256:b8cbddf6bd4c8943dd012b63c7bd5461c6bfc9a70757db0b8c759d7299a858a2"
+        },
+        {
+          "rule": 1,
+          "source": 0,
+          "origin": "sha256:6812fa0d28cd230b229c49ded8800020196582b45576a7c857238be415439855"
+        },
+        {
+          "rule": 9,
+          "source": 0,
+          "origin": "sha256:8fc3a1eaf5fafa055ef32141f238246145f600585d2d2d2ce3f5c70cde0b18d6"
+        }
+      ],
+      "mixed": [
+        {
+          "rule": 5,
+          "source": 0,
+          "origin": "sha256:05d315126d9688b974152e1118a1d01fc5d9b7ce75ced7781afe8747bdb78732"
+        },
+        {
+          "rule": 4,
+          "source": 0,
+          "origin": "sha256:f09fbd84d15ee12ad930af97eed4d3138f77bde12b79d5ba022a1dc323e98500"
+        },
+        {
+          "rule": 6,
+          "source": 0,
+          "origin": "sha256:f4576214b12307c580b5738029f3187c8ffd84f08f6618463b8d7f16488943f8"
+        },
+        {
+          "rule": 85,
+          "source": 1,
+          "origin": "sha256:3fb4d55620c7a0e8532e95171989c8eb8c38b3693264aa37e14036b1d6a43945"
+        },
+        {
+          "rule": 2,
+          "source": 2,
+          "origin": "sha256:141a123d87802853bd8f7bde21641dbf764863d035e6edc0cb1c5a06a214a643"
+        },
+        {
+          "rule": 83,
+          "source": 3,
+          "origin": "sha256:9431267c9c1797c8e3c8563ad0b085c1a629f95bf64e82de19fd0f8935a220c9"
+        }
+      ]
+    },
+    {
+      "personal": [
+        {
+          "rule": 85,
+          "source": 1,
+          "origin": "sha256:3fb4d55620c7a0e8532e95171989c8eb8c38b3693264aa37e14036b1d6a43945"
+        },
+        {
+          "rule": 8,
+          "source": 1,
+          "origin": "sha256:caef2a53eda50f24cce46b6b9540359fd931bc86aeccafec40f710e093cb74fb"
+        },
+        {
+          "rule": 9,
+          "source": 1,
+          "origin": "sha256:0c1a14524c88e0b5d92efc3a83c7bf765f58380cfe696c8f313cabf56c8c2216"
+        },
+        {
+          "rule": 7,
+          "source": 1,
+          "origin": "sha256:bfaff3407ca49d7f5e775d4ea8019cc79985d210beab536093880075c036933e"
+        },
+        {
+          "rule": 82,
+          "source": 1,
+          "origin": "sha256:d366f5fce5f02f5de3fbc15e4b00759c81b8111d559f98edc02954f1d34590e9"
+        },
+        {
+          "rule": 86,
+          "source": 1,
+          "origin": "sha256:f58d7af924748fc73bb462d875acfa1ae59f7da94630924de7e49b416de90282"
+        }
+      ],
+      "mixed": [
+        {
+          "rule": 85,
+          "source": 1,
+          "origin": "sha256:3fb4d55620c7a0e8532e95171989c8eb8c38b3693264aa37e14036b1d6a43945"
+        },
+        {
+          "rule": 8,
+          "source": 1,
+          "origin": "sha256:caef2a53eda50f24cce46b6b9540359fd931bc86aeccafec40f710e093cb74fb"
+        },
+        {
+          "rule": 9,
+          "source": 1,
+          "origin": "sha256:0c1a14524c88e0b5d92efc3a83c7bf765f58380cfe696c8f313cabf56c8c2216"
+        },
+        {
+          "rule": 4,
+          "source": 2,
+          "origin": "sha256:27190a7dbc252026eb35ca25f202a21cb613e65fa0c94b7b4e6d39c816091c2e"
+        },
+        {
+          "rule": 83,
+          "source": 3,
+          "origin": "sha256:9431267c9c1797c8e3c8563ad0b085c1a629f95bf64e82de19fd0f8935a220c9"
+        },
+        {
+          "rule": 5,
+          "source": 0,
+          "origin": "sha256:05d315126d9688b974152e1118a1d01fc5d9b7ce75ced7781afe8747bdb78732"
+        }
+      ]
+    },
+    {
+      "personal": [
+        {
+          "rule": 4,
+          "source": 2,
+          "origin": "sha256:27190a7dbc252026eb35ca25f202a21cb613e65fa0c94b7b4e6d39c816091c2e"
+        },
+        {
+          "rule": 5,
+          "source": 2,
+          "origin": "sha256:e6cc1d9b8fb4454abb267a6c43750d876c7ce83a462aea4f399d5bffd6b19164"
+        },
+        {
+          "rule": 6,
+          "source": 2,
+          "origin": "sha256:47f5788d968a039e6d4b00372f408dfa7b625dd47c7030ad201b23e413dcf71e"
+        },
+        {
+          "rule": 8,
+          "source": 2,
+          "origin": "sha256:4e7bbe7637887bd01744512c194c9b65f900cc1d7a65ca29ffba4296d99cfc89"
+        },
+        {
+          "rule": 9,
+          "source": 2,
+          "origin": "sha256:440e22661d7f478f20d1d358700373868e15783ec6dcdd6f5d426fc8ccf76e79"
+        },
+        {
+          "rule": 2,
+          "source": 2,
+          "origin": "sha256:141a123d87802853bd8f7bde21641dbf764863d035e6edc0cb1c5a06a214a643"
+        }
+      ],
+      "mixed": [
+        {
+          "rule": 4,
+          "source": 2,
+          "origin": "sha256:27190a7dbc252026eb35ca25f202a21cb613e65fa0c94b7b4e6d39c816091c2e"
+        },
+        {
+          "rule": 5,
+          "source": 2,
+          "origin": "sha256:e6cc1d9b8fb4454abb267a6c43750d876c7ce83a462aea4f399d5bffd6b19164"
+        },
+        {
+          "rule": 6,
+          "source": 2,
+          "origin": "sha256:47f5788d968a039e6d4b00372f408dfa7b625dd47c7030ad201b23e413dcf71e"
+        },
+        {
+          "rule": 83,
+          "source": 3,
+          "origin": "sha256:9431267c9c1797c8e3c8563ad0b085c1a629f95bf64e82de19fd0f8935a220c9"
+        },
+        {
+          "rule": 1,
+          "source": 0,
+          "origin": "sha256:6812fa0d28cd230b229c49ded8800020196582b45576a7c857238be415439855"
+        },
+        {
+          "rule": 85,
+          "source": 1,
+          "origin": "sha256:3fb4d55620c7a0e8532e95171989c8eb8c38b3693264aa37e14036b1d6a43945"
+        }
+      ]
+    },
+    {
+      "personal": [
+        {
+          "rule": 83,
+          "source": 3,
+          "origin": "sha256:9431267c9c1797c8e3c8563ad0b085c1a629f95bf64e82de19fd0f8935a220c9"
+        },
+        {
+          "rule": 82,
+          "source": 3,
+          "origin": "sha256:3d61e7105651cf6721ef4ce7ab31471576b661696e46e840db3270defaf00bcc"
+        },
+        {
+          "rule": 1,
+          "source": 3,
+          "origin": "sha256:f507988aca8a4733056e50e0ceef0d034e57ee7c534a076b5d7cbd9bfc02b296"
+        },
+        {
+          "rule": 2,
+          "source": 3,
+          "origin": "sha256:6e86d17ce3c301607387c1ee18848365dd11b8126dee15b93d763350dc43bb90"
+        },
+        {
+          "rule": 85,
+          "source": 3,
+          "origin": "sha256:a39e19a6f8ba45687cabfec6b948198b390c81f9c384317d86789ca938f099fa"
+        },
+        {
+          "rule": 88,
+          "source": 3,
+          "origin": "sha256:f0abeaa826f59bcaca51bddf25c33d9646f6cd4ca91081735fd030067b6a6687"
+        }
+      ],
+      "mixed": [
+        {
+          "rule": 83,
+          "source": 3,
+          "origin": "sha256:9431267c9c1797c8e3c8563ad0b085c1a629f95bf64e82de19fd0f8935a220c9"
+        },
+        {
+          "rule": 82,
+          "source": 3,
+          "origin": "sha256:3d61e7105651cf6721ef4ce7ab31471576b661696e46e840db3270defaf00bcc"
+        },
+        {
+          "rule": 1,
+          "source": 3,
+          "origin": "sha256:f507988aca8a4733056e50e0ceef0d034e57ee7c534a076b5d7cbd9bfc02b296"
+        },
+        {
+          "rule": 5,
+          "source": 0,
+          "origin": "sha256:05d315126d9688b974152e1118a1d01fc5d9b7ce75ced7781afe8747bdb78732"
+        },
+        {
+          "rule": 8,
+          "source": 1,
+          "origin": "sha256:caef2a53eda50f24cce46b6b9540359fd931bc86aeccafec40f710e093cb74fb"
+        },
+        {
+          "rule": 4,
+          "source": 2,
+          "origin": "sha256:27190a7dbc252026eb35ca25f202a21cb613e65fa0c94b7b4e6d39c816091c2e"
+        }
+      ]
+    }
+  ],
+  "union": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    82,
+    83,
+    85,
+    86,
+    88
+  ]
+}
