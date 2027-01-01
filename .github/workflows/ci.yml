@@ -524,6 +524,12 @@ jobs:
           python3 -B scripts/studies/skills/score.py --check
           python3 -B scripts/studies/skills/figure.py
           git diff --exit-code -- assets/skills-101.svg
+      - name: Verify M4 receipt access, network allocations and five paired comparisons
+        run: |
+          node scripts/studies/forecast/route.mjs
+          python3 -B scripts/studies/forecast/score.py --check
+          python3 -B scripts/studies/forecast/figure.py
+          git diff --exit-code -- assets/forecast-102.svg
       - run: node dist/aen.js abs report benchmarks/abs/example-synthetic.json
       - run: pnpm audit --prod
       - run: pnpm pack --pack-destination .work/releases
